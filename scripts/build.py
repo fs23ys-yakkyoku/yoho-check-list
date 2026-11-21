@@ -50,6 +50,7 @@ def sort_key(name, doc_id, readings):
     """あいうえお順の並べ替え用キー。先頭の規格(２５ｍｇ など)は無視。漢字始まりは読みを使う。"""
     n = z2h(name)
     n = re.sub(r"^[\d.]+\s*(mg|μg|g)\s*", "", n, flags=re.I)
+    n = re.sub(r"^[A-Za-z]-", "", n)  # Ｌ－ケフレックス → ケフレックス
     if name in readings:
         n = readings[name]
     elif re.match(r"[一-鿿]", n):
@@ -184,20 +185,20 @@ def write_html(listed):
 html, body {{ background:#fff; color:var(--ink); margin:0; }}
 body {{ font-family: "IPAGothic","IPAPGothic","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif; font-size:9.5pt; }}
 .wrap {{ max-width: 279mm; margin: 0 auto; padding: 0; }}
-header {{ display:flex; align-items:baseline; gap:4mm; flex-wrap:wrap; margin-bottom:2mm; }}
+header {{ display:flex; align-items:baseline; gap:4mm; flex-wrap:wrap; margin-bottom:1mm; }}
 h1 {{ font-size:14pt; margin:0; }}
 .meta {{ font-size:9pt; color:#333; }}
 .legend {{ display:flex; flex-wrap:wrap; gap:1.5mm; align-items:center; margin:0 0 2mm; font-size:9pt; }}
 .legend b {{ margin-right:1mm; }}
 .kind {{ display:inline-block; border:0.6pt solid; border-radius:2px; padding:0 1.2mm; font-weight:bold; font-size:9pt; line-height:1.35; white-space:nowrap; }}
-table {{ width:100%; border-collapse:collapse; table-layout:fixed; }}
+table {{ width:279mm; border-collapse:collapse; table-layout:fixed; }}
 thead {{ display: table-header-group; }}
 th {{ background:#333; color:#fff; font-weight:bold; font-size:9pt; padding:1mm 1.2mm; text-align:left; border:0.5pt solid #333; -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
-td {{ padding:0.7mm 1.2mm; border-bottom:0.4pt solid var(--line); white-space:nowrap; overflow:hidden; text-overflow:clip; vertical-align:middle; line-height:1.3; }}
+td {{ padding:0.45mm 1.2mm; border-bottom:0.4pt solid var(--line); white-space:nowrap; overflow:hidden; text-overflow:clip; vertical-align:middle; line-height:1.3; }}
 tbody tr:nth-child(even) td {{ background:var(--zebra); }}
 tr {{ break-inside: avoid; page-break-inside: avoid; }}
 * {{ -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
-col.c1 {{ width:29%; }} col.c2 {{ width:11%; }} col.c3 {{ width:29.5%; }} col.c4 {{ width:3.5%; }} col.c5 {{ width:17%; }} col.c6 {{ width:10%; }}
+col.c1 {{ width:85mm; }} col.c2 {{ width:31mm; }} col.c3 {{ width:71mm; }} col.c4 {{ width:7mm; }} col.c5 {{ width:52mm; }} col.c6 {{ width:33mm; }}
 td.star {{ text-align:center; font-size:10pt; }}
 th.star {{ text-align:center; padding:1mm 0; }}
 td.src, td.why {{ font-size:9pt; }}
@@ -206,7 +207,7 @@ td.src, td.why {{ font-size:9pt; }}
   body {{ padding:16px; }}
   .wrap {{ max-width:1100px; }}
   .scroll {{ overflow-x:auto; }}
-  table {{ min-width:1000px; }}
+
 }}
 </style></head>
 <body><div class="wrap">
@@ -220,7 +221,20 @@ td.src, td.why {{ font-size:9pt; }}
 {chr(10).join(trs)}
 </tbody></table></div>
 <p class="note">漢方薬と、用法が『食後』のみの薬は掲載していません。作成日時点の電子添文に基づきます。</p>
-</div></body></html>"""
+</div>
+<script>
+(function(){{
+  function fit(){{
+    document.querySelectorAll('td').forEach(function(td){{
+      td.style.letterSpacing='';
+      var ls=0;
+      while(td.scrollWidth>td.clientWidth+1 && ls>-0.05){{ ls-=0.01; td.style.letterSpacing=ls.toFixed(2)+'em'; }}
+    }});
+  }}
+  if(document.readyState!=='loading') fit(); else document.addEventListener('DOMContentLoaded',fit);
+  window.addEventListener('beforeprint',fit);
+}})();
+</script></body></html>"""
     (OUT / "早見表.html").write_text(doc, encoding="utf-8")
 
 
