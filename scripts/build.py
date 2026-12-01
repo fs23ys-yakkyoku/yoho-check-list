@@ -61,7 +61,7 @@ def sort_key(name, doc_id, readings):
     return n
 
 
-DEC_COLS = ["key", "include", "kind", "usage", "star", "reason", "source", "basis", "doubt"]
+DEC_COLS = ["key", "include", "kind", "usage", "star", "reason", "source", "basis", "doubt", "note"]
 
 
 def load_decisions():
@@ -70,8 +70,8 @@ def load_decisions():
     for line in (W / "decisions.tsv").read_text(encoding="utf-8").splitlines():
         if not line.strip() or line.startswith("#"):
             continue
-        f = line.split("\t") + [""] * 9
-        d = dict(zip(DEC_COLS, f[:9]))
+        f = line.split("\t") + [""] * 10
+        d = dict(zip(DEC_COLS, f[:10]))
         d["include"] = d["include"].strip() == "1"
         d["star"] = d["star"].strip() == "1"
         dec[d["key"].strip()] = d
@@ -112,7 +112,7 @@ def main():
                 "判定": "載せる" if d["include"] else "載せない",
                 "指定の種類": d.get("kind", ""), "添付文書の用法": d.get("usage", ""),
                 "理由の記載": "★" if d.get("star") else "", "理由": d.get("reason", ""),
-                "確認した資料": d.get("source", ""), "根拠": d.get("basis", ""),
+                "確認した資料": d.get("source", ""), "根拠": d.get("basis", ""), "注記": d.get("note", ""),
             })
             if d.get("doubt"):
                 problems.append({**base, "区分": "判定に迷った", "内容": d["doubt"]})
@@ -122,7 +122,7 @@ def main():
         rows.append(base)
 
     cols = ["薬品名", "YJコード", "判定", "指定の種類", "添付文書の用法", "理由の記載", "理由", "確認した資料",
-            "根拠", "添付文書ID", "改訂", "照合方法", "URL"]
+            "根拠", "注記", "添付文書ID", "改訂", "照合方法", "URL"]
     with (OUT / "判定結果_全件.csv").open("w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, cols, extrasaction="ignore")
         w.writeheader()
@@ -159,6 +159,11 @@ def main():
 
 
 def write_html(listed):
+    seen = []
+    for r in listed:
+        if r.get("注記") and r["注記"] not in seen:
+            seen.append(r["注記"])
+    footnotes = "".join(f'<p class="fn">{html.escape(n)}</p>' for n in seen)
     today = dt.date.today()
     colors = {k: (bg, fg) for k, bg, fg in KINDS}
     legend = "".join(
@@ -202,6 +207,7 @@ col.c1 {{ width:85mm; }} col.c2 {{ width:31mm; }} col.c3 {{ width:71mm; }} col.c
 td.star {{ text-align:center; font-size:10pt; }}
 th.star {{ text-align:center; padding:1mm 0; }}
 td.src, td.why {{ font-size:9pt; }}
+.fn {{ margin:1mm 0 0; font-size:9pt; white-space:normal; break-inside:avoid; }}
 .note {{ margin-top:3mm; font-size:9pt; border-top:0.6pt solid #333; padding-top:1.5mm; break-inside:avoid; }}
 @media screen {{
   body {{ padding:16px; }}
@@ -221,6 +227,7 @@ td.src, td.why {{ font-size:9pt; }}
 {chr(10).join(trs)}
 </tbody></table></div>
 <p class="note">漢方薬と、用法が『食後』のみの薬は掲載していません。作成日時点の電子添文に基づきます。</p>
+{footnotes}
 </div>
 <script>
 (function(){{
