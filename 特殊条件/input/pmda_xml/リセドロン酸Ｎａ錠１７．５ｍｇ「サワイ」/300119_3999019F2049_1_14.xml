@@ -1,0 +1,1430 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3999019-S0002" referenceOfPrecautionsForHandling="3999019-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3999019F2049_1_14</PackageInsertNo>
+  <CompanyIdentifier>300119</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873999</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">骨粗鬆症治療剤</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">骨ページェット病治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">リセドロン酸Na錠17.5mg「サワイ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3999019F2049</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>RISEDRONATE Na Tablets [SAWAI]</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>りせどろんさんなとりうむじょう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22400AMX01018000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2012-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">リセドロン酸ナトリウム錠</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">リセドロン酸ナトリウム水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ContraIndications_1">
+        <Detail>
+          <Lang xml:lang="ja">食道狭窄又はアカラシア（食道弛緩不能症）等の食道通過を遅延させる障害のある患者［本剤の食道通過が遅延することにより、食道局所における副作用発現の危険性が高くなる。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20190902180738_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分あるいは他のビスホスホネート系薬剤に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20190902180738_3">
+        <Detail>
+          <Lang xml:lang="ja">低カルシウム血症の患者［血清カルシウム値が低下し低カルシウム血症の症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20190902180738_4">
+        <Detail>
+          <Lang xml:lang="ja">服用時に立位あるいは坐位を30分以上保てない患者<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_4">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_5">
+        <Detail>
+          <Lang xml:lang="ja">高度な腎機能障害（クレアチニンクリアランス値：約30mL/分未満）のある患者<ReferenceBookRef ref="DOC_01" /><HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20190902180738_17" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1錠中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局リセドロン酸ナトリウム水和物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">20.09mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">リセドロン酸ナトリウムとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">17.5mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">カルナウバロウ、クロスポビドン、酸化チタン、三二酸化鉄、ステアリン酸Mg、タルク、トウモロコシデンプン、乳糖、ヒドロキシプロピルセルロース、ヒプロメロース、マクロゴール6000</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">フィルムコーティング錠</Lang>
+            </Formulation>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="300119_3999019F2049_1_fig01.gif" />
+                    <?enter?>
+                    <InlineGraphic gfname="300119_3999019F2049_1_fig02.gif" />
+                    <?enter?>
+                    <InlineGraphic gfname="300119_3999019F2049_1_fig03.gif" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">8.1mm×4.6mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">3.5mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約114mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">リセドロン 17.5 サワイ</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡紅色</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">骨粗鬆症</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">骨ページェット病</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨粗鬆症〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20190902180738_7">
+            <Detail>
+              <Lang xml:lang="ja">本剤の適用にあたっては、日本骨代謝学会の原発性骨粗鬆症の診断基準等を参考に骨粗鬆症と確定診断された患者を対象とすること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨ページェット病〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20190902180738_8">
+            <Detail>
+              <Lang xml:lang="ja">本剤の適用にあたっては、日本骨粗鬆症学会の「骨Paget病の診断と治療ガイドライン」<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" />等を参考に骨ページェット病と確定診断された患者を対象とすること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈骨粗鬆症〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人にはリセドロン酸ナトリウムとして17.5㎎を1週間に1回、起床時に十分量（約180mL）の水とともに経口投与する。<?enter?>なお、服用後少なくとも30分は横にならず、水以外の飲食並びに他の薬剤の経口摂取も避けること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈骨ページェット病〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人にはリセドロン酸ナトリウムとして17.5㎎を1日1回、起床時に十分量（約180mL）の水とともに8週間連日経口投与する。<?enter?>なお、服用後少なくとも30分は横にならず、水以外の飲食並びに他の薬剤の経口摂取も避けること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">投与にあたっては次の点を患者に指導すること。</Lang>
+            </Detail>
+            <UnorderedList>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">水以外の飲料(Ca、Mg等の含量の特に高いミネラルウォーターを含む)や食物あるいは他の薬剤と同時に服用すると、本剤の吸収を妨げることがあるので、起床後、最初の飲食前に服用し、かつ服用後少なくとも30分は水以外の飲食を避ける。<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_Absorption_1" />,<HeaderRef ref="HDR_Absorption_2" /></Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">食道炎や食道潰瘍が報告されているので、立位あるいは坐位で、十分量(約180mL)の水とともに服用し、服用後30分は横たわらない。<HeaderRef ref="HDR_PMDA_ContraIndications_20190902180738_4" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" /></Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">就寝時又は起床前に服用しない。</Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">口腔咽頭刺激の可能性があるので噛まずに、なめずに服用する。</Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">食道疾患の症状(嚥下困難又は嚥下痛、胸骨後部の痛み、高度の持続する胸やけ等)があらわれた場合には主治医に連絡する。<HeaderRef ref="HDR_PMDA_ContraIndications_20190902180738_4" />, <HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" /></Lang>
+                </Detail>
+              </Item>
+            </UnorderedList>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨粗鬆症〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20190902180738_10" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤は週1回服用する薬剤であり、同一曜日に服用すること。また、本剤の服用を忘れた場合は、翌日に1錠服用し、その後はあらかじめ定めた曜日に服用すること。なお、1日に2錠服用しないこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨ページェット病〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20190902180738_11" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">再治療は少なくとも2ヵ月間の休薬期間をおき、生化学所見が正常化しない場合及び症状の進行が明らかな場合にのみ行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ImportantPrecautions_20190902180738_12" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">患者の食事によるカルシウム、ビタミンDの摂取が不十分な場合は、カルシウム又はビタミンDを補給すること。特に骨ぺージェット病患者は、骨代謝回転が著しく亢進しているので注意すること。ただし、カルシウム補給剤及びカルシウム、アルミニウム、マグネシウム含有製剤は、本剤の吸収を妨げることがあるので、服用時刻を変えて服用させること。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ビスホスホネート系薬剤による治療を受けている患者において、顎骨壊死・顎骨骨髄炎があらわれることがある。報告された症例の多くが抜歯等の顎骨に対する侵襲的な歯科処置や局所感染に関連して発現している。リスク因子としては、悪性腫瘍、化学療法、血管新生阻害薬、コルチコステロイド治療、放射線療法、口腔の不衛生、歯科処置の既往等が知られている。本剤の投与開始前は口腔内の管理状態を確認し、必要に応じて、患者に対し適切な歯科検査を受け、侵襲的な歯科処置をできる限り済ませておくよう指導すること。本剤投与中に侵襲的な歯科処置が必要になった場合には本剤の休薬等を考慮すること。また、口腔内を清潔に保つこと、定期的な歯科検査を受けること、歯科受診時に本剤の使用を歯科医師に告知して侵襲的な歯科処置はできる限り避けることなどを患者に十分説明し、異常が認められた場合には、直ちに歯科・口腔外科を受診するように指導すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_21" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ビスホスホネート系薬剤を使用している患者において、外耳道骨壊死が発現したとの報告がある。これらの報告では、耳の感染や外傷に関連して発現した症例も認められることから、外耳炎、耳漏、耳痛等の症状が続く場合には、耳鼻咽喉科を受診するよう指導すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_22" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ビスホスホネート系薬剤を長期使用している患者において、非外傷性又は軽微な外力による大腿骨転子下、近位大腿骨骨幹部、近位尺骨骨幹部等の非定型骨折が発現したとの報告がある。これらの報告では、完全骨折が起こる数週間から数ヵ月前に大腿部、鼠径部、前腕部等において前駆痛が認められている報告もあることから、このような症状が認められた場合には、X線検査等を行い、適切な処置を行うこと。また、両側性の骨折が生じる可能性があることから、片側で非定型骨折が起きた場合には、反対側の部位の症状等を確認し、X線検査を行うなど、慎重に観察すること。X線検査時には骨皮質の肥厚等、特徴的な画像所見がみられており、そのような場合には適切な処置を行うこと。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_23" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">嚥下困難がある患者又は食道、胃、十二指腸の潰瘍又は食道炎等の上部消化管障害がある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">食道通過の遅延又は上部消化管粘膜刺激による基礎疾患の悪化をきたすおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_PatientsWithRenalImpairment_20190902180738_17" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高度腎機能障害患者</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">投与しないこと。クレアチニンクリアランス値が約30mL/分未満の患者では排泄が遅延するおそれがある<ReferenceBookRef ref="DOC_01" />。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">国内の医療情報データベースを用いた疫学調査において、骨粗鬆症の治療にビスホスホネート系薬剤を使用した腎機能障害患者のうち、特に、高度な腎機能障害患者（eGFRが30mL/分/1.73m<Sup>2</Sup>未満）で、腎機能が正常の患者と比較して低カルシウム血症（補正血清カルシウム値が8mg/dL未満）のリスクが増加したとの報告がある<ReferenceBookRef ref="DOC_11" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item id="HDR_PMDA_PatientsWithRenalImpairment_20190902180738_18" heading="free">
+          <Header>
+            <Lang xml:lang="ja">中等度又は軽度の腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">排泄が遅延するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.４ 生殖能を有する者-->
+    <MalesAndFemalesOfReproductivePotential id="HDR_MalesAndFemalesOfReproductivePotential" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊娠する可能性のある女性へは、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。ビスホスホネート系薬剤は骨基質に取り込まれた後に全身循環へ徐々に放出される。全身循環への放出量はビスホスホネート系薬剤の投与量・期間に相関する。ビスホスホネート系薬剤の中止から妊娠までの期間と危険性との関連は明らかではない。</Lang>
+      </Detail>
+    </MalesAndFemalesOfReproductivePotential>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。他のビスホスホネート系薬剤と同様、生殖試験（ラット）において、低カルシウム血症による分娩障害の結果と考えられる母動物の死亡並びに胎児の骨化遅延等がみられている。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。母動物（ラット）へ投与後授乳された乳児への移行がわずかに認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">水以外の飲料、食物</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">特に牛乳、乳製品などの高カルシウム含有飲食物</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">多価陽イオン（カルシウム、マグネシウム、鉄、アルミニウム等）含有製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">制酸剤、ミネラル入りビタミン剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20190902180738_12" />,<HeaderRef ref="HDR_Absorption_1" />,<HeaderRef ref="HDR_Absorption_2" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">起床後、最初の飲食前に本剤を服用し、かつ服用後少なくとも30分は左記の飲食物や薬剤を摂取・服用しないよう、患者を指導すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">カルシウム等と錯体を形成する。同時に服用すると本剤の吸収が妨げられることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20190902180738_19" heading="free">
+            <Header>
+              <Lang xml:lang="ja">上部消化管障害</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">食道穿孔（頻度不明）、食道狭窄（頻度不明）、食道潰瘍（頻度不明）、胃潰瘍（0.1%未満）<Sup>注）</Sup>、食道炎（頻度不明）、十二指腸潰瘍（0.1%未満）<Sup>注）</Sup>等が報告されている。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_PMDA_ContraIndications_20190902180738_4" />, <HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20190902180738_20" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTPの著しい上昇を伴う肝機能障害、黄疸があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20190902180738_21" heading="free">
+            <Header>
+              <Lang xml:lang="ja">顎骨壊死・顎骨骨髄炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ImportantPrecautions_2" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20190902180738_22" heading="free">
+            <Header>
+              <Lang xml:lang="ja">外耳道骨壊死（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ImportantPrecautions_3" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20190902180738_23" heading="free">
+            <Header>
+              <Lang xml:lang="ja">大腿骨転子下、近位大腿骨骨幹部、近位尺骨骨幹部等の非定型骨折（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ImportantPrecautions_4" />
+              </Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">注）製造販売後の骨粗鬆症の特定使用成績調査結果に基づく。</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">筋・骨格系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">胃不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">便秘、上腹部痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">悪心、胃炎、下痢、腹部膨満感、消化不良（胸やけ）、味覚異常、口内炎、口渇、嘔吐、食欲不振</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">軟便、おくび、舌炎、十二指腸炎、鼓腸、歯肉腫脹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">そう痒症、発疹、紅斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">じん麻疹、皮膚炎（水疱性を含む）、血管性浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">γ-GTP増加、AST増加、ALT増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">血中AL-P増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">LDH増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">霧視</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">眼痛、ぶどう膜炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">貧血、白血球数減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">好中球数減少、リンパ球数増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">めまい、頭痛、感覚減退（しびれ）、傾眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">耳鳴</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">筋・骨格痛（関節痛、背部痛、骨痛、筋痛、頸部痛等）、血中カルシウム減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">尿潜血陽性</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、BUN増加、血中AL-P減少、血中リン減少、浮腫（顔面、四肢等）、ほてり、無力症（疲労、脱力等）、動悸、血圧上昇、発熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">尿中β<Sub>2</Sub>ミクログロブリン増加、脱毛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）各副作用の頻度区分は、国内における骨粗鬆症の臨床試験成績及び特定使用成績調査結果に基づく。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20190902180738_24">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">過量投与により血清カルシウムが低下し、低カルシウム血症の症状・徴候があらわれる可能性がある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20190902180738_25">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">吸収を抑えるために、多価陽イオンを含有する制酸剤あるいは牛乳を投与する。また、未吸収薬剤を除去するために胃洗浄を考慮する。必要に応じ、カルシウムの静脈内投与等の処置を行う。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20190902180738_26">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康閉経後女性にリセドロン酸ナトリウムとして17.5㎎を絶食下単回投与した時の血清中濃度のパラメータ及び投与後72時間までの累積尿中排泄率は下表のとおりである<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">17.5mg絶食下単回投与時（健康閉経後女性）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+              <Col width="14.28%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">年齢（歳）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-t</Sub><?enter?>（ng・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2（1.5-6h）</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2（12-24h）</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">累積尿中排泄率（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">59.8<?enter?>±3.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.90<?enter?>±1.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.91<?enter?>±8.78</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">45.47<?enter?>±32.35</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.73<?enter?>±0.57</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.43<?enter?>±2.58</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.78<?enter?>±0.49</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">（n=12、t<Sub>1/2（12-24h）</Sub>はn=4、平均値±標準偏差、AUC<Sub>0-t</Sub>は最終検出時間までのAUC、t<Sub>1/2（1.5-6h）</Sub>は投与1.5時間後から6時間後までの半減期、t<Sub>1/2（12-24h）</Sub>は投与12時間後から24時間後までの半減期）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">リセドロン酸Na錠17.5mg「サワイ」とベネット錠17.5mgを健康成人男子にそれぞれ1錠（リセドロン酸ナトリウムとして17.5mg）空腹時単回経口投与（クロスオーバー法）し、血漿中リセドロン酸濃度を測定した。得られた薬物動態パラメータ（AUC、Cmax）について統計解析を行った結果、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">各製剤1錠投与時の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24hr</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">リセドロン酸Na錠17.5mg「サワイ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.77±4.62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.4±0.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.2±3.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">27.36±18.55</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ベネット錠17.5mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.93±5.99</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.4±0.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.4±3.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26.36±16.04</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D.）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="300119_3999019F2049_1_fig04.gif" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度ならびにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性にリセドロン酸ナトリウムとして5mg<Sup>注）</Sup>を単回経口投与した時、食後投与では絶食時投与と比較してC<Sub>max</Sub>及びAUC<Sub>0-24</Sub>は大きく減少し、リセドロン酸ナトリウムの吸収は食事の影響を大きく受けることが示唆されている<ReferenceBookRef ref="DOC_04" />。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">絶食時投与と食後投与の比較（健康成人男性）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与条件＼血漿中濃度</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24</Sub>（ng・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">絶食時投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.85±1.46</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.42±6.20</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食前30分投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.11±1.25</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.83±2.27</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食後30分投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.19±0.13</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.67±0.51</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食後3時間投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.38±0.23</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.52±1.50</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">（n=11、平均値±標準偏差）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_Absorption_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">飲料の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">リセドロン酸ナトリウムをジュース、コーヒー又は紅茶に溶解すると、それぞれ38～45%、20%又は68%の割合で不溶性の錯体を形成することが確認されている（<Italic>in vitro</Italic>）。<?enter?>また、類薬でオレンジジュースやコーヒーとともに服用したときに生物学的利用率が低下することが報告されている<ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎機能の程度が異なる外国人成人21例を対象に、リセドロン酸ナトリウムとして30mg<Sup>注）</Sup>を単回経口投与した試験の結果、クレアチニンクリアランス（CL<Sub>CR</Sub>）と腎クリアランス（CL<Sub>r</Sub>）の間には相関関係が認められ、CL<Sub>CR</Sub>の低下にしたがってCL<Sub>r</Sub>は低下した。この相関関係より高度な腎機能障害（CL<Sub>CR</Sub>＜30mL/分）の患者ではCL<Sub>r</Sub>が70%以上減少すると推定される<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" />。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20190902180738_17" />,<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20190902180738_18" /><?enter?>注）本剤の骨粗鬆症に対する国内承認用量は週1回17.5mgであり、骨ページェット病に対する国内承認用量は1日1回17.5mgを8週間連日投与である。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈骨粗鬆症〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（非劣性二重盲検比較試験<Sup>注1）</Sup>：骨密度に対する効果）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">骨粗鬆症患者を対象に、リセドロン酸ナトリウムとして1日1回2.5mg<Sup>注2）</Sup>又は週1回17.5mgを48週間経口投与した結果、48週後の腰椎平均骨密度（L<Sub>2-4</Sub>BMD）増加率は1日1回2.5mg投与群で5.87%（n=195 うち男性9例）、週1回17.5mg投与群で5.36%（n=214 うち男性3例）であり、週1回17.5mg投与は、1日1回2.5mg投与に対する非劣性が確認された<ReferenceBookRef ref="DOC_05" />。<?enter?>副作用発現頻度は週1回17.5mg投与群で24.9%（62/249）であり、主な副作用は胃不快感6%（15/249）、上腹部痛1.6%（4/249）であった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験<Sup>注3）</Sup>：骨折発生頻度に対する効果）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">骨粗鬆症患者を対象に、1日1回起床時にリセドロン酸ナトリウムとして2.5mg<Sup>注2）</Sup>を96週間経口投与した結果、リセドロン酸ナトリウム投与群（163例）での非外傷性の椎体骨折（既存骨折の増悪を含む）発生頻度は12.3%であった。本試験により、椎体骨折抑制効果が確認された<ReferenceBookRef ref="DOC_06" />。副作用発現頻度は31.5%（86/273）であり、主な副作用は上腹部痛6.2%（17/273）、嘔気2.2％（6/273）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈骨ページェット病〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">骨ページェット病患者を対象に、1日1回リセドロン酸ナトリウムとして17.5mgを8週間経口投与した結果、投与開始24週後のExcess血清AL-P値<Sup>注4)</Sup>の平均変化率は-85.3%（n=11）、投与開始48週後のExcess血清AL-P値の平均変化率は-82.1%（n=11）であった<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />。<?enter?>副作用発現頻度は25%（3/12）であり、その内訳は、下痢、胃不快感、末梢性浮腫であった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">骨ページェット病患者を対象とした外国における二重盲検比較試験の結果、リセドロン酸ナトリウム1日1回30mg投与群（60日間投与）<Sup>注5）</Sup>及びエチドロン酸二ナトリウム1日1回400mg投与群（180日間投与）において、投与開始12ヵ月後までにおけるExcess血清AL-P値の最大75%以上低下した被験者の割合は、それぞれ85.0%（51/60）及び23.3%（14/60）であり、投与開始後180日目でのExcess血清AL-P値の平均変化率はそれぞれ-87.9%（n=56）及び-40.6%（n=57）であった。<?enter?>また、投与開始18ヵ月後において、血清AL-P値が正常に達し、維持されたのはリセドロン酸ナトリウム投与群で53%（17/32）であり、エチドロン酸二ナトリウム投与群で14%（4/29）であった<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。<?enter?>副作用発現頻度は47.5%（29/61）であり、主な副作用は下痢11.5%（7/61）、悪心8.2%（5/61）、関節痛8.2%（5/61）、頭痛4.9%（3/61）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注1）基礎治療薬として1日1回夕食後にカルシウムとして200mgを経口投与</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注2）本剤の骨粗鬆症に対する国内承認用量は週1回17.5mgである。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注3）基礎治療薬として1日1回昼食後にカルシウムとして200mgを経口投与</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注4）Excess血清AL-P値=血清AL-Pの実測値-（基準値の最大値＋基準値の最小値）/2</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注5）本剤の骨ぺージェット病に対する国内承認用量は1日1回17.5mgを8週間連日投与である。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">以下の種々の作用により、リセドロン酸ナトリウムは破骨細胞の機能阻害作用を示し、骨吸収を抑制して骨代謝回転を抑制すると考えられる<ReferenceBookRef ref="DOC_19" />。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">マウス頭頂骨器官培養系において、骨吸収抑制作用が認められている。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">鶏の単離破骨細胞を用いた骨吸収評価系においても抑制作用が認められている。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">破骨細胞類縁のマクロファージ系細胞を用いた検討において、蛋白のプレニル化阻害、アポトーシスの誘導が認められている。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">骨代謝回転の亢進及び骨量減少に対する影響</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">骨代謝回転の亢進した骨減少モデル（卵巣摘除ラット）において、骨代謝回転の亢進を抑制することで、骨形成速度及び骨梁単位活性化率の増加、骨密度及び骨強度の低下、尿中デオキシピリジノリン/クレアチニンの上昇をそれぞれ抑制する<ReferenceBookRef ref="DOC_20" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">リモデリング動物モデル（卵巣摘除ミニブタ）において、骨密度上昇率の低下を抑制し、骨強度を増加させる。また、尿中N-テロペプチド/クレアチニン、血清オステオカルシンを共に抑制する<ReferenceBookRef ref="DOC_20" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">不動化により骨減少が生じるラット後肢固定モデル（不動化ラット）において、骨密度及び骨強度の低下を抑制する<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">骨の質に対する影響</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">卵巣摘除ラット及び卵巣摘除ミニブタにおいて、骨密度と骨強度との間の正の相関関係の維持が認められている<ReferenceBookRef ref="DOC_21" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">卵巣摘除ラット、卵巣摘除ミニブタ及び不動化ラットにおいて、類骨幅への影響は認められていない<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_22" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">成長期ラットにおいて、骨吸収抑制作用が認められているが、骨石灰化抑制の指標となる成長板肥厚作用は認められていない<ReferenceBookRef ref="DOC_22" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">骨折治癒に対する影響</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ビーグル犬骨折治癒モデルにおいて、1.0mg/kg/日投与により骨折治癒の遅延が認められているが、0.1mg/kg/日<Sup>注)</Sup>投与では骨折治癒の遅延は認められていない<ReferenceBookRef ref="DOC_23" />。<?enter?>注）0.1mg/kg/日：体表面積換算で国内臨床用量2.5mg/回/日に相当する。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">リセドロン酸ナトリウム水和物（Sodium Risedronate Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosodium trihydrogen 1-hydroxy-2-(pyridin-3-yl)ethane-1,1-diyldiphosphonate hemipentahydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>7</Sub>H<Sub>10</Sub>NNaO<Sub>7</Sub>P<Sub>2</Sub>・2<Sup>1</Sup>/<Sub>2</Sub>H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">350.13</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。水にやや溶けやすく、エタノール（99.5）にほとんど溶けない。薄めた希水酸化ナトリウム試液（1→20）に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="300119_3999019F2049_1_fig05.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨粗鬆症用包装〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">患者さん用パッケージ付PTP：20錠（2錠×10）、40錠（2錠×20）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈骨ページェット病用包装〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">PTP：56錠（7錠×8）</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Mitchell, D. Y. et al.：Br. J. Clin. Pharmacol., 2000；49：215-222</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Takata, S. et al.：J. Bone Miner. Metab., 2006；24：359-367</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">高田信二郎他：Osteoporosis Japan, 2007；15：246-249</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">MID-NET<Sup>®</Sup>を用いた調査結果の概要（MID-NET<Sup>®</Sup>を用いたビスホスホネート製剤の腎機能障害患者における低カルシウム血症のリスク評価に関するデータベース調査）：<?enter?>https://www.pmda.go.jp/files/000249186.pdf</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">単回投与（アクトネル錠17.5mg/ベネット錠17.5mg：2007年4月18日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">陶易王他：新薬と臨床, 2012；61（10）：2067-2075</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Ogura, Y. et al.：J. Bone Miner. Metab., 2004；22：120-126</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">飲料の影響①（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要へ.3.（1）.3））</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">飲料の影響②（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">腎機能障害患者（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要へ.3.（6））</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Kishimoto, H. et al.：J. Bone Miner. Metab., 2006；24：405-413</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Kushida, K. et al.：J. Bone Miner. Metab., 2004；22：469-478</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">リセドロン酸ナトリウムの臨床試験成績（アクトネル錠/ベネット錠：2008年7月16日承認、申請資料概要2.7.3.2）</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">国内第Ⅲ相試験（アクトネル錠17.5mg/ベネット錠17.5mg：2008年7月16日承認、申請資料概要2.7.6.12）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Miller, P. D. et al.：Am. J. Med., 1999；106：513-520</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">海外第Ⅲ相試験（アクトネル錠17.5mg/ベネット錠17.5mg：2008年7月16日承認、申請資料概要2.7.6.11）</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">作用機序（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要ホ.1.（6））</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">病態モデルを用いた骨量減少に対する薬理作用（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要ホ.1.（1）.1））</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Mosekilde, L. I. et al.：Bone, 2000；27：639-645</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">骨の質に対する影響①（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要ホ.1.（4）.1））</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">骨の質に対する影響②（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要ホ.1.（4）.2））</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">骨折治癒に対する影響（アクトネル錠2.5mg/ベネット錠2.5mg：2002年1月17日承認、申請資料概要ホ.1.（5））</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">沢井製薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒532-0003　大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL：0120-381-999　FAX：06-7708-8966</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">沢井製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

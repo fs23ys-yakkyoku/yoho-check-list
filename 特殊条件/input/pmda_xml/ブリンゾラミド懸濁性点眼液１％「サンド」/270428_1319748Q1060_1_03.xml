@@ -1,0 +1,698 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" referenceOfPrecautionsForUse="1319748-S0001" referenceOfPrecautionsForHandling="1319748-T0001" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319748Q1060_1_03</PackageInsertNo>
+  <CompanyIdentifier>270428</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">眼圧下降剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ブリンゾラミド懸濁性点眼液1%「サンド」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319748Q1060</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Brinzolamide Ophthalmic Suspension 1%［SANDOZ］</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぶりんぞらみどけんだくせいてんがんえき1%「さんど」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22800AMX00615000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2020-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ブリンゾラミド懸濁性点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210520182009_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対して過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210520182009_2">
+        <Detail>
+          <Lang xml:lang="ja">重篤な腎障害のある患者<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20210520182009_7" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1mL中）ブリンゾラミド</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">カルボキシビニルポリマー、チロキサポール、D-マンニトール、エデト酸ナトリウム水和物、ベンザルコニウム塩化物、pH調節剤2成分、等張化剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">約7.5</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">0.9～1.2<?enter?>（0.9%塩化ナトリウム液に対する比）</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～微黄白色の無菌懸濁性点眼液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">次の疾患で、他の緑内障治療薬が効果不十分又は使用できない場合：緑内障、高眼圧症</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1回1滴、1日2回点眼する。なお、十分な効果が得られない場合には1回1滴、1日3回点眼することができる。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210520182009_3">
+        <Detail>
+          <Lang xml:lang="ja">本剤は点眼後、全身的に吸収されるため、スルホンアミド系薬剤の全身投与時と同様の副作用があらわれるおそれがあるので注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210520182009_4">
+        <Detail>
+          <Lang xml:lang="ja">本剤の点眼後、一時的に目がかすむことがあるので、機械類の操作や自動車等の運転には注意させること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520182009_5">
+          <Header>
+            <Lang xml:lang="ja">角膜障害（角膜内皮細胞の減少等）のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">安全性は確立していない。角膜内皮細胞数の減少により角膜浮腫の発現が増加する可能性がある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520182009_6">
+          <Header>
+            <Lang xml:lang="ja">急性閉塞隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤を用いる場合には、薬物治療以外に手術療法などを考慮すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20210520182009_7">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。本剤及びその代謝物は、主に腎より排泄されるため、排泄遅延により副作用があらわれるおそれがある。<HeaderRef ref="HDR_PMDA_ContraIndications_20210520182009_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <Detail>
+        <Lang xml:lang="ja">肝機能障害患者を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験で胎盤を通過することが報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験で乳汁中に移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="23.0%" />
+            <Col width="38.5%" />
+            <Col width="38.5%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">炭酸脱水酵素阻害剤<?enter?>（全身投与）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アセタゾラミド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">炭酸脱水酵素阻害剤の全身的な作用に対して相加的な作用を示す可能性があるので、異常が認められた場合には、投与を中止すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">作用が相加的にあらわれる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン<?enter?>（大量投与）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤を大量のアスピリンと併用すると、双方又は一方の薬剤の副作用が増強されるおそれがあるので、異常が認められた場合には、投与を中止すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">炭酸脱水酵素阻害剤の血漿蛋白結合と腎からの排泄を抑制し、炭酸脱水酵素阻害剤は血液のpHを低下させ、サリチル酸の血漿から組織への移行を高める可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col width="17.3%" />
+            <Col width="16.0%" />
+            <Col width="29.3%" />
+            <Col width="18.8%" />
+            <Col width="18.6%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">霧視、眼瞼炎、乾燥感、異物感、充血、眼脂、不快感、眼痛、眼刺激、そう痒感、結膜炎（アレルギー性結膜炎を含む）、疲れ目、眼瞼辺縁痂皮、角膜炎、角膜上皮障害（点状角膜炎、角膜びらん等）、べとつき感、流涙</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">角結膜炎、複視</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">角膜浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">下痢、口内乾燥、消化不良、嘔気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">脱毛、皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">味覚異常（苦味、味覚倒錯等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、鼻炎、胸部痛、めまい、呼吸困難、咽頭炎、うつ病、鼻出血、咳嗽</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">緊張亢進、腎疼痛、疲労、赤血球数の減少、耳鳴</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">感覚鈍麻</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は使用成績調査を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PMDA_PrecautionsForApplication_20210520182009_8" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">使用時、キャップを閉じたままよく振ってからキャップを開けて点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜囊内に点眼し、1～5分間閉瞼して涙囊部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも10分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤に含まれているベンザルコニウム塩化物は、ソフトコンタクトレンズに吸着されることがあるので、点眼時はコンタクトレンズをはずし、15分以上経過後装用すること<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_BloodLevel_2" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">日本人の健康成人（男女）の両眼に本剤を1回1滴、1日2回、12週間点眼した時の赤血球中におけるブリンゾラミド濃度は18.4μmol/L、主代謝物であるN-デスエチルブリンゾラミド濃度は定量限界（0.16μg/mL）以下であり、赤血球中全炭酸脱水酵素（CA）及びII型炭酸脱水酵素（CA-II）活性は、それぞれ投与前の約51%及び約24%であった。また、赤血球中薬物濃度及びCA活性に性差は認められなかった<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_BloodLevel_3" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">外国人の緑内障患者の両眼に本剤を1回1滴、1日2回又は1日3回、18ヵ月間点眼した時の赤血球中ブリンゾラミド濃度は、両投与方法で17.1μmol/Lであり、N-デスエチルブリンゾラミド濃度は2.52μmol/L（1日2回）及び5.85μmol/L（1日3回）であった。また、18ヵ月後の赤血球中全CA活性は、投与前の約45%（1日2回）及び約49%（1日3回）であり、両投与方法の間で有意な差はなかった。赤血球中のCA-II活性は、3ヵ月後では約41%（1日2回）及び約28%（1日3回）であったが、18ヵ月後では約18%（1日2回）及び約23%（1日3回）で両投与方法間で有意な差は認められなかった<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /> 。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国人の中程度腎障害患者（クレアチニンクリアランス値：30～60mL/min/1.73m<Sup>2</Sup>）にブリンゾラミド1mgを1日2回60週間経口投与した時、定常状態における赤血球中のブリンゾラミド及び主代謝物であるN-デスエチルブリンゾラミドの濃度は29.6μmol/L及び42.3μmol/Lであり、赤血球中全CA及びCA-II活性は投与前の約24%及び約3%であった<ReferenceBookRef ref="DOC_05" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第II相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">原発開放隅角緑内障又は高眼圧症患者68例を対象とし、無作為化非盲検法で実施した用量反応試験において、眼圧下降率は、0.25%群13.4%、0.5%群14.9%、1%群17.9%、2%群18.2%で、有意な用量反応性が認められ、眼圧下降効果は1%群でプラトーに達していた<ReferenceBookRef ref="DOC_06" /> 。<?enter?>副作用発現頻度は8.7%（6/69例）であった。副作用は、角膜炎（1.4%）、眼充血（1.4%）、眼痛（1.4%）、嘔気（1.4%）、疲労（1.4%）、赤血球数の減少（1.4%）であった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">海外第II相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">原発開放隅角緑内障又は高眼圧症患者を対象とし、二重盲検法で実施した用量反応試験において、眼圧下降率は、プラセボ群4.8%、0.3%群11.9%、1%群16.1%、2%群16.1%、3%群15.4%で、有意な用量反応性が認められ、眼圧下降効果は1%群でプラトーに達していた<ReferenceBookRef ref="DOC_07" /> 。<?enter?>副作用発現頻度は0.3%群で14.3%（4/28例）、1%群で26.5%（9/34例）、2%群で30.0%（9/30例）及び3%群で36.4%（12/33例）であった。主な副作用は、0.3%群で味覚倒錯7.1%（2/28例）、1%群で味覚倒錯14.7%（5/34例）眼内不快感5.9%（2/34例）口内乾燥5.9%（2/34例）、2%群で味覚倒錯16.7%（5/30例）霧視6.7%（2/30例）鼻炎6.7%（2/30例）及び3%群で味覚倒錯24.2%（8/33例）霧視9.1%（3/33例）眼沈着物6.1%（2/33例）であった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">海外第III相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">開放隅角緑内障又は高眼圧症を対象とした、ドルゾラミド塩酸塩2%点眼液との二重盲検比較試験において、本剤1日2回単独投与時の眼圧下降値は、3.4～5.7mmHg（各測定時点における平均値）であり、ドルゾラミド塩酸塩2%点眼液と同等（非劣性）であった<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /> 。チモロールマレイン酸塩0.5%点眼液との併用療法による開放隅角緑内障又は高眼圧症を対象としたドルゾラミド塩酸塩2%点眼液との二重盲検比較試験において、本剤1日2回投与時の眼圧下降値は、3.6～5.3mmHg（各測定時点における平均値）であり、ドルゾラミド塩酸塩2%点眼液と同等（非劣性）であった<ReferenceBookRef ref="DOC_10" /> 。本剤の眼圧下降効果は、18ヵ月間の長期投与においても減弱しなかった<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">海外第III相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤単独投与時の眼圧下降値は、1日2回投与で3.4～5.7mmHg（各測定時点における平均値）、1日3回投与で4.1～5.6mmHg（各測定時点における平均値）と同等（非劣性）であったが、1日3回投与の効果が若干高かった<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">炭酸脱水酵素（CA）は多くの全身組織に存在し、CO<Sub>2</Sub>の加水反応及び炭酸の脱水という可逆性の反応を触媒する。ヒトの眼には複数の炭酸脱水酵素アイソザイムが存在するが、ブリンゾラミドは最も活性の高いCA-IIを選択的に阻害する。ブリンゾラミドは眼の毛様体中のCA-IIを阻害し、HCO<Sub>3</Sub><Sup>-</Sup>の生成速度を低下させ、それに伴い、Na<Sup>+</Sup>及び水の後房への輸送を抑えることにより房水の分泌を抑制し、その結果眼圧を下げると考えられている<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">眼圧下降作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">レーザー線維柱帯形成術によって高眼圧症を誘発された12匹のカニクイザルにおいて、ブリンゾラミド1%懸濁液を1日2回点眼したところ、投与1、3、6及び12時間後の眼圧は24.7%、35.8%、26.5%及び23.5%下降した<ReferenceBookRef ref="DOC_15" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">炭酸脱水酵素阻害作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤はII型炭酸脱水酵素（CA-II）に親和性が高く、I型炭酸脱水酵素に比べ約95倍の結合能を示した<ReferenceBookRef ref="DOC_16" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ブリンゾラミド（Brinzolamide）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(<Italic>R</Italic>)-4-(ethylamino)-3,4-dihydro-2-(3-methoxypropyl)-2<Italic>H</Italic>-thieno[3,2,<Italic>e</Italic>]-1,2-thiazine-6-sulfonamide 1,1-dioxide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>12</Sub>H<Sub>21</Sub>N<Sub>3</Sub>O<Sub>5</Sub>S<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">383.51</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶又は結晶性粉末である。<?enter?>メタノールにやや溶けにくく、エタノール（99.5）に溶けにくく、水に極めて溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig01.gif" scale="50" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約131℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Christensen MT, et al.：CLAO J. 1998；24（4）：227-231</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">日本人及び外国人健康成人における経口投与及び点眼による薬物動態（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要へ-43、ト-11）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">外国人患者における長期単独点眼による赤血球中薬物濃度及び炭酸脱水酵素活性（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要へ-28、ト-9）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">March WF, et al.：Am. J. Ophthalmol. 2000；129（2）：136-143</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">外国人中程度腎障害患者における反復経口投与時の薬物動態（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要へ-39、40）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">北澤克明　他：日本眼科紀要. 2003；54（1）：65-73</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">外国人患者を対象とした第II相用量反応試験（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要ト-3）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Sall K, et al.：Surv. Ophthalmol. 2000；44（Suppl 2）：S155-S162</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Silver LH, et al.：Am. J. Ophthalmol. 1998；126（3）：400-408</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Michaud JE, et al.：Am. J. Ophthalmol. 2001；132（2）：235-243</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">中島正之：あたらしい眼科. 1993；10（6）：959-964</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Millar C, et al.：Duane’s Foundations of Clinical Ophthalmology/Tasman W, et al ed/Lippincott-Raven. 1995：Vol.2, Chap. 6：1-51</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Maren TH：J. Exp. Zool. 1997；279（5）：490-497</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">佐藤清二：小児科診療. 1991；54（7）：1513-1520</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">高眼圧サルにおける眼圧下降作用（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要ホ-5）</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">ヒトI型及びII型炭酸脱水酵素に対する結合能（エイゾプト懸濁性点眼液1%：2002年10月8日承認、申請資料概要ホ-1）</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">サンド株式会社　カスタマーケアグループ</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒105-6333　東京都港区虎ノ門1-23-1</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　0120-982-001<?enter?>FAX　03-6257-3633</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">サンド株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都港区虎ノ門1-23-1<?enter?>URL：<Link url="https://www.sandoz.jp/">https://www.sandoz.jp/</Link></Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

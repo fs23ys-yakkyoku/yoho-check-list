@@ -1,0 +1,731 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1329706-S0001" referenceOfPrecautionsForHandling="1329706-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1329706Q1055_1_03</PackageInsertNo>
+  <CompanyIdentifier>380999</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-01</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871329</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ニューキノロン系抗菌耳科用製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">オフロキサシン耳科用液0.3%「CEO」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1329706Q1055</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>OFLOXACIN OTIC SOLUTION 0.3%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>おふろきさしんじかようえき0.3%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22900AMX00005</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2009-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">オフロキサシン耳科用液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分又はレボフロキサシン水和物に対し過敏症の既往歴のある患者<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210625141420_1" /></Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中 日局オフロキサシン 3.0mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">塩化ナトリウム、ベンザルコニウム塩化物、無水リン酸二水素ナトリウム、リン酸水素ナトリウム水和物、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.0～7.0</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">1.0～1.2<?enter?>（生理食塩液に対する比）</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">微黄色～淡黄色澄明の水性耳科用液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、プロテウス属、モルガネラ・モルガニー、プロビデンシア属、インフルエンザ菌、緑膿菌</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">外耳炎、中耳炎</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈中耳炎〉</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">5.1「抗微生物薬適正使用の手引き」<ReferenceBookRef ref="DOC_13" /> を参照し、抗菌薬投与の必要性を判断した上で、本剤の投与が適切と判断される場合に投与すること。</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">5.2炎症が中耳粘膜に限局している場合に本剤による局所的治療が適用となる。しかし、炎症が鼓室周辺にまで及ぶような場合には、本剤による局所的治療以外、経口剤などによる全身的治療を検討することが望ましい。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人に対して、1回6〜10滴を1日2回点耳する。点耳後は約10分間の耳浴を行う。なお、症状により適宜回数を増減する。小児に対しては、適宜滴数を減ずる。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <Detail>
+      <Lang xml:lang="ja">4週間の投与を目安とし、その後の継続投与については、長期投与に伴う真菌の発現や菌の耐性化等に留意し、漫然と投与しないよう慎重に行うこと。</Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <Detail>
+      <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210625141420_1">
+          <Header>
+            <Lang xml:lang="ja">キノロン系抗菌薬に対し過敏症の既往歴のある患者（ただし、本剤又はレボフロキサシンに対し過敏症の既往歴のある患者には投与しないこと）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <HeaderRef ref="HDR_ContraIndications" />
+            </Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有効性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="17.29%" />
+            <Col width="41.61%" />
+            <Col width="41.01%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">耳</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">－</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症状</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">耳痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">外耳道発赤</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">－</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、菌交代症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20210625141420_2">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20210625141420_3">
+          <Detail>
+            <Lang xml:lang="ja">使用する際の薬液の温度が低いと、めまいを起こすおそれがあるので、使用時には、できるだけ体温に近い状態で使用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20210625141420_4">
+          <Detail>
+            <Lang xml:lang="ja">点耳の際、容器の先端が直接耳に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies heading="fixing" id="HDR_InformationBasedOnNonclinicalStudies">
+      <Detail>
+        <Lang xml:lang="ja">オフロキサシンの経口投与により、動物実験（幼若犬、幼若ラット）で関節異常が認められている。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">成人患者3例の中耳腔内に0.3%オフロキサシン水溶液を1回10滴、1日2回、計14回点耳・耳浴した場合、30分後の血清中濃度は0.009〜0.012μg/mLと低値であった<ReferenceBookRef ref="DOC_01" />。また、小児患者3例の中耳腔内に0.3%オフロキサシン水溶液5滴を単回点耳・耳浴した場合、120分後までの血清中濃度は0.013μg/mL以下と低値であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">成人患者1例の中耳腔内に0.3%オフロキサシン水溶液を1回10滴、1日2回、計19回点耳・耳浴した場合、90分後の中耳粘膜中濃度は19.5μg/g、また、成人患者3例に0.1%オフロキサシン水溶液10滴を単回点耳・耳浴した場合、30分後の耳漏中濃度は107〜610μg/mLと高値を示した<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">モルモットに0.3%<Sup>14</Sup>C-オフロキサシン水溶液を中耳腔内に単回投与し、投与後0〜24時間での尿中代謝物を検討した結果、未変化体が大部分（87%）であり、脱メチル体、<Italic>N</Italic>-オキサイド、グルクロン酸抱合体が僅かに認められた<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">モルモットに0.3%<Sup>14</Sup>C-オフロキサシン水溶液を中耳腔内に単回投与し、尿及び糞中への放射能排泄を検討した結果、投与後72時間までに投与量の約90%が尿中に排泄され、糞中への排泄は僅かであった<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">モルモットに本剤又はタリビッド耳科用液0.3%を中耳腔内投与後、両剤の中耳骨胞組織中オフロキサシン濃度を比較したところ、有意差は認められなかった<ReferenceBookRef ref="DOC_14" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈外耳炎〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">1日2回点耳・耳浴治療による一般臨床試験の概要は次のとおりである<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /> 。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="47.75%" />
+                  <Col width="52.22%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">疾患名</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">有効率（%）［有効症例/総症例］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">外耳炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">81.7［49/60］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">　外耳道炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">80.4［37/46］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">　鼓膜炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">85.7［12/14］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈中耳炎〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">1日2回点耳・耳浴治療による一般臨床試験及び二重盲検比較試験の概要は次のとおりである<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /> 。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="47.73%" />
+                  <Col width="52.21%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">疾患名</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">有効率（%）［有効症例/総症例］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">中耳炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">88.1［141/160］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">　急性化膿性中耳炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">91.3［42/46］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">　慢性化膿性中耳炎急性増悪症</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">86.0［74/86］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">　慢性化膿性中耳炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">89.3［25/28］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">また、中耳炎を対象とし、セファレキシンの経口投与を基礎治療にプラセボを対照とした二重盲検比較試験において、有効性が確認されている。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（除菌効果）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">外耳炎、中耳炎に対する一般臨床試験において、1日1～2回点耳・耳浴治療による起炎菌の除菌率は、黄色ブドウ球菌（84株）で97.6%（82株）、コアグラーゼ陰性ブドウ球菌（57株）で91.2%（52株）であった。レンサ球菌属（10株）、肺炎球菌（3株）、プロテウス属（2株）、インフルエンザ菌（6株）及び緑膿菌（27株）は全株消失した<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /> 。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">オフロキサシンは、細菌のDNAジャイレース及びトポイソメラーゼⅣに作用し、DNA複製を阻害する<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" />。抗菌作用は殺菌的であり、MIC濃度において溶菌が認められた<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗菌作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">オフロキサシンは、グラム陽性菌群及びグラム陰性菌群に対し広範囲な抗菌スペクトルを有し、ブドウ球菌属、レンサ球菌属、肺炎球菌、プロテウス属、モルガネラ・モルガニー、プロビデンシア属、インフルエンザ菌、緑膿菌を含む外耳炎、中耳炎病巣由来菌株に対し、抗菌活性を示した<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>あるいはマウス）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">急性中耳炎に対する治療効果</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">黄色ブドウ球菌感染による急性中耳炎モデル（モルモット）に本剤又はタリビッド耳科用液0.3%を中耳腔内投与後、両剤の治療効果を比較したところ、有意差は認められなかった<ReferenceBookRef ref="DOC_14" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">オフロキサシン（Ofloxacin）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(3<Italic>RS</Italic>)-9-Fluoro-3-methyl-10-(4-methylpiperazin-1-yl)-7-oxo-2,3-dihydro-7<Italic>H</Italic>-pyrido[1,2,3-<Italic>de</Italic>][1,4]benzoxazine-6-carboxylic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>20</Sub>FN<Sub>3</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">361.37</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">帯微黄白色～淡黄白色の結晶又は結晶性の粉末である。<?enter?>酢酸（100）に溶けやすく、水に溶けにくく、アセトニトリル又はエタノール（99.5）に極めて溶けにくい。水酸化ナトリウム試液溶液（1→20）は旋光性を示さない。光によって変色する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="380999_1329706Q1055_1_03_fig01.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約265℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">略名</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">OFLX</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">5mL×5［プラスチック瓶］<?enter?>5mL×10［プラスチック瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">厚生労働省健康局結核感染症課編：抗微生物薬適正使用の手引き</Lang>
+    </Reference>
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">石井正則 他：耳鼻咽喉科展望. 1990；33（補4）：595-605</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">馬場駿吉 他：耳鼻と臨床. 1990；36（補3）：590-604</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">馬場駿吉 他：耳鼻咽喉科展望. 1992；35（補6）：497-502</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">岡崎　治 他：耳鼻と臨床. 1990；36（1）：47-55</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">大山　勝 他：耳鼻と臨床. 1990；36（補3）：605-623</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">高須賀信夫 他：耳鼻咽喉科展望. 1990；33（補4）：607-621</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">中村　一 他：耳鼻咽喉科臨床. 1992；85（2）：293-305</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">川端五十鈴 他：医学と薬学. 1992；27（5）：1328-1335</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">河村正三 他：耳鼻と臨床. 1990；36（補3）：523-536</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">馬場駿吉 他：耳鼻と臨床. 1990；36（補3）：537-563</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Fujimoto, T. et al.：Chemotherapy. 1990；36（4）：268-276</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Imamura, M. et al.：Antimicrob Agents Chemother. 1987；31（2）：325-327</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Hoshino, K. et al.：Antimicrob Agents Chemother. 1991；35（2）：309-312</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Tanaka, M. et al.：Antimicrob Agents Chemother. 1991；35（7）：1489-1491</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Tanaka, M. et al.：Antimicrob Agents Chemother. 1997；41（11）：2362-2366</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">佐藤謙一 他：Chemotherapy. 1984；32（S-1）：1-12</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">五島瑳智子 他：Chemotherapy. 1984；32（S-1）：22-46</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">西野武志 他：Chemotherapy. 1984；32（S-1）：62-83</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">セオリアファーマ株式会社　メディカルインフォメーション室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒103-0022　東京都中央区日本橋室町三丁目3番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-72-1136<?enter?>FAX 03-3243-1137</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">セオリアファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都中央区日本橋室町三丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,878 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319743-S0001" referenceOfPrecautionsForHandling="1319743-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319743Q1050_1_05</PackageInsertNo>
+  <CompanyIdentifier>480018</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-11</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">非ステロイド性抗炎症点眼剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1％「ニットー」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319743Q1050</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Bromfenac Na Ophthalmic Solution 0.1％「NITTO」</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22700AMX00734000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2015-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">2 年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">ブロムフェナクナトリウム点眼液</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ブロムフェナクナトリウム点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中　ブロムフェナクナトリウム水和物　1mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ホウ酸、ホウ砂、乾燥亜硫酸ナトリウム、エデト酸ナトリウム水和物、ポビドン、ポリソルベート80、ベンザルコニウム塩化物、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">黄色澄明の無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">pH</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">8.0～8.6</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">浸透圧比</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">0.9～1.1</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">外眼部及び前眼部の炎症性疾患の対症療法〔眼瞼炎、結膜炎、強膜炎（上強膜炎を含む）、術後炎症〕</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1 回1 ～ 2 滴、1 日2 回点眼する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <Detail>
+      <Lang xml:lang="ja">本剤による治療は原因療法ではなく対症療法であることに留意すること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1">
+          <Header>
+            <Lang xml:lang="ja"> 角膜上皮障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">角膜糜爛、さらに角膜潰瘍、角膜穿孔へと進行するおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20221209145440_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221209145440_2">
+          <Header>
+            <Lang xml:lang="ja">眼の感染による炎症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">感染症を不顕性化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児又は新生児を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20221209145440_3">
+            <Header>
+              <Lang xml:lang="ja">角膜潰瘍、角膜穿孔（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">角膜上皮障害等があらわれた場合には投与を中止し、適切な処置を行うこと。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="500px">
+            <Col width="51.12px" />
+            <Col width="184.38px" />
+            <Col width="242.5px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～ 5 %未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 接触皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 結膜炎、眼瞼炎、刺激感、眼痛［一過性］</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 角膜糜爛、熱感［眼瞼］、点状表層角膜炎、角膜上皮剝離、そう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20221209145440_4">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1 ～ 5 分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5 分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_InformationBasedOnClinicalUse_20260225161041_01" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国において、ブロムフェナクナトリウムの経口剤を1 ヵ月以上の長期にわたり総投与量として1,500mg以上投与した患者に重篤な肝障害（死亡を含む）が認められたとの報告があることから、肝障害の初期症状に関連すると考えられる異常所見が認められた場合は投与を中止し、適切な処置を行うこと。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_InformationBasedOnClinicalUse_20260225161041_02" heading="free">
+          <Detail modified="今回">
+            <Lang xml:lang="ja">本剤は添加剤として亜硫酸塩を含有している。喘息患者では非喘息患者よりも亜硫酸塩に対する過敏症が多く認められるとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性に0.1%ブロムフェナクナトリウム点眼液を片眼に1 回2 滴点眼し、その翌日から1回2 滴、1 日4 回、4 週間反復点眼<CommentRef ref="TBLFN_01" /> したとき、血中ブロムフェナクナトリウム濃度はいずれの測定時点においても検出限界（50ng/mL）未満であった<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認された用法及び用量は「通常、1 回1 ～ 2 滴、1 日2 回点眼する。」である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja"> 眼組織移行</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ウサギの両眼に0.1%<Sup>14</Sup>C-ブロムフェナクナトリウム水和物点眼液0.05mLを1 回点眼したとき、角膜、結膜及び前部強膜で点眼後15分に高い放射能濃度を示した。点眼後72時間の放射能濃度は、水晶体を除くすべての眼組織で検出限界（0.1ng eq./g or mL）以下であった<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480018_1319743Q1050_1_05_fig01.png" scale="70" />
+          </Graphic>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血漿タンパク結合率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト血漿におけるブロムフェナクのタンパク結合率を<Italic>in vitro</Italic>にて平衡透析法により測定した。その結果、血漿中濃度が53.2μg eq./mL以下の範囲において、タンパク結合率は99.79%以上であった<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性に<Sup>14</Sup>C-ブロムフェナクナトリウム50mgを単回経口投与したとき、投与後4 日目までに尿中に82.5%及び糞中に13.2%の放射能が排泄された<ReferenceBookRef ref="DOC_04" /> （外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja"> 国内第Ⅲ相比較試験（術後炎症）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">眼内レンズ挿入術後炎症患者を対象とし、0.1%ブロムフェナクナトリウム点眼液を1 回1 滴、1日2 回<CommentRef ref="TBLFN_02" /> 、又は0.1%プラノプロフェン点眼液を1 回1 滴、1 日4 回、術後より2 週間点眼した無作為化二重遮蔽並行群間比較試験で、有効性及び安全性を比較した。その結果、術後1 週間での全般有効度の累積有効率（有効以上）<CommentRef ref="TBLFN_03" /> は、0.1%ブロムフェナクナトリウム点眼液群で83.8%（88/105例）、0.1%プラノプロフェン点眼液群で67.6%（71/105例）であり、両群間に統計学的に有意な差がみられた（P＝0.0040、U 検定）<ReferenceBookRef ref="DOC_05" /> 。<?enter?>0.1%ブロムフェナクナトリウム点眼液の副作用は114例中1 例（0.9%）に結膜炎が認められた。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相比較試験（外眼部炎症）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">外眼部炎症性疾患患者を対象とし、0.1%ブロムフェナクナトリウム点眼液を1 回1 滴、1 日2 回<CommentRef ref="TBLFN_02" /> 、又は0.1%プラノプロフェン点眼液を1 回1 滴、1 日4 回、2 週間点眼した無作為化二重遮蔽並行群間比較試験で、有効性及び安全性を比較した。その結果、全般有効度における累積有効率（有効以上）<CommentRef ref="TBLFN_04" /> は0.1%ブロムフェナクナトリウム点眼液群で63.4%（59/93例）、0.1%プラノプロフェン点眼液群で54.7%（52/95例）であり、両群間に統計学的に有意な差はみられなかった（P=0.7158、U 検定）。また、0.1%ブロムフェナクナトリウム点眼液群の0.1%プラノプロフェン点眼液群に対する同等性がΔ=10%で検証された。疾患別の0.1%ブロムフェナクナトリウム点眼液の累積有効率は、眼瞼炎で62.5%（5/8例）、結膜炎で64.0%（48/75例）、角膜炎で0.0%（0/1例）、上強膜炎を含む強膜炎で66.7%（6/9例）であった<ReferenceBookRef ref="DOC_06" /> 。<?enter?>0.1%ブロムフェナクナトリウム点眼液の副作用は102例中7 例（6.9%）に認められ、眼痛［一過性］3 例（2.9%）、眼瞼炎2 例（2.0%）、結膜炎1 例（1.0%）、刺激感1例（1.0%）であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_02">
+            <Lang xml:lang="ja">遮蔽性を確保するため、0.1%ブロムフェナクナトリウム点眼液群と0.1%プラノプロフェン点眼液群の点眼回数を合わせる目的で、0.1%ブロムフェナクナトリウム点眼液群にはプラセボを1日2回追加点眼した。</Lang>
+          </Comment>
+          <Comment id="TBLFN_03">
+            <Lang xml:lang="ja">細隙灯顕微鏡による前房タンパク（フレア）の推移の判定結果と、臨床所見全般の推移に基づく担当医による評価（著効／有効／無効／悪化）から算出した、著効又は有効と判断された被験者の割合</Lang>
+          </Comment>
+          <Comment id="TBLFN_04">
+            <Lang xml:lang="ja">自覚症状及び他覚所見のスコア合計の推移と臨床所見全般に基づく全般有効度判定基準（著効／有効／やや有効／無効）から、著効又は有効と判断された被験者の割合</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ブロムフェナクナトリウムは、ウサギ虹彩毛様体、ウサギ肺胞マクロファージ及びヒツジ精嚢を用いた試験において、シクロオキシゲナーゼを介するプロスタグランジン系の炎症メディエーター生成抑制作用を示すことが確認されている<ReferenceBookRef ref="DOC_07" /><Sup>, </Sup><ReferenceBookRef ref="DOC_09" /> （<Italic>in vitro </Italic>）。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ラット実験的結膜浮腫に対する抗炎症作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">0.1%ブロムフェナクナトリウム点眼液はラットにおけるアラキドン酸、カラゲニンによる実験的急性結膜浮腫に対し抗炎症作用を示すことが認められている<ReferenceBookRef ref="DOC_07" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ウサギ前房穿刺後又はレーザー照射後の房水タンパク濃度増加に対する抑制効果</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">0.1%ブロムフェナクナトリウム点眼液はウサギを用いた前房穿刺又はレーザー照射による前眼部炎症モデルにおいて、房水中へのタンパク流入をほぼ完全に抑制することが認められている<ReferenceBookRef ref="DOC_07" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">以下の試験結果から、ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%の生物学的同等性が確認された。<?enter?><?enter?></Lang>
+      </Detail>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ウサギ前房穿刺後の蛋白濃度増加に対する抑制効果</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1％「ニットー」、ブロナック点眼液0.1%及び対照(生理食塩液)をウサギの両眼に点眼し、点眼60分後に前房穿刺を行った。前房穿刺後、経時的(0.5、1、2、3時間)に測定した前房フレアー(蛋白濃度)値より抑制率を算出し、ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%に関して、得られたパラメータについて90％信頼区間法にて統計解析を行った結果、log(0.80)〜log(1.25)の範囲内であり、両剤の効果は同等であることが確認された<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="50.16%" />
+          <Col width="25.1%" />
+          <Col width="24.65%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> 3時間後の抑制率</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">(%)</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">抑制率－時間曲線</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">下面積(%・hr)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1%「ニットー」</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">69.2±14.4</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">136.8±34.9</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロナック点眼液0.1%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">69.6±18.1</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">137.1±48.0</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">(平均値±標準偏差、n=20)</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ラット急性結膜浮腫に対する抑制効果</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1％「ニットー」、ブロナック点眼液0.1%及び対照(生理食塩液)をラットの両眼に点眼し、点眼15分後に起炎物質(カラゲニン生理食塩液溶液)を眼瞼結膜に皮下投与した。<?enter?>カラゲニンによる急性結膜浮腫を惹起させて、起炎物質投与4時間後に眼瞼結膜重量を測定し、ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%に関して90％信頼区間法にて統計解析を行った結果、log(0.80)〜log(1.25)の範囲内であり、両剤の効果は同等であることが確認された<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <WidthDefinition totalWidth="570px">
+          <Col width="310.74px" />
+          <Col width="243.26px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja" />
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">眼瞼結膜重量(g)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1%「ニットー」</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.148±0.014</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロナック点眼液0.1%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.150±0.017</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">(平均値±標準偏差、n=20)</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ウサギを用いた眼組織内濃度測定</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">（1）ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%をそれぞれウサギに片眼ずつ点眼し、0.5、1、2及び4時間後の眼房水中ブロムフェナク未変化体濃度を測定したところ、両剤同様のブロムフェナク未変化体濃度を示した<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480018_1319743Q1050_1_05_fig02.png" scale="70" />
+          </Graphic>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <WidthDefinition totalWidth="570px">
+          <Col width="324.58px" />
+          <Col width="229.42px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja" />
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> Cmax(ng/mL)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1%「ニットー」</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">61.971±13.094</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロナック点眼液0.1%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">59.070±16.144</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">(平均値±標準偏差、n＝6)</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">（2）ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%をそれぞれウサギに片眼ずつ点眼し、2時間後の眼房水中ブロムフェナク未変化体濃度について90％信頼区間法にて統計解析を行った結果、log(0.80)〜log(1.25)の範囲内であり、両剤の2時間後の眼房水中ブロムフェナク未変化体濃度は同等であることが確認された<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480018_1319743Q1050_1_05_fig03.png" scale="50" />
+          </Graphic>
+        </Item>
+      </SimpleList>
+      <TblBlock>
+        <WidthDefinition totalWidth="85.87%">
+          <Col width="50%" />
+          <Col width="35.88%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">眼房水中ブロムフェナク濃度<?enter?>(ng/mL)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1%「ニットー」</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">43.6±20.7</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロナック点眼液0.1%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">45.1±21.4</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">(平均値±標準偏差、n＝30)</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">（3）ブロムフェナクNa点眼液0.1％「ニットー」とブロナック点眼液0.1%をそれぞれウサギに片眼ずつ点眼し、0.25、0.5、1及び2時間後の結膜中ブロムフェナク未変化体濃度を測定したところ、両剤同様のブロムフェナク未変化体濃度を示した<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480018_1319743Q1050_1_05_fig04.png" scale="70" />
+          </Graphic>
+        </Item>
+      </SimpleList>
+      <TblBlock>
+        <WidthDefinition totalWidth="585px">
+          <Col width="322.57px" />
+          <Col width="122.22px" />
+          <Col width="118.21px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja" />
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> Cmax(ng/g)</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> AUC(ng/g・hr)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ブロムフェナクNa点眼液0.1%「ニットー」<Sup>※</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">760.2±153.6</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> 775.9</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> ブロナック点眼液0.1%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> 742.6±191.8</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja"> 783.5</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">平均値±標準偏差、n=8 (※投与2時間はn=7)</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ブロムフェナクナトリウム水和物<?enter?>（Bromfenac Sodium Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Sodium 2-[2-amino-3-(4-bromobenzoyl)phenyl]acetate sesquihydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>15</Sub>H<Sub>11</Sub>BrNNaO<Sub>3</Sub>・1<Sup>1</Sup>/<Sub>2</Sub>H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">383.17</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">ブロムフェナクナトリウム水和物は黄色～橙色の結晶性の粉末である。<?enter?>水に溶けやすく、メタノールにやや溶けやすく、エタノール（99.5）に溶けにくい。<?enter?>炭酸水素ナトリウム溶液（21→2500）に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="480018_1319743Q1050_1_05_fig05.png" scale="50" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器　5mL×10、5mL×50</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">健康成人におけるブロムフェナクナトリウム点眼液の単回及び反復点眼試験（ブロナック点眼液0.1%：2000年3月10日承認、申請資料概要ト 1. （1））</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">ウサギにおけるブロムフェナクナトリウム水和物点眼液を点眼後の眼組織移行（ブロナック点眼液0.1%：2000年3月10日承認、申請資料概要ヘ 2. （2）1)）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">血漿タンパクとの結合（ブロナック点眼液0.1%：2000年3月10日承認、申請資料概要ヘ 2. （2）4））</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">尿及び糞への排泄（ブロナック点眼液0.1%：2000年3月10日承認、申請資料概要ヘ 3. （4）)</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">増田寛次郎ほか：日本眼科紀要．1997；48（4）：560-569</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">国内第Ⅲ相比較試験（外眼部炎症）（ブロナック点眼液0.1%：2000年3月10日承認、申請資料概要ト 1. （4）2）)</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">小河貴裕ほか：日本眼科学会雑誌．1995；99（4）：406-411</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書 廣川書店．2021：C-5112</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">社内資料：ブロムフェナクNa点眼液0.1％「ニットー」の生物学的同等性試験</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日東メディック株式会社　おくすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒104-0031　東京都中央区京橋1-10-7</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話：03-3523-0345<?enter?>FAX：03-6264-4086</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東亜薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市水橋開発277番10</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日東メディック株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市八尾町保内1-14-1</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

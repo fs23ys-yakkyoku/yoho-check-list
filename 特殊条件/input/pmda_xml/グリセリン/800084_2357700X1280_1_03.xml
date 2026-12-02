@@ -1,0 +1,177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" referenceOfPrecautionsForUse="2357700-S0001" referenceOfPrecautionsForHandling="2357700-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2357700X1280_1_03</PackageInsertNo>
+  <CompanyIdentifier>800084</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回" created="1">
+      <YearMonth>2023-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-01</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872357</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">下剤、浣腸剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">グリセリン「ヤマゼン」M</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2357700X1280</YJCode>
+      </BrandCode>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>16000AMZ06496</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1985-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+        <OtherInformation heading="free">
+          <Header>
+            <Lang xml:lang="ja">貯法</Lang>
+          </Header>
+        </OtherInformation>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">グリセリン</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">グリセリン</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">グリセリン（C3H8O3） 84.0～87.0％含有</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色澄明の粘性の液で、においはなく、味は甘い。吸湿性である。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">浣腸液の調剤に用いる。</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">また、溶剤、軟膏基剤、湿潤・粘滑剤として調剤に用いる。</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">浣腸液の調剤に用いる。<?enter?><?enter?>また、溶剤、軟膏基剤、湿潤・粘滑剤として調剤に用いる。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20201021133113_1">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">内服しないこと。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">眼に入らないように注意し、万一眼に入った場合には、すぐに水又はぬるま湯で洗い流すこと。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">直腸内の水分を奪取することにより局所を刺激し、また、便の軟化潤滑作用により排便を促すため、浣腸剤として用いられる。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail modified="今回">
+      <Lang xml:lang="ja"> 500mL</Lang>
+    </Detail>
+  </Package>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">山善製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">〒541-0045 大阪市中央区道修町2丁目2番4号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

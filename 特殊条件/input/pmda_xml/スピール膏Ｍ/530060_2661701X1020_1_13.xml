@@ -1,0 +1,336 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2661701X1020_1_13</PackageInsertNo>
+  <CompanyIdentifier>530060</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872661</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">皮膚軟化剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">スピール膏M</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2661701X1020</YJCode>
+      </BrandCode>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>16000AMZ01945000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1950-10</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <OtherInformation heading="free">
+          <Header>
+            <Lang xml:lang="ja">貯法,使用期限</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">遮光した密閉容器</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">外箱に記載</Lang>
+          </Detail>
+        </OtherInformation>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">日本薬局方　サリチル酸絆創膏</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤に対し過敏症の既往のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">本品は絆創膏基剤にサリチル酸50%を含有する。1m<Sup>2</Sup>にサリチル酸357gを含有する。</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">生ゴム、水添ロジングリセリンエステル、精製ラノリン　その他1成分</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">本品は膏体を布上に均等に展延し、膏面被覆物で覆った貼付剤で、膏面は類白色である。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">大きさ</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">25cm<Sup>2</Sup></Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy heading="fixing" id="HDR_IndicationsOrEfficacy" wordingPatternOfIndications="1">
+    <Detail>
+      <Lang xml:lang="ja">疣贅（ゆうぜい）、鶏眼（けいがん）、胼胝腫（べんちしゅ）の角質剥離</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja" />
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤を患部大（患部と同じ大きさ）に切って貼付し、移動しないように固定する。2～5日目ごとに取りかえる。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">(1)患部が化膿している等湿潤、びらんが著しい患者<?enter?>あらかじめ適当な処置を行った後使用すること。<?enter?>(2)糖尿病患者<?enter?>糖尿病患者は感染抵抗力が低下しており、角質を取る際に皮膚を傷つけてしまった場合は感染しやすくなるので注意して使用すること。</Lang>
+      </Detail>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail modified="前回">
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。シクロオキシゲナーゼ阻害剤（経口剤、坐剤）を妊婦に使用し、胎児の腎機能障害及び尿量減少、それに伴う羊水過少症が起きたとの報告がある。シクロオキシゲナーゼ阻害剤を妊娠中期以降の妊婦に使用し、胎児の動脈管収縮が起きたとの報告がある。経口投与による動物実験で催奇形性が報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等では副作用が発現しやすいので慎重に投与すること。小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <Instructions>
+          <TblBlock>
+            <WidthDefinition totalWidth="55.25%">
+              <Col width="17.69%" />
+              <Col width="37.57%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">頻度不明</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">長期・大量使用</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食欲不振、悪心・嘔吐、消化管出血<Sup>1)</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">過敏症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">過敏症状</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">皮膚</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">発赤、紅斑</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Instructions>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">(1)長期間使用しても症状の改善が認められない場合には、改めて診断し適切な治療を行うことが望ましい。<?enter?>(2)患部以外の健常皮膚に適用しないこと。健常皮膚の角質を剝離する。<?enter?>(3)広範囲の病巣に使用した場合は、副作用が現れやすいので注意して使用すること。<?enter?>(4)眼科用に使用しない。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">サリチル酸の角質軟化溶解作用により角質を剥離する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">サリチル酸（Salicylic Acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Hydroxybenzoic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>7</Sub>H<Sub>6</Sub>O<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">138.12</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、わずかに酸味があり、刺激性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530060_2661701X1020_1_13_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">本剤は、遮光した密閉容器に保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package heading="fixing" id="HDR_Package">
+    <Detail>
+      <Lang xml:lang="ja">25cm<Sup>2</Sup>×6枚</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01" modified="前回">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書(廣川書店）<?enter?>　C-119、C-2060、C-2069</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">ニチバン株式会社 お客様相談室</Lang>
+      </AddresseeOfInquiry>
+      <ContactInformation>
+        <Detail modified="今回">
+          <Lang xml:lang="ja">電話 0120-377-218<?enter?>受付時間：9:00～12:00、13:00～16:00<?enter?>(土・日・祝日を除く)</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">ニチバン株式会社</Lang>
+      </Name>
+      <Address modified="今回">
+        <Lang xml:lang="ja">〒102-8811 東京都千代田区麹町5-1</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

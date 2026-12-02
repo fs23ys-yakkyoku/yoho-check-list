@@ -1,0 +1,1660 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1190016F1032_1_05</PackageInsertNo>
+  <CompanyIdentifier>400813</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87119</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">メラトニン受容体アゴニスト</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ラメルテオン錠8mg「武田テバ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1190016F1032</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Ramelteon Tablets “TAKEDA TEVA”</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>らめるておんじょう8mg「たけだてば」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30400AMX00065</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2022-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ラメルテオン錠</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230512103553_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対する過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">高度な肝機能障害患者<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_3">
+        <Detail>
+          <Lang xml:lang="ja">フルボキサミンマレイン酸塩を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" />,<HeaderRef ref="HDR_DrugAndDrugInteractions_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中：ラメルテオン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">8mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、トウモロコシデンプン、ヒドロキシプロピルセルロース、ステアリン酸マグネシウム、ヒプロメロース、コポビドン、酸化チタン、黄色三二酸化鉄、マクロゴール6000</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="400813_1190016F1032_1_03_fig01.gif" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">7.1mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">3.6mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">135mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">
+                <Italic>TT</Italic>ラメ</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">うすいだいだいみの黄色のフィルムコーティング錠</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">不眠症における入眠困難の改善</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <Detail>
+      <Lang xml:lang="ja">ベンゾジアゼピン系薬剤等他の不眠症治療薬による前治療歴がある患者における本剤の有効性、並びに精神疾患（統合失調症、うつ病等）の既往又は合併のある患者における本剤の有効性及び安全性は確立していないので、これらの患者に本剤を投与する際には治療上の有益性と危険性を考慮し、必要性を十分に勘案した上で慎重に行うこと。<HeaderRef ref="HDR_EfficacyAndSafety_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_2" />,<HeaderRef ref="HDR_EfficacyAndSafety_3" />,<HeaderRef ref="HDR_EfficacyAndSafety_4" /></Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人にはラメルテオンとして1回8mgを就寝前に経口投与する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_InfoPrecautionsDosage_20230512103553_4">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、就寝の直前に服用させること。また、服用して就寝した後、睡眠途中において一時的に起床して仕事等をする可能性があるときには服用させないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_InfoPrecautionsDosage_2">
+        <Detail>
+          <Lang xml:lang="ja">食後投与では、空腹時投与に比べ本剤の血中濃度が低下することがあるため、本剤は食事と同時又は食直後の服用は避けること。<HeaderRef ref="HDR_Absorption_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230512103553_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤の影響が翌朝以後に及び、眠気、注意力・集中力・反射運動能力等の低下が起こることがあるので、自動車の運転など危険を伴う機械の操作に従事させないように注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与にあたっては、患者に対して生活習慣の改善を指導するとともに、投与開始2週間後を目処に入眠困難に対する有効性及び安全性を評価し、有用性が認められない場合には、投与中止を考慮し、漫然と投与しないこと。またその後も定期的に本剤の有効性及び安全性を評価した上で投与継続の要否を検討すること。<HeaderRef ref="HDR_EfficacyAndSafety_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_2" />,<HeaderRef ref="HDR_EfficacyAndSafety_3" />,<HeaderRef ref="HDR_EfficacyAndSafety_4" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230512103553_8">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与により、プロラクチン上昇があらわれることがあるので、月経異常、乳汁漏出又は性欲減退等が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1">
+          <Header>
+            <Lang xml:lang="ja">高度の睡眠時無呼吸症候群患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">これらの患者に対する使用経験がなく、安全性は確立していない。<HeaderRef ref="HDR_ResultsOfClinicalTrialsEtc_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230512103553_10">
+          <Header>
+            <Lang xml:lang="ja">脳に器質的障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">これらの患者に対する使用経験がなく、安全性は確立していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_1">
+          <Header>
+            <Lang xml:lang="ja">高度な肝機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。本剤は主に肝臓で代謝されるため、本剤の血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_2">
+          <Header>
+            <Lang xml:lang="ja">軽度から中等度の肝機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤は主に肝臓で代謝されるため、本剤の血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。ラットによる生殖試験（150mg/kg/日以上）において、胎児の横隔膜ヘルニア、骨格変異等の催奇形性がみられている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。ラットでは乳汁中への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。高齢者においては血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">CYP1A2が本剤の代謝に関与する主な代謝酵素であり、CYP2Cサブファミリー及びCYP3A4もわずかに関与している。</Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フルボキサミンマレイン酸塩<?enter?>（ルボックス、デプロメール）<?enter?><HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_DrugAndDrugInteractions_1" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の最高血中濃度、AUCが顕著に上昇するとの報告があり、併用により本剤の作用が強くあらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の主な肝薬物代謝酵素であるCYP1A2を強く阻害する。また、CYP2C9、CYP2C19及びCYP3A4に対する阻害作用の影響も考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">CYP1A2阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">キノロン系抗菌薬等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が強くあらわれる可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">フルボキサミンマレイン酸塩との併用で顕著な本剤の血中濃度上昇が報告されており、その他のCYP1A2阻害剤との併用においても、本剤の血中濃度が上昇する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">CYP2C9阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フルコナゾール（アゾール系抗真菌薬）等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_DrugAndDrugInteractions_2" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が強くあらわれる可能性がある。<?enter?>フルコナゾールとの併用により本剤の最高血中濃度、AUCが上昇したとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の肝薬物代謝酵素阻害作用により、本剤の代謝を阻害し、血中濃度を上昇させる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">CYP3A4阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">マクロライド系抗菌薬等<?enter?>ケトコナゾール（アゾール系抗真菌薬）等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_DrugAndDrugInteractions_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が強くあらわれる可能性がある。<?enter?>ケトコナゾール（経口：国内未発売）との併用により本剤の最高血中濃度、AUCが上昇したとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の肝薬物代謝酵素阻害作用により、本剤の代謝を阻害し、血中濃度を上昇させる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">CYP誘導剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リファンピシン（結核治療薬）等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_DrugAndDrugInteractions_4" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱する可能性がある。<?enter?>リファンピシンとの併用により本剤の最高血中濃度、AUCが低下したとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">CYP3A4等の肝薬物代謝酵素を誘導することにより、本剤の代謝を促進し、血中濃度を減少させる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコール（飲酒）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">注意力・集中力・反射運動能力等の低下が増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルコールが中枢神経抑制作用を示すため、本剤との相加作用が考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230512103553_13">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシー（じん麻疹、血管浮腫等）（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="26.27%" />
+            <Col width="34.22%" />
+            <Col width="39.5%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">内分泌</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">めまい、頭痛、眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪夢</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">便秘、悪心</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">プロラクチン上昇<Sup>注）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">自殺企図</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）一部の外国臨床試験（慢性不眠症患者、プラセボ対照6ヵ月長期投与試験）では、本剤群でプラセボ群と比べて有意なプロラクチン値の上昇が認められ、副作用としての血中プロラクチン上昇も本剤群で多かった。一方、国内臨床試験では、内分泌機能検査を実施した一部の症例（慢性不眠症患者、6ヵ月間長期投与試験）でプロラクチン値の上昇が認められたものの、副作用としての血中プロラクチン上昇は認められず、国内での発現頻度は不明である。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_OverDosage_1">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">血液透析は本剤の除去に有用ではないと考えられる。<HeaderRef ref="HDR_SpecificPopulation_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230512103553_15">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies heading="fixing" id="HDR_InformationBasedOnNonclinicalStudies">
+      <Detail>
+        <Lang xml:lang="ja">マウスに2年間強制経口投与した試験で、雄マウスの100mg/kg/日以上及び雌マウスの300mg/kg/日以上の群において肝腫瘍の発現増加がみられた。また、ラットに2年間強制経口投与した試験では、雄ラットにおいて250mg/kg/日以上の群で肝腫瘍及び良性の精巣間細胞腫の発現増加がみられ、雌ラットでは60mg/kg/日以上の群において肝腫瘍の発現増加がみられた。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（18例）にラメルテオン8mgを空腹時又は食後に単回経口投与したときの未変化体及び主代謝物M-Ⅱの血中濃度の推移は図のとおりであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-48</Sub>（ng・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">未変化体</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">空腹時</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.04±1.80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.41±1.21</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.94±0.18</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.16±1.65</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.19±1.11</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.88</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.14±0.39</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">M-Ⅱ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">空腹時</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">184.97±69.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">63.04±14.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.94±0.53</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">179.18±56.38</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">46.96±13.05</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.75</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.02±0.45</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差、ただし、Tmaxは中央値</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="400813_1190016F1032_1_03_fig02.gif" />
+          </Graphic>
+          <Graphic>
+            <GraphicBody gfname="400813_1190016F1032_1_03_fig03.gif" />
+          </Graphic>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（8例）にラメルテオン8mgを夕食3時間後に1日1回7日間経口投与したとき、投与7日目の未変化体のCmax及びAUC<Sub>0-24</Sub>は、投与1日目と比較してそれぞれ31%及び16%増加し、投与7日目のM-ⅡのCmax及びAUC<Sub>0-24</Sub>は、投与1日目と比較してそれぞれ9%増加及び3%減少したが、未変化体及びM-Ⅱともに血中濃度トラフ値は定量下限未満であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24</Sub>（ng・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">未変化体</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1日目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.34±1.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.39±1.05</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.31±0.84</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.08±0.23</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7日目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.64±1.40</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.47±1.03</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.09±0.38</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.92±0.31</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">M-Ⅱ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1日目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">234.79±62.20</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">54.18±21.20</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.53±0.80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.26±0.42</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7日目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">229.07±66.03</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">54.15±10.53</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.53±0.54</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.05±0.54</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（18例）にラメルテオン8mgを空腹時又は食後に単回経口投与したとき、食後投与では空腹時投与に比べ未変化体のCmaxは16%低下した。また、M-ⅡのCmaxは26%低下、Tmaxは1時間の延長がみられた<ReferenceBookRef ref="DOC_01" />。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラメルテオンは体内で酸化によりM-I、M-Ⅱ、M-Ⅲ、M-Ⅳ、M-Ⅷ及びM-Ⅸに代謝され、M-Ⅷ及びM-Ⅸはさらにグルクロン酸抱合を受ける。未変化体からM-Ⅱへの代謝には主にCYP1A2が寄与し、M-Ⅱの消失にはCYP3A4が寄与していると考えられる<ReferenceBookRef ref="DOC_03" />。<?enter?>M-ⅡのヒトMT<Sub>1</Sub>及びMT<Sub>2</Sub>受容体に対する親和性は未変化体の約1/10及び約1/5であり、アゴニスト活性は約1/17及び約1/28である<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人にラメルテオン8mgを朝絶食下に単回経口投与したとき、尿中には未変化体及びM-Ⅱはほとんど検出されなかった<ReferenceBookRef ref="DOC_01" />。なお、外国健康成人男子に1回16mg<Sup>注）</Sup>（標識体）を単回経口投与したとき、グルクロン酸抱合体として84%が尿中に排泄された<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">注）承認用量は1回8mgである。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高齢者における薬物動態</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高齢者にラメルテオン16mg<Sup>注）</Sup>を単回経口投与したとき、未変化体のCmax、AUC<Sub>0-inf</Sub>及びT<Sub>1/2</Sub>は、非高齢者と比べそれぞれ1.3倍、1.9倍及び1.7倍であった。M-ⅡのAUC<Sub>0-inf</Sub>及びT<Sub>1/2</Sub>は、非高齢者と比べそれぞれ1.3倍、1.4倍、Cmaxはほぼ同様であった<ReferenceBookRef ref="DOC_06" />。<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害患者における薬物動態</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">軽度、中等度の肝障害患者にラメルテオン16mg<Sup>注）</Sup>を反復経口投与したとき、未変化体のCmax、AUC<Sub>0-τ</Sub>及びT<Sub>1/2</Sub>は、健康成人と比べそれぞれ2.5倍、3.6倍及び1.4倍並びに8.4倍、10.7倍及び2.5倍であった。M-ⅡのCmax、AUC<Sub>0-τ</Sub>及びT<Sub>1/2</Sub>は、健康成人と比べそれぞれ0.9倍、1.3倍及び1.2倍並びに0.8倍、1.0倍及び1.7倍であった。なお、高度の肝障害患者における薬物動態は検討されていない<ReferenceBookRef ref="DOC_07" />（外国人データ）。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者における薬物動態</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">軽度、中等度及び高度の腎障害患者、慢性的な血液透析患者にラメルテオン16mg<Sup>注）</Sup>を反復経口投与したとき、未変化体及びM-ⅡのCmax、AUC<Sub>0-τ</Sub>は、健康成人と比べ差はみられなかった。T<Sub>1/2</Sub>は、高度の腎障害患者において未変化体、M-Ⅱいずれも健康成人と比べ1.5倍、慢性的な血液透析患者においてM-Ⅱで1.4倍であった<ReferenceBookRef ref="DOC_08" />（外国人データ）。<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">注）承認用量は1回8mgである。</Lang>
+      </Detail>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フルボキサミン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（23例）を対象に、ラメルテオン8mgをフルボキサミン（CYP1A2阻害剤）1日1回200mgの7日間反復経口投与の7日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約2,700%及び8,200%増加し、M-Ⅱでそれぞれ約66%減少、31%増加した。一方、フルボキサミンの薬物動態には併用による影響は認められなかった（外国人データ）。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フルコナゾール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（24例）を対象に、ラメルテオン16mg<Sup>注）</Sup>をフルコナゾール（CYP2C9阻害剤）4日間反復経口投与（1日目は400mg、その後1日1回200mg）の4日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約144%及び152%、M-Ⅱでそれぞれ約55%及び199%増加した。T<Sub>1/2</Sub>は未変化体及びM-Ⅱでそれぞれ33%及び94%延長した（外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ケトコナゾール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（26例）を対象に、ラメルテオン16mg<Sup>注）</Sup>をケトコナゾール（CYP3A4阻害剤）1日2回200mgの4日間反復経口投与の4日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約36%及び84%、M-Ⅱでそれぞれ約23%及び93%増加した。T<Sub>1/2</Sub>は未変化体及びM-Ⅱでそれぞれ31%及び52%延長した（外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">リファンピシン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（27例）を対象に、ラメルテオン32mg<Sup>注）</Sup>をリファンピシン（CYP誘導剤）1日1回600mgの11日間反復経口投与の11日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約82%及び81%、M-Ⅱでそれぞれ約81%及び89%減少した（外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">エタノール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（21例）を対象に、ラメルテオン32mg<Sup>注）</Sup>と同時にエタノール（ADH基質）0.6g/kgを経口投与し、その後10分毎にエタノール0.6g/kgを2回経口投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約43%及び47%増加したが、M-Ⅱの薬物動態には併用による影響は認められなかった。一方、エタノールの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ドネペジル</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（22例）を対象に、ラメルテオン8mgをドネペジル（CYP2D6基質、CYP3A4基質）1日1回5mgの7日間反復経口投与後、1日1回10mgの16日間反復経口投与の計23日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約87%及び100%増加したが、M-Ⅱの薬物動態には併用による影響は認められなかった。一方、ドネペジルの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フルオキセチン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（27例）を対象に、ラメルテオン16mg<Sup>注）</Sup>をフルオキセチン（CYP2D6基質及び阻害剤）1日1回40mgの11日間反復経口投与の11日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約40%及び50%、M-Ⅱでそれぞれ約17%及び52%増加した（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">テオフィリン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（18例）を対象に、ラメルテオン32mg<Sup>注）</Sup>とテオフィリン（CYP1A2基質）1日1回300mgを10日間反復経口投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-τ</Sub>は未変化体でそれぞれ約35%及び40%、M-Ⅱでそれぞれ約1%及び12%増加した。一方、テオフィリンの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_9" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ガバペンチン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（24例）を対象に、ラメルテオン8mgをガバペンチン1回400mgを1日3回7日間反復経口投与の7日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約27%及び14%増加し、M-Ⅱでそれぞれ約22%減少、1%増加した。一方、ガバペンチンの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_10" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ゾルピデム</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（24例）を対象に、ラメルテオン8mgをゾルピデム1日1回10mgの7日間反復経口投与の7日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約3%及び9%増加し、M-Ⅱでそれぞれ約14%減少、0%増加した。一方、ゾルピデム1日1回10mgをラメルテオン8mgの7日間反復経口投与の7日目に併用投与したとき、ゾルピデムのCmax及びAUC<Sub>0-inf</Sub>はそれぞれ約16%及び2%減少した（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_11" heading="free">
+          <Header>
+            <Lang xml:lang="ja">デキストロメトルファン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（34例）を対象に、ラメルテオン32mg<Sup>注）</Sup>とデキストロメトルファン（CYP2D6基質）30mgを単回経口投与したとき、ラメルテオン及びデキストロメトルファンの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_12" heading="free">
+          <Header>
+            <Lang xml:lang="ja">セルトラリン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（24例）を対象に、ラメルテオン8mgをセルトラリン（CYP2D6阻害剤）1日1回50mgの13日間反復経口投与の13日目に併用投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-inf</Sub>は未変化体でそれぞれ約43%及び23%、M-Ⅱでそれぞれ約18%及び2%減少した。一方、セルトラリン1日1回50mgをラメルテオン8mgの13日間反復経口投与の13日目に併用投与したとき、セルトラリンのCmax及びAUC<Sub>0-inf</Sub>はそれぞれ約15%及び11%増加した（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_13" heading="free">
+          <Header>
+            <Lang xml:lang="ja">オメプラゾール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（29例）を対象に、ラメルテオン16mg<Sup>注）</Sup>とオメプラゾール（CYP1A誘導剤、CYP2C19基質）1日1回40mgを7日間反復経口投与したとき、単独投与時と比較してCmax及びAUC<Sub>0-τ</Sub>は未変化体でそれぞれ約27%及び33%減少し、M-Ⅱでそれぞれ16%及び29%増加した。一方、オメプラゾールの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_14" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ジゴキシン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（20例）を対象に、ラメルテオン16mg<Sup>注）</Sup>をジゴキシン1日1回0.2mgと11日間反復経口投与したとき、単独投与時と比較してジゴキシンのCmax及びAUC<Sub>0-τ</Sub>はそれぞれ約9%及び3%減少した（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_15" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ワルファリン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（22例）を対象に、ラメルテオン16mg<Sup>注）</Sup>をワルファリン（CYP1A2基質、CYP2C9基質）1日1回1～15mg（至適用量）と7日間反復経口投与したとき、単独投与時と比較してワルファリンの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_16" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ミダゾラム</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（28例）を対象に、ミダゾラム（CYP3A4基質）1日1回10mgをラメルテオン32mg<Sup>注）</Sup>の10日間反復経口投与の10日目に併用投与したとき、単独投与時と比較してミダゾラムの薬物動態には併用による影響は認められなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">注）承認用量は1回8mgである。</Lang>
+      </Detail>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">慢性不眠症患者65例（年齢：20～64歳、中央値42歳）を対象（ただし、精神疾患（統合失調症、うつ病等）、薬物依存等の既往がある患者は除外）とし、1日1回プラセボ、4mg、8mg、16mg、32mg<Sup>注）</Sup>を2日間投与した5剤5期クロスオーバー二重盲検比較試験の結果、「睡眠ポリグラフ検査による睡眠潜時」において、8mg群ではプラセボ群に比べ13.5分の短縮が認められている（p＜0.05）。なお、8mg群において睡眠薬の前治療歴のある患者では18.0分の短縮、前治療歴のない患者では12.7分の短縮が認められている<ReferenceBookRef ref="DOC_09" />。<?enter?>副作用発現頻度は、8mg群で11.5%（7/61例）であった。主な副作用は、傾眠が4.9%（3/61例）及び頭痛NOSが3.3%（2/61例）であった<ReferenceBookRef ref="DOC_09" />。<HeaderRef ref="HDR_EfficacyRelatedPrecautions" />,<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">慢性不眠症患者1,130例（年齢：20～84歳、中央値50歳）を対象（ただし、過去12ヵ月に精神疾患（統合失調症、うつ病等）、薬物依存等の既往がある患者は除外）とし、1日1回プラセボ、4mg又は8mg<Sup>注）</Sup>を14日間投与後、それぞれ4mg、8mg、16mg<Sup>注）</Sup>に用量漸増しさらに14日間投与した二重盲検比較試験において、投与1週後の睡眠後調査票による自覚的睡眠潜時において、8mg群ではプラセボ群に比べ3.1分の短縮が認められたが、統計学的な有意差は認められなかった（p＝0.0905）。なお、8mg群において睡眠薬の前治療歴のある患者では0.4分の延長、前治療歴のない患者では5.5分の短縮が認められた<ReferenceBookRef ref="DOC_10" />。<?enter?>副作用発現頻度は、8mgを14日間投与後、16mgを14日間投与した群で12.2%（46/378例）であった。主な副作用は、傾眠が3.7%（14/46例）、頭痛が1.6%（6/46例）及びγ-グルタミルトランスフェラーゼ増加が0.8%（3/46例）であった<ReferenceBookRef ref="DOC_10" />。<HeaderRef ref="HDR_EfficacyRelatedPrecautions" />,<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">慢性不眠症患者971例（年齢：20～80歳、中央値36歳）を対象（ただし、過去12ヵ月に精神疾患（統合失調症、うつ病等）、薬物依存等の既往がある患者は除外）とした二重盲検比較試験において、投与1週後の睡眠日誌による自覚的睡眠潜時は本剤（8mg）群においてプラセボ群と比較して統計学的に有意に減少したが、投与2週後では有意差は認められなかった<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" cspan="2" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ群との差<Sup>注）</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">p値<Sup>注）</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">観察期</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">482</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">489</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">睡眠潜時（分）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">77.42±30.22</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">77.13±30.81</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与<?enter?>1週目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">481</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">489</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">-4.54<?enter?>［-7.23，-1.85］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.0010</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">睡眠潜時（分）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">65.77±30.36</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">61.07±30.65</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与<?enter?>2週目</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">478</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">478</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">-2.36<?enter?>［-5.25，0.53］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.1093</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">睡眠潜時（分）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">59.62±29.13</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">56.95±31.37</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差<?enter?>注）ベースライン値を共変量、薬剤群を要因とした共分散分析</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は、8mg群で7.8%（38/489例）であった。主な副作用は、傾眠が3.1%（15/489例）、頭痛、浮動性めまい、倦怠感及び血中尿酸増加が各0.6%（3/489例）であった<ReferenceBookRef ref="DOC_11" />。<HeaderRef ref="HDR_EfficacyRelatedPrecautions" />,<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内長期投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">慢性不眠症患者190例（年齢：21～81歳、中央値47歳）を対象（ただし、過去12ヵ月に精神疾患（統合失調症、うつ病等）、薬物依存等の既往がある患者は除外）とした長期投与試験において、本剤8mgの投与により睡眠潜時の短縮は長期にわたり維持された<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価時期</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">観察期</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第1週</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第4週</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第12週</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第24週</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">74</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">74</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">70</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">66</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">60</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">睡眠潜時（分）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">70.51±47.58</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">54.35±37.32</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">43.04±27.64</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">37.42±27.34</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">38.83±29.11</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は、8mg群で10.8%（8/74例）であった。主な副作用は、γ-グルタミルトランスフェラーゼ増加が2.7%（2/74例）であった<ReferenceBookRef ref="DOC_12" />。<HeaderRef ref="HDR_EfficacyRelatedPrecautions" />,<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">注）承認用量は1回8mgである。</Lang>
+      </Detail>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">臨床薬理試験（呼吸抑制に及ぼす影響）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">軽度又は中等度の閉塞性睡眠時無呼吸患者に対する16mg<Sup>注）</Sup>単回投与において、睡眠中の無呼吸低呼吸指数への影響は認められていない<ReferenceBookRef ref="DOC_13" />（外国人データ）。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">注）承認用量は1回8mgである。</Lang>
+      </Detail>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラメルテオンは、メラトニンMT<Sub>1</Sub>及びMT<Sub>2</Sub>受容体に対する高い親和性を有するメラトニン受容体アゴニストであり、ヒトメラトニンMT<Sub>1</Sub>及びMT<Sub>2</Sub>受容体に対する親和性（Ki値）はそれぞれ14.0pmol/L及び112pmol/L、フォルスコリン誘発cAMP生成反応を指標にしたアゴニスト活性のIC<Sub>50</Sub>値はそれぞれ21.2pmol/L及び53.4pmol/Lである<ReferenceBookRef ref="DOC_14" />。ラメルテオンはGABA<Sub>A</Sub>受容体をはじめとするGABA、セロトニン、ドパミン、ノルアドレナリン及びアセチルコリンなどの神経伝達物質受容体に対して、10μmol/Lの濃度で検出可能な親和性を示さない<ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">睡眠に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">カニクイザルの夜間睡眠に対する作用ではラメルテオン0.03mg/kg経口投与で浅いNREM睡眠及び徐波睡眠の潜時を有意に短縮し、総睡眠量を有意に増加させる<ReferenceBookRef ref="DOC_15" />。<?enter?>ネコの睡眠覚醒に対する作用ではラメルテオン0.001mg/kg経口投与で覚醒時間を短縮し、徐波睡眠時間を有意に増加させる<ReferenceBookRef ref="DOC_16" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ラメルテオン（Ramelteon）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Italic>N</Italic>-｛2-［（8<Italic>S</Italic>）-1,6,7,8-Tetrahydro-2<Italic>H</Italic>-indeno［5,4-<Italic>b</Italic>］furan-8-yl］ethyl｝propanamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>16</Sub>H<Sub>21</Sub>NO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">259.34</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯黄白色の結晶又は結晶性の粉末である。エタノール（99.5）及びベンジルアルコールに溶けやすく、アセトニトリルにやや溶けやすく、水に極めて溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400813_1190016F1032_1_03_fig04.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠［10錠（PTP）×10］、500錠［ガラス瓶、バラ］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">国内における薬物動態試験成績①（ロゼレム錠；2010年4月16日承認、CTD2.7.6.2）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">国内における薬物動態試験成績②（ロゼレム錠；2010年4月16日承認、CTD2.7.2.2、2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">ラメルテオンの代謝に関する検討①（ロゼレム錠；2010年4月16日承認、CTD2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">ラメルテオンの代謝に関する検討②（ロゼレム錠；2010年4月16日承認、CTD2.6.2.2.3）</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">外国における薬物動態試験成績①（ロゼレム錠；2010年4月16日承認、CTD2.7.6.7）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">国内における薬物動態試験成績③（ロゼレム錠；2010年4月16日承認、CTD2.7.6.10）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">外国における薬物動態試験成績②（ロゼレム錠；2010年4月16日承認、CTD2.7.6.12）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">外国における薬物動態試験成績③（ロゼレム錠；2010年4月16日承認、CTD2.7.6.13）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">国内における臨床試験成績①（ロゼレム錠；2010年4月16日承認、CTD2.7.6.31）</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">国内における臨床試験成績②（ロゼレム錠；2010年4月16日承認、CTD2.7.6.32）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">国内における臨床試験成績③（ロゼレム錠；2010年4月16日承認、CTD2.7.6.33）</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">国内における臨床試験成績④（ロゼレム錠；2010年4月16日承認、CTD2.7.6.43）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Kryger M. et al.：Sleep Breath. 2007；11：159-164</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Kato K. et al.：Neuropharmacology. 2005；48：301-310</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Yukuhiro N. et al.：Brain Research. 2004；1027：59-66</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Miyamoto M. et al.：Sleep. 2004；27：1319-1325</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="前回">
+        <Lang xml:lang="ja">T'sファーマ株式会社　ティーズDIセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="前回">
+        <Lang xml:lang="ja">〒451-0045　名古屋市西区名駅二丁目27番8号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-923-093<?enter?>受付時間 9：00～17：30（土日祝日・弊社休業日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="前回">
+        <Lang xml:lang="ja">T'sファーマ株式会社</Lang>
+      </Name>
+      <Address modified="前回">
+        <Lang xml:lang="ja">名古屋市西区名駅二丁目27番8号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

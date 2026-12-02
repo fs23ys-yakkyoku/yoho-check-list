@@ -1,0 +1,1035 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2133001-S0001" referenceOfPrecautionsForHandling="2133001-T0004" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2133001F1590_1_04</PackageInsertNo>
+  <CompanyIdentifier>530169</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872133</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗アルドステロン性利尿・降圧剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">スピロノラクトン錠25mg「日医工」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2133001F1590</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Spironolactone Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>すぴろのらくとんじょう25mg「にちいこう」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22400AMX00799000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1978-04</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">スピロノラクトン錠</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">スピロノラクトン</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">無尿又は急性腎不全の患者［腎機能を更に悪化させるおそれがある。また、腎からのカリウム排泄が低下しているため高カリウム血症を誘発又は増悪させるおそれがある。］<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_SeriousAdverseEvents_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">高カリウム血症の患者［高カリウム血症を増悪させるおそれがある。］<HeaderRef ref="HDR_SeriousAdverseEvents_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">アジソン病の患者［アジソン病ではアルドステロン分泌低下により、カリウム排泄障害を来しているので、高カリウム血症となるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">タクロリムス、エプレレノン、エサキセレノン又はミトタンを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中<?enter?>スピロノラクトン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">25mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、トウモロコシデンプン、低置換度ヒドロキシプロピルセルロース、ヒドロキシプロピルセルロース、ステアリン酸マグネシウム、タルク、メタケイ酸アルミン酸マグネシウム、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">素錠</Lang>
+            </Formulation>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_2133001F1590_1_04_fig01.gif" scale="100" /></Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_2133001F1590_1_04_fig02.gif" scale="100" /></Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_2133001F1590_1_04_fig03.gif" scale="100" /></Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">9.0mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">4.4mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">250mg</Lang>
+            </Weight>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色調・性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～微黄白色</Lang>
+                </ContentDetail>
+              </Content>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">わずかに特異な芳香と清涼感がある</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">本体コード</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja"><InlineGraphic gfname="530169_2133001F1590_1_04_fig04.gif" scale="100" />116</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">包装コード</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja"><InlineGraphic gfname="530169_2133001F1590_1_04_fig05.gif" scale="100" />116</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">高血圧症（本態性、腎性等）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">原発性アルドステロン症の診断および症状の改善</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常成人1日2～4錠を分割経口投与する。<?enter?>なお、年令・症状により適宜増減する。<?enter?>ただし、「原発性アルドステロン症の診断および症状の改善」のほかは他剤と併用することが多い。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">連用する場合、高カリウム血症等の電解質異常があらわれることがあるので、定期的に検査を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">降圧作用に基づくめまい等があらわれることがあるので、高所作業、自動車の運転等危険を伴う機械を操作する際には注意させること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">夜間の休息が特に必要な患者には、夜間の排尿を避けるため、午前中に投与することが望ましい。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な冠動脈硬化症又は脳動脈硬化症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">急激な利尿があらわれた場合、急速な血漿量減少、血液濃縮を来し、血栓塞栓症を誘発するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">減塩療法中の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">水分・電解質が欠乏し、脱水症状や低ナトリウム血症等があらわれやすくなる。<HeaderRef ref="HDR_SeriousAdverseEvents_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">急性腎不全の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。腎機能を更に悪化させるおそれがある。また、腎からのカリウム排泄が低下しているため高カリウム血症を誘発又は増悪させるおそれがある。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_SeriousAdverseEvents_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎機能を更に悪化させるおそれがある。また、腎からのカリウム排泄が低下しているため高カリウム血症を誘発又は増悪させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">高カリウム血症が発現するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。カンレノ酸（スピロノラクトンの主要な活性代謝物）はヒト乳汁中へ移行することが認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。乳児は電解質バランスがくずれやすい。<HeaderRef ref="HDR_SeriousAdverseEvents_1" /></Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">次の点に注意し、少量から投与を開始するなど患者の状態を観察しながら慎重に投与すること。</Lang>
+      </Detail>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInTheElderly_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">急激な利尿は血漿量の減少を来し、脱水、低血圧等による立ちくらみ、めまい、失神等を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInTheElderly_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">心疾患がある又は心疾患等で浮腫がある場合は急激な利尿は急速な血漿量の減少と血液濃縮を来し、脳梗塞等の血栓塞栓症を誘発するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInTheElderly_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">一般に過度の降圧は好ましくないとされている。脳梗塞等が起こるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInTheElderly_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">腎機能又肝機能が低下していることが多いため、高カリウム血症があらわれやすい。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="580.86px">
+            <Col width="210.0px" />
+            <Col width="185.43px" />
+            <Col width="185.43px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">タクロリムス</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">（プログラフ）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">エプレレノン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">（セララ）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">エサキセレノン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">（ミネブロ）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高カリウム血症が発現することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加・相乗作用により血清カリウム値が上昇する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ミトタン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">（オペプリム）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ミトタンの作用を阻害する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ミトタンの薬効を本剤が阻害するとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="209.93px" />
+            <Col width="188.02px" />
+            <Col width="184.24px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">降圧剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ACE阻害剤<?enter?>カルシウム拮抗剤<?enter?>β-遮断剤<?enter?>利尿降圧剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">降圧作用を増強することがあるので、用量を調節するなど注意する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤と本剤の相加・相乗作用</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カリウム製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">塩化カリウム<?enter?>グルコン酸カリウム<?enter?>アスパラギン酸カリウム等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ACE阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">カプトプリル<?enter?>エナラプリル<?enter?>リシノプリル等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アンジオテンシンⅡ受容体拮抗剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ロサルタンカリウム<?enter?>カンデサルタンシレキセチル<?enter?>バルサルタン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アリスキレン<?enter?>カリウム保持性利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トリアムテレン<?enter?>カンレノ酸カリウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">シクロスポリン</Lang>
+              </Detail>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">ボクロスポリン</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">ドロスピレノン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高カリウム血症を誘発することがあるので、血清カリウム値を観察するなど十分注意する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤と本剤の相加・相乗作用による血清カリウム値の上昇。<?enter?>危険因子：腎障害患者、高齢者</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">フィネレノン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">血清カリウム値上昇及び高カリウム血症が発現する危険性が増大するおそれがあるので、治療上必要と判断される場合にのみ併用すること。併用する場合には、血清カリウム値をより頻回に測定するなど患者の状態を慎重に観察すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤と本剤の相加・相乗作用による血清カリウム値の上昇。<?enter?>危険因子：腎障害患者、高齢者</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ノルエピネフリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ノルエピネフリンの血管反応性を低下させるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤が心血管反応性を低下させる機序は完全には解明されていない。<?enter?>危険因子：麻酔施行患者</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">乳酸ナトリウム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">乳酸ナトリウムのアルカリ化作用を減弱することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤により高カリウム性アシドーシスが惹起され、乳酸ナトリウムのアルカリ化作用と拮抗する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">塩化アンモニウム<?enter?>コレスチラミン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">代謝性アシドーシスを来すとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤と本剤の相加・相乗作用</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジゴキシン<?enter?>メチルジゴキシン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血中ジゴキシン及びメチルジゴキシン濃度が上昇することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤がジゴキシン及びメチルジゴキシンの腎からの排泄を低下させるため、血中ジゴキシン及びメチルジゴキシン濃度を上昇させることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギトキシン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ジギトキシンの作用を増強又は減弱するおそれがあるので、併用する場合にはジギトキシンの血中濃度の測定を行うなど、観察を十分に行い慎重に投与すること<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の肝酵素誘導によりジギトキシンの血中濃度半減期が短縮すると考えられる報告がある。また、機序は不明であるが、ジギトキシンの血中濃度半減期が延長したとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リチウム製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">炭酸リチウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">利尿剤又はACE阻害剤との併用により、リチウム中毒を起こすことが報告されているので、血中リチウム濃度に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ナトリウムイオン不足はリチウムイオンの貯留を促進するといわれているため、ナトリウム排泄を促進することにより起こると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">インドメタシン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">カリウム保持性利尿剤との併用により、その降圧作用の減弱、腎機能障害患者における重度の高カリウム血症の発現が報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロスタグランジン産生が抑制されることによって、ナトリウム貯留作用による降圧作用の減弱、カリウム貯留作用による血清カリウム値の上昇が起こると考えられる。<?enter?>危険因子：腎機能障害</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">電解質異常（高カリウム血症、低ナトリウム血症、代謝性アシドーシス等）（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">電解質異常に伴い、不整脈、全身倦怠感、脱力等があらわれることがある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_PediatricUse" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎不全（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急性腎不全（電解質異常を伴うことがある）があらわれることがある。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="581.00px">
+            <Col width="108.50px" />
+            <Col width="236.18px" />
+            <Col width="236.32px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">内分泌</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満<Sup>a）</Sup></Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">女性型乳房<Sup>b）</Sup>、乳房腫脹、性欲減退、陰萎、多毛、月経不順、無月経、閉経後の出血、音声低音化</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">乳房腫瘤、乳房痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">眩暈、頭痛、四肢しびれ感、神経過敏、うつ状態、不安感、精神錯乱、運動失調、傾眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇、γ-GTP上昇、Al-P上昇、LDH上昇、ビリルビン上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">BUN上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、悪心・嘔吐、口渇、下痢、便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">白血球減少、血小板減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、心悸亢進、発熱、肝斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">筋痙攣、脱毛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">a）本剤は使用成績調査等の副作用発現頻度が明確となる調査を実施していないため、発現頻度について文献、自発報告等を参考に集計した。<?enter?>b）減量又は中止によって通常減退ないしは消失するが、まれに持続する例もみられる。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤の過量投与により悪心、嘔吐、傾眠状態、精神錯乱、斑状丘疹、紅斑、下痢、電解質失調、脱水を起こす可能性がある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与を中止し、食事を含むカリウムの摂取を制限すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnClinicalUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">長期間服用した患者（男女とも）に乳癌が発生したとする症例報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アビラテロン酢酸エステルとの併用時に、前立腺特異抗原（PSA）の上昇が認められた症例が報告されている。本剤はアンドロゲン受容体と結合し、アビラテロン酢酸エステルを投与中の前立腺癌患者において、PSAを上昇させる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに24ヵ月経口投与した癌原性試験において内分泌臓器の腫瘍及び肝臓の増殖性変化がみられたとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">尿中の主な代謝物は、カンレノン、6β-ヒドロキシ-7α-メチルスルフィニル体及びカンレノ酸のグルクロン酸抱合体であった<ReferenceBookRef ref="DOC_03" />（外国人データ）。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性に［20-<Sup>3</Sup>H］スピロノラクトン200mgを1回経口投与したところ、5日間に放射活性の31.6％が尿中に、22.7％が糞中に排泄された<ReferenceBookRef ref="DOC_03" />（外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">スピロノラクトンは、主として遠位尿細管のアルドステロン依存性ナトリウム-カリウム交換部位にはたらき、アルドステロン拮抗作用により、ナトリウム及び水の排泄を促進し、カリウムの排泄を抑制する<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">・アルドステロンを負荷した副腎摘出ラットを用いた実験で、スピロノラクトンの用量に比例した抗アルドステロン作用（尿中Na/K比を指標）が認められている。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">・実験的腎性高血圧家兎を用いた実験で、血圧の下降、尿中ナトリウム排泄量と尿量の増加、尿中カリウム排泄量の軽度の減少が認められている。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">スピロノラクトン（Spironolactone）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">7α-Acetylsulfanyl-3-oxo-17α-pregn-4-ene-21,17-carbolactone</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>24</Sub>H<Sub>32</Sub>O<Sub>4</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">416.57</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～淡黄褐色の微細な粉末である。<?enter?>クロロホルムに溶けやすく、エタノール（95）にやや溶けやすく、メタノールに溶けにくく、水にほとんど溶けない。<?enter?>結晶多形が認められる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530169_2133001F1590_1_04_fig06.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">198～207℃　125℃の浴液中に挿入し、140～185℃の間は1分間に約10℃、その前後は1分間に約3℃上昇するように加熱を続ける。</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アルミピロー開封後は湿気を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠［10錠×10；PTP：乾燥剤入り］<?enter?>1000錠［10錠×100；PTP：乾燥剤入り］<?enter?>1000錠［プラスチック袋；バラ］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Carruthers S. G., et al.：Clin. Pharmacol. Ther. 1980；27（2）：184-187</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Wirth K. E., et al.：Eur. J. Clin. Pharmacol. 1976；9：345-354</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Karim A., et al.：Clin. Pharmacol. Ther. 1976；19（2）：158-169</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Kagawa C. M.：Endocrinology. 1960；67：125-132</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Fukuchi S., et al.：Tohoku J. Exp. Med. 1962；76：195-203</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215<?enter?>FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

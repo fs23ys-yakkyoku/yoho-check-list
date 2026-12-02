@@ -1,0 +1,600 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319758-S0002" referenceOfPrecautionsForHandling="1319758-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319758Q2028_1_02</PackageInsertNo>
+  <CompanyIdentifier>300237</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回" created="1">
+      <YearMonth>2022-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ドライアイ治療剤<?enter?>（水分分泌促進/ムチン分泌・産生促進/涙液中脂質増加点眼剤）</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ジクアスLX点眼液3%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319758Q2028</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>DIQUAS LX ophthalmic solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30400AMX00210</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2022-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">2年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ジクアホソルナトリウム点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220622112314_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>ジクアホソルナトリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">30mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">リン酸水素ナトリウム水和物、エデト酸ナトリウム水和物、塩化ナトリウム、ポビドン、硝酸銀、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">7.0～7.7</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">1.0～1.1</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～淡黄色澄明、無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">ドライアイ</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="3" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">通常、1回1滴、1日3回点眼する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="414px">
+            <Col width="49.9px" />
+            <Col width="130.24px" />
+            <Col width="132.16px" />
+            <Col width="137.7px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 眼刺激、眼脂</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 眼の異常感（乾燥感、違和感、ねばつき感）、眼のそう痒感、結膜充血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">眼痛、眼の異物感、眼部不快感、眼瞼炎、結膜下出血、霧視、羞明、流涙増加、結膜炎、糸状角膜炎・表層角膜炎・角膜びらん等の角膜上皮障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">疼痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、好酸球増加、ALT上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20220622112314_2">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1〜5分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性の両眼に0.3%、1%、3%、5%ジクアホソルナトリウム点眼液（1日6回点眼製剤）を1回1滴、1日1回1日間、1日6回1日間もしくは1日6回7日間点眼<CommentRef ref="TBLFN_04" /> したときの血漿中未変化体及び代謝物濃度を測定した結果、血漿中未変化体濃度は、すべての被験者における全測定時点で定量下限値（2ng/mL）未満であった。代謝物（UTP、UDP、UMP、ウリジン）についても、内因性成分に由来する生理的濃度に影響を与えなかった<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /> 。<?enter?><Comment id="TBLFN_04"><Lang xml:lang="ja">本剤は1日3回点眼製剤であり、承認されている濃度は3%である。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">白色ウサギの両眼に3%ジクアホソルナトリウム点眼液（1日6回点眼製剤）及び本剤（1日3回点眼製剤）を単回点眼したとき、角膜、結膜及び涙液中ジクアホソル濃度はいずれも点眼後15分（角膜及び結膜）又は1分（涙液）に最高濃度を示した後、時間経過とともに減少した。角膜、結膜及び涙液中ジクアホソル濃度は両製剤で同程度であった<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ヒト血漿及びヒト肝ミクロソームを用いた<Italic>in</Italic> vitro代謝反応において、ジクアホソルナトリウムは速やかに代謝を受け、UMP、ウリジン及びウラシルの生成が認められた<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />（<Italic>in vitro</Italic>）。<?enter?>ジクアホソルナトリウムはecto alkaline phosphodiesterase Iにより、UTP及びUMPに加水分解されると考えられた<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </Metabolism>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ドライアイ患者337例（有効性解析対象336例）を対象とした無作為化二重遮蔽比較試験において、観察期にプラセボ点眼液を1日3回、2週間点眼後、本剤又はプラセボ点眼液を1回1滴、1日3回、4週間点眼した結果、本剤（168例）ではプラセボ点眼液（168例）と比較して、角膜フルオレセイン染色スコア<Sup>＊</Sup>の有意な低下が認められ、本剤のプラセボ点眼液に対する優越性が検証された。<?enter?>副作用は本剤群169例中12例（7.1%）に認められ、主な副作用は眼刺激3.6%（6/169例）、眼脂1.8%（3/169例）であった<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <Detail>
+        <Lang xml:lang="ja">フルオレセイン染色スコア<Sup>＊</Sup>の比較（FAS）</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="84.12%">
+          <Col width="26.91%" />
+          <Col width="28.23%" />
+          <Col width="28.45%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">本剤<?enter?>（168例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">プラセボ点眼液<?enter?>（168例）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">変化量（投与後4週）<?enter?>（平均値±標準偏差）<?enter?>（例数）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-1.35±1.26<?enter?>（166）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-0.80±1.25<?enter?>(164)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">変化量<Sup>**</Sup>（投与後4週）<?enter?>［95％信頼区間］</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">－1.32<?enter?>［－1.49, －1.15］</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">－0.81<?enter?>［－0.98, －0.64］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">プラセボ点眼液との差<?enter?>［95％信頼区間］<?enter?>p値<Sup>***</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">-0.51［-0.75～-0.27］<?enter?>&lt; 0.0001</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">* 臨床試験でのスコアリング方法<?enter?>フルオレセイン染色では角膜を上中下に3分割し、それぞれ0点から3点で障害の程度をスコア化し、合計9点満点として評価した。<?enter?>** 投与群、評価時点、ベースラインにおける角膜フルオレセイン染色スコア、投与群と評価時点の交互作用、ベースラインにおける角膜フルオレセイン染色スコアと評価時点の交互作用を共変量とした無構造の共分散構造を仮定したThe mixed-effects model for repeated measures（経時測定データに対する混合効果モデル）、最小二乗平均値<?enter?>*** 有意水準両側5%</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ジクアホソルナトリウムは、結膜上皮及び杯細胞膜上のP2Y<Sub>2</Sub>受容体に作用し、細胞内のカルシウム濃度を上昇させることにより、水分及びムチンの分泌促進作用を示す。また、角膜上皮の膜結合型ムチンの発現・産生促進作用も有する。さらに、涙液中脂質を増加させる<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ムチンを含む涙液分泌促進作用</Lang>
+      </Header>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">正常動物（ウサギ及びラット）において、ジクアホソルナトリウムの単回点眼により、涙液の分泌及び結膜細胞からのムチン分泌を促進した<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ラットドライアイモデルにおいて、ジクアホソルナトリウムの単回点眼により、涙液の分泌を促進した。また、反復点眼により、結膜組織内のムチン量は増加した<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">角膜上皮細胞のムチン産生促進作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ジクアホソルナトリウムは、角膜上皮細胞のムチンの遺伝子発現及びタンパク質産生を促進した（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">涙液中脂質増加作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤の単回点眼により、正常ウサギの涙液中脂質は増加した<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">角膜上皮障害改善作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ラットドライアイモデルに本剤を4週間反復点眼した結果、角膜上皮障害は点眼回数依存的に改善し、1日3回点眼以上で最大効果を示し、その効果は3%ジクアホソルナトリウム点眼液（1日6回点眼製剤）の1日6回点眼と同程度であった<ReferenceBookRef ref="DOC_19" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ジクアホソルナトリウム（Diquafosol Sodium）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Tetrasodium <Italic>P</Italic><Sup>1</Sup>,<Italic>P</Italic><Sup>4</Sup>-bis(5'-uridyl)tetraphosphate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>22</Sub>N<Sub>4</Sub>Na<Sub>4</Sub>O<Sub>23</Sub>P<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">878.23</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">本品は白色の結晶性の粉末である。<?enter?>本品は水に極めて溶けやすく、ホルムアミドに溶けやすく、メタノールに極めて溶けにくく、エタノールにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="300237_1319758Q2028_1_fig01.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">プラスチック点眼容器：5mL×10本、5mL×50本</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：第Ⅰ相単回・1日頻回点眼試験（2010年4月16日承認、ジクアス点眼液3%CTD2.7.6.1）〔62135〕</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：第Ⅰ相連続点眼試験（2010年4月16日承認、ジクアス点眼液3%CTD2.7.6.2）〔62136〕</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：ウサギ単回点眼時の涙液、角膜及び結膜中ジクアホソル濃度〔66613〕</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：<Italic>In vitro</Italic>における代謝（血漿における<Italic>in vitro</Italic>代謝物）（2010年4月16日承認、ジクアス点眼液3%CTD2.6.4.5）〔62176〕</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">社内資料：<Italic>In vitro</Italic>における代謝（ヒト肝ミクロソームにおける<Italic>in vitro</Italic>代謝物）（2010年4月16日承認、ジクアス点眼液3%CTD2.6.4.5）〔62177〕</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Picher, M. et al. Am JRespir Cell Mol Biol. 2000;23:255-261. 〔66614〕</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料：3%DE-089C点眼液のドライアイを対象としたプラセボ対照多施設共同無作為化二重遮蔽並行群間比較試験－第III相、検証的試験－〔66615〕</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Cowlen, M. S. et al.：Exp. Eye Res. 2003；77：77-84〔61701〕</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Pendergast, W. et al.：Bioorg. Med. Chem. Lett. 2001；11：157-160〔61691〕</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">七條優子他：あたらしい眼科2011；28：543-548〔62642〕</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">七條優子他：あたらしい眼科2011；28：1029-1033〔62766〕</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">阪元明日香他：別冊Bio Clinica 2015；4：114-117〔64790〕</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">社内資料：涙液中脂質に対する作用〔66616〕</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">社内資料：正常動物に対する作用（涙液分泌促進作用）（2010年4月16日承認、ジクアス点眼液3%CTD2.6.2.2）〔62202〕</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Fujihara, T. et al.：J. Ocul. Pharmacol. Ther. 2002；18：363-370〔61630〕</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">社内資料：ドライアイモデル動物に対する作用（涙液分泌促進作用）（2010年4月16日承認、ジクアス点眼液3%CTD2.6.2.2）〔62203〕</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">社内資料：ドライアイモデル動物に対する作用（ムチン分泌促進作用）（2010年4月16日承認、ジクアス点眼液3%CTD2.6.2.2）〔62204〕</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">七條優子他：あたらしい眼科2011；28：425-429〔62609〕</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">社内資料：角膜上皮障害改善作用〔66617〕</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">参天製薬株式会社　製品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒530-8552（個別郵便番号）　大阪市北区大深町4-20</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-921-839　06-7664-8624<?enter?>受付時間　9:00～17：00（土・日・祝日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">参天製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区大深町4-20</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

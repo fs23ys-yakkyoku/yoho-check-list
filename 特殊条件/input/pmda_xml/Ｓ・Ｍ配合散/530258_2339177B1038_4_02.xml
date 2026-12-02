@@ -1,0 +1,804 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2339177B1038_4_02</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872339</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">調剤用胃腸薬</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">S・M配合散</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2339177B1038</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>S・M Combination Powder</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>えすえむはいごうさん</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX00864</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1959-03</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年6ヵ月</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">タカヂアスターゼ</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">メタケイ酸アルミン酸マグネシウム</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">炭酸水素ナトリウム</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">沈降炭酸カルシウム</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">カンゾウ末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">オウレン末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">ケイヒ末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">ショウキョウ末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">チョウジ末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">ウイキョウ末</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">サンショウ末</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">透析療法を受けている患者<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ナトリウム摂取制限を必要とする患者（高ナトリウム血症、浮腫、妊娠中毒症等）［ナトリウムの貯留増加により症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">高カルシウム血症の患者［血中カルシウム濃度が上昇し、症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">甲状腺機能低下症又は副甲状腺機能亢進症の患者［血中カルシウム濃度の上昇により病態に悪影響を及ぼすおそれがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">成人1回服用量（1.3g）中に次の成分を含有</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">タカヂアスターゼ</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">メタケイ酸アルミン酸マグネシウム（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">400mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">炭酸水素ナトリウム（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">300mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">沈降炭酸カルシウム（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">200mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">カンゾウ（甘草）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">118mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">オウレン（黄連）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">ケイヒ（桂皮）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">74.5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">ショウキョウ（生姜）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">24.5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">チョウジ（丁子）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">ウイキョウ（茴香）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">20mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">サンショウ（山椒）末（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">1mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">
+                  <Italic>l</Italic>-メントール、デキストリン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Odor>
+              <Lang xml:lang="ja">特異な芳香</Lang>
+            </Odor>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡灰色～灰褐色の粉末</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記消化器症状の改善</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常1回量として、下表の用量を1日3回食後水又は温湯で服用する。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="50%" />
+          <Col width="50%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">年齢</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">1回量</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">成人<?enter?>7～14歳<?enter?>4～6歳<?enter?>2～3歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">約1.3g<?enter?>成人の<Sup>1</Sup>/<Sub>2</Sub>量<?enter?>成人の<Sup>1</Sup>/<Sub>3</Sub>量<?enter?>成人の<Sup>1</Sup>/<Sub>6</Sub>量</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja">なお、疾患、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な消化管潰瘍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">炭酸水素ナトリウムを配合しているため、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">心機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肺機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">リン酸塩低下のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アルミニウムにより無機リンの吸収が阻害される。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">低クロル性アルカローシス等の電解質失調の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">透析療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。長期投与によりアルミニウム脳症、アルミニウム骨症があらわれるおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎不全の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">排泄障害により副作用があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.25%" />
+            <Col width="33.47%" />
+            <Col width="33.25%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">活性型ビタミンD</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アルファカルシドール<?enter?>カルシトリオール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高カルシウム血症があらわれやすくなる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">消化管からのカルシウムの吸収が亢進される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テトラサイクリン系抗生物質</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">テトラサイクリン塩酸塩<?enter?>ミノサイクリン塩酸塩等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤との併用により、これらの薬剤の効果が減弱することがあるので、同時に服用させないなど注意すること。<?enter?>この作用は薬剤の服用時間をずらすことにより弱まるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤に含まれるアルミニウム、マグネシウム等とキレートを生成し、吸収が低下することにより、これらの薬剤の血中濃度が低下する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ニューキノロン系抗菌剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ノルフロキサシン<?enter?>オフロキサシン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤との併用により、これらの薬剤の効果が減弱することがあるので、同時に服用させないなど注意すること。<?enter?>この作用は薬剤の服用時間をずらすことにより弱まるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤に含まれるアルミニウム、マグネシウム等とキレートを生成し、吸収が低下することにより、これらの薬剤の血中濃度が低下する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">大量の牛乳・カルシウム製剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">Milk-alkali syndrome（高カルシウム血症、高窒素血症、アルカローシス等）があらわれるおそれがあるので、観察を十分に行い、症状が発現した場合には投与を中止すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の吸着作用又は消化管内・体液のpH上昇による作用と考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">その他の併用薬剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">併用薬剤の吸収・排泄に影響を与えることがある。<?enter?>この作用は薬剤の服用時間をずらすことにより弱まるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の吸着作用又は消化管内・体液のpH上昇による作用と考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="29.94%" />
+            <Col width="70.05%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">長期・大量投与</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">代謝異常<Sup>注1）</Sup></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">その他<Sup>注2）</Sup></Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腎結石、尿路結石</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">高マグネシウム血症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">低カリウム血症、血圧上昇、体重増加、浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）長期投与によりあらわれることがある。<?enter?>注2）カンゾウを配合しているため、長期連用によりあらわれることがある。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">タカヂアスターゼ：主として炭水化物の消化作用を有する<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">メタケイ酸アルミン酸マグネシウム：制酸作用を有し、過剰の胃酸を中和するので、胃酸過多症や胸やけに用いられる。また胃粘膜の炎症面を保護し、吸着作用も有する。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">炭酸水素ナトリウム、沈降炭酸カルシウム：過剰に分泌された胃酸を中和し粘膜が消化されるのを防ぐとともに、中和によってペプシン活性を低下させる<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">カンゾウ末：胃腸の過度の緊張をおさえ、胃壁を保護する<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_5" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">オウレン末（苦味性）、ケイヒ末・ウイキョウ末・チョウジ末（芳香性）、ショウキョウ末・サンショウ末（芳香・辛味性）：特有の味や香りによって反射的に唾液、胃液の分泌を盛んにし、胃腸の運動を亢進する<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.1 タカヂアスターゼ</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡黄色～黄褐色の粉末で、わずかに特異なにおいがある。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.2 メタケイ酸アルミン酸マグネシウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の粉末又は粒である。<?enter?>水又はエタノール（99.5）にほとんど溶けない。<?enter?>1gを希塩酸10mLと加熱するとき、大部分溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.3 炭酸水素ナトリウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、特異な塩味がある。<?enter?>水にやや溶けやすく、エタノール（95）又はジエチルエーテルにほとんど溶けない。<?enter?>湿った空気中で徐々に分解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.4 沈降炭酸カルシウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の微細な結晶性の粉末で、におい及び味はない。<?enter?>水にほとんど溶けないが、二酸化炭素が存在すると溶解性を増す。<?enter?>エタノール（95）又はジエチルエーテルにほとんど溶けない。<?enter?>希酢酸、希塩酸又は希硝酸に泡立って溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.5 カンゾウ（甘草）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡黄褐色又は淡黄色～灰黄色（皮去りカンゾウの粉末）を呈し、弱いにおいがあり、味は甘い。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.6 オウレン（黄連）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">黄褐色～灰黄褐色を呈し、弱いにおいがあり、味は極めて苦く、残留性で、唾液を黄色に染める。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.7 ケイヒ（桂皮）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">赤褐色～褐色を呈し、特異な芳香があり、味は甘く、辛く、後にやや粘液性で、僅かに収れん性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.8 ショウキョウ（生姜）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡灰褐色～淡灰黄色を呈し、特異なにおいがあり、味は極めて辛い。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.9 チョウジ（丁子）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">暗褐色を呈し、強い特異なにおいがあり、味は舌をやくようで、後に僅かに舌を麻痺させる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.10 ウイキョウ（茴香）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">帯緑淡褐色～帯緑褐色を呈し、特異なにおい及び味がある。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.11 サンショウ（山椒）末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">暗黄褐色を呈し、強い特異な芳香があり、味は辛く舌を麻痺させる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">吸湿性であるので、開封後は密栓して乾燥した場所に保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1.3g×840［3包×280］<?enter?>1.3g×3780［3包×1260］<?enter?>1kg［ポリエチレン袋、バラ］<?enter?>5kg［ポリエチレン袋、バラ］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">三浦勇吉：高峰研究所年報. 1960；12：1-21</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">田中千賀子　他：NEW薬理学 改訂第3版 南江堂. 1996；442-444</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">漢薬の臨床応用 神戸中医学研究会編 医歯薬出版. 1979；316-318</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">高木敬次郎　他：薬物学 第2版 南山堂. 1987；394-396</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社　製品情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒540-8575　大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 06-6941-0306　FAX 06-6943-8212</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

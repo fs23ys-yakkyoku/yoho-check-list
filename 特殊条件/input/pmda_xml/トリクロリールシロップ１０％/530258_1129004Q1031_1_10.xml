@@ -1,0 +1,784 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1129004Q1031_1_10</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871123</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">催眠剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">トリクロリールシロップ10%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1129004Q1031</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>TRICLORYL Syrup 10%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>とりくろりーるしろっぷ10%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21900AMX01214</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1964-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">冷所保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">トリクロホスナトリウムシロップ</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>9</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">トリクロホスナトリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分又は抱水クロラールに対して過敏症の既往歴のある患者［本剤は、抱水クロラールと同様に生体内でトリクロロエタノールとなる。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">急性間けつ性ポルフィリン症の患者［ポルフィリン症の症状を増悪させる。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中トリクロホスナトリウム（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">白糖、バニリン、水酸化ナトリウム、パラオキシ安息香酸メチル、黄色5号、香料、エタノール</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.0～6.5</Lang>
+            </pH>
+            <Odor>
+              <Lang xml:lang="ja">バニラのようなにおいを有する</Lang>
+            </Odor>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">橙色澄明のやや粘稠な液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">脳波・心電図検査等における睡眠</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">不眠症</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">トリクロホスナトリウムとして、通常成人1回1～2gを就寝前又は検査前に経口投与する。幼小児は年齢により適宜減量する。なお、患者の年齢及び状態、目的等を考慮して、20～80mg/kgを標準とし、総量2gを超えないようにする。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">患者の年齢及び状態、目的等を考慮した体重あたりの製剤1回量は以下のとおりである。<?enter?>なお、体重25kg未満の患者においては、総量として体重に80mg/kgを乗じた量を超えないこと。</Lang>
+    </Detail>
+    <TblBlock>
+      <WidthDefinition totalWidth="100%">
+        <Col width="14.63%" />
+        <Col width="38.11%" />
+        <Col width="47.25%" />
+      </WidthDefinition>
+      <SimpleTable>
+        <SimpTblRow>
+          <SimpTblCell align="left" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">体重（kg)</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="left" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">トリクロホスナトリウム</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="left" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">トリクロリールシロップ10％</Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">5</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">100～400mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">1～4mL</Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">10</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">200～800mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">2～8mL</Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">15</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">300～1200mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">3～12mL</Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">20</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">400～1600mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">4～16mL</Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">25</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">500～2000mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">5～20mL<Sup>※</Sup></Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+        <SimpTblRow>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">30</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">600～2000mg</Lang>
+            </Detail>
+          </SimpTblCell>
+          <SimpTblCell align="center" valign="middle">
+            <Detail>
+              <Lang xml:lang="ja">6～20mL<Sup>※</Sup></Lang>
+            </Detail>
+          </SimpTblCell>
+        </SimpTblRow>
+      </SimpleTable>
+      <SimpTblFoot align="left">
+        <Detail>
+          <Lang xml:lang="ja">※本剤の総量は20mLを超えないこと。</Lang>
+        </Detail>
+      </SimpTblFoot>
+    </TblBlock>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">呼吸抑制等が起こることがあるので患者の状態を十分観察すること。特に小児では呼吸数、心拍数、経皮的動脈血酸素飽和度等をモニタリングするなど、十分に注意すること。<HeaderRef ref="HDR_PediatricUse_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_SeriousAdverse_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">抱水クロラールは、本剤と同様に生体内で活性代謝物であるトリクロロエタノールとなるため、併用により過量投与になるおそれがあるので注意すること。<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与中の患者には、自動車の運転等危険を伴う機械の操作には従事させないよう注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">連用により薬物依存を生じることがあるので、漫然とした継続投与による長期使用を避けること。本剤の投与を継続する場合には、治療上の必要性を十分に検討すること。<HeaderRef ref="HDR_SeriousAdverse_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">虚弱者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸抑制を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">呼吸機能の低下している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸抑制を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な心疾患又は不整脈のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">心機能抑制により症状を増悪させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は肝臓において加水分解され、トリクロロエタノールとなり、また腎臓より排泄されるため、血中濃度の持続・上昇により副作用を増強するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は肝臓において加水分解され、トリクロロエタノールとなり、また腎臓より排泄されるため、血中濃度の持続・上昇により副作用を増強するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PediatricUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">以下の点を考慮し、少量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。一般に成人に比し、薬物感受性が高い。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_SeriousAdverse_1" /></Lang>
+          </Detail>
+          <UnorderedList>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">無呼吸、呼吸抑制、痙攣は低出生体重児、新生児、乳幼児での報告が多い。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">無呼吸、呼吸抑制が起こり、心肺停止に至った症例も報告されている。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">痙攣（間代性痙攣、部分発作等）が起こることがある。</Lang>
+              </Detail>
+            </Item>
+          </UnorderedList>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">少量から投与を開始するなど慎重に投与すること。高齢者では呼吸抑制を起こすおそれがある。また、一般に副作用があらわれやすい。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_SeriousAdverse_1" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="22.12%" />
+            <Col width="37.88%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経抑制剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェノチアジン誘導体<?enter?>バルビツール酸誘導体等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン酸化酵素阻害剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの作用を増強することがあるので、やむを得ず投与する場合には減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">中枢抑制作用が増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの作用を増強することがあるので、やむを得ず投与する場合には減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルコール脱水素酵素を競合的に阻害し、アルコールの血中濃度が高くなる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クマリン系抗凝血剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ワルファリン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの作用を増強することがあるので、併用する場合には通常より頻回にプロトロンビン値の測定を行うなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">主代謝産物であるトリクロル酢酸は血漿蛋白結合部位からワルファリンを遊離置換し、遊離型ワルファリン濃度を増加させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverse_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">無呼吸、呼吸抑制（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">心肺停止に至った症例も報告されているので、呼吸状態の観察を十分に行うこと。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_PediatricUse_1" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">瘙痒感、浮腫、呼吸困難、血圧低下、チアノーゼ等があらわれた場合には、投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">依存性（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">連用により薬物依存を生じることがあるので観察を十分に行い、用量及び使用期間に注意し慎重に投与すること。また、連用中の投与量の急激な減少ないし投与の中止により、痙攣発作、せん妄、振戦、不安等の離脱症状があらわれることがあるので投与を中止する場合には、徐々に減量するなど慎重に行うこと。<HeaderRef ref="HDR_ImportantPrecautions_4" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="15.27%" />
+            <Col width="84.72%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝　臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">血　液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、紅斑、水疱、固定薬疹、そう痒感、発熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">徐脈</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">AST、ALTの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多、白血球減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐、鼓腸、胃痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、めまい、ふらつき、運動失調、興奮、抑うつ、構音障害、覚醒遅延</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">浮腫、尿量減少、ケトン尿症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">呼吸抑制、徐脈、血圧低下が認められることがある。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">呼吸、脈拍、血圧、経皮的動脈血酸素飽和度の監視を行うとともに、気道の確保等の適切な処置を行うこと。血液透析、血液灌流が有効であったとの報告もある。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人（n＝7）に22.5mg/kgを経口投与した場合の血中トリクロロエタノール濃度は投与1時間後に最高血中濃度8.2±0.6μg/mLに達し、半減期（T1/2β）は8.2時間であった（外国人のデータ）<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">血漿蛋白結合率（外国人のデータ）：35%<ReferenceBookRef ref="DOC_01" /></Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">代謝物のトリクロロエタノールは、投与後24時間で用量（15mg/kg）の4.6%（0.5～19%）が未変化体として、グルクロン酸抱合体と合わせて17～40%が尿中に排泄される。トリクロル酢酸の排泄は遅く、初めの2時間では10%以下、次の6時間で25%以下で、24時間で38%に達する（排泄が遅く、3日後でも血液中に残留）<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">効果の判定を睡眠においたものの臨床成績は84.3%（321/381）であった（再評価結果）。</Lang>
+      </Detail>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">抱水クロラールと同様に、体内で活性代謝物のトリクロロエタノールとなり、鎮静・催眠作用を現す。消化管刺激性は抱水クロラールより低い<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">トリクロホスナトリウム（Triclofos Sodium）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosodium 2,2,2-trichloroethyl monohydrogen phosphate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>2</Sub>H<Sub>3</Sub>Cl<Sub>3</Sub>NaO<Sub>4</Sub>P</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">251.37</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。<?enter?>水に溶けやすく、エタノール（95）に溶けにくく、ジエチルエーテルにほとんど溶けない。<?enter?>吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530258_1129004Q1031_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">凍結を避け、冷所保存（1～15℃）すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500mL［ガラス瓶（褐色）］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Sellers, E.M. et al.：J Clin Pharmacol.1978;18:457-461</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">赤木満洲雄：薬物代謝の生化学 南山堂.1965;116-117</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">第十八改正 日本薬局方解説書 廣川書店.2021:C3646-3650</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社　製品情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒540-8575 大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 06-6941-0306　FAX 06-6943-8212</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

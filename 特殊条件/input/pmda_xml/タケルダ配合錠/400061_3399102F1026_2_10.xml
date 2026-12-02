@@ -1,0 +1,2223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" referenceOfPrecautionsForUse="3399102-S0001" referenceOfPrecautionsForHandling="3399102-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3399102F1026_2_10</PackageInsertNo>
+  <CompanyIdentifier>400061</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2026-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第8版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第9版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873399</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アスピリン/ランソプラゾール配合剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">タケルダ配合錠</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3399102F1026</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>TAKELDA Combination Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>たけるだはいごうじょう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22600AMX00522</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2014-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アスピリン・ランソプラゾール配合錠</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210218164725_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分又はサリチル酸系製剤に対する過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210218164725_2">
+        <Detail>
+          <Lang xml:lang="ja">リルピビリン塩酸塩を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_3">
+        <Detail>
+          <Lang xml:lang="ja">消化性潰瘍のある患者［アスピリンのプロスタグランジン生合成抑制作用により胃の血流量が減少し、消化性潰瘍を悪化させることがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_25" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_4">
+        <Detail>
+          <Lang xml:lang="ja">出血傾向のある患者［アスピリンにより血小板機能異常が起こることがあるため、出血傾向を助長するおそれがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_5">
+        <Detail>
+          <Lang xml:lang="ja">アスピリン喘息（非ステロイド性消炎鎮痛剤等による喘息発作の誘発）又はその既往歴のある患者［重篤なアスピリン喘息発作を誘発させることがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_24" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_6">
+        <Detail>
+          <Lang xml:lang="ja">出産予定日12週以内の妊婦<HeaderRef ref="HDR_PMDA_UseInPregnant_20210218164725_15" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中：アスピリン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">ランソプラゾール</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">15mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives modified="今回">
+                <Lang xml:lang="ja">乳糖水和物、結晶セルロース、炭酸マグネシウム、低置換度ヒドロキシプロピルセルロース、ヒドロキシプロピルセルロース、ヒプロメロース、タルク、酸化チタン、メタクリル酸コポリマーLD、ラウリル硫酸ナトリウム、ポリソルベート80、アクリル酸エチル・メタクリル酸メチルコポリマー、ポリオキシエチレンノニルフェニルエーテル、マクロゴール6000、モノステアリン酸グリセリン、黄色三二酸化鉄、三二酸化鉄、クエン酸、クエン酸トリエチル、D-マンニトール、トウモロコシデンプン、カルメロース、クロスポビドン、メタケイ酸アルミン酸マグネシウム、ステアリン酸マグネシウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="400061_3399102F1026_2_03_fig01.jpg" scale="100" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">10.0mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">約5.4mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">437mg</Lang>
+            </Weight>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～帯黄白色の素錠で赤橙色～暗褐色の斑点がある。（腸溶性細粒を含む有核錠）</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">下記疾患又は術後における血栓・塞栓形成の抑制（胃潰瘍又は十二指腸潰瘍の既往がある患者に限る）</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">狭心症（慢性安定狭心症、不安定狭心症）、心筋梗塞、虚血性脳血管障害（一過性脳虚血発作（TIA）、脳梗塞）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">冠動脈バイパス術（CABG）あるいは経皮経管冠動脈形成術（PTCA）施行後</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には1日1回1錠（アスピリン/ランソプラゾールとして100mg/15mg）を経口投与する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ImportantPrecautions_20260610100554_01" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">脳梗塞患者への投与にあたっては、他の血小板凝集を抑制する薬剤等との相互作用に注意するとともに、高血圧が持続する患者への投与は慎重に行い、投与中は十分な血圧のコントロールを行うこと。<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20260610100554_02" heading="free">
+        <Detail modified="前回">
+          <Lang xml:lang="ja">ランソプラゾールの長期投与により低マグネシウム血症があらわれることがあるので、本剤を長期投与する際は、定期的に血中マグネシウム濃度を測定すること。<HeaderRef ref="HDR_PMDA_SeriousAdverse_20260610100733_01" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210218164725_7">
+          <Header>
+            <Lang xml:lang="ja">薬物過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2">
+          <Header>
+            <Lang xml:lang="ja">血液の異常又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは血液の異常を悪化又は再発させるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_18" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3">
+          <Header>
+            <Lang xml:lang="ja">出血傾向の素因のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは出血を増強させるおそれがある。<HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4">
+          <Header>
+            <Lang xml:lang="ja">気管支喘息のある患者（アスピリン喘息を有する場合を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリン喘息でないことを十分に確認すること。気管支喘息の患者の中にはアスピリン喘息患者も含まれている可能性があり、それらの患者では重篤な喘息発作を誘発させることがある。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_24" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5">
+          <Header>
+            <Lang xml:lang="ja">アルコールを常飲している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンはアルコールと同時に服用すると、消化管出血を誘発又は増強することがある。<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210218164725_12">
+          <Header>
+            <Lang xml:lang="ja">手術、心臓カテーテル検査又は抜歯前1週間以内の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは手術、心臓カテーテル検査又は抜歯時の失血量を増加させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20210218164725_13">
+          <Header>
+            <Lang xml:lang="ja">腎障害又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは腎障害を悪化又は再発させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_1">
+          <Header>
+            <Lang xml:lang="ja">肝障害又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは肝障害を悪化又は再発させるおそれがある。また、肝障害のある患者ではランソプラゾールの代謝、排泄が遅延することがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_19" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20210218164725_15">
+          <Header>
+            <Lang xml:lang="ja">出産予定日12週以内の妊婦</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。アスピリンでは、妊娠期間の延長、動脈管の早期閉鎖、子宮収縮の抑制、分娩時出血の増加につながるおそれがある。海外での大規模な疫学調査では、妊娠中のアスピリン服用と先天異常児出産の因果関係は否定的であるが、長期連用した場合は、母体の貧血、産前産後の出血、分娩時間の延長、難産、死産、新生児の体重減少・死亡などの危険が高くなるおそれを否定できないとの報告がある。また、ヒトで妊娠末期に投与された患者及びその新生児に出血異常があらわれたとの報告がある。さらに、妊娠末期のラットに投与した試験で、弱い胎児の動脈管収縮が報告されている。<HeaderRef ref="HDR_ContraIndications_6" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20210218164725_16">
+          <Header>
+            <Lang xml:lang="ja">妊婦（ただし、出産予定日12週以内の妊婦は除く）又は妊娠している可能性のある女性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。シクロオキシゲナーゼ阻害剤（経口剤、坐剤）を妊婦に使用し、胎児の腎機能障害及び尿量減少、それに伴う羊水過少症が起きたとの報告がある。アスピリンでは、動物試験（ラット）で催奇形性作用があらわれたとの報告がある。妊娠期間の延長、過期産につながるおそれがある。ランソプラゾールでは、動物試験（ラット）において胎児血漿中濃度は母動物の血漿中濃度より高いことが認められている。また、ウサギ（経口30mg/kg/日）で胎児死亡率の増加が認められている。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">授乳を避けさせること。アスピリンでは、母乳中へ移行することが報告されている。ランソプラゾールでは、動物試験（ラット）で母乳中へ移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。一般に腎機能、肝機能などの生理機能が低下しているため、副作用があらわれやすい。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions heading="fixing" id="HDR_Interactions">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ランソプラゾールは主として肝薬物代謝酵素CYP2C19又はCYP3A4で代謝される。<?enter?>また、ランソプラゾールの胃酸分泌抑制作用により、併用薬剤の吸収を促進又は抑制することがある。</Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations heading="fixing" id="HDR_ContraIndicatedCombinations">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="34%" />
+            <Col width="33%" />
+            <Col width="33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リルピビリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エジュラント</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20210218164725_2" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">リルピビリン塩酸塩の作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールの胃酸分泌抑制作用によりリルピビリン塩酸塩の吸収が低下し、リルピビリンの血中濃度が低下することがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations heading="fixing" id="HDR_PrecautionsForCombinations">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="34%" />
+            <Col width="33%" />
+            <Col width="33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">テオフィリン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリンの血中濃度が低下することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールが肝薬物代謝酵素を誘導し、テオフィリンの代謝を促進することが考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">タクロリムス水和物</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">タクロリムスの血中濃度が上昇することがある。また、腎障害が発現することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールが肝薬物代謝酵素におけるタクロリムスの代謝を競合的に阻害するためと考えられている。<?enter?>アスピリンと腎障害の副作用を相互に増強すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジゴキシン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">メチルジゴキシン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールの胃酸分泌抑制作用によりジゴキシンの加水分解が抑制され、ジゴキシンの血中濃度が上昇する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イトラコナゾール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">チロシンキナーゼ阻害剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ゲフィチニブ</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ボスチニブ水和物</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ニロチニブ塩酸塩水和物</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">エルロチニブ塩酸塩</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">アカラブルチニブ</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">セリチニブ</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ダサチニブ水和物</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ダコミチニブ水和物</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ラパチニブトシル酸塩水和物</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">カプマチニブ塩酸塩水和物</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用を減弱する可能性がある。<?enter?>ボスチニブ水和物との併用は可能な限り避けること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールの胃酸分泌抑制作用により左記薬剤の血中濃度が低下する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">酸化マグネシウム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">酸化マグネシウムの緩下作用が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールの胃酸分泌抑制作用による胃内pH上昇により酸化マグネシウムの溶解度が低下するためと考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ベルモスジルメシル酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ベルモスジルメシル酸塩の血中濃度が低下する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールの胃酸分泌抑制作用による胃内pH上昇によりベルモスジルメシル酸塩の吸収が抑制されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">メトトレキサート</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">メトトレキサートの血中濃度が上昇することがある。高用量のメトトレキサートを投与する場合は、本剤から他のアスピリン製剤への一時的な変更を考慮すること。また、メトトレキサートの副作用（骨髄抑制、肝・腎・消化器障害等）が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールによるメトトレキサートの血中濃度上昇の機序は不明である。<?enter?>アスピリン（高用量投与時）は血漿蛋白に結合したメトトレキサートと置換し、遊離させる。また、アスピリンはメトトレキサートの腎排泄を阻害すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">抗凝固剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クマリン系抗凝固剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ワルファリンカリウム</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">クマリン系抗凝固剤の作用を増強し、出血時間の延長、消化管出血等を起こすことがあるので、クマリン系抗凝固剤を減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血漿蛋白に結合したクマリン系抗凝固剤と置換し、遊離させる。また、アスピリンは血小板凝集抑制作用、消化管刺激による出血作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">抗凝固剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">血液凝固阻止剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ヘパリン製剤</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ダナパロイドナトリウム</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">第Xa因子阻害剤</Lang>
+                      </Detail>
+                      <SimpleList>
+                        <Item>
+                          <Detail>
+                            <Lang xml:lang="ja">リバーロキサバン等</Lang>
+                          </Detail>
+                        </Item>
+                      </SimpleList>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">抗トロンビン剤</Lang>
+                      </Detail>
+                      <SimpleList>
+                        <Item>
+                          <Detail>
+                            <Lang xml:lang="ja">ダビガトランエテキシラートメタンスルホン酸塩等</Lang>
+                          </Detail>
+                        </Item>
+                      </SimpleList>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">トロンボモデュリン アルファ等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤との併用により、出血の危険性が増大するおそれがあるので、観察を十分に行い、注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血小板凝集抑制作用を有するため、左記薬剤との併用により出血傾向が増強されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">血小板凝集抑制作用を有する薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">チクロピジン塩酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">シロスタゾール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クロピドグレル硫酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トロンボキサン合成酵素阻害剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">オザグレルナトリウム</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プロスタグランジンE<Sub>1</Sub>製剤、E<Sub>1</Sub>及びI<Sub>2</Sub>誘導体製剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ベラプロストナトリウム等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">サルポグレラート塩酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イコサペント酸エチル等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤との併用により、出血の危険性が増大するおそれがあるので、観察を十分に行い、注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血小板凝集抑制作用を有するため、左記薬剤との併用により出血傾向が増強されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">血栓溶解剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ウロキナーゼ</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">t-PA製剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤との併用により、出血の危険性が増大するおそれがあるので、観察を十分に行い、注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血小板凝集抑制作用を有するため、左記薬剤との併用により出血傾向が増強されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">糖尿病用剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ヒトインスリン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トルブタミド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">糖尿病用剤の作用を増強し、低血糖を起こすことがあるので、糖尿病用剤を減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）は血漿蛋白に結合した糖尿病用剤と置換し、遊離させる。また、アスピリンは大量で血糖降下作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">バルプロ酸ナトリウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸ナトリウムの作用を増強し、振戦等を起こすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）は血漿蛋白に結合したバルプロ酸ナトリウムと置換し、遊離させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェニトイン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">総フェニトイン濃度を低下させるが、非結合型フェニトイン濃度を低下させないとの報告があるので、総フェニトイン濃度に基づいて増量する際には臨床症状等を慎重に観察すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）は血漿蛋白に結合したフェニトインと置換し、遊離させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェニトイン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">フェニトインの作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">フェニトインの代謝、排泄が遅延することがランソプラゾールの類薬（オメプラゾール）で報告されている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">副腎皮質ホルモン剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ベタメタゾン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プレドニゾロン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">メチルプレドニゾロン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）との併用時に副腎皮質ホルモン剤を減量すると、サリチル酸中毒を起こすことが報告されている。また、消化管出血を増強させることが考えられている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リチウム製剤</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">リチウム中毒を起こすことが報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）は腎のプロスタグランジンの生合成を抑制し、腎血流量を減少させることにより、リチウムの腎排泄を低下させることが考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">チアジド系利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ヒドロクロロチアジド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ループ利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フロセミド</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用を減弱させることが報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは腎のプロスタグランジンの生合成を抑制して、水、塩類の体内貯留が生じ、利尿剤の水、塩類排泄作用に拮抗するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">β遮断剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プロプラノロール塩酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ピンドロール等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ACE阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エナラプリルマレイン酸塩等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用を減弱させることが報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血管拡張作用を有する腎プロスタグランジンの生合成、遊離を抑制し、血圧を上昇させることが考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ニトログリセリン製剤</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ニトログリセリンの作用を減弱させることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンはプロスタグランジンの生合成を抑制することにより、冠動脈を収縮させ、ニトログリセリンの作用を減弱させることが考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">尿酸排泄促進剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プロベネシド</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ベンズブロマロン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用を減弱させることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリン（高用量投与時）は左記薬剤の尿酸排泄に拮抗する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">非ステロイド性解熱鎮痛消炎剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">インドメタシン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジクロフェナクナトリウム等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンとの併用により出血及び腎機能の低下を起こすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イブプロフェン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ナプロキセン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ピロキシカム</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">スルピリン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンの血小板凝集抑制作用を減弱するとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">血小板のシクロオキシゲナーゼ-1（COX-1）とアスピリンの結合を阻害するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">炭酸脱水酵素阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アセタゾラミド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アセタゾラミドの副作用を増強し、嗜眠、錯乱等の中枢神経系症状、代謝性アシドーシス等を起こすことが報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは血漿蛋白に結合したアセタゾラミドと置換し、遊離させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ドネペジル塩酸塩</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_25" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンとの併用により消化性潰瘍を起こすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">コリン系が賦活され胃酸分泌が促進される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">シクロスポリン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">腎障害が発現することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンと腎障害の副作用を相互に増強すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ザフィルルカスト</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アスピリンとの併用によりザフィルルカストの血漿中濃度が上昇することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">プロスタグランジンD<Sub>2</Sub>、トロンボキサンA<Sub>2</Sub>受容体拮抗剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ラマトロバン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">セラトロダスト</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ヒト血漿蛋白結合に対する相互作用の検討（<Italic>in vitro</Italic>）において、アスピリンにより左記薬剤の非結合型分率が上昇することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤がアスピリンと血漿蛋白結合部位で置換し、遊離型血中濃度が上昇すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">選択的セロトニン再取り込み阻害剤（SSRI）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フルボキサミンマレイン酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">塩酸セルトラリン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">皮膚の異常出血（斑状出血、紫斑等）、出血症状（胃腸出血等）が報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">SSRIの投与により血小板凝集が阻害され、アスピリンとの併用により出血傾向が増強すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アルコール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">消化管出血が増強されるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルコールによる胃粘膜障害とアスピリンのプロスタグランジン合成阻害作用により、相加的に消化管出血が増強すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジアゼパム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ジアゼパムの作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジアゼパムの代謝、排泄が遅延することがランソプラゾールの類薬（オメプラゾール）で報告されている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents heading="fixing" id="HDR_SeriousAdverseEvents">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_17" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（呼吸困難、全身潮紅、血管性浮腫、蕁麻疹等）（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_18" heading="free">
+            <Header>
+              <Lang xml:lang="ja">汎血球減少、無顆粒球症、再生不良性貧血、溶血性貧血、顆粒球減少、血小板減少、貧血（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_19" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTPの上昇等を伴う重篤な肝機能障害があらわれることがある。<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_20" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、剝脱性皮膚炎（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_21" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、咳嗽、呼吸困難、肺音の異常（捻髪音）等があらわれた場合には、速やかに胸部X線等の検査を実施し、本剤の投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_22" heading="free">
+            <Header>
+              <Lang xml:lang="ja">尿細管間質性腎炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急性腎障害に至ることもあるので、腎機能検査値（BUN、クレアチニン上昇等）に注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_23" heading="free">
+            <Header>
+              <Lang xml:lang="ja">出血（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">脳出血等の頭蓋内出血（初期症状：頭痛、悪心・嘔吐、意識障害、片麻痺等）、肺出血、消化管出血、鼻出血、眼底出血等があらわれることがある。<HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_01" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_24" heading="free">
+            <Header>
+              <Lang xml:lang="ja">喘息発作（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_25" heading="free">
+            <Header>
+              <Lang xml:lang="ja">消化性潰瘍、小腸・大腸潰瘍（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">アスピリンにより下血（メレナ）を伴う胃潰瘍・十二指腸潰瘍等の消化性潰瘍があらわれることがある。また、消化管出血、腸管穿孔、狭窄・閉塞を伴う小腸・大腸潰瘍があらわれることがある。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210218164725_26" heading="free">
+            <Header>
+              <Lang xml:lang="ja">視力障害（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverse_20260105145032_01" heading="free">
+            <Header>
+              <Lang xml:lang="ja">アレルギー反応に伴う急性冠症候群（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverse_20260610100733_01" heading="free">
+            <Header modified="前回">
+              <Lang xml:lang="ja">低マグネシウム血症（頻度不明）</Lang>
+            </Header>
+            <Detail modified="前回">
+              <Lang xml:lang="ja">ランソプラゾールの長期投与により、QT延長、痙攣、しびれ等を伴う低マグネシウム血症があらわれることがある。また、低マグネシウム血症に起因した低カルシウム血症、低カリウム血症等の電解質異常を伴う場合がある。これらの電解質異常が疑われる症状があらわれた場合には、血中マグネシウム濃度の測定を行い、異常が認められた場合は、マグネシウムの補充等の適切な処置を行うこと。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20260610100554_02" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="30%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹、発疹、そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">浮腫、多形紅斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">亜急性皮膚エリテマトーデス</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">AST、ALT、Al-P、γ-GTPの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">LDHの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">貧血、血小板機能低下（出血時間延長）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">便秘、下痢、腹部膨満感、口内炎、悪心<Sup>#</Sup>、大腸炎（collagenous colitis等<Sup>注2）</Sup>を含む）<Sup>#</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口渇<Sup>#</Sup>、腹痛<Sup>#</Sup>、胃部不快感<Sup>#</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐、胸やけ、食欲不振、カンジダ症、味覚異常、舌炎、口唇腫脹、胃腸障害、吐血、食道炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">眠気、うつ状態、不眠、振戦、興奮</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">血圧低下、血管炎、心窩部痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">気管支炎、鼻炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">結膜炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">腎障害<Sup>#</Sup>、舌・口唇のしびれ感<Sup>#</Sup>、難聴<Sup>#</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail modified="前回">
+                <Lang xml:lang="ja">発汗、発熱、女性化乳房、倦怠感<Sup>注3）</Sup>、脱力感、四肢のしびれ感、角膜炎、かすみ目、耳鳴、筋肉痛、関節痛、脱毛、過呼吸<Sup>注3）</Sup>、代謝性アシドーシス<Sup>注3）</Sup>、低血糖<Sup>注3）</Sup>、低ナトリウム血症、低カリウム血症、低カルシウム血症、総コレステロール、尿酸の上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）発現頻度は、アスピリンとランソプラゾールを併用した臨床試験又は製造販売後調査の結果に基づく（そのうち製造販売後調査は#）。その他の臨床試験や自発報告等で認められている副作用の頻度は不明としている。<?enter?>注2）下痢が継続する場合、collagenous colitis等が発現している可能性があるため、速やかに本剤の投与を中止すること。腸管粘膜に縦走潰瘍、びらん、易出血等の異常を認めることがあるので、下血、血便が認められる場合には、適切な処置を行うこと。<?enter?>注3）このような場合には投与を中止すること（アスピリンの血中濃度が著しく上昇していることが考えられる）。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20210218164725_27">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">アスピリンでは、耳鳴、めまい、頭痛、嘔吐、難聴、軽度の頻呼吸等の初期症状から血中濃度の上昇に伴い、重度の過呼吸、呼吸性アルカローシス、代謝性アシドーシス、痙攣、昏睡、呼吸不全等が認められる。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20210218164725_28">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">催吐、胃洗浄、活性炭投与（ただし、催吐及び胃洗浄後）、輸液注入によるアシドーシス是正、アルカリ尿促進（ただし、腎機能が正常の場合）、血液透析、腹膜透析を必要に応じて行う。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20210218164725_37">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20210218164725_38">
+          <Detail>
+            <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20210218164725_39">
+          <Detail>
+            <Lang xml:lang="ja">本剤は有核錠の外層に腸溶性の細粒を含み、内核も腸溶性であるため、割ったり、砕いたり、すりつぶしたりしないで、そのままかまずに服用させること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions heading="fixing" id="HDR_OtherPrecautions">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_29">
+          <Detail>
+            <Lang xml:lang="ja">ランソプラゾールの長期投与中に良性の胃ポリープを認めたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_30">
+          <Detail>
+            <Lang xml:lang="ja">ランソプラゾールの投与が胃癌による症状を隠蔽することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_31">
+          <Detail>
+            <Lang xml:lang="ja">低用量アスピリン投与時における胃潰瘍又は十二指腸潰瘍の再発リスクは、ヘリコバクター・ピロリ感染陽性及び加齢により高まる可能性のあることが臨床試験により示唆されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_32">
+          <Detail>
+            <Lang xml:lang="ja">海外における複数の観察研究で、プロトンポンプインヒビターによる治療において骨粗鬆症に伴う股関節骨折、手関節骨折、脊椎骨折のリスク増加が報告されている。特に、高用量及び長期間（1年以上）の治療を受けた患者で、骨折のリスクが増加した。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_33">
+          <Detail>
+            <Lang xml:lang="ja">海外における主に入院患者を対象とした複数の観察研究で、プロトンポンプインヒビターを投与した患者においてクロストリジウム・ディフィシルによる胃腸感染のリスク増加が報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20210218164725_34">
+          <Detail>
+            <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤を長期間投与されている女性において、一時的な不妊が認められたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies heading="fixing" id="HDR_InformationBasedOnNonclinicalStudies">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnNonclinicalStudies_20210218164725_35">
+          <Detail>
+            <Lang xml:lang="ja">ラットにランソプラゾールを52週間強制経口投与した試験で、50mg/kg/日群（臨床用量の約100倍）において1例に良性の精巣間細胞腫が認められている。さらに、24ヵ月間強制経口投与した試験で、15mg/kg/日以上の群において良性の精巣間細胞腫の発生増加が、また、5mg/kg/日以上の群において胃のカルチノイド腫瘍が認められており、加えて、雌ラットの15mg/kg/日以上及び雄ラットの50mg/kg/日以上の群において網膜萎縮の発生頻度の増加が認められている。精巣間細胞腫及び網膜萎縮については、マウスのがん原性試験、イヌ、サルの毒性試験では認められず、ラットに特有な変化と考えられる。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnNonclinicalStudies_20210218164725_36">
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>In vitro</Italic>の試験において、アスピリン等のグルクロン酸抱合により代謝される薬剤が抗ウイルス剤（ジドブジン）のグルクロン酸抱合を阻害したとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics heading="fixing" id="HDR_Pharmacokinetics">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈アスピリン〉</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_BloodLevel_2" heading="free">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人24例（CYP2C19の遺伝子型がEM）にアスピリン/ランソプラゾールとして100mg/15mg（配合錠投与）又はアスピリン（腸溶錠）として100mg及びランソプラゾール（OD錠）として15mg（併用投与）をクロスオーバー法により朝食絶食下に1日1回投与した時のアスピリンの血漿中濃度推移及び薬物動態学的パラメータは次のとおりである<ReferenceBookRef ref="DOC_01" />。</Lang>
+                  </Detail>
+                  <Graphic>
+                    <GraphicBody gfname="400061_3399102F1026_2_03_fig02.jpg" scale="100" />
+                  </Graphic>
+                  <TblBlock>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja" />
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">Tmax<Sup>※</Sup><?enter?>（h）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">AUC<Sub>（0-inf）</Sub><?enter?>（ng・h/mL）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（h）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">配合錠</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">670.6±327.5</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">4.0（1.0-9.5）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">910.2±345.4</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.5±0.2</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">単剤併用</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">792.8±608.7</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">4.5（1.0-9.5）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">994.3±510.1</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.5±0.1</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="right">
+                      <Detail>
+                        <Lang xml:lang="ja">n=24、平均値±標準偏差、※中央値（最小値-最大値）</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈ランソプラゾール〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_BloodLevel_3" heading="free">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人230例（CYP2C19の遺伝子型がEM）にアスピリン/ランソプラゾールとして100mg/15mg（配合錠投与）又はアスピリン（腸溶錠）として100mg及びランソプラゾール（OD錠）として15mg（併用投与）をクロスオーバー法により朝食絶食下に1日1回投与した時のランソプラゾールの血漿中濃度推移及び薬物動態学的パラメータは次のとおりである<ReferenceBookRef ref="DOC_01" />。</Lang>
+                  </Detail>
+                  <Graphic>
+                    <GraphicBody gfname="400061_3399102F1026_2_03_fig03.jpg" scale="100" />
+                  </Graphic>
+                  <TblBlock>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja" />
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">Tmax<Sup>※</Sup><?enter?>（h）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">AUC<Sub>（0-inf）</Sub><?enter?>（ng・h/mL）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（h）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">配合錠</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">457.1±163.8</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.5（0.5-5.0）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1,090±520.4</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.2±0.4</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">単剤併用</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">406.8±149.0</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.5（1.0-5.0）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1,009±486.2</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.2±0.4</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="right">
+                      <Detail>
+                        <Lang xml:lang="ja">n=227、平均値±標準偏差、※中央値（最小値-最大値）</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                </Item>
+              </OrderedList>
+            </Item>
+          </SimpleList>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人12例（CYP2C19の遺伝子型がEM）にアスピリン/ランソプラゾール配合錠として100mg/15mgを朝食開始30分後に投与した時、朝食絶食下投与と比較してアスピリンのCmaxは2%減少、AUCは7.1%減少、ランソプラゾールのCmaxは27.9%減少、AUCは10.7%減少した<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">蛋白結合</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アスピリンの代謝物である［<Sup>14</Sup>C］サリチル酸を250μg/mLの濃度でヒト血漿に添加したときの蛋白結合率は約79%であった。また、［<Sup>14</Sup>C］ランソプラゾールを0.5μg/mLの濃度でヒト血漿に添加したときの蛋白結合率は96.4%以上であった（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アスピリンは主に消化管や肝臓で加水分解されサリチル酸に代謝され、サリチル酸はグルクロン酸抱合やグリシン抱合を受けて代謝される。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ランソプラゾールは主にCYP2C19及びCYP3A4により代謝される。CYP2C19には遺伝多型が存在し、日本人をはじめとするアジア系のモンゴル人種では約10～20%がPMであると報告されている<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人12例（CYP2C19の遺伝子型がEM）にアスピリン/ランソプラゾール配合錠として100mg/15mgを朝食絶食下又は朝食開始30分後に投与した時、24時間後の尿中排泄率はアスピリン及びサリチル酸として71.2～72.8%であった。また、ランソプラゾール代謝物の尿中排泄率は2.0～2.3%であり、ランソプラゾール未変化体は検出されなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials heading="fixing" id="HDR_ResultsOfClinicalTrials">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈低用量アスピリン投与時におけるランソプラゾールの胃潰瘍又は十二指腸潰瘍の再発抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">低用量アスピリン（1日81～324mg）の長期投与を必要とし、かつ胃潰瘍又は十二指腸潰瘍の既往歴を有する成人患者を対象としたランソプラゾール群（1日1回15mg経口投与）と対照群との二重盲検比較対照試験の結果、中間解析時におけるKaplan-Meier法により推定した治療開始361日時点の胃潰瘍又は十二指腸潰瘍の累積発症率は、ランソプラゾール群9.5%（95%信頼区間：0.00～23.96）、対照群57.7%（95%信頼区間：29.33～85.98）であり、対照群に対するハザード比は0.0793（95%信頼区間：0.0239～0.2631）（logrank検定：p&lt;0.00001）であった。また、最終解析時におけるKaplan-Meier法により推定した治療開始361日時点の胃潰瘍又は十二指腸潰瘍の累積発症率は、ランソプラゾール群3.7%（95%信頼区間：0.69～6.65）、対照群31.7%（95%信頼区間：23.86～39.57）であり、対照群に対するハザード比は0.0989（95%信頼区間：0.0425～0.2300）（logrank検定：p&lt;0.0001）であった<ReferenceBookRef ref="DOC_05" />。</Lang>
+              </Detail>
+              <Graphic>
+                <GraphicBody gfname="400061_3399102F1026_2_03_fig04.jpg" scale="100" />
+                <GraphicCaption>
+                  <Lang xml:lang="ja">最終解析時におけるKaplan-Meier法による胃潰瘍又は十二指腸潰瘍の累積発症率</Lang>
+                </GraphicCaption>
+              </Graphic>
+              <Detail>
+                <Lang xml:lang="ja">上記、二重盲検比較試験後に非盲検下でランソプラゾールを継続あるいは対照群をランソプラゾールに切り替えて、1日1回15mgを24週間経口投与した長期継続投与試験において、胃潰瘍又は十二指腸潰瘍の発症は認められなかった<ReferenceBookRef ref="DOC_06" />。<?enter?>副作用発現頻度は16.2%（55/339例）であり、主な副作用は便秘4.1%（14例）、下痢3.2%（11例）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈アスピリン〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_MechanismOfAction_1" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">アスピリンは低用量で血小板シクロオキシゲナーゼ-1（COX-1）活性を阻害することから、トロンボキサンA<Sub>2</Sub>の生成を抑制し血小板凝集能抑制作用を示す。このアスピリンの血小板COX-1に対する作用は不可逆的で血小板の寿命である7～10日間持続することから、アスピリンを反復投与すると血小板機能は累積的に抑えられ、血栓・塞栓形成の抑制作用を示す<ReferenceBookRef ref="DOC_07" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈ランソプラゾール〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_MechanismOfAction_2" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">ランソプラゾールは胃粘膜壁細胞の酸生成部位へ移行した後、酸による転移反応を経て活性体へと構造変換され、この酸転移生成物が酸生成部位に局在してプロトンポンプとしての役割を担っているH<Sup>＋</Sup>，K<Sup>＋</Sup>-ATPaseのSH基と結合し、酵素活性を抑制することにより、酸分泌を抑制すると考えられる<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈アスピリン〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アスピリン（Aspirin）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Acetoxybenzoic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>9</Sub>H<Sub>8</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">180.16</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶、粒又は粉末で、においはなく、僅かに酸味がある。エタノール（95）又はアセトンに溶けやすく、ジエチルエーテルにやや溶けやすく、水に溶けにくい。水酸化ナトリウム試液又は炭酸ナトリウム試液に溶ける。湿った空気中で徐々に加水分解してサリチル酸及び酢酸になる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="400061_3399102F1026_2_03_fig05.jpg" scale="100" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈ランソプラゾール〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ランソプラゾール（Lansoprazole）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（<Italic>RS</Italic>）-2-（｛［3-Methyl-4-（2,2,2-trifluoroethoxy）pyridin-2-yl］methyl｝sulfinyl）-1<Italic>H</Italic>-benzimidazole</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>16</Sub>H<Sub>14</Sub>F<Sub>3</Sub>N<Sub>3</Sub>O<Sub>2</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">369.36</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯褐白色の結晶性の粉末である。<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミドに溶けやすく、メタノールにやや溶けやすく、エタノール（99.5）にやや溶けにくく、水にほとんど溶けない。<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミド溶液（1→10）は旋光性を示さない。結晶多形が認められる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="400061_3399102F1026_2_03_fig06.jpg" scale="100" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠［10錠（PTP）×10、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：アスピリン/ランソプラゾール配合錠の薬物動態試験成績</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：蛋白結合に関する検討</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：ランソプラゾールの代謝に関する検討</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">千葉　寛：日薬理誌. 1998；112：15-21</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Sugano K. et al.：J.Gastroenterol. 2011；46：724-735</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料：ランソプラゾールの臨床試験成績</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">グッドマン・ギルマン薬理書（第11版）. 廣川書店；2007：1889-1890</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Satoh H. et al.：J.Pharmacol.Exp.Ther. 1989；248：806-815</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Nagaya H. et al.：Jpn.J.Pharmacol. 1991；55：425-436</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Nagaya H. et al.：J.Pharmacol.Exp.Ther. 1989；248：799-805</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Nagaya H. et al.：J.Pharmacol.Exp.Ther. 1990；252：1289-1295</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">T's製薬株式会社　ティーズDIセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒451-0045　名古屋市西区名駅二丁目27番8号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　0120-923-093<?enter?>受付時間　9：00～17：30（土日祝日・弊社休業日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">T's製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>
