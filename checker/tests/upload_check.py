@@ -54,6 +54,25 @@ check("状態ごとの行数と合計を表示する", "販売中止：    2 行
 check("販売中止の行はアップロードするデータに入らない", len(rows) == 1633 and all(x["状態"] != "販売中止" for x in rows))
 check("根拠XMLファイル名はアップロードするデータに入らない", ".xml" not in out.read_text(encoding="utf-8"))
 
+# 採用品一覧：品名・処理状況・成分名だけを入れる（在庫数・薬価などは入れない）
+pout = tmp / "products.json"
+r = run(SRC, "--export-products", str(pout))
+prods = json.loads(pout.read_text(encoding="utf-8"))
+check("採用品一覧を書き出し、品目数を表示する", len(prods) > 1000 and f"採用品一覧：{len(prods)} 品目" in r.stdout, r.stdout[-300:])
+check("採用品一覧は「品名・処理・成分名」だけ", all(set(p) == {"品名", "処理", "成分名"} for p in prods))
+check("成分名は添付文書XMLから取る（例：ムコダイン → L-カルボシステイン）",
+      any(p["品名"].startswith("ムコダイン") and "L-カルボシステイン" in p["成分名"] for p in prods))
+
+# 採用品一覧の「特殊条件」に決まった値以外があると止まる（コピーした 特殊条件 フォルダで試す）
+sp = tmp / "特殊条件"
+(sp / "work" / "在庫").mkdir(parents=True)
+src_csv = SRC.parent.parent / "work" / "在庫" / "最終掲載日.csv"
+lines = src_csv.read_text(encoding="utf-8-sig").splitlines()
+lines[1] = lines[1].rsplit(",", 1)[0] + ",よく分からない"
+(sp / "work" / "在庫" / "最終掲載日.csv").write_text("\n".join(lines) + "\n", encoding="utf-8")
+r = run(SRC, "--special", str(sp), "--key", "/nonexistent.json")
+check("採用品一覧の処理状況が決まった値以外なら止まる", r.returncode != 0 and "決まった値" in r.stdout and "アップロードしていません" in r.stdout, r.stdout[-300:])
+
 # 鍵ファイルがリポジトリの中なら止まる
 fake = HERE.parent / "checker-key-test.json"
 fake.write_text("{}")

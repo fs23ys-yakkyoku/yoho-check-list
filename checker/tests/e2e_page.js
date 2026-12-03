@@ -14,7 +14,9 @@ const check = (name, ok, d) => { console.log((ok ? "OK   " : "NG   ") + name + (
   // エミュレーターの文書一覧（古い版が消えているか）
   const list = await (await fetch(`http://${EMU}/v1/projects/${PROJECT}/databases/(default)/documents/checker?pageSize=100`)).json();
   const ids = (list.documents || []).map((d) => d.name.split("/").pop()).sort();
-  check("3回目の upload 後は版3・版2（1つ前）と meta だけが残る", ids.includes("meta") && ids.every((i) => i === "meta" || i.startsWith("data_v3_") || i.startsWith("data_v2_")) && ids.some((i) => i.startsWith("data_v3_")), ids.join(","));
+  check("3回目の upload 後は版3・版2（1つ前）と meta だけが残る",
+    ids.includes("meta") && ids.every((i) => i === "meta" || /^(data|products)_v[23]_/.test(i)) && ids.some((i) => i.startsWith("data_v3_")), ids.join(","));
+  check("採用品一覧も同じ版で入る", ids.includes("products_v3_0"), ids.join(","));
 
   const srv = http.createServer((req, res) => {
     const p = decodeURIComponent(req.url.split("?")[0]);
