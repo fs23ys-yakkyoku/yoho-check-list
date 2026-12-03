@@ -1,0 +1,16 @@
+rules_version = '2';
+// 特殊条件チェッカーのセキュリティルール
+// - checker コレクション（meta と data_v*）：誰でも読める。書き込みはすべて拒否。
+// - それ以外：読み書きともすべて拒否。
+// 書き込みはアップロード用スクリプト（Admin SDK）だけが行う（Admin SDK はこのルールを通らない）。
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /checker/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
