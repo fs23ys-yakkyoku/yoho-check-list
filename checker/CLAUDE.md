@@ -217,3 +217,9 @@ Claude Code は、`checker/` で作業を始めるときに必ず全文を読み
   - 「状態」列はすでにあり、1,635行すべて「採用中」（第4章の一括登録は済み）。
 - **追加の3列（小分類・手術・検査関連・効果判定）**：カードの「クリックで開く部分」に出す。
 - **管理者のPC**：Windows。案内・手順書は Windows 向けに書く。
+- **公開先（決定事項 #4 を変更、2026-12-03 ユーザー指示）**：Firebase Hosting ではなく **GitHub Pages**。
+  - このリポジトリは非公開のままにするため、**公開用の別リポジトリ `fs23ys-yakkyoku/tokushu-checker`（公開）** にページのファイルだけを置く。URL は `https://fs23ys-yakkyoku.github.io/tokushu-checker/`。
+  - ページの正本はこのリポジトリの `checker/web/`。直したら `bash scripts/publish_pages.sh <公開用リポジトリのフォルダ>` で写して、公開用リポジトリの `main` に push する（公開用リポジトリを直接直さない）。
+  - 公開用リポジトリには、薬のデータ・採用薬リスト・添付文書XML・鍵を絶対に入れない（`publish_pages.sh` は web/ に .json/.xlsx/.csv/.xml があると止まる）。
+  - データの置き場所（Cloud Firestore）・`upload`・セキュリティルールは変えない。ルールを直したときだけ `npx firebase-tools deploy --only firestore:rules --project tokushu-checker` を実行する。
+  - Firebase プロジェクトID は `tokushu-checker`（Firestore の場所は大阪 asia-northeast2）。Firebase Hosting は使わない（最初に公開したものは止める）。

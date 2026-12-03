@@ -5,10 +5,10 @@
 ## 中身
 | ファイル | 役割 |
 |---|---|
-| `web/` | Firebase Hosting で公開するページ（`index.html`・`app.js`・`search.js`・`style.css`・`config.js`） |
+| `web/` | 公開するページ（GitHub Pages：公開用リポジトリ fs23ys-yakkyoku/tokushu-checker に `scripts/publish_pages.sh` で写す）（`index.html`・`app.js`・`search.js`・`style.css`・`config.js`） |
 | `scripts/upload.py` | 原本 `../特殊条件/output/特殊条件の注意一覧.xlsx` → Firestore の丸ごと入れ替え |
 | `firestore.rules` | 誰でも読める／書き込みはすべて拒否 |
-| `firebase.json` | Hosting（`web/` を公開）と Firestore ルールの設定 |
+| `firebase.json` | Firestore ルールの設定（`npx firebase-tools deploy --only firestore:rules`） |
 | `tests/` | 動作確認（下記） |
 
 ## Firestore の中身
