@@ -1,8 +1,10 @@
-"""特殊条件の注意一覧（Excel）を Cloud Firestore に丸ごと入れ替えるスクリプト。
+"""特殊条件の注意一覧（Excel）と採用品一覧を Cloud Firestore に丸ごと入れ替えるスクリプト。
 
 原本：特殊条件/output/特殊条件の注意一覧.xlsx（checker/CLAUDE.md 第11章）
-- Excel の形がおかしい（必須の列がない・状態が4つ以外など）ときは、アップロードせずに止める。
+採用品一覧：特殊条件/work/在庫/最終掲載日.csv ＋ 添付文書XMLの成分名（scripts/products.py）
+- Excel や採用品一覧の形がおかしい（必須の列がない・状態が4つ以外など）ときは、アップロードせずに止める。
 - 販売中止の行は入れない（確認待ち・採用中・採用外を入れる）。
+- 採用品一覧は「品名・処理状況・成分名」だけを入れる（在庫数・使用量・薬価などは入れない）。
 - 新しいデータを全部書いてから、最後に meta の版番号を切り替える（途中で失敗してもページに中途半端なデータが出ない）。
 - 鍵ファイル（サービスアカウントの JSON）はリポジトリの外に置き、--key で場所を指定する。
 
@@ -21,9 +23,13 @@ import sys
 import openpyxl
 
 HERE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import products as P  # noqa: E402  採用品一覧（同じフォルダの products.py）
+
 CHECKER = HERE.parent
 REPO = CHECKER.parent
-DEFAULT_XLSX = REPO / "特殊条件" / "output" / "特殊条件の注意一覧.xlsx"
+SPECIAL = REPO / "特殊条件"
+DEFAULT_XLSX = SPECIAL / "output" / "特殊条件の注意一覧.xlsx"
 SHEET = "特殊条件の注意"
 
 REQUIRED = ["成分名", "薬効分類", "対象の採用品", "種類", "小分類", "手術・検査関連", "効果判定", "条件",
@@ -160,7 +166,18 @@ def chunk(page_rows):
     return chunks
 
 
-def upload(key, page_rows, counts):
+def summarize_products(products, no_ing):
+    c = {s: 0 for s in P.STATUSES}
+    for p in products:
+        c[p["処理"]] += 1
+    print(f"採用品一覧：{len(products)} 品目（" + "・".join(f"{s} {n}" for s, n in c.items()) + "）")
+    if no_ing:
+        print(f"  成分名を添付文書XMLから取れなかった品目（品名だけで引ける）：{len(no_ing)} 品目")
+        for n in no_ing:
+            print(f"    - {n}")
+
+
+def upload(key, page_rows, counts, products):
     if os.environ.get("FIRESTORE_EMULATOR_HOST") and os.environ.get("CHECKER_EMULATOR_PROJECT"):
         # 動作確認用：Firestore エミュレーターに入れる（鍵ファイルは使わない）
         import firebase_admin
@@ -172,7 +189,7 @@ def upload(key, page_rows, counts):
                 return AnonymousCredentials()
 
         firebase_admin.initialize_app(_Anon(), {"projectId": os.environ["CHECKER_EMULATOR_PROJECT"]})
-        return _write(firestore.client(), page_rows, counts)
+        return _write(firestore.client(), page_rows, counts, products)
 
     key = pathlib.Path(key).expanduser().resolve()
     if key.is_relative_to(REPO):
@@ -186,10 +203,10 @@ def upload(key, page_rows, counts):
         sys.exit("firebase-admin が入っていません。先に  py -m pip install firebase-admin openpyxl  を実行してください。")
 
     firebase_admin.initialize_app(credentials.Certificate(str(key)))
-    _write(firestore.client(), page_rows, counts)
+    _write(firestore.client(), page_rows, counts, products)
 
 
-def _write(db, page_rows, counts):
+def _write(db, page_rows, counts, products):
     col = db.collection(COLLECTION)
     meta_ref = col.document("meta")
     old = meta_ref.get()
@@ -202,20 +219,27 @@ def _write(db, page_rows, counts):
         col.document(f"data_v{version}_{i}").set({
             "version": version, "index": i, "rows": json.dumps(part, ensure_ascii=False)})
         print(f"  書き込み {i + 1}/{len(parts)}（{len(part)} 行）")
-    # 2) 最後に meta を切り替える
+    pparts = chunk(products)
+    for i, part in enumerate(pparts):
+        col.document(f"products_v{version}_{i}").set({
+            "version": version, "index": i, "products": json.dumps(part, ensure_ascii=False)})
+        print(f"  採用品一覧 {i + 1}/{len(pparts)}（{len(part)} 品目）")
+    # 2) 最後に meta を切り替える（注意の表と採用品一覧は同じ版で切り替わる）
     now = datetime.datetime.now(JST)
     meta_ref.set({
         "version": version,
         "chunks": len(parts),
         "rowCount": len(page_rows),
         "counts": {s: counts[s] for s in UPLOAD_STATES},
+        "productChunks": len(pparts),
+        "productCount": len(products),
         "updatedAt": now.strftime("%Y-%m-%d %H:%M"),
     })
     print(f"meta を版 {version} に切り替えました（更新日 {now:%Y-%m-%d %H:%M}）")
     # 3) 古い版の文書を消す（ちょうど読み込み中のPCのために、1つ前の版は次回まで残す）
     removed = 0
     for doc in col.stream():
-        m = re.match(r"data_v(\d+)_", doc.id)
+        m = re.match(r"(?:data|products)_v(\d+)_", doc.id)
         if m and int(m.group(1)) < version - 1:
             doc.reference.delete()
             removed += 1
@@ -228,26 +252,33 @@ def main():
     ap.add_argument("--xlsx", default=str(DEFAULT_XLSX), help="原本のExcel（省略時は 特殊条件/output/特殊条件の注意一覧.xlsx）")
     ap.add_argument("--key", default=os.environ.get("CHECKER_FIREBASE_KEY"), help="サービスアカウントの鍵ファイル（リポジトリの外）")
     ap.add_argument("--check", action="store_true", help="形の確認と行数の表示だけ（アップロードしない）")
+    ap.add_argument("--special", default=str(SPECIAL), help="採用品一覧のある 特殊条件 フォルダ（省略時はリポジトリの 特殊条件/）")
     ap.add_argument("--export", help="ページ用のJSONをこのファイルに書き出す（動作確認用。アップロードしない）")
+    ap.add_argument("--export-products", help="ページ用の採用品一覧JSONをこのファイルに書き出す（動作確認用）")
     a = ap.parse_args()
 
     print(f"原本：{a.xlsx}")
     try:
         rows = load_rows(pathlib.Path(a.xlsx))
-    except FormatError as e:
-        print(f"\n【中止】{e}\nアップロードしていません。Excel を直してからもう一度実行してください。")
+        products, no_ing = P.load_products(a.special)
+    except (FormatError, P.ProductsError) as e:
+        print(f"\n【中止】{e}\nアップロードしていません。直してからもう一度実行してください。")
         sys.exit(1)
     counts, _ = summarize(rows)
+    summarize_products(products, no_ing)
     page_rows = [to_page_row(r) for r in rows if r["状態"] in UPLOAD_STATES]
 
     if a.export:
         pathlib.Path(a.export).write_text(json.dumps(page_rows, ensure_ascii=False), encoding="utf-8")
         print(f"書き出しました：{a.export}")
-    if a.check or a.export:
+    if a.export_products:
+        pathlib.Path(a.export_products).write_text(json.dumps(products, ensure_ascii=False), encoding="utf-8")
+        print(f"書き出しました：{a.export_products}")
+    if a.check or a.export or a.export_products:
         return
     if not a.key and not os.environ.get("CHECKER_EMULATOR_PROJECT"):
         sys.exit("--key で鍵ファイルの場所を指定してください（例：--key C:\\firebase-keys\\checker-key.json）")
-    upload(a.key, page_rows, counts)
+    upload(a.key, page_rows, counts, products)
     print("完了。各PCでページを開き直すと新しい内容になります。")
 
 
