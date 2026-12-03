@@ -222,4 +222,5 @@ Claude Code は、`checker/` で作業を始めるときに必ず全文を読み
   - ページの正本はこのリポジトリの `checker/web/`。直したら `bash scripts/publish_pages.sh <公開用リポジトリのフォルダ>` で写して、公開用リポジトリの `main` に push する（公開用リポジトリを直接直さない）。
   - 公開用リポジトリには、薬のデータ・採用薬リスト・添付文書XML・鍵を絶対に入れない（`publish_pages.sh` は web/ に .json/.xlsx/.csv/.xml があると止まる）。
   - データの置き場所（Cloud Firestore）・`upload`・セキュリティルールは変えない。ルールを直したときだけ `npx firebase-tools deploy --only firestore:rules --project tokushu-checker` を実行する。
-  - Firebase プロジェクトID は `tokushu-checker`（Firestore の場所は大阪 asia-northeast2）。Firebase Hosting は使わない（最初に公開したものは止める）。
+  - Firebase プロジェクトID は `tokushu-checker`（Firestore の場所は大阪 asia-northeast2）。Firebase Hosting は使わない（最初に公開したものは 2026-12-03 に `hosting:disable` で止めた）。
+- **使う人向けの手順**：`checker/手順書.md`（普段の更新・新しいPC・鍵が漏れたとき）。
