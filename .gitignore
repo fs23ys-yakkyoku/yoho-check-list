@@ -1,2 +1,12 @@
 cache/
 __pycache__/
+# Firebase の鍵ファイル（サービスアカウントの JSON）は絶対にコミットしない
+*serviceAccount*.json
+*service-account*.json
+*-firebase-adminsdk-*.json
+*firebase-key*.json
+checker-key*.json
+.firebase/
+firebase-debug.log
+firestore-debug.log
+node_modules/
