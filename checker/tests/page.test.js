@@ -141,10 +141,12 @@ function check(name, ok, detail) {
   await type("バイアス ワルファリン");
   const first = page.locator("#results > section").first();
   const firstId = await first.getAttribute("id");
-  const firstRows = await first.locator(".row").allInnerTexts();
-  check("バイアス ワルファリン → バイアスピリンの「併用薬の減量」が強調されていちばん上",
-    firstId === "highlights" && firstRows.some((c) => c.includes("バイアスピリン") && c.includes("併用薬の減量")),
-    firstRows.join(" / ").slice(0, 200));
+  // 赤い欄も薬ごとの箱（見出しの帯に品名、中の行が注意）
+  const firstBoxes = await first.locator(".blk").evaluateAll((bs) => bs.map((b) => ({
+    head: b.querySelector(".bh").innerText, rows: [...b.querySelectorAll(".row")].map((r) => r.innerText) })));
+  check("バイアス ワルファリン → バイアスピリンの「併用薬の減量」が強調されていちばん上（品名の帯の箱）",
+    firstId === "highlights" && firstBoxes.some((b) => b.head.includes("バイアスピリン") && b.rows.some((r) => r.includes("併用薬の減量"))),
+    JSON.stringify(firstBoxes).slice(0, 200));
   check("相手の薬のチップに赤い印", (await page.locator('.chip.partner[data-token="ワルファリン"]').count()) === 1);
 
   await type("バイアス タケルダ");
