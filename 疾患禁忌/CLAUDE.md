@@ -31,6 +31,7 @@
 3. `python3 scripts/build.py` → `output/` のHTML。照合結果が無い・足りない行は仮判定で出るので、未照合のまま印刷しない。
    続けて `python3 scripts/make_pdf.py` → `output/` のPDF（Playwrightが必要。無ければブラウザの「PDFに保存」で作る）。
 4. 紙はブラウザで開いて印刷（A4横・背景のグラフィックをオン）。1枚に収まることを確認する。
+5. ユーザーの確認後、`output/画面版.html` を公開リポジトリ `fs23ys-yakkyoku/shikkan-kinki` に `index.html` として上書きして push（GitHub Pages：https://fs23ys-yakkyoku.github.io/shikkan-kinki/ ）。公開リポジトリには index.html と README.md 以外を置かない。
 
 ## 5. ファイル
 | 何 | 場所 |
