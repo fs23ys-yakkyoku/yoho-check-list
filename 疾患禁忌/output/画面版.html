@@ -7,7 +7,7 @@ h1{margin:0;font-size:24px}header p{margin:4px 0 0;font-size:13px;color:#ccc}
 .ctl{background:#fff;padding:12px 18px;display:grid;gap:10px;border-bottom:1px solid #ccc;position:sticky;top:0;z-index:5}
 .lbl{font-size:12px;color:#555;margin-bottom:3px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{min-height:38px;padding:6px 12px;border:1.5px solid #111;background:#fff;border-radius:20px;cursor:pointer;font:inherit;font-size:14px}
+.chip{min-height:38px;padding:6px 12px;border:1.5px solid #111;background:#fff;color:#111;border-radius:20px;cursor:pointer;font:inherit;font-size:14px}
 .chip[aria-pressed=true]{background:#111;color:#fff}
 .row{display:flex;flex-wrap:wrap;gap:14px;align-items:end}
 #q{min-height:38px;font:inherit;font-size:16px;padding:6px 10px;border:1.5px solid #111;border-radius:4px;width:min(420px,100%)}
@@ -36,6 +36,25 @@ tr.dt td{background:#f6f4f1;text-align:left;padding:10px 14px 14px;border-bottom
 .dl li{font-size:13.5px}.dl em{font-style:normal;font-weight:700}
 .src{font-size:12px;color:#555}
 .warn{color:#c8371e;font-weight:700;font-size:18px;margin:6px 0}
+#cards{display:none}
+.gk{font-weight:700;font-size:13px;margin:16px 2px 6px;border-bottom:2px solid #111;padding-bottom:2px}
+.cd{background:#fff;border:1px solid #ccc;border-radius:6px;padding:10px 12px;margin-bottom:8px;cursor:pointer}
+.cd>b{font-size:15px}.cd>span{display:block;font-size:12px;color:#666}
+.bd{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
+.bg{font-size:13px;padding:2px 7px;border-radius:3px}
+.bg.禁{background:#c8371e;color:#fff;font-weight:700}.bg.慎{border:1px solid #999;color:#666}.bg.注{border:1px dashed #aaa;color:#888}
+.bg.hit{outline:2px solid #111}
+.cdt{margin-top:8px;padding-top:8px;border-top:1px solid #ddd;font-size:13px}
+.cdt .dl li{font-size:13px}
+@media(max-width:700px){
+header{padding:10px 14px}h1{font-size:19px}header p{display:none}
+.ctl{position:static;padding:10px 14px;gap:8px}
+.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:3px}
+.chip{flex:none;min-height:40px}
+.row{gap:8px}#q{width:100%}
+.wrap{padding:8px 10px}
+.tw{display:none}#cards{display:block}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
 <header><h1>疾患禁忌（画面版）</h1><p>在庫品の添付文書XMLから抽出（2026-12-12）。8疾患は禁・慎で分類、それ以外は「その他の禁忌」に禁忌の全文。行をクリックで原文と根拠XML。</p></header>
@@ -47,7 +66,7 @@ tr.dt td{background:#f6f4f1;text-align:left;padding:10px 14px 14px;border-bottom
 <div id="st"></div>
 </div></div>
 <div class="wrap">
-<div class="tw"><table><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table></div>
+<div class="tw"><table><thead><tr id="hd"></tr></thead><tbody id="tb"></tbody></table></div><div id="cards"></div>
 <p style="font-size:12px;color:#555">対象 651 品目（8疾患のどれかに記載があるか、禁忌の項がある品目）。最終判断は最新の電子化された添付文書で。</p>
 </div>
 <script>
@@ -67,27 +86,32 @@ function ok(r){
  return true}
 function draw(){
  $("#hd").innerHTML="<th>薬（販売名）・一般名</th>"+H.map((h,i)=>`<th class="${sel.has(i)?"on":""}">${esc(h[0])}<small>${esc(h[1]||" ")}</small></th>`).join("")+"<th>その他の禁忌（全文）</th>";
- let s="",last="",n=0,nx=0;
+ let s="",cs="",last="",n=0,nx=0;
  R.forEach((r,ri)=>{
   if(!ok(r))return;
-  if(r.k!==last){last=r.k;s+=`<tr class="gh"><td colspan="10">${esc(r.k)}</td></tr>`}
+  if(r.k!==last){last=r.k;s+=`<tr class="gh"><td colspan="10">${esc(r.k)}</td></tr>`;cs+=`<div class="gk">${esc(r.k)}</div>`}
   n++;if(sel.size&&[...sel].some(i=>r.c[i]&&r.c[i].lv==="禁"))nx++;
   const tg=`<span class="tg ${r.r==="内服"?"":"o"}">${esc(r.r)}</span>`;
   s+=`<tr class="r" data-i="${ri}"><td class="nm"><b>${esc(r.n)}${tg}</b><span>${esc(r.g)}</span></td>`+
    H.map((h,i)=>{const c=r.c[i];const cl=sel.size?(sel.has(i)?(c?"hit":""):"dim"):"";return `<td class="${cl}">${c?`<i class="mk ${c.lv}">${c.lv}</i>`:""}</td>`}).join("")+
    `<td class="oth">${r.ci.length?esc(r.ci.map(x=>x.replace(/［[^］]*］/g,"")).join(" ／ ")).slice(0,160)+(r.ci.join("").length>160?"…":""):""}</td></tr>`;
+  const bd=H.map((h,i)=>r.c[i]?`<span class="bg ${r.c[i].lv}${sel.has(i)?" hit":""}">${r.c[i].lv} ${esc(h[0])}</span>`:"").join("")+(r.ci.length?`<span class="bg 注">禁忌の全文 ${r.ci.length}件</span>`:"");
+  let cd=`<div class="cd" data-i="${ri}"><b>${esc(r.n)}${tg}</b><span>${esc(r.g)}</span><div class="bd">${bd}</div>`;
   if(open.has(ri)){
    const li=H.map((h,i)=>r.c[i]?r.c[i].src.map(x=>`<li><i class="mk ${x[0]}">${x[0]}</i> <em>${esc(h[0])}</em>（${esc(x[1])}）${esc(x[2])}</li>`).join(""):"").join("");
    const ci=r.ci.map(x=>`<li>・${esc(x)}</li>`).join("");
-   s+=`<tr class="dt"><td colspan="10"><ul class="dl">${li}</ul>${ci?`<p style="margin:10px 0 4px;font-weight:700">禁忌（全文）</p><ul class="dl">${ci}</ul>`:""}<p class="src">根拠XML：特殊条件/input/pmda_xml/${esc(r.x)}</p></td></tr>`}
+   s+=`<tr class="dt"><td colspan="10"><ul class="dl">${li}</ul>${ci?`<p style="margin:10px 0 4px;font-weight:700">禁忌（全文）</p><ul class="dl">${ci}</ul>`:""}<p class="src">根拠XML：特殊条件/input/pmda_xml/${esc(r.x)}</p></td></tr>`;
+   cd+=`<div class="cdt"><ul class="dl">${li}</ul>${ci?`<p style="margin:8px 0 4px;font-weight:700">禁忌（全文）</p><ul class="dl">${ci}</ul>`:""}</div>`}
+  cs+=cd+"</div>";
  });
+ $("#cards").innerHTML=cs||'<p style="padding:20px;text-align:center">該当なし</p>';
  $("#tb").innerHTML=s||'<tr><td colspan="10" style="padding:30px;text-align:center">該当なし</td></tr>';
  $("#st").innerHTML=`<b>${n}</b> 品目`+(sel.size?`　うち禁忌 <b style="color:#c8371e">${nx}</b>`:"");
 }
 document.addEventListener("click",ev=>{
  const d=ev.target.closest("#dz .chip");if(d){const i=+d.dataset.i;sel.has(i)?sel.delete(i):sel.add(i);d.setAttribute("aria-pressed",sel.has(i));draw();return}
  const t=ev.target.closest("#rt .chip");if(t){rt=t.dataset.k;document.querySelectorAll("#rt .chip").forEach(b=>b.setAttribute("aria-pressed",b===t));draw();return}
- const tr=ev.target.closest("tr.r");if(tr){const i=+tr.dataset.i;open.has(i)?open.delete(i):open.add(i);draw()}
+ const tr=ev.target.closest("tr.r,.cd");if(tr){const i=+tr.dataset.i;open.has(i)?open.delete(i):open.add(i);draw()}
 });
 $("#q").addEventListener("input",ev=>{q=ev.target.value.trim().toLowerCase();draw()});
 draw();
