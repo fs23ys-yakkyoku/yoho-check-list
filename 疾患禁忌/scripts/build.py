@@ -288,12 +288,55 @@ draw();
 </script></body></html>"""
 
 
+def list_print(items, cells, verified):
+    """画面版の中身を、PDFにするための静的な一覧にする（スマホで見る用）。"""
+    rows, last = [], ""
+    data = []
+    for n, it in items.items():
+        lv = {i: top(cells.get((n, d), [])) for i, d in enumerate(D)}
+        if not any(lv.values()) and not it["禁忌"]:
+            continue
+        data.append((it["薬効分類"] or "（薬効分類なし）", n, it, lv))
+    for k, n, it, lv in sorted(data, key=lambda x: (x[0], x[1])):
+        if k != last:
+            last = k
+            rows.append(f'<tr class="gh"><td colspan="10">{e(k)}</td></tr>')
+        tds = "".join(f'<td class="{ {"禁": "kx", "慎": "kc", "注": "kc"}.get(lv[i], "")}">{lv[i]}</td>' for i in range(len(D)))
+        ci = " ／ ".join(REASON_RE.sub("", x).strip(" ,") for x in it["禁忌"])
+        rows.append(f'<tr><th>{e(n)}<small>{e(it["剤形"])}</small></th>{tds}<td class="ci">{e(ci)}</td></tr>')
+    head = "".join(f"<th>{a}</th>" for a, _ in HEAD)
+    warn = "" if verified else '<p style="color:#c8371e;font-weight:700">未照合の仮判定です。</p>'
+    doc = f"""<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>疾患禁忌 一覧（PDF用）</title><style>{BASE_CSS}
+@page{{size:A4 landscape;margin:7mm}}
+h1{{font-size:16px;margin:0 0 2px}}.sub{{font-size:9.5px;margin:0 0 4px}}
+table{{width:100%;border-collapse:collapse;table-layout:fixed}}
+th,td{{border:1px solid #999;padding:1px 3px;font-size:9px;vertical-align:top}}
+thead{{display:table-header-group}}
+thead th{{background:#111;color:#fff;text-align:center;font-size:9.5px}}
+thead th:first-child{{width:24%}}thead th:last-child{{width:38%}}
+tbody th{{text-align:left;font-weight:700}}tbody th small{{font-weight:400;color:#c8371e;margin-left:4px}}
+td{{text-align:center}}td.kx{{background:#c8371e;color:#fff;font-weight:700}}td.kc{{color:#888}}
+td.ci{{text-align:left;font-size:8.5px;color:#333}}
+tr{{break-inside:avoid}}tr.gh td{{background:#e7e4df;font-weight:700;text-align:left;font-size:9.5px}}
+</style></head><body>
+<h1>疾患禁忌 一覧（在庫品・PDF用）</h1>
+<p class="sub">在庫品の添付文書XMLから抽出（{TODAY:%Y-%m-%d}）。禁＝禁忌、慎＝特定の背景を有する患者に関する注意、注＝大量・長期投与の制限など。右端は禁忌の全文（理由は省略）。PDFの検索で薬の名前や病名を探せる。原文は画面版で確認。</p>{warn}
+<table><thead><tr><th>薬（販売名）・剤形</th>{head}<th>禁忌（全文）</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
+</body></html>"""
+    (OUT / "一覧_PDF用.html").write_text(doc, encoding="utf-8")
+
+
+REASON_RE = re.compile(r"［[^］]*］|〔[^〕]*〕")
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     items, cells, verified = load()
     paper_audit(items, cells, verified)
     paper_counter(items)
     screen(items, cells, verified)
+    list_print(items, cells, verified)
     print("照合済み" if verified else "未照合（仮判定）", "→", ", ".join(p.name for p in sorted(OUT.glob("*.html"))))
 
 
