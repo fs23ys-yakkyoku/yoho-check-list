@@ -14,3 +14,15 @@ node scripts/pdf.js                   # HTML → PDF
 ```
 - 判定は `work/decisions.tsv`（添付文書IDごと）。キーワードに該当しなかった品目は自動で「載せない」。
 - 対象：採用薬リストのYJコード5〜7桁目が001〜399（内服）の品目から漢方・生薬を除いたもの。
+
+## 外用剤版（吸入薬を除く・剤形ごと）
+- `output_gaiyo/外用_早見表.pdf` / `.html` … 剤形ごと（貼付剤／眼科用／塗布剤／点鼻・点耳／坐剤・腟剤・浣腸／口腔・咽頭用）に分けた早見表
+- `output_gaiyo/外用_判定結果_全件.xlsx` / `.csv` … 外用226品目の判定（剤形・根拠・URL）
+- `output_gaiyo/外用_要確認リスト.csv`
+```
+python3 scripts/gaiyo_fetch.py --all   # 外用剤（吸入薬を除く）の電子添文を取得
+python3 scripts/gaiyo_dump.py 50       # 未判定の品目を判定用に表示
+python3 scripts/gaiyo_build.py         # work_gaiyo/decisions.tsv から出力を作成
+node scripts/gaiyo_pdf.js              # HTML → PDF
+```
+- 掲載基準：時間・間隔（就寝前、貼り替え間隔など）／部位（貼付部位、部位を変える）／量の上限（1日1回まで、枚数・g数）／使い方（振る、使用順、密封しない、遮光、入浴など）。回数だけの指定と、点眼剤共通・ステロイド外用剤の定型の注意だけの品目は載せない。

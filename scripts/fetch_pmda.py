@@ -98,6 +98,7 @@ def cached(key, url):
 def norm_name(s):
     s = z2h(s)
     s = re.sub(r"[\s　]", "", s)
+    s = re.sub(r"[‐‑‒–—―−ｰー-]", "-", s)  # ハイフン・マイナス記号の違いを無視
     return s.replace("〈", "<").replace("〉", ">").replace("「", "\"").replace("」", "\"").lower()
 
 
