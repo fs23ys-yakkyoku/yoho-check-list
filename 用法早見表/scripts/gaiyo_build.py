@@ -3,6 +3,7 @@ import csv, datetime as dt, html, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build as B
+from gaiyo_std import std_usage
 
 ROOT = B.ROOT
 W = ROOT / "work_gaiyo"
@@ -45,6 +46,7 @@ def main():
         did = r.get("doc_id", "")
         d = dec.get(t["yj"]) or dec.get(did)
         base = {"剤形": t["group"], "薬品名": t["name"], "YJコード": t["yj"], "添付文書ID": did,
+                "標準用法（添付文書6項）": (r.get("sections") or {}).get("6", ""),
                 "改訂": r.get("revision", ""), "照合方法": r.get("match", ""), "URL": r.get("url", "")}
         if not r or "error" in r:
             base.update({"判定": "取得できず", "根拠": r.get("error", "未取得")})
@@ -63,7 +65,7 @@ def main():
                     assert k in KIND_SET, (t, d)
                 listed.append({**base, "_key": B.sort_key(t["name"], did, {})})
         rows.append(base)
-    cols = ["剤形", "薬品名", "YJコード", "判定", "指定の種類", "添付文書の用法", "理由の記載", "理由", "確認した資料",
+    cols = ["剤形", "薬品名", "YJコード", "判定", "標準用法（添付文書6項）", "指定の種類", "添付文書の用法", "理由の記載", "理由", "確認した資料",
             "根拠", "注記", "添付文書ID", "改訂", "照合方法", "URL"]
     pcols = ["区分", "剤形", "薬品名", "YJコード", "内容", "判定", "添付文書ID", "URL"]
     with (OUT / "外用_判定結果_全件.csv").open("w", encoding="utf-8-sig", newline="") as f:
@@ -83,7 +85,7 @@ def main():
             ws.append([r.get(c, "") for c in cc])
         ws.freeze_panes = "A2"; ws.auto_filter.ref = ws.dimensions
         for i, c in enumerate(cc, 1):
-            ws.column_dimensions[openpyxl.utils.get_column_letter(i)].width = {"薬品名": 38, "添付文書の用法": 40, "根拠": 50, "内容": 60, "URL": 30, "剤形": 22}.get(c, 14)
+            ws.column_dimensions[openpyxl.utils.get_column_letter(i)].width = {"薬品名": 38, "標準用法（添付文書6項）": 60, "添付文書の用法": 40, "根拠": 50, "内容": 60, "URL": 30, "剤形": 22}.get(c, 14)
     wb.save(OUT / "外用_判定結果_全件.xlsx")
     listed.sort(key=lambda x: (GROUPS.index(x["剤形"]), x["_key"]))
     write_html(listed)
@@ -110,7 +112,7 @@ def write_html(listed):
         if not rs:
             continue
         trs = "\n".join(
-            f'<tr><td class="name">{e(r["薬品名"])}</td><td class="k">{chips(r["指定の種類"])}</td>'
+            f'<tr><td class="name">{e(r["薬品名"])}</td><td class="std">{e(std_usage(r["薬品名"], r["標準用法（添付文書6項）"]))}</td><td class="k">{chips(r["指定の種類"])}</td>'
             f'<td class="use">{e(r["添付文書の用法"])}</td><td class="star">{e(r["理由の記載"])}</td>'
             f'<td class="why">{e(r["理由"])}</td><td class="src">{e(r["確認した資料"])}</td></tr>' for r in rs)
         sections.append(f"""<section class="grp">
@@ -118,15 +120,15 @@ def write_html(listed):
 <span class="meta">作成日 {today:%Y年%-m月%-d日}　{len(rs)}品目　あいうえお順　★＝添付文書に理由の記載あり</span></header>
 <div class="legend"><b>指定の種類：</b>{legend}</div>
 <div class="scroll"><table>
-<colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"><col class="c6"></colgroup>
-<thead><tr><th>薬品名</th><th>指定の種類</th><th>添付文書の用法・使い方</th><th class="star">理由<br>記載</th><th>理由</th><th>確認した資料</th></tr></thead>
+<colgroup><col class="c1"><col class="c7"><col class="c2"><col class="c3"><col class="c4"><col class="c5"><col class="c6"></colgroup>
+<thead><tr><th>薬品名</th><th>標準用法（1回量・回数）</th><th>指定の種類</th><th>添付文書の用法・使い方</th><th class="star">理由<br>記載</th><th>理由</th><th>確認した資料</th></tr></thead>
 <tbody>
 {trs}
 </tbody></table></div></section>""")
     fn = "".join(f'<p class="fn">{e(n)}</p>' for n in notes)
     src = (OUT.parent / "output" / "早見表.html").read_text(encoding="utf-8")
     style = src[src.index("<style>"):src.index("</style>") + 8]
-    style = style.replace("col.c1 { width:85mm; } col.c2 { width:31mm; } col.c3 { width:71mm; } col.c4 { width:7mm; } col.c5 { width:52mm; } col.c6 { width:33mm; }", "col.c1 { width:80mm; } col.c2 { width:37mm; } col.c3 { width:74mm; } col.c4 { width:7mm; } col.c5 { width:50mm; } col.c6 { width:31mm; }")
+    style = style.replace("col.c1 { width:85mm; } col.c2 { width:31mm; } col.c3 { width:71mm; } col.c4 { width:7mm; } col.c5 { width:52mm; } col.c6 { width:33mm; }", "col.c1 { width:62mm; } col.c7 { width:52mm; } col.c2 { width:41mm; } col.c3 { width:54mm; } col.c4 { width:7mm; } col.c5 { width:34mm; } col.c6 { width:23mm; }\ntd.std { white-space:normal; }\ntd.use, td.why { white-space:normal; }\ntd.src { white-space:normal; font-size:8pt; }")
     style = style.replace(".kind {", ".kind + .kind { margin-left:0.8mm; }\n.kind {")
     style = style.replace("</style>", ".grp { break-before: page; } .grp:first-child { break-before: auto; }\n</style>")
     script = src[src.index("<script>"):src.index("</script>") + 9]
