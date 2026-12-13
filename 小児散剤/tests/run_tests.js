@@ -100,6 +100,39 @@ for (const [w, a] of exp.invalid_inputs) {
   rec('（入力）', r.status === 'error', `体重${w} 年齢${a}か月：エラーにならない`);
 }
 
+// 判定の言い方（2026-12-14 ユーザーの指示）：「上限超え」は添付文書の上限だけ。用量範囲とのずれは割合で出す。
+{
+  const one = { perDay: { min: 70, max: 70 }, perDose: null, caps: [{ per: 'day', mg: 100, label: '1日 10mg/kg' }] };
+  const a = C.judgeMg(one, 72.1, 'day');
+  rec('（判定の言い方）', a.status === 'above' && a.text === '添付文書の通常量の 103%' && a.capOver.length === 0, `1つの値 70mg に 72.1mg：${a.status} ${a.text}`);
+  const b = C.judgeMg(one, 70, 'day');
+  rec('（判定の言い方）', b.status === 'in' && b.text === '添付文書の通常量どおり', `1つの値 70mg に 70mg：${b.text}`);
+  const c = C.judgeMg(one, 70.2, 'day');
+  rec('（判定の言い方）', c.text === '添付文書の通常量の 100.3%', `100% 近くは小数第1位：${c.text}`);
+  const d = C.judgeMg(one, 120, 'day');
+  rec('（判定の言い方）', d.capOver.length === 1 && !/上限/.test(d.text), `上限超えは capOver だけ：${d.text}`);
+  const rg = { perDay: { min: 300, max: 600 }, caps: [] };
+  rec('（判定の言い方）', C.judgeMg(rg, 450, 'day').text === '用量範囲内', '範囲の中');
+  rec('（判定の言い方）', C.judgeMg(rg, 240, 'day').text === '用量範囲より少ない（範囲の最小量の 80%）', '範囲より少ない');
+  rec('（判定の言い方）', C.judgeMg(rg, 720, 'day').text === '用量範囲より多い（範囲の最大量の 120%）', '範囲より多い');
+}
+
+// 生年月日から年齢（2026-12-14 ユーザーの指示）
+{
+  const T = '（生年月日）';
+  const P = (x) => C.parseDate(x);
+  const eq = (a, y, m, d) => a && a.y === y && a.m === m && a.d === d;
+  rec(T, eq(P('2020/4/15'), 2020, 4, 15) && eq(P('２０２０－０４－１５'), 2020, 4, 15) && eq(P('20200415'), 2020, 4, 15) && eq(P('2020年4月15日'), 2020, 4, 15), '西暦の書き方');
+  rec(T, eq(P('R2.4.15'), 2020, 4, 15) && eq(P('令和2年4月15日'), 2020, 4, 15) && eq(P('r2/4/15'), 2020, 4, 15) && eq(P('H31.4.30'), 2019, 4, 30) && eq(P('R元.5.1'), 2019, 5, 1), '和暦の書き方');
+  rec(T, !!P('R1.4.30').error && !!P('H31.5.1').error && !!P('2021/2/29').error && !!P('2020/13/1').error && !!P('あいう').error, 'ない日・元号の外は誤り');
+  const A = (b, base) => C.ageFromBirth(P(b), P(base));
+  rec(T, A('2019/12/14', '2026/12/14').months === 84, '誕生日の当日に7歳（84か月）');
+  rec(T, A('2019/12/15', '2026/12/14').months === 83 && A('2019/12/15', '2026/12/14').nextBirthdayDays === 1, '誕生日の前日は6歳11か月、あと1日');
+  rec(T, A('2026/1/31', '2026/2/28').months === 0 && A('2026/1/31', '2026/3/1').months === 1, '1/31生まれは3/1に1か月');
+  rec(T, A('2020/2/29', '2025/2/28').years === 4 && A('2020/2/29', '2025/3/1').years === 5, '2/29生まれは平年の3/1に年をとる');
+  rec(T, !!A('2027/1/1', '2026/12/14').error, '基準日より後の生年月日は誤り');
+}
+
 let fail = 0;
 for (const [yj, r] of Object.entries(results).sort()) {
   const nm = data[yj] ? data[yj].product_name : '';

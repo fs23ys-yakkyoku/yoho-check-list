@@ -1,7 +1,7 @@
 /* 小児散剤 用量計算（「鑑査用 資料まとめ」の最後のタブ）
  * - 計算は shouni_calc.js（= 小児散剤/app/calc.js のコピー）だけで行う。この画面は表示だけ。
  * - データは shouni_data.json（ユーザーが承認した薬だけ。小児散剤/scripts/build_approved.py で作る）。
- * - 入力した体重・年齢・処方量は、保存も送信もしない（localStorage・URL・Cookie にも入れない）。画面を閉じれば消える。
+ * - 入力した体重・年齢・生年月日・処方量は、保存も送信もしない（localStorage・URL・Cookie にも入れない）。画面を閉じれば消える。
  */
 (function () {
   'use strict';
@@ -11,7 +11,7 @@
   const nz = (s) => kata(String(s ?? '').normalize('NFKC').toLowerCase()).replace(/[\s・\-ー－「」()（）［］\[\]〔〕]/g, '');
 
   // 画面の状態（メモリの中だけ。保存しない）
-  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '' };
+  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', b: '', bd: '', ind: '' };
   let root = null;
 
   function load() {
@@ -48,6 +48,26 @@
     if (!Number.isFinite(inp.age)) return '<span class="shchip bad">年齢の入れ方を確かめてください</span>';
     const y = Math.floor(inp.age / 12), m = inp.age % 12;
     return `<span class="shchip">${y}歳${m}か月（${inp.age}か月）</span>`;
+  }
+
+  // 生年月日から年齢（基準日は空なら今日。端末の日付を使う）
+  const todayYmd = () => { const t = new Date(); return { y: t.getFullYear(), m: t.getMonth() + 1, d: t.getDate() }; };
+  const ymdText = (x) => `${x.y}/${x.m}/${x.d}`;
+  function birthCalc() {
+    if (S.b === '') return null;
+    const b = C.parseDate(S.b);
+    if (b.error) return { error: b.error };
+    const base = S.bd === '' ? todayYmd() : C.parseDate(S.bd);
+    if (base.error) return { error: '基準日：' + base.error };
+    const a = C.ageFromBirth(b, base);
+    return a.error ? { error: a.error } : Object.assign(a, { b, base });
+  }
+  function birthChip() {
+    const r = birthCalc();
+    if (!r) return '<span class="shchip mute">処方箋の生年月日を入れると年齢が入ります</span>';
+    if (r.error) return `<span class="shchip bad">${esc(r.error)}</span>`;
+    const near = r.nextBirthdayDays <= 31 ? `<span class="shchip warn">あと${r.nextBirthdayDays}日で${r.nextAge}歳</span>` : '';
+    return `<span class="shchip">${ymdText(r.base)}時点で${r.years}歳${r.rest}か月</span>${near}`;
   }
 
   /* ---------- 1つの entry の表示 ---------- */
@@ -142,47 +162,95 @@
     const f = formula(e, res, st, inp.w);
     if (f) tiles.push(tile('計算式（監査用）', f, '', true));
     h += `<div class="shtis">${tiles.join('')}</div>`;
-    h += res.notes.map((t) => `<p class="shn">${esc(t)}</p>`).join('');
     return h;
   }
   const WARN_CLASS = { contra: 'x', condition: 'w', cap: 'x', adult: 'w', age_label_only: 'i', other_condition: 'i' };
 
-  function entryHtml(p, e, inp) {
+  /** 1つの entry を部品に分ける：warns（注意の行。同じ効能の欄どうしでまとめられるように別にする）、body、notes、res */
+  function entryParts(p, e, inp) {
     const st = p.strength;
-    const stage = e.dose_stage ? `<span class="shst">${esc(e.dose_stage)}</span>` : '';
-    let body = '', cls = '';
+    let body = '', cls = '', warns = [], notes = [];
     const none = e.dose_type === 'none' || !e.dose;
     let res = null;
     if (inp.filled && !inp.err.length) res = C.calcEntry(e, st, inp.w, inp.age);
-
     // 投与しない条件は、計算結果より先に必ず出す（入力前・計算対象外の薬でも）
-    const contra = (e.contraindications_peds || []).map((c) => `<div class="shw x">投与しない条件：${esc(c)}</div>`).join('');
+    const contra = (e.contraindications_peds || []).map((c) => `<div class="shw x">投与しない条件：${esc(c)}</div>`);
     if (none) {
-      body = contra + '<p class="shna">計算対象外（添付文書に小児用量の記載なし）</p>';
-      cls = ' na';
+      warns = contra; body = '<p class="shna">計算対象外（添付文書に小児用量の記載なし）</p>'; cls = ' na';
     } else if (!res) {
-      body = contra + (e.age_weight_conditions || []).map((c) => `<div class="shw i">対象 ${esc(condText(c))}</div>`).join('') +
-        '<p class="shwait">体重と年齢を入れると計算します。</p>' + doseOriginal(e);
+      warns = contra.concat((e.age_weight_conditions || []).map((c) => `<div class="shw i">対象 ${esc(condText(c))}</div>`));
+      body = '<p class="shwait">体重と年齢を入れると計算します。</p>' + doseOriginal(e);
     } else if (res.status === 'error') {
-      body = contra + res.errors.map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
+      warns = contra; body = res.errors.map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
     } else {
-      body = res.warnings.map((w) => `<div class="shw ${WARN_CLASS[w.kind] || 'w'}">${esc(w.text)}</div>`).join('');
+      warns = res.warnings.map((w) => `<div class="shw ${WARN_CLASS[w.kind] || 'w'}">${esc(w.text)}</div>`);
       if (res.status === 'out_of_scope') {
-        cls = ' out';
-        body += '<p class="shout">この体重・年齢は、この用量の対象に当たりません（計算していません）。</p>' + doseOriginal(e);
+        cls = ' out'; body = '<p class="shout">この体重・年齢は、この用量の対象に当たりません（計算していません）。</p>' + doseOriginal(e);
       } else if (res.status === 'table_only') {
-        body += res.notes.map((t) => `<p class="shn">${esc(t)}</p>`).join('') + doseOriginal(e);
+        notes = res.notes; body = doseOriginal(e);
       } else {
-        body += practical(e, res, st, inp);
-        // 処方量の判定
-        const rx = rxJudge(res, st, e);
-        if (rx) body += rx;
+        notes = res.notes;
+        body = practical(e, res, st, inp) + (inp.noJudge ? '' : rxJudge(res, st, e));
       }
     }
-    const src = (e.source_quotes || []).map((q) => `<p>${esc(q)}</p>`).join('');
+    return { e, res, warns, body, notes, cls };
+  }
+  // 「添付文書の記載：…」の行には左に情報のマーク（丸に i）を付ける（ユーザーの指示）
+  const notesHtml = (ns) => ns.map((t) => (t.startsWith('添付文書の記載') ? `<p class="shn shinfo">${ic('i')}<span>${esc(t)}</span></p>` : `<p class="shn">${esc(t)}</p>`)).join('');
+  const uniq = (xs) => [...new Set(xs)];
+  function srcHtml(p, es) {
+    const quotes = uniq(es.flatMap((e) => e.source_quotes || [])).map((q) => `<p>${esc(q)}</p>`).join('');
+    const pn = uniq(es.map((e) => e.peds_notes).filter(Boolean)).map((t) => `<p class="shmut">小児等の注意（要約）：${esc(t)}</p>`).join('');
+    const ad = uniq(es.map((e) => e.adjust).filter(Boolean)).map((t) => `<p class="shmut">記載：「${esc(t)}」（増減後の範囲は計算していません）</p>`).join('');
+    const days = uniq(es.map((e) => ymd(e.approved_date)));
+    return `<details class="shsrc"><summary>根拠（添付文書の該当箇所）・承認</summary>${quotes}${pn}${ad}<p class="shmut">添付文書の改訂：${ymd(p.revision)}　承認日：${days.join('、')}</p></details>`;
+  }
+  function entryHtml(p, e, inp) {
+    const x = entryParts(p, e, inp);
+    const stage = e.dose_stage ? `<span class="shst">${esc(e.dose_stage)}</span>` : '';
     const iname = (e.indication && e.indication.name) || '';
-    return `<article class="she${cls}"><h4>${esc(iname)}${stage}${iname === typeName(e) ? '' : `<small>${esc(typeName(e))}</small>`}</h4>${body}` +
-      `<details class="shsrc"><summary>根拠（添付文書の該当箇所）・承認</summary>${src}${e.peds_notes ? `<p class="shmut">小児等の注意（要約）：${esc(e.peds_notes)}</p>` : ''}${e.adjust ? `<p class="shmut">記載：「${esc(e.adjust)}」（増減後の範囲は計算していません）</p>` : ''}<p class="shmut">添付文書の改訂：${ymd(p.revision)}　承認日：${ymd(e.approved_date)}</p></details></article>`;
+    return `<article class="she${x.cls}"><h4>${esc(iname)}${stage}${iname === typeName(e) ? '' : `<small>${esc(typeName(e))}</small>`}</h4>${x.warns.join('')}${x.body}${notesHtml(x.notes)}${srcHtml(p, [e])}</article>`;
+  }
+  // 表の上の原文（「体重別の標準投与量は、通常、…」）。添付文書が表を何と呼んでいるかを、推測せずに原文で見せる
+  const tableCaption = (e) => { const q = (e.source_quotes || []).find((t) => t.includes('（表）')); return q ? q.slice(0, q.indexOf('（表）')).trim() : ''; };
+  const isTable = (e) => e.dose_type === 'age_table' || e.dose_type === 'weight_table';
+  /** 同じ効能に用量が2つ以上あるときは、1つの欄にまとめる（ユーザーの指示：どっちがどっちか分からなくなる）。
+   *  - 共通の注意（対象・成人量など）は1回だけ出す。
+   *  - それぞれの量には、何の量かを見出しで言葉にする（段階・対象のちがい・計算のしかた）。
+   *  - 体重の式と、同じ段階の「添付文書の表」が両方当てはまるときは、式を大きなカードで出し、表は1行の照らし合わせにする。 */
+  function groupHtml(p, es, inp) {
+    if (es.length === 1) return entryHtml(p, es[0], inp);
+    const parts = es.map((e) => entryParts(p, e, inp));
+    const shared = parts[0].warns.filter((w) => parts.every((x) => x.warns.includes(w)));
+    // 見出し：欄どうしで違う条件だけを出す（全部に共通の「小児」などは出さない）
+    const condOf = (e) => (e.age_weight_conditions || []).map((c) => c.label || c.text || '').filter(Boolean);
+    const allConds = parts.map((x) => condOf(x.e));
+    const label = (x, i) => {
+      const diff = allConds[i].filter((c) => !allConds.every((cs) => cs.includes(c)) && c.length <= 24);
+      const how = isTable(x.e) ? `添付文書の${typeName(x.e)}` : `${typeName(x.e)}（${doseRule(x.e, x.res || {}) || '—'}）`;
+      return [x.e.dose_stage, diff.length ? `対象：${diff.join('・')}` : '', how].filter(Boolean).join('　');
+    };
+    const ok = (x) => x.res && x.res.status === 'ok';
+    const compact = new Set(parts.filter((x) => isTable(x.e) && ok(x) && parts.some((y) => y !== x && !isTable(y.e) && ok(y) && (y.e.dose_stage || '') === (x.e.dose_stage || ''))));
+    const st = p.strength;
+    const prodTxt = (r) => { if (!r) return '—'; const a = C.toProduct(r.min, st), b = C.toProduct(r.max, st); return a && b ? `${rng({ min: a.value, max: b.value }, (v) => C.fmt(v, 2))} ${a.unit}` : `${rng(r, num)} mg`; };
+    const alt = (x) => {
+      const r = x.res, cap = tableCaption(x.e);
+      const rx = inp.noJudge || S.rxv === '' ? '' : (() => { const j = C.judgeRx(r, { value: Number(S.rxv), unit: S.rxu || null, per: S.rxp || null, times: intOrBlank(S.rxt), days: intOrBlank(S.d) }, st, x.e).main; return j && ['in', 'below', 'above'].includes(j.status) ? `<span class="shts">処方の${S.rxp === 'day' ? '1日量' : '1回量'}は、この表の量と比べて：${esc(j.status === 'in' && !j.single ? '表の量の範囲内' : j.text.replace('添付文書の通常量', '表の量'))}</span>` : ''; })();
+      return `<div class="shalt"><span class="shtl">照らし合わせ：${esc([x.e.dose_stage, `添付文書の${typeName(x.e)}`].filter(Boolean).join('　'))}${r.band ? `（${esc(bandLabel(r.band[r.band.age ? 'age' : r.band.weight ? 'weight' : 'bsa'], r.band.age ? 'age' : r.band.weight ? 'weight' : 'bsa'))}）` : ''}</span>` +
+        `<b>1回 ${prodTxt(r.perDose)}　1日 ${prodTxt(r.perDay)}</b><span class="shts">成分 1回 ${rng(r.perDose, num) || '—'} mg・1日 ${rng(r.perDay, num) || '—'} mg${cap ? `　原文：${esc(cap)}` : ''}</span>${rx}</div>`;
+    };
+    let h = shared.join('');
+    const placed = new Set();
+    for (const x of parts) {
+      if (compact.has(x)) continue; // 表は、同じ段階の式の下に照らし合わせとして1回だけ出す
+      h += `<section class="shsub${x.cls}"><h5>${esc(label(x, parts.indexOf(x)))}</h5>${x.warns.filter((w) => !shared.includes(w)).join('')}${x.body}</section>`;
+      // この式と同じ段階の表を、すぐ下に照らし合わせとして出す
+      if (!isTable(x.e)) for (const y of parts) if (compact.has(y) && !placed.has(y) && (y.e.dose_stage || '') === (x.e.dose_stage || '')) { h += `${y.warns.filter((w) => !shared.includes(w)).join('')}${alt(y)}`; placed.add(y); }
+    }
+    h += notesHtml(uniq(parts.flatMap((x) => x.notes)));
+    const iname = (es[0].indication && es[0].indication.name) || '';
+    return `<article class="she grp"><h4>${esc(iname)}<small>用量の記載 ${es.length}通り</small></h4>${h}${srcHtml(p, es)}</article>`;
   }
   const typeName = (e) => ({ mg_per_kg_day: '体重あたり1日量', mg_per_kg_dose: '体重あたり1回量', age_table: '年齢別の表', weight_table: '体重別の表', fixed: '決まった量', none: '小児用量の記載なし' }[e.dose_type] || e.dose_type);
 
@@ -195,7 +263,8 @@
     if (!j) return h;
     const perName = (p) => (p === 'day' ? '1日量' : '1回量');
     const one = (r, label) => {
-      const cl = r.status === 'in' ? 'ok' : 'ng';
+      const over = r.capOver && r.capOver.length;
+      const cl = over ? 'ng' : r.status === 'in' ? 'ok' : 'dv';
       const pr = C.toProduct(r.mg, st);
       const cap = r.capOver && r.capOver.length ? `<div class="shw x">添付文書の上限（${r.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '';
       return `<div class="shj ${cl}">${label}：成分 ${num(r.mg)}mg${pr ? `（製剤 ${C.fmt(pr.value, 2)}${pr.unit}）` : ''}　<b>${esc(r.text)}</b></div>${cap}`;
@@ -230,7 +299,10 @@
     const p = S.data.products.find((x) => x.yj_code === S.yj);
     if (!p) return '<p class="shwait">薬を選んでください。</p>';
     const inp = inputs();
-    let h = `<header class="shp"><h3>${esc(p.product_name)}</h3><p>${esc(p.ingredient || '')}　${esc(strengthText(p.strength))}${p.adopted ? '　<span class="k" style="border-color:currentColor">採用薬</span>' : ''}</p>`;
+    const pi = p.url && /^https:\/\/www\.pmda\.go\.jp\/PmdaSearch\/iyakuDetail\/[0-9A-Za-z_]+$/.test(p.url)
+      ? `<a class="shpi" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${ic('f')}添付文書</a>`
+      : '<span class="shpi off" title="この品目は添付文書のリンクがありません">添付文書（リンクなし）</span>';
+    let h = `<header class="shp"><h3>${esc(p.product_name)}${pi}</h3><p>${esc(p.ingredient || '')}　${esc(strengthText(p.strength))}${p.adopted ? '　<span class="k" style="border-color:currentColor">採用薬</span>' : ''}</p>`;
     if (p.transitional) h += `<div class="shw w">経過措置：${esc(p.transitional)}</div>`;
     h += `</header>`;
     const dn = intOrBlank(S.d);
@@ -260,8 +332,23 @@
       h += extra.map((c) => `<div class="shw x">投与しない条件：${esc(c)}</div>`).join('');
       if (p.entries.every((e) => hidden.has(e))) h += '<p class="shout">入れた体重・年齢に当てはまる用量は、添付文書にありません。</p>';
     }
-    h += groups.map((g) => g.es.filter((e) => !hidden.has(e)).map((e) => entryHtml(p, e, inp)).join('')).join('');
-    if (hidden.size) h += `<details class="shhid"><summary>この体重・年齢に当てはまらない用量（${hidden.size}件）</summary>${p.entries.filter((e) => hidden.has(e)).map((e) => entryHtml(p, e, inp)).join('')}</details>`;
+    // 効能をしぼる（ユーザーの指示）。用量のある効能が2つ以上出るときだけボタンを出す。
+    // しぼっていないときは、処方量の判定はしない（効能ごとに用量が違い、判定が食い違うため）。
+    const live = groups.filter((g) => g.es.some((e) => !hidden.has(e) && e.dose_type !== 'none' && e.dose));
+    const multi = live.length >= 2;
+    if (S.ind && !live.some((g) => g.k === S.ind)) S.ind = '';
+    const pickOne = multi && S.ind !== '';
+    if (multi) {
+      h += `<div class="shind" role="group" aria-label="効能をしぼる"><span class="shlab">効能</span>` +
+        `<button type="button" data-ind="" aria-pressed="${!pickOne}">すべて</button>` +
+        live.map((g) => `<button type="button" data-ind="${esc(g.k)}" aria-pressed="${S.ind === g.k}">${esc(g.k || '（効能の記載なし）')}</button>`).join('') + '</div>';
+      if (!pickOne && S.rxv !== '') h += '<div class="shw i">処方量を判定するには、上の「効能」で1つ選んでください（効能ごとに用量が違うため）。</div>';
+    }
+    const inp2 = Object.assign({}, inp, { noJudge: multi && !pickOne });
+    const showG = pickOne ? groups.filter((g) => g.k === S.ind) : groups;
+    h += showG.map((g) => { const es = g.es.filter((e) => !hidden.has(e)); return es.length ? groupHtml(p, es, inp2) : ''; }).join('');
+    const hid = showG.flatMap((g) => g.es).filter((e) => hidden.has(e));
+    if (hid.length) h += `<details class="shhid"><summary>この体重・年齢に当てはまらない用量（${hid.length}件）</summary>${hid.map((e) => entryHtml(p, e, inp2)).join('')}</details>`;
     return h;
   }
 
@@ -278,6 +365,9 @@
   const ICON = {
     w: '<circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z"/>',
     a: '<path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M15 12h.01"/><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/><path d="M9 12h.01"/>',
+    b: '<path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/>',
+    i: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+    f: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
     d: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
     p: '<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7"/><path d="m8.5 8.5 7 7"/>',
   };
@@ -289,6 +379,7 @@
     return `<div class="shb">医療従事者向け・添付文書に基づく計算。最終判断は薬剤師が行う</div>
 <div class="shbar" role="group" aria-label="患者さんの体重・年齢と日数">
  <div class="shf">${ic('w')}<span class="shlab">体重</span>${box('shw', S.w, 'inputmode="decimal" placeholder="0.0"', '体重（kg）')}<span class="shunit">kg</span></div>
+ <div class="shf">${ic('b')}<span class="shlab">生年月日</span>${box('shb', S.b, 'inputmode="text" placeholder="R2.4.15"', '生年月日（西暦か和暦）')}<span class="shunit">基準日</span>${box('shbd', S.bd, `inputmode="text" placeholder="${ymdText(todayYmd())}"`, '基準日（空なら今日）')}<span id="shbchip">${birthChip()}</span></div>
  <div class="shf">${ic('a')}<span class="shlab">年齢</span>${box('shy', S.y, 'inputmode="numeric" placeholder="0"', '年齢（歳）')}<span class="shunit">歳</span>${box('shm', S.m, 'inputmode="numeric" placeholder="0"', '年齢（か月）')}<span class="shunit">か月</span><span id="shage">${ageChip()}</span></div>
  <div class="shf">${ic('d')}<span class="shlab">日数</span>${box('shd', S.d, 'inputmode="numeric" placeholder="—"', '日数')}<span class="shunit">日分</span></div>
  <button type="button" class="shclr" id="shclr">入力を消す</button>
@@ -320,6 +411,7 @@
   function drawResult() {
     root.querySelector('#shres').innerHTML = resultHtml();
     const a = root.querySelector('#shage'); if (a) a.innerHTML = ageChip();
+    const bc = root.querySelector('#shbchip'); if (bc) bc.innerHTML = birthChip();
     const u = root.querySelector('#shru'); if (u) u.innerHTML = unitOptions();
   }
   function draw() { drawList(); drawResult(); }
@@ -329,24 +421,39 @@
     // 数字の欄は全角で打っても読めるようにする（１０．５ → 10.5）。表示はそのまま
     const on = (id, k, f) => { const x = el.querySelector(id); x.addEventListener('input', () => { S[k] = k === 'find' ? x.value : x.value.normalize('NFKC').trim(); (f || drawResult)(); }); };
     on('#shf', 'find', drawList); on('#shw', 'w'); on('#shy', 'y'); on('#shm', 'm'); on('#shd', 'd'); on('#shrv', 'rxv'); on('#shrt', 'rxt');
-    // 数字の欄で Enter を押したら次の欄へ（体重 → 歳 → か月 → 日数 → 薬）
-    const order = ['#shw', '#shy', '#shm', '#shd', '#shf'];
-    order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector(order[i + 1]).focus(); } }));
+    // 生年月日（と基準日）が読めたら、歳・か月の欄に入れる。あとで歳・か月を手で直すこともできる
+    const fromBirth = () => {
+      const r = birthCalc();
+      if (r && !r.error) { S.y = String(r.years); S.m = String(r.rest); el.querySelector('#shy').value = S.y; el.querySelector('#shm').value = S.m; }
+      drawResult();
+    };
+    on('#shb', 'b', fromBirth); on('#shbd', 'bd', fromBirth);
+    // 数字の欄で Enter を押したら次の欄へ（体重 → 生年月日 → 歳 → か月 → 日数 → 薬）。生年月日が読めたら歳・か月はとばす
+    const order = ['#shw', '#shb', '#shy', '#shm', '#shd', '#shf'];
+    order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      e.preventDefault();
+      const r = id === '#shb' ? birthCalc() : null;
+      el.querySelector(r && !r.error ? '#shd' : order[i + 1]).focus();
+    }));
+    el.querySelector('#shbd').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector('#shd').focus(); } });
+    // 効能をしぼるボタン
+    el.querySelector('#shres').addEventListener('click', (e) => { const b = e.target.closest('[data-ind]'); if (!b) return; S.ind = b.dataset.ind; drawResult(); });
     el.querySelector('#shru').addEventListener('change', (e) => { S.rxu = e.target.value; drawResult(); });
     el.querySelector('#shrp').addEventListener('change', (e) => { S.rxp = e.target.value; drawResult(); });
     // 薬を替えたら処方量は消す（前の薬の量で次の薬を判定しないため）。体重・年齢・日数は残す
     el.querySelector('#shlist').addEventListener('click', (e) => {
       const b = e.target.closest('[data-yj]'); if (!b) return;
       if (S.yj !== b.dataset.yj) {
-        Object.assign(S, { rxv: '', rxu: '', rxp: '', rxt: '' });
+        Object.assign(S, { rxv: '', rxu: '', rxp: '', rxt: '', ind: '' });
         for (const id of ['#shrv', '#shrt']) el.querySelector(id).value = '';
         el.querySelector('#shrp').value = '';
       }
       S.yj = b.dataset.yj; draw();
     });
     el.querySelector('#shclr').addEventListener('click', () => {
-      Object.assign(S, { w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '' });
-      for (const id of ['#shw', '#shy', '#shm', '#shd', '#shrv', '#shrt']) el.querySelector(id).value = '';
+      Object.assign(S, { w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', b: '', bd: '', ind: '' });
+      for (const id of ['#shw', '#shb', '#shbd', '#shy', '#shm', '#shd', '#shrv', '#shrt']) el.querySelector(id).value = '';
       el.querySelector('#shrp').value = '';
       draw();
     });

@@ -156,10 +156,19 @@
     const r = per === 'day' ? res.perDay : res.perDose;
     const capOver = (res.caps || []).filter((c) => c.per === per && lt(c.mg, mg));
     if (!r) return { status: 'unable', text: `添付文書の記載からは${per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。`, mg, capOver };
-    let status = 'in', text = '範囲内';
-    if (lt(mg, r.min)) { status = 'below'; text = '下回る'; }
-    else if (lt(r.max, mg)) { status = 'above'; text = '上限超え'; }
-    return { status, text, mg, range: r, capOver };
+    // 「上限超え」は添付文書の上限（capOver）だけに使う。用量範囲とのずれは割合で出す（許容幅は足さない）。
+    let status = 'in';
+    if (lt(mg, r.min)) status = 'below';
+    else if (lt(r.max, mg)) status = 'above';
+    const single = !lt(r.min, r.max) && !lt(r.max, r.min);
+    let text, pct = null;
+    if (single) {
+      pct = r.min > 0 ? (mg / r.min) * 100 : null;
+      text = status === 'in' ? '添付文書の通常量どおり' : `添付文書の通常量の ${fmtPct(pct)}`;
+    } else if (status === 'in') text = '用量範囲内';
+    else if (status === 'below') { pct = r.min > 0 ? (mg / r.min) * 100 : null; text = `用量範囲より少ない（範囲の最小量の ${fmtPct(pct)}）`; }
+    else { pct = r.max > 0 ? (mg / r.max) * 100 : null; text = `用量範囲より多い（範囲の最大量の ${fmtPct(pct)}）`; }
+    return { status, text, mg, range: r, capOver, pct, single };
   }
 
   /** 1日の回数と日数を足した処方の判定。rx = {value, unit, per, times, days}（times・days は空でもよい）。
@@ -193,11 +202,67 @@
     return out;
   }
 
+  /* ---------- 生年月日から年齢（2026-12-14 ユーザーの指示） ---------- */
+  // 和暦の元号。start は改元の日。終わりは次の元号の前日。
+  const ERAS = [
+    { keys: ['R', '令和', '令'], start: [2019, 5, 1] },
+    { keys: ['H', '平成', '平'], start: [1989, 1, 8] },
+    { keys: ['S', '昭和', '昭'], start: [1926, 12, 25] },
+    { keys: ['T', '大正', '大'], start: [1912, 7, 30] },
+    { keys: ['M', '明治', '明'], start: [1868, 1, 25] },
+  ];
+  const ymdNum = (y, m, d) => y * 10000 + m * 100 + d;
+  const realDate = (y, m, d) => { const t = new Date(Date.UTC(y, m - 1, d)); return t.getUTCFullYear() === y && t.getUTCMonth() === m - 1 && t.getUTCDate() === d; };
+  /** 日付の文字列を読む。西暦（2020/4/15、2020-04-15、2020年4月15日、20200415）と和暦（R2.4.15、令和2年4月15日、H元.1.8）。
+   *  戻り値 {y, m, d} か {error}。全角は NFKC で直す。 */
+  function parseDate(str) {
+    const s = String(str ?? '').normalize('NFKC').trim().replace(/\s+/g, '');
+    if (!s) return { error: '' };
+    let y, m, d, era = null;
+    let x = s.match(/^(\d{4})[/.\-年](\d{1,2})[/.\-月](\d{1,2})日?$/) || s.match(/^(\d{4})(\d{2})(\d{2})$/);
+    if (x) { y = +x[1]; m = +x[2]; d = +x[3]; }
+    else {
+      x = s.match(/^([A-Za-z]|令和|平成|昭和|大正|明治|令|平|昭|大|明)(\d{1,2}|元)[/.\-年](\d{1,2})[/.\-月](\d{1,2})日?$/);
+      if (!x) return { error: '日付の形が読めません（例：2020/4/15、R2.4.15、令和2年4月15日）。' };
+      era = ERAS.find((e) => e.keys.includes(x[1].toUpperCase()) || e.keys.includes(x[1]));
+      if (!era) return { error: `元号「${x[1]}」が読めません（R・H・S など）。` };
+      const n = x[2] === '元' ? 1 : +x[2];
+      if (n < 1) return { error: '元号の年は1以上で入れてください。' };
+      y = era.start[0] + n - 1; m = +x[3]; d = +x[4];
+    }
+    if (!(m >= 1 && m <= 12) || !(d >= 1 && d <= 31) || !realDate(y, m, d)) return { error: `${y}年${m}月${d}日という日はありません。` };
+    if (era) {
+      const i = ERAS.indexOf(era), st = era.start, next = i > 0 ? ERAS[i - 1].start : null;
+      const v = ymdNum(y, m, d);
+      if (v < ymdNum(...st) || (next && v >= ymdNum(...next))) return { error: `${era.keys[1]}${x[2]}年${m}月${d}日という日はありません（元号の期間の外です）。` };
+    }
+    return { y, m, d };
+  }
+  /** 生年月日と基準日（調剤日など）から、満の年齢を月数で出す（誕生日の当日に1つ増える。
+   *  生まれた日がその月にない（1/31 生まれの 2 月など）ときは、翌月の 1 日に増える）。
+   *  戻り値 {months, years, rest, nextBirthdayDays} か {error}。 */
+  function ageFromBirth(b, base) {
+    if (ymdNum(b.y, b.m, b.d) > ymdNum(base.y, base.m, base.d)) return { error: '生年月日が基準日より後になっています。' };
+    let months = (base.y - b.y) * 12 + (base.m - b.m);
+    if (base.d < b.d) months -= 1;
+    const years = Math.floor(months / 12);
+    // 次の誕生日までの日数（2/29 生まれで平年なら 3/1）
+    let ny = b.y + years + 1, nm = b.m, nd = b.d;
+    if (!realDate(ny, nm, nd)) { nm += 1; nd = 1; if (nm > 12) { nm = 1; ny += 1; } }
+    const days = Math.round((Date.UTC(ny, nm - 1, nd) - Date.UTC(base.y, base.m - 1, base.d)) / 86400000);
+    return { months, years, rest: months % 12, nextBirthdayDays: days, nextAge: years + 1 };
+  }
+
+  /** 割合の表示。100% のすぐ近く（99.5〜100.5%）は小数第1位まで出し、ずれを 100% に見せない */
+  function fmtPct(x) {
+    if (x == null || !Number.isFinite(x)) return '—%';
+    return (x >= 99.5 && x < 100.5 ? x.toFixed(1) : String(Math.round(x))) + '%';
+  }
   /** 表示用：小数第2位まで（丸めは表示だけ。判定には使わない） */
   function fmt(x, digits) {
     if (x == null || !Number.isFinite(x)) return '—';
     return x.toFixed(digits == null ? 2 : digits);
   }
 
-  return { LIMITS, inRange, validateInput, toMg, toProduct, calcEntry, judge, judgeMg, judgeRx, fmt };
+  return { LIMITS, inRange, validateInput, toMg, toProduct, calcEntry, judge, judgeMg, judgeRx, fmt, fmtPct, parseDate, ageFromBirth };
 });

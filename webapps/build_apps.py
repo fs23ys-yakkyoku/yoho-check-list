@@ -178,6 +178,19 @@ def main():
         if app == 'shiryo-matome' and peds:
             for s, d in PEDS_FILES:
                 shutil.copy(s, os.path.join(out, d))
+            # 添付文書ボタンのリンク：資料まとめがすでに使っている各品目の URL（用法早見表の判定結果 CSV の URL 列。
+            # PMDA の医薬品詳細ページ）を YJコードで付ける。ビルド中に外部サイトへアクセスはしない。
+            sdp = os.path.join(out, 'shouni_data.json')
+            sd = json.load(open(sdp, encoding='utf-8'))
+            urls = {q.get('yj'): q.get('url') for q in shiryo['P'] if q.get('yj') and q.get('url')}
+            nurl = 0
+            for sp_ in sd['products']:
+                u = urls.get(sp_['yj_code'])
+                if u and re.fullmatch(r'https://www\.pmda\.go\.jp/PmdaSearch/iyakuDetail/[0-9A-Za-z_]+', u):
+                    sp_['url'] = u; nurl += 1
+            with open(sdp, 'w', encoding='utf-8') as f_:
+                json.dump(sd, f_, ensure_ascii=False, separators=(',', ':'))
+            print(f'小児散剤 添付文書リンク {nurl}/{len(sd["products"])} 品目')
             sp = os.path.join(out, 'shouni.js')
             st = open(sp, encoding='utf-8').read()
             assert "fetch('shouni_data.json'" in st
