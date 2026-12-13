@@ -94,17 +94,48 @@ def classify(code, name):
                    'L': '丸剤', 'X': 'その他（原末・一般名など）', 'T': 'その他'}.get(letter, f'その他（{letter}）')
 
 def xml_index():
-    idx = {}
-    files = [f for d in XMLDIRS for f in glob.glob(os.path.join(d, '**', '*.xml'), recursive=True)]
-    for f in files:
-        try:
-            t = ET.parse(f).getroot()
-        except ET.ParseError as e:
-            print('XML読み込み失敗', f, e); continue
-        rev = t.findtext(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]/{NS}YearMonth') or ''
-        for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
-            idx.setdefault((y.text or '').strip(), []).append((os.path.relpath(f, ROOT), rev))
-    return idx
+    """2か所のXMLを、フォルダの中まで（「(2)」「(3)」付きのフォルダも）探して、YJコードごとに集める。
+    戻り値: (YJコード → [{path, rev, no, hash}], SGMLなどXML以外のファイル, 読めなかったXML)"""
+    import hashlib
+    idx, other, bad = {}, [], []
+    for d in XMLDIRS:
+        for f in glob.glob(os.path.join(d, '**', '*'), recursive=True):
+            if os.path.isdir(f) or os.path.basename(f) == '.gitkeep':
+                continue
+            rel = os.path.relpath(f, ROOT)
+            if not f.lower().endswith('.xml'):
+                other.append(rel); continue
+            data = open(f, 'rb').read()
+            try:
+                t = ET.fromstring(data)
+            except ET.ParseError as e:
+                bad.append((rel, str(e))); continue
+            rev = t.findtext(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]/{NS}YearMonth') or ''
+            no = t.findtext(f'{NS}PackageInsertNo') or ''
+            h = hashlib.sha256(data).hexdigest()
+            for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
+                idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'hash': h})
+    return idx, other, bad
+
+def pick_xml(hits):
+    """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
+    中身が同じなら1つにまとめる。違うなら改訂年月の新しいほう。新しいものが複数あって中身も違えば、区別できない（選ばない）。
+    戻り値: (選んだもの or None, 理由)"""
+    if not hits:
+        return None, 'XMLなし'
+    uniq = {}
+    for h in hits:
+        uniq.setdefault(h['hash'], h)  # 中身が同じものは最初の1つ（XMLDIRS の順：特殊条件 → 小児散剤）
+    u = list(uniq.values())
+    if len(u) == 1:
+        return u[0], 'XMLは1つ' if len(hits) == 1 else f'同じ中身のXMLが{len(hits)}か所'
+    if any(not h['rev'] for h in u):
+        return None, '区別できない：改訂年月が読めないXMLがある'
+    top = max(h['rev'] for h in u)
+    newest = [h for h in u if h['rev'] == top]
+    if len(newest) == 1:
+        return newest[0], f'中身の違うXMLが{len(u)}つ。改訂年月の新しいもの（{top}）を使う'
+    return None, f'区別できない：改訂年月が同じ（{top}）で中身の違うXMLが{len(newest)}つ'
 
 def main():
     ws = openpyxl.load_workbook(YAKKA, read_only=True, data_only=True).worksheets[0]
@@ -118,8 +149,9 @@ def main():
     ni, yi = list(ah).index('薬品名'), list(ah).index('YJコード')  # 列は見出しで探す
     adopt = {str(r[yi]).strip(): str(r[ni]).strip() for r in arows if r[ni] and r[yi]}
 
-    idx = xml_index()
+    idx, other_files, bad_xml = xml_index()
     targets, hold, out = [], [], collections.Counter()
+    dup = []
 
     def add(code, name, ingr, spec, maker, src):
         k, v = classify(code, name)
@@ -130,8 +162,13 @@ def main():
         if k == 'hold':
             hold.append({**rec, '理由': v}); return
         hits = idx.get(code, [])
-        rec.update({'剤形': v, '添付文書XML': hits[0][0] if len(hits) == 1 else '', '改訂年月': hits[0][1] if len(hits) == 1 else '',
-                    'XML': 'あり' if len(hits) == 1 else ('なし' if not hits else f'複数{len(hits)}件')})
+        ch, why = pick_xml(hits)
+        rec.update({'剤形': v, '添付文書XML': ch['path'] if ch else '', '改訂年月': ch['rev'] if ch else '',
+                    'XML': 'あり' if ch else ('なし' if not hits else '区別できない'), 'XMLの選び方': why})
+        if len(hits) > 1:
+            dup.append({'YJコード': code, '品名': name, '採用薬': rec['採用薬'], 'XMLの数': len(hits),
+                        '候補': ' / '.join(f"{h['path']}（{h['rev']}・{h['no']}）" for h in hits),
+                        '使うXML': ch['path'] if ch else '（選べない）', '理由': why})
         targets.append(rec)
 
     for r in yakka:
@@ -144,7 +181,7 @@ def main():
         if code not in codes and len(code) == 12 and code[:7].isdigit() and code[:8] in oral8:
             add(code, name, '', '', '', NOT_IN_YAKKA)
 
-    match = [{'YJコード': t['YJコード'], '品名': t['品名'], '採用薬': t['採用薬'], '結果': t['XML']} for t in targets if t['XML'] != 'あり']
+    match = [{'YJコード': t['YJコード'], '品名': t['品名'], '採用薬': t['採用薬'], '結果': t['XML'], '理由': t['XMLの選び方']} for t in targets if t['XML'] != 'あり']
 
     os.makedirs(OUT, exist_ok=True)
     def w(fn, data, cols, header=True):
@@ -153,7 +190,7 @@ def main():
             if header: wr.writeheader()
             wr.writerows(data)
     key = lambda x: (x['採用薬'] != '○', x['YJコード'])
-    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月'])
+    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方'])
     w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
     with open(os.path.join(OUT, '対象外_件数.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
         wr = csv.writer(fp); wr.writerow(['区分', '件数']); wr.writerows(out.most_common())
@@ -163,7 +200,16 @@ def main():
         for t in sorted(targets, key=key):
             if t['XML'] != 'あり' and t['収載'] != NOT_IN_YAKKA:
                 fp.write(t['YJコード'] + '\r\n')
-    w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果'])
+    w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果', '理由'])
+    w('xml重複.csv', sorted(dup, key=key), ['YJコード', '品名', '採用薬', 'XMLの数', '候補', '使うXML', '理由'])
+    with open(os.path.join(OUT, 'xmlその他.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
+        wr = csv.writer(fp); wr.writerow(['ファイル', '内容'])
+        wr.writerows([[f, 'XML以外（SGMLなど）'] for f in other_files] + [[f, 'XMLとして読めない：' + e] for f, e in bad_xml])
+    tyj = {t['YJコード'] for t in targets}
+    n_unused = sum(1 for y in idx if y not in tyj)
+    print(f'XML照合：XMLあり {sum(1 for t in targets if t["XML"] == "あり")} / なし {sum(1 for t in targets if t["XML"] == "なし")} / 区別できない {sum(1 for t in targets if t["XML"] == "区別できない")}')
+    print(f'  重複（同じYJコードに2つ以上のXML）{len(dup)}品目：', collections.Counter(re.sub(r'[0-9（）\-]+', '', d['理由']) for d in dup).most_common())
+    print(f'  XML以外のファイル {len(other_files)} / 読めないXML {len(bad_xml)} / 対象外の品目だけを含むYJコード {n_unused}')
 
     n_ad = sum(1 for t in targets if t['採用薬'] == '○')
     print(f'対象 {len(targets)}（採用薬 {n_ad} / 採用外 {len(targets) - n_ad}） 判定保留 {len(hold)}（うち採用薬 {sum(1 for h in hold if h["採用薬"])}）')
