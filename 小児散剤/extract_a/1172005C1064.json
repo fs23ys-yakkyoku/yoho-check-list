@@ -1,0 +1,40 @@
+{
+  "yj_code": "1172005C1064",
+  "product_name": "ニューレプチル細粒10%",
+  "ingredient": "プロペリシアジン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ プロペリシアジン 100mg"
+  },
+  "strength_basis": "プロペリシアジンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：幼児、小児では、錐体外路症状、特にジスキネジアが起こりやすい。",
+      "source_quotes": [
+        "プロペリシアジンとして、通常成人1日10～60mgを分割経口投与する。 ／ なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニューレプチル内服液１％/400186_1172005C1064_2_09.xml",
+    "revision": "2026-06"
+  },
+  "unclear": [
+    "用法及び用量は成人（1日10～60mg）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLにニューレプチル錠5mg・10mg・25mg、細粒10%、内服液1%が入っている。組成は CompositionForBrand の ref（BRD_Drug4）で対象商品と照らした。",
+    "用法及び用量の「なお、年令、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

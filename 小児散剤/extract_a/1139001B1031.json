@@ -1,0 +1,69 @@
+{
+  "yj_code": "1139001B1031",
+  "product_name": "エピレオプチマル散50%",
+  "ingredient": "エトスクシミド",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中エトスクシミド 500mg"
+  },
+  "strength_basis": "エトスクシミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "定型欠神発作（小発作）、小型（運動）発作",
+        "original_text": "定型欠神発作（小発作）、小型（運動）発作〔ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）〕"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 150,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児は1日0.3～1.2g（エトスクシミドとして、150～600mg）を1～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：混合発作型では、単独投与により大発作の誘発又は増悪を招くことがある。連用中は定期的に肝・腎機能、血液検査を行うことが望ましい。羞明が起こることがあるので、定期的に視力検査を行うことが望ましい。",
+      "source_quotes": [
+        "通常成人には1日0.9～2g（エトスクシミドとして、450～1000mg）を2～3回に分けて経口投与する。小児は1日0.3～1.2g（エトスクシミドとして、150～600mg）を1～3回に分けて経口投与する。なお、年齢、症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/エピレオプチマル散５０％/170033_1139001B1031_1_05.xml",
+    "revision": "2022-01"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用法及び用量は製剤量（1日0.3～1.2g）と成分量（エトスクシミドとして150～600mg）を併記しているため、成分量を書いた。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

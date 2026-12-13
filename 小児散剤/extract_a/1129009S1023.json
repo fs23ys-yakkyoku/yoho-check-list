@@ -1,0 +1,41 @@
+{
+  "yj_code": "1129009S1023",
+  "product_name": "ゾルピデム酒石酸塩内用液5mg「タカタ」",
+  "ingredient": "ゾルピデム酒石酸塩",
+  "strength": {
+    "value": 5,
+    "unit": "mg_per_mL",
+    "source_text": "1包（1mL）中日局　ゾルピデム酒石酸塩 5mg"
+  },
+  "strength_basis": "ゾルピデム酒石酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはゾルピデム酒石酸塩として1回5～10mgを就寝直前に経口投与する。なお、高齢者には1回5mgから投与を開始する。年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ゾルピデム酒石酸塩内用液５ｍｇ「タカタ」/400186_1129009S1023_1_11.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "1つのXMLに内用液5mg（1mL）と10mg（2mL）が入っている。含量は対象商品の組成（CompositionForBrand ref=BRD_Drug1）「1包（1mL）中日局　ゾルピデム酒石酸塩 5mg」を使った。",
+    "含量の value は、組成「1包（1mL）中日局　ゾルピデム酒石酸塩 5mg」から 5mg÷1mL で計算した値（1mLあたり5mg）。原文に1mLあたりの記載はない（2026-12-13 ユーザー指示により計算）。",
+    "用法及び用量は「通常、成人には」の用量のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする」は成人の用量に続く記載のため adjust・max_dose には入れていない。"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "yj_code": "1179042C1023",
+  "product_name": "セロクエル細粒50％",
+  "ingredient": "クエチアピンフマル酸塩",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 クエチアピンフマル酸塩 575.65mg クエチアピンとして 500mg"
+  },
+  "strength_basis": "クエチアピンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはクエチアピンとして1回25mg、1日2又は3回より投与を開始し、患者の状態に応じて徐々に増量する。通常、1日投与量は150～600mgとし、2又は3回に分けて経口投与する。 ／ なお、投与量は年齢・症状により適宜増減する。ただし、1日量として750mgを超えないこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セロクエル細粒５０％/171911_1179042C1023_3_02.xml",
+    "revision": "2026-09"
+  },
+  "unclear": [
+    "1つのXMLにセロクエル25mg・100mg・200mg錠、細粒50％が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug4）の記載を使った。",
+    "用法及び用量は成人（1回25mg 1日2又は3回より開始、1日150～600mg）のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

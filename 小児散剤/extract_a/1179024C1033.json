@@ -1,0 +1,40 @@
+{
+  "yj_code": "1179024C1033",
+  "product_name": "ロドピン細粒10%",
+  "ingredient": "ゾテピン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "ゾテピン 100mg（1g中）"
+  },
+  "strength_basis": "ゾテピンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロドピン細粒５０％/171911_1179024C1033_4_09.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "用法及び用量は成人（1日75～150mg、1日450mgまで増量可）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLにロドピン錠25mg・50mg・100mg、細粒10%、細粒50%が入っている。組成は CompositionForBrand の ref（BRD_Drug4）で対象商品と照らした。XMLのフォルダ名は「ロドピン細粒５０％」だが、対象のYJコード 1179024C1033 は細粒10%。",
+    "用法及び用量の「なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
