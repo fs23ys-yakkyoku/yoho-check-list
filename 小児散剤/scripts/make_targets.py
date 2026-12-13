@@ -1,6 +1,7 @@
 """小児散剤アプリの対象薬リストを作る（フェーズ0 ステップ0-2）。外部サイトにはアクセスしない。
 使い方（リポジトリの直下で）:  python 小児散剤/scripts/make_targets.py
-入力: 小児散剤/input/薬価基準_内用薬.xlsx（ユーザー配置）、用法早見表/input/採用薬リスト_2026-11-08.xlsx、特殊条件/input/pmda_xml/
+入力: 小児散剤/input/薬価基準_内用薬.xlsx（ユーザー配置）、用法早見表/input/採用薬リスト_2026-11-08.xlsx、
+      特殊条件/input/pmda_xml/（採用薬）と 小児散剤/input/pmda_xml/（採用していない薬）
 出力: 小児散剤/targets/ の targets.csv、判定保留.csv、対象外_件数.csv、mylist_import.csv、xml照合.csv
 
 判定のしかた
@@ -18,7 +19,8 @@ W = os.path.join(ROOT, '小児散剤')
 OUT = os.path.join(W, 'targets')
 YAKKA = os.path.join(W, 'input', '薬価基準_内用薬.xlsx')
 ADOPT = os.path.join(ROOT, '用法早見表', 'input', '採用薬リスト_2026-11-08.xlsx')
-XMLDIR = os.path.join(ROOT, '特殊条件', 'input', 'pmda_xml')
+# 採用薬は共通の置き場、採用していない薬は 小児散剤/input/pmda_xml/（CLAUDE.md 第2-2節・案A）
+XMLDIRS = [os.path.join(ROOT, '特殊条件', 'input', 'pmda_xml'), os.path.join(W, 'input', 'pmda_xml')]
 NS = '{http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0}'
 
 # 8文字目 → (剤形名, 品名にあるべき剤形語の正規表現)
@@ -93,7 +95,8 @@ def classify(code, name):
 
 def xml_index():
     idx = {}
-    for f in glob.glob(os.path.join(XMLDIR, '*', '*.xml')):
+    files = [f for d in XMLDIRS for f in glob.glob(os.path.join(d, '**', '*.xml'), recursive=True)]
+    for f in files:
         try:
             t = ET.parse(f).getroot()
         except ET.ParseError as e:
