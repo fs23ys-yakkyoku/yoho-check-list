@@ -17,6 +17,7 @@
     "1139003C1044": "成人、小児：初回量1日0.5～1mgを1～3回、維持量1日2～6mgを1～3回。乳、幼児：初回量1日0.025mg/kgを1～3回、維持量1日0.1mg/kgを1～3回。「乳、幼児」「小児」の年齢の区切りは書いていない。細粒0.1%は1g中1mg。"
   },
   "_改訂": "期待値を作ったときの添付文書の改訂年月。オノンドライシロップ10%は2024-02で作り、2026-12の改訂で見直した（2026-12-13）。用法及び用量・組成・禁忌・小児等の記載は、斜線（／と/）の書き方のほかは同じだったので、期待値は変えていない。リボトリール細粒0.1%は2023-03で作った（フェーズ1で追加）。",
+  "_rx2": "rx2：1日の回数・日数つきの処方（calc.js の judgeRx）。[量, 単位, 1日/1回, 回数, 日数, 入れた量の判定, もう一方の判定, 分割回数と違う警告, 総量mg, 入力エラーの数, （あれば）もう一方で添付文書の上限を超える数]。回数・日数の掛け算・割り算だけで、範囲は perDay・perDose と同じ。",
   "strength": {
     "1141007C1075": {"value": 200, "unit": "mg_per_g"},
     "2249003B1037": {"value": 100, "unit": "mg_per_g"},
@@ -33,12 +34,14 @@
   },
   "cases": [
     {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 10, "age": 36, "status": "ok", "perDose": [100, 150], "perDay": null, "warn": ["adult"], "noWarn": ["cap"],
-     "rx": [[0.5, "g", "dose", "in"], [0.49, "g", "dose", "below"], [0.75, "g", "dose", "in"], [0.76, "g", "dose", "above"], [0.5, "mg", "dose", "below"], [150, "mg", "dose", "in"], [1.0, "g", "day", "unable"], [0.5, "mL", "dose", "error"], [0.5, null, "dose", "need_unit"]]},
+     "rx": [[0.5, "g", "dose", "in"], [0.49, "g", "dose", "below"], [0.75, "g", "dose", "in"], [0.76, "g", "dose", "above"], [0.5, "mg", "dose", "below"], [150, "mg", "dose", "in"], [1.0, "g", "day", "unable"], [0.5, "mL", "dose", "error"], [0.5, null, "dose", "need_unit"]],
+     "rx2": [[0.75, "g", "dose", 4, null, "in", "unable", false, null, 0, 0], [0.75, "g", "dose", 5, null, "in", "unable", false, null, 0, 1], [0.5, "g", "dose", 3, 5, "in", "unable", false, 1500, 0, 0]]},
     {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 33.3, "age": 120, "status": "ok", "perDose": [333, 499.5], "noWarn": ["cap"]},
     {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 33.4, "age": 120, "status": "ok", "perDose": [334, 501], "warn": ["cap"]},
 
     {"yj": "2249003B1037", "type": "age_table", "w": 8, "age": 11, "status": "ok", "perDay": [5, 20], "perDose": [1.6666667, 6.6666667],
-     "rx": [[0.2, "g", "day", "in"], [0.21, "g", "day", "above"], [0.04, "g", "day", "below"], [20, "mg", "day", "in"], [20, "g", "day", "above"]]},
+     "rx": [[0.2, "g", "day", "in"], [0.21, "g", "day", "above"], [0.04, "g", "day", "below"], [20, "mg", "day", "in"], [20, "g", "day", "above"]],
+     "rx2": [[0.2, "g", "day", 3, 4, "in", "in", false, 80, 0], [0.2, "g", "day", 2, null, "in", "above", true, null, 0]]},
     {"yj": "2249003B1037", "type": "age_table", "w": 9, "age": 12, "status": "ok", "perDay": [10, 25]},
     {"yj": "2249003B1037", "type": "age_table", "w": 12, "age": 35, "status": "ok", "perDay": [10, 25]},
     {"yj": "2249003B1037", "type": "age_table", "w": 13, "age": 36, "status": "ok", "perDay": [15, 40]},
@@ -46,7 +49,9 @@
     {"yj": "2249003B1037", "type": "age_table", "w": 19, "age": 72, "status": "out_of_scope"},
 
     {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 10, "age": 24, "status": "ok", "perDay": [70, 70], "perDose": [35, 35], "noWarn": ["cap"],
-     "rx": [[0.7, "g", "day", "in"], [0.71, "g", "day", "above"], [0.69, "g", "day", "below"], [0.35, "g", "dose", "in"]]},
+     "rx": [[0.7, "g", "day", "in"], [0.71, "g", "day", "above"], [0.69, "g", "day", "below"], [0.35, "g", "dose", "in"]],
+     "rx2": [[0.7, "g", "day", 2, 5, "in", "in", false, 350, 0], [0.7, "g", "day", 3, null, "in", "below", true, null, 0], [0.35, "g", "dose", 2, 7, "in", "in", false, 490, 0],
+             [0.35, "g", "dose", null, 5, "in", null, false, null, 0], [0.7, "g", "day", 0, null, "in", null, false, null, 1], [0.7, "g", "day", 2, 1.5, "in", "in", false, null, 1]]},
     {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 64, "age": 144, "status": "ok", "perDay": [448, 448], "noWarn": ["cap"]},
     {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 65, "age": 144, "status": "ok", "perDay": [455, 455], "warn": ["cap"]},
     {"yj": "4490017R1033", "type": "weight_table", "w": 11.9, "age": 36, "status": "out_of_scope"},

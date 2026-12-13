@@ -47,4 +47,4 @@ python webapps/build_apps.py
 ## まだしていないこと
 
 - 併用チェック（貼った薬どうしの併用禁忌）は次の段階。
-- 小児散剤のタブは、`小児散剤/approved/approved.json` に承認済みのデータが入るまで外部サイトの案内のまま。
+- 小児散剤のタブ（資料まとめの「小児用量」）：`小児散剤/approved/shouni_data.json`（承認済みの薬だけの公開データ。`小児散剤/scripts/build_approved.py` で作る）があれば、ビルドで `shouni_data.json`・`shouni_calc.js`（= `小児散剤/app/calc.js`）・`shouni.js`（= `小児散剤/app/shouni.js`）を一緒に置き、計算画面を出す。なければ外部サイトの案内のまま。`approved.json` そのもの（承認のコメントなど）は公開側に入れない。

@@ -147,13 +147,50 @@
     const conv = toMg(rx.value, rx.unit, strength);
     if (conv.error) return { status: 'error', text: conv.error };
     const r = rx.per === 'day' ? res.perDay : res.perDose;
-    if (!r) return { status: 'unable', text: `添付文書の記載からは${rx.per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。もう一方で入れてください。` };
-    const mg = conv.mg;
+    if (!r) return Object.assign(judgeMg(res, conv.mg, rx.per), { text: `添付文書の記載からは${rx.per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。もう一方で入れてください。` });
+    return judgeMg(res, conv.mg, rx.per);
+  }
+  /** 成分量 mg を、1日量（per='day'）か1回量（per='dose'）の範囲と上限に当てる。
+   *  範囲が出せないとき（分割回数の記載がないなど）も、添付文書の上限（1日○mg など）は capOver で見る。 */
+  function judgeMg(res, mg, per) {
+    const r = per === 'day' ? res.perDay : res.perDose;
+    const capOver = (res.caps || []).filter((c) => c.per === per && lt(c.mg, mg));
+    if (!r) return { status: 'unable', text: `添付文書の記載からは${per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。`, mg, capOver };
     let status = 'in', text = '範囲内';
     if (lt(mg, r.min)) { status = 'below'; text = '下回る'; }
     else if (lt(r.max, mg)) { status = 'above'; text = '上限超え'; }
-    const capOver = (res.caps || []).filter((c) => c.per === rx.per && lt(c.mg, mg));
     return { status, text, mg, range: r, capOver };
+  }
+
+  /** 1日の回数と日数を足した処方の判定。rx = {value, unit, per, times, days}（times・days は空でもよい）。
+   *  - main：入れた量（1日量か1回量）の判定（judge と同じ）。
+   *  - other：回数があれば、もう一方（1日量＝1回量×回数、1回量＝1日量÷回数）も同じ範囲・上限に当てる。
+   *  - timesNote：回数が添付文書の分割回数の範囲から外れるとき（範囲が書かれている entry だけ）。
+   *  - total：日数があれば、処方の総量（成分 mg）。1日量が分からない（1回量だけで回数なし）ときは出さない。
+   *  - rangeTotal：日数があれば、添付文書の1日量の範囲×日数（表示用。推奨量ではない）。
+   *  入力の誤り（回数・日数が正の整数でない）は errors に入れ、その項目は使わない。 */
+  function judgeRx(res, rx, strength, entry) {
+    const out = { main: judge(res, rx, strength), other: null, timesNote: null, total: null, rangeTotal: null, errors: [] };
+    const posInt = (x, max) => typeof x === 'number' && Number.isInteger(x) && x >= 1 && x <= max;
+    let times = null, days = null;
+    if (rx && rx.times != null && rx.times !== '') { if (posInt(rx.times, 12)) times = rx.times; else out.errors.push('1日の回数は1〜12の整数で入れてください。'); }
+    if (rx && rx.days != null && rx.days !== '') { if (posInt(rx.days, 365)) days = rx.days; else out.errors.push('日数は1〜365の整数で入れてください。'); }
+    if (res && res.status === 'ok' && days && res.perDay) out.rangeTotal = { min: res.perDay.min * days, max: res.perDay.max * days, days };
+    const dv = (entry && entry.divisions) || {};
+    if (times && dv.min != null && dv.max != null && (times < dv.min || times > dv.max)) {
+      out.timesNote = { times, text: `1日${times}回は、添付文書の分割回数（${dv.min === dv.max ? dv.min : dv.min + '〜' + dv.max}回）と違います。` };
+    }
+    const m = out.main;
+    if (!m || !['in', 'below', 'above'].includes(m.status)) return out;
+    let dayMg = rx.per === 'day' ? m.mg : null;
+    if (times) {
+      const per = rx.per === 'day' ? 'dose' : 'day';
+      const mg = rx.per === 'day' ? m.mg / times : m.mg * times;
+      out.other = Object.assign(judgeMg(res, mg, per), { per, times });
+      if (per === 'day') dayMg = mg;
+    }
+    if (days && dayMg != null) out.total = { mg: dayMg * days, days };
+    return out;
   }
 
   /** 表示用：小数第2位まで（丸めは表示だけ。判定には使わない） */
@@ -162,5 +199,5 @@
     return x.toFixed(digits == null ? 2 : digits);
   }
 
-  return { LIMITS, inRange, validateInput, toMg, toProduct, calcEntry, judge, fmt };
+  return { LIMITS, inRange, validateInput, toMg, toProduct, calcEntry, judge, judgeMg, judgeRx, fmt };
 });

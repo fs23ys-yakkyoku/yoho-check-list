@@ -11,7 +11,7 @@
   const nz = (s) => kata(String(s ?? '').normalize('NFKC').toLowerCase()).replace(/[\s・\-ー－「」()（）［］\[\]〔〕]/g, '');
 
   // 画面の状態（メモリの中だけ。保存しない）
-  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', rxv: '', rxu: '', rxp: '' };
+  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '' };
   let root = null;
 
   function load() {
@@ -40,8 +40,28 @@
     if (S.y !== '' && !Number.isInteger(y)) err.push('「歳」は整数で入れてください。');
     return { w, age, filled, err };
   }
+  const intOrBlank = (s) => (s === '' ? null : Number(s));
+  // 年齢の表示（入れた値をそのまま歳・か月と月齢で見せる。体重から年齢を推定することはしない）
+  function ageChip() {
+    const inp = inputs();
+    if (S.y === '' && S.m === '') return '<span class="shchip mute">年齢を入れてください</span>';
+    if (!Number.isFinite(inp.age)) return '<span class="shchip bad">年齢の入れ方を確かめてください</span>';
+    const y = Math.floor(inp.age / 12), m = inp.age % 12;
+    return `<span class="shchip">${y}歳${m}か月（${inp.age}か月）</span>`;
+  }
 
   /* ---------- 1つの entry の表示 ---------- */
+  // 表の区分の名前。label があればそれ（原文の語）。なければ境界の数値から「12kg以上18kg未満」「1歳以上3歳未満」のように書く（年齢は月数で持っている）
+  const ageText = (mo) => (mo % 12 === 0 ? `${mo / 12}歳` : mo < 12 ? `${mo}か月` : `${Math.floor(mo / 12)}歳${mo % 12}か月`);
+  function bandLabel(r, kind) {
+    if (!r) return '';
+    if (r.label) return r.label;
+    const f = kind === 'age' ? ageText : kind === 'weight' ? (x) => `${num(x)}kg` : (x) => `${num(x)}m²`;
+    if (r.min != null && r.max != null && Math.abs(r.min - r.max) < 1e-9) return f(r.min);
+    const lo = r.min != null ? `${f(r.min)}${r.min_inclusive === false ? 'より上' : '以上'}` : '';
+    const hi = r.max != null ? `${f(r.max)}${r.max_inclusive ? '以下' : '未満'}` : '';
+    return lo + hi || '—';
+  }
   function condText(c) {
     const kind = { age: '年齢', weight: '体重', bsa: '体表面積', other: 'その他の条件' }[c.kind] || c.kind;
     return `${kind}：${c.label || c.text || ''}`;
@@ -51,7 +71,7 @@
     const per = (p) => (p === 'day' ? '1日' : p === 'dose' ? '1回' : '');
     if (d.bands) return '<table class="sht"><thead><tr><th>区分</th><th>量</th></tr></thead><tbody>' + d.bands.map((b) => {
       const k = b.age ? 'age' : b.weight ? 'weight' : 'bsa', r = b[k] || {};
-      return `<tr><td>${esc(r.label || `${r.min ?? ''}〜${r.max ?? ''}`)}</td><td>${per(b.per)} ${num(b.min)}${b.max !== b.min ? '〜' + num(b.max) : ''} ${esc(b.unit || '')}（${esc(b.basis || '')}）</td></tr>`;
+      return `<tr><td>${esc(bandLabel(r, k))}</td><td>${per(b.per)} ${num(b.min)}${b.max !== b.min ? '〜' + num(b.max) : ''} ${esc(b.unit || '')}（${esc(b.basis || '')}）</td></tr>`;
     }).join('') + '</tbody></table>';
     if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `<p class="sho">${per(d.per)} ${num(d.min)}${d.max !== d.min ? '〜' + num(d.max) : ''} mg/kg（${esc(d.basis || '')}）</p>`;
     if (e.dose_type === 'fixed') return `<p class="sho">${per(d.per)} ${num(d.min)}${d.max !== d.min ? '〜' + num(d.max) : ''} ${esc(d.unit || 'mg')}（${esc(d.basis || '')}）</p>`;
@@ -93,33 +113,55 @@
           const prod = pr.min && pr.max ? `${rng({ min: pr.min.value, max: pr.max.value }, (x) => C.fmt(x, 2))} ${pr.min.unit}` : '（濃度なし）';
           return `<tr><th>${lab}</th><td>成分 <b>${rng(r, num)} mg</b></td><td>＝ 製剤 <b>${prod}</b></td></tr>`;
         };
-        body += `<table class="shr"><tbody>${line('1日', res.perDay)}${line('1回', res.perDose)}</tbody></table>`;
+        const days = intOrBlank(S.d);
+        const dOk = days != null && Number.isInteger(days) && days >= 1 && days <= 365;
+        const tot = dOk && res.perDay ? line(`${days}日分`, { min: res.perDay.min * days, max: res.perDay.max * days }) : '';
+        body += `<table class="shr"><tbody>${line('1日', res.perDay)}${line('1回', res.perDose)}${tot}</tbody></table>`;
         if (divs || dv.text) body += `<p class="shdv">${esc(divs)}${dv.text ? `<span class="shmut">（原文：${esc(dv.text)}）</span>` : ''}</p>`;
-        if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; body += `<p class="shn">表の区分：${esc((b[k] || {}).label || '')}</p>`; }
+        if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; body += `<p class="shn">表の区分：${esc(bandLabel(b[k], k))}</p>`; }
         if ((res.caps || []).length) body += `<p class="shn">添付文書の上限：${res.caps.map((c) => `${esc(c.label)}（＝${num(c.mg)}mg）`).join('、')}</p>`;
         body += res.notes.map((t) => `<p class="shn">${esc(t)}</p>`).join('');
         // 処方量の判定
-        const rx = rxJudge(res, st);
+        const rx = rxJudge(res, st, e);
         if (rx) body += rx;
       }
     }
     const src = (e.source_quotes || []).map((q) => `<p>${esc(q)}</p>`).join('');
-    return `<article class="she${cls}"><h4>${esc(e.indication && e.indication.name || '')}${stage}<small>${esc(typeName(e))}</small></h4>${body}` +
+    const iname = (e.indication && e.indication.name) || '';
+    return `<article class="she${cls}"><h4>${esc(iname)}${stage}${iname === typeName(e) ? '' : `<small>${esc(typeName(e))}</small>`}</h4>${body}` +
       `<details class="shsrc"><summary>根拠（添付文書の該当箇所）・承認</summary>${src}${e.peds_notes ? `<p class="shmut">小児等の注意（要約）：${esc(e.peds_notes)}</p>` : ''}${e.adjust ? `<p class="shmut">記載：「${esc(e.adjust)}」（増減後の範囲は計算していません）</p>` : ''}<p class="shmut">添付文書の改訂：${ymd(p.revision)}　承認日：${ymd(e.approved_date)}</p></details></article>`;
   }
   const typeName = (e) => ({ mg_per_kg_day: '体重あたり1日量', mg_per_kg_dose: '体重あたり1回量', age_table: '年齢別の表', weight_table: '体重別の表', fixed: '決まった量', none: '小児用量の記載なし' }[e.dose_type] || e.dose_type);
 
-  function rxJudge(res, st) {
+  function rxJudge(res, st, e) {
     if (S.rxv === '') return '';
     const v = Number(S.rxv);
-    const j = C.judge(res, { value: Number.isFinite(v) ? v : S.rxv, unit: S.rxu || null, per: S.rxp || null }, st);
-    if (!j) return '';
-    if (j.status === 'in' || j.status === 'below' || j.status === 'above') {
-      const cl = j.status === 'in' ? 'ok' : 'ng';
-      const cap = j.capOver && j.capOver.length ? `<div class="shw x">添付文書の上限（${j.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '';
-      return `<div class="shj ${cl}">処方量の判定（${S.rxp === 'day' ? '1日量' : '1回量'} 成分${num(j.mg)}mg）：<b>${esc(j.text)}</b></div>${cap}`;
-    }
-    return `<div class="shj nj">${esc(j.text)}</div>`;
+    const x = C.judgeRx(res, { value: Number.isFinite(v) ? v : S.rxv, unit: S.rxu || null, per: S.rxp || null, times: intOrBlank(S.rxt), days: intOrBlank(S.d) }, st, e);
+    const j = x.main;
+    let h = x.errors.filter((t) => !t.startsWith('日数')).map((t) => `<div class="shw x">${esc(t)}</div>`).join(''); // 日数の誤りは上にまとめて出す
+    if (!j) return h;
+    const perName = (p) => (p === 'day' ? '1日量' : '1回量');
+    const one = (r, label) => {
+      const cl = r.status === 'in' ? 'ok' : 'ng';
+      const pr = C.toProduct(r.mg, st);
+      const cap = r.capOver && r.capOver.length ? `<div class="shw x">添付文書の上限（${r.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '';
+      return `<div class="shj ${cl}">${label}：成分 ${num(r.mg)}mg${pr ? `（製剤 ${C.fmt(pr.value, 2)}${pr.unit}）` : ''}　<b>${esc(r.text)}</b></div>${cap}`;
+    };
+    // 範囲が出せないときも、添付文書の上限（1日○mg など）を超えていないかは見る
+    const unable = (r, label) => {
+      if (r.mg == null) return `<div class="shj nj">${esc(r.text)}</div>`;
+      const pr = C.toProduct(r.mg, st);
+      const over = r.capOver && r.capOver.length;
+      return `<div class="shj ${over ? 'ng' : 'nj'}">${label}：成分 ${num(r.mg)}mg${pr ? `（製剤 ${C.fmt(pr.value, 2)}${pr.unit}）` : ''}　${esc(r.text)}</div>` +
+        (over ? `<div class="shw x">添付文書の上限（${r.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '');
+    };
+    if (['in', 'below', 'above'].includes(j.status)) {
+      h += one(j, `処方の${perName(S.rxp)}`);
+      if (x.other) h += ['in', 'below', 'above'].includes(x.other.status) ? one(x.other, `${perName(x.other.per)}に直すと（1日${x.other.times}回）`) : unable(x.other, `${perName(x.other.per)}に直すと（1日${x.other.times}回）`);
+    } else h += j.status === 'unable' ? unable(j, `処方の${perName(S.rxp)}`) : `<div class="shj nj">${esc(j.text)}</div>`;
+    if (x.timesNote) h += `<div class="shw w">${esc(x.timesNote.text)}</div>`;
+    if (x.total) { const pr = C.toProduct(x.total.mg, st); h += `<p class="shtot">処方の${x.total.days}日分の総量：成分 ${num(x.total.mg)}mg${pr ? ` ＝ 製剤 <b>${C.fmt(pr.value, 2)}${pr.unit}</b>` : ''}</p>`; }
+    return h;
   }
 
   /* ---------- 画面 ---------- */
@@ -138,7 +180,9 @@
     let h = `<header class="shp"><h3>${esc(p.product_name)}</h3><p>${esc(p.ingredient || '')}　${esc(strengthText(p.strength))}${p.adopted ? '　<span class="k" style="border-color:currentColor">採用薬</span>' : ''}</p>`;
     if (p.transitional) h += `<div class="shw w">経過措置：${esc(p.transitional)}</div>`;
     h += `<p class="shmut">添付文書の改訂：${ymd(p.revision)}　承認日：${ymd(p.approved_date)}　YJコード ${esc(p.yj_code)}</p></header>`;
-    if (inp.err.length) h += inp.err.map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
+    const dn = intOrBlank(S.d);
+    const derr = dn != null && !(Number.isInteger(dn) && dn >= 1 && dn <= 365) ? ['日数は1〜365の整数で入れてください。'] : [];
+    h += inp.err.concat(derr).map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
     // 効能ごとにまとめる
     const groups = [];
     for (const e of p.entries) {
@@ -160,26 +204,38 @@
     return opts.map(([v, l]) => `<option value="${v}"${S.rxu === v ? ' selected' : ''}>${l}</option>`).join('');
   }
 
+  // 線のアイコン（Lucide と同じ形）
+  const ICON = {
+    w: '<circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z"/>',
+    a: '<path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M15 12h.01"/><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/><path d="M9 12h.01"/>',
+    d: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
+    p: '<path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7"/><path d="m8.5 8.5 7 7"/>',
+  };
+  const ic = (k) => `<svg class="shic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
+  const box = (id, val, attrs, label) => `<input id="${id}" class="shnum" type="text" ${attrs} value="${esc(val)}" aria-label="${label}" autocomplete="off">`;
+
   function view() {
     load();
     return `<div class="shb">医療従事者向け・添付文書に基づく計算。最終判断は薬剤師が行う</div>
+<div class="shbar" role="group" aria-label="患者さんの体重・年齢と日数">
+ <div class="shf">${ic('w')}<span class="shlab">体重</span>${box('shw', S.w, 'inputmode="decimal" placeholder="0.0"', '体重（kg）')}<span class="shunit">kg</span></div>
+ <div class="shf">${ic('a')}<span class="shlab">年齢</span>${box('shy', S.y, 'inputmode="numeric" placeholder="0"', '年齢（歳）')}<span class="shunit">歳</span>${box('shm', S.m, 'inputmode="numeric" placeholder="0"', '年齢（か月）')}<span class="shunit">か月</span><span id="shage">${ageChip()}</span></div>
+ <div class="shf">${ic('d')}<span class="shlab">日数</span>${box('shd', S.d, 'inputmode="numeric" placeholder="—"', '日数')}<span class="shunit">日分</span></div>
+ <button type="button" class="shclr" id="shclr">入力を消す</button>
+</div>
 <div class="shg">
  <section class="shin">
   <h2>小児の散剤 用量計算</h2>
-  <p class="shmut">ユーザーが承認した薬だけが出ます（いまは試作の${S.data ? S.data.products.length : ''}品目）。入力は保存しません。</p>
+  <p class="shmut">ユーザーが承認した薬だけが出ます（いまは試作の${S.data ? S.data.products.length : ''}品目）。入力は保存も送信もしません。</p>
   <label class="shl">薬（商品名・成分名。ひらがな可）<input id="shf" type="text" autocomplete="off" value="${esc(S.find)}" placeholder="例：かろなーる"></label>
   <div id="shlist" class="shlist" role="listbox" aria-label="薬の候補"></div>
-  <div class="shrow">
-   <label class="shl">体重<span class="shu"><input id="shw" type="number" inputmode="decimal" min="0" step="0.1" value="${esc(S.w)}"> kg</span></label>
-   <label class="shl">年齢<span class="shu"><input id="shy" type="number" inputmode="numeric" min="0" step="1" value="${esc(S.y)}"> 歳 <input id="shm" type="number" inputmode="numeric" min="0" max="11" step="1" value="${esc(S.m)}"> か月</span></label>
-  </div>
-  <fieldset class="shrx"><legend>処方量（任意）</legend>
-   <span class="shu"><input id="shrv" type="number" inputmode="decimal" min="0" step="any" value="${esc(S.rxv)}" aria-label="処方量">
+  <fieldset class="shrx"><legend>${ic('p')}処方量（任意）</legend>
+   <div class="shrxr">${box('shrv', S.rxv, 'inputmode="decimal" placeholder="0.00"', '処方量')}
    <select id="shru" aria-label="単位">${unitOptions()}</select>
-   <select id="shrp" aria-label="1日量か1回量か"><option value="">1日量／1回量を選ぶ</option><option value="day"${S.rxp === 'day' ? ' selected' : ''}>1日量</option><option value="dose"${S.rxp === 'dose' ? ' selected' : ''}>1回量</option></select></span>
-   <p class="shmut">単位と「1日量／1回量」を選ばないと判定しません。</p>
+   <select id="shrp" aria-label="1日量か1回量か"><option value="">1日量／1回量</option><option value="day"${S.rxp === 'day' ? ' selected' : ''}>1日量</option><option value="dose"${S.rxp === 'dose' ? ' selected' : ''}>1回量</option></select></div>
+   <div class="shrxr"><span class="shlab">1日</span>${box('shrt', S.rxt, 'inputmode="numeric" placeholder="—"', '1日の回数')}<span class="shunit">回</span><span class="shmut">（分3なら 3。入れると1日量と1回量の両方で見ます）</span></div>
+   <p class="shmut">単位と「1日量／1回量」を選ばないと判定しません。日数は上の欄に入れると総量も出ます。</p>
   </fieldset>
-  <button type="button" class="btn" id="shclr">入力を消す</button>
  </section>
  <section class="shout2" id="shres" aria-live="polite"></section>
 </div>`;
@@ -193,20 +249,34 @@
   }
   function drawResult() {
     root.querySelector('#shres').innerHTML = resultHtml();
+    const a = root.querySelector('#shage'); if (a) a.innerHTML = ageChip();
     const u = root.querySelector('#shru'); if (u) u.innerHTML = unitOptions();
   }
   function draw() { drawList(); drawResult(); }
 
   function bind(el) {
     root = el;
-    const on = (id, k, f) => { const x = el.querySelector(id); x.addEventListener('input', () => { S[k] = x.value; (f || drawResult)(); }); };
-    on('#shf', 'find', drawList); on('#shw', 'w'); on('#shy', 'y'); on('#shm', 'm'); on('#shrv', 'rxv');
+    // 数字の欄は全角で打っても読めるようにする（１０．５ → 10.5）。表示はそのまま
+    const on = (id, k, f) => { const x = el.querySelector(id); x.addEventListener('input', () => { S[k] = k === 'find' ? x.value : x.value.normalize('NFKC').trim(); (f || drawResult)(); }); };
+    on('#shf', 'find', drawList); on('#shw', 'w'); on('#shy', 'y'); on('#shm', 'm'); on('#shd', 'd'); on('#shrv', 'rxv'); on('#shrt', 'rxt');
+    // 数字の欄で Enter を押したら次の欄へ（体重 → 歳 → か月 → 日数 → 薬）
+    const order = ['#shw', '#shy', '#shm', '#shd', '#shf'];
+    order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector(order[i + 1]).focus(); } }));
     el.querySelector('#shru').addEventListener('change', (e) => { S.rxu = e.target.value; drawResult(); });
     el.querySelector('#shrp').addEventListener('change', (e) => { S.rxp = e.target.value; drawResult(); });
-    el.querySelector('#shlist').addEventListener('click', (e) => { const b = e.target.closest('[data-yj]'); if (b) { S.yj = b.dataset.yj; draw(); } });
+    // 薬を替えたら処方量は消す（前の薬の量で次の薬を判定しないため）。体重・年齢・日数は残す
+    el.querySelector('#shlist').addEventListener('click', (e) => {
+      const b = e.target.closest('[data-yj]'); if (!b) return;
+      if (S.yj !== b.dataset.yj) {
+        Object.assign(S, { rxv: '', rxu: '', rxp: '', rxt: '' });
+        for (const id of ['#shrv', '#shrt']) el.querySelector(id).value = '';
+        el.querySelector('#shrp').value = '';
+      }
+      S.yj = b.dataset.yj; draw();
+    });
     el.querySelector('#shclr').addEventListener('click', () => {
-      Object.assign(S, { w: '', y: '', m: '', rxv: '', rxu: '', rxp: '' });
-      for (const id of ['#shw', '#shy', '#shm', '#shrv']) el.querySelector(id).value = '';
+      Object.assign(S, { w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '' });
+      for (const id of ['#shw', '#shy', '#shm', '#shd', '#shrv', '#shrt']) el.querySelector(id).value = '';
       el.querySelector('#shrp').value = '';
       draw();
     });

@@ -79,6 +79,18 @@ for (const c of exp.cases) {
     const j = C.judge(r, { value: v, unit, per }, d.strength);
     rec(c.yj, j && j.status === want, `${name}：処方 ${v}${unit || '(単位なし)'}/${per === 'day' ? '日' : '回'} 判定 期待 ${want}／結果 ${j && j.status}`);
   }
+  // 1日の回数・日数つき（judgeRx）
+  const e0 = ents[rs.indexOf(r)];
+  for (const [v, unit, per, times, days, wMain, wOther, wNote, wTotal, wErr, wCap] of c.rx2 || []) {
+    const x = C.judgeRx(r, { value: v, unit, per, times, days }, d.strength, e0);
+    const nm2 = `${name}：処方 ${v}${unit}/${per === 'day' ? '日' : '回'} 1日${times}回 ${days}日分`;
+    rec(c.yj, x.main && x.main.status === wMain, `${nm2} 判定 期待 ${wMain}／結果 ${x.main && x.main.status}`);
+    rec(c.yj, (x.other ? x.other.status : null) === wOther, `${nm2} もう一方 期待 ${wOther}／結果 ${x.other && x.other.status}`);
+    rec(c.yj, !!x.timesNote === wNote, `${nm2} 分割回数の警告 期待 ${wNote}／結果 ${!!x.timesNote}`);
+    rec(c.yj, wTotal === null ? x.total == null : x.total != null && near(x.total.mg, wTotal), `${nm2} 総量 期待 ${wTotal}／結果 ${x.total && x.total.mg}`);
+    rec(c.yj, x.errors.length === wErr, `${nm2} 入力エラー 期待 ${wErr}／結果 ${x.errors.length}`);
+    if (wCap != null) { const n = ((x.other && x.other.capOver) || []).length; rec(c.yj, n === wCap, `${nm2} もう一方の上限超え 期待 ${wCap}／結果 ${n}`); }
+  }
 }
 
 // ありえない入力（どの薬でも計算しない）

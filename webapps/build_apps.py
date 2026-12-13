@@ -10,7 +10,8 @@
 元にするもの：
 - base_data.py：用法早見表・特殊条件・疾患禁忌・配合剤・吸入薬・糖尿病（docs/build_data.py と同じ）
 - label_xml.py：電子添文XML（特殊条件/input/pmda_xml/）の警告・禁忌・用法及び用量・9.1〜9.6
-- 小児散剤/approved/approved.json と 小児散剤/app/calc.js：ユーザーが承認した小児散剤だけ（なければ外部サイトの案内のまま）
+- 小児散剤/approved/shouni_data.json（承認済みの薬だけの公開データ。build_approved.py で作る）と 小児散剤/app/calc.js・shouni.js：
+  資料まとめの「小児用量」タブ（なければ外部サイトの案内のまま）。approved.json そのもの（コメントなど）は入れない。
 """
 import datetime, json, os, re, shutil, subprocess, sys, unicodedata
 
@@ -142,14 +143,18 @@ def main():
     # ---------- 資料まとめ用：今の docs/data.json と同じ形＋小児散剤の承認データ
     shiryo = dict(base)
     shiryo['built'] = built; shiryo['commit'] = commit
-    ap = os.path.join(ROOT, '小児散剤', 'approved', 'approved.json')
+    # 小児散剤：公開データ（第3-2節の項目だけ）は別ファイルのまま置き、タブを開いたときだけ読む。data.json には品目数だけ入れる。
+    W = os.path.join(ROOT, '小児散剤')
+    PEDS_FILES = [(os.path.join(W, 'approved', 'shouni_data.json'), 'shouni_data.json'),
+                  (os.path.join(W, 'app', 'calc.js'), 'shouni_calc.js'),
+                  (os.path.join(W, 'app', 'shouni.js'), 'shouni.js')]
     peds = None
-    if os.path.exists(ap):
+    if all(os.path.exists(s) for s, _ in PEDS_FILES):
         try:
-            peds = json.load(open(ap, encoding='utf-8'))
+            peds = {'products': len(json.load(open(PEDS_FILES[0][0], encoding='utf-8'))['products'])}
         except Exception as e:
-            print('小児散剤 approved.json を読めない：', e)
-    shiryo['PEDS'] = peds if peds else None
+            print('小児散剤 shouni_data.json を読めない：', e)
+    shiryo['PEDS'] = peds
 
     # ---------- 出力
     for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
@@ -166,16 +171,22 @@ def main():
             fp = os.path.join(out, fn)
             if not os.path.exists(fp): continue
             t = open(fp, encoding='utf-8').read()
-            for a in ('common.css', 'common.js', 'app.js'):
+            for a in ('common.css', 'common.js', 'app.js', 'shouni_calc.js', 'shouni.js'):
                 t = t.replace(f'"{a}"', f'"{a}?v={v}"')
             t = t.replace('fetch("data.json")', f'fetch("data.json?v={v}")')
             open(fp, 'w', encoding='utf-8').write(t)
-        if app == 'shiryo-matome':
-            calc = os.path.join(ROOT, '小児散剤', 'app', 'calc.js')
-            if peds and os.path.exists(calc): shutil.copy(calc, os.path.join(out, 'peds-calc.js'))
+        if app == 'shiryo-matome' and peds:
+            for s, d in PEDS_FILES:
+                shutil.copy(s, os.path.join(out, d))
+            sp = os.path.join(out, 'shouni.js')
+            st = open(sp, encoding='utf-8').read()
+            assert "fetch('shouni_data.json'" in st
+            open(sp, 'w', encoding='utf-8').write(st.replace("fetch('shouni_data.json'", f"fetch('shouni_data.json?v={v}'"))
         open(os.path.join(out, '.nojekyll'), 'w').close()
+        if app == 'shiryo-matome':  # 検索エンジンに載せない（小児散剤/CLAUDE.md 第3-2節。ページの meta noindex と両方）
+            open(os.path.join(out, 'robots.txt'), 'w').write('User-agent: *\nDisallow: /\n')
         print(app, 'data.json', round(os.path.getsize(os.path.join(out, 'data.json')) / 1e6, 2), 'MB')
-    print('stats', stats, 'unmatched', unmatched, '小児散剤', len(peds) if peds else 'なし')
+    print('stats', stats, 'unmatched', unmatched, '小児散剤', f"{peds['products']} 品目" if peds else 'なし')
 
 
 if __name__ == '__main__':

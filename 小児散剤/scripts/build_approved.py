@@ -2,8 +2,8 @@
 使い方（リポジトリの直下で）: python 小児散剤/scripts/build_approved.py 小児散剤/review/review_sheet_記入済み_YYYYMMDD.xlsx
 出力:
   小児散剤/approved/approved.json   ← 承認された entry だけ（承認日・コメント・A/Bのどちらを採ったかつき）
-  docs/shouni_data.json             ← 画面に出す公開データ（第3-2節の項目だけ。コメント・unclear は入れない）
-  docs/shouni_calc.js               ← app/calc.js のコピー（画面の計算に使う）
+  小児散剤/approved/shouni_data.json ← 画面に出す公開データ（第3-2節の項目だけ。コメント・unclear は入れない）
+  画面（資料まとめの「小児用量」タブ）へは webapps/build_apps.py が、この公開データと app/calc.js・app/shouni.js をコピーする。
 読み方:
 - 承認表の1行は、review_sheet.py と同じ並び（keyed() のキーを sorted）の entry 1つ。行の YJコードと効能名が合わなければ止める。
 - 「○」の行の entry だけを入れる。AとBが一致の行はAの entry、片方にしかない行はその側の entry。
@@ -107,13 +107,11 @@ def main():
                'revision': (x['source'] or {}).get('revision'), 'approved_date': x['approved_date'],
                'entries': [dict({k: e.get(k) for k in PUBLIC_ENTRY_KEYS}, approved_date=e['approval']['date']) for e in x['entries']]}
                for x in products]}
-    json.dump(pub, open(os.path.join(ROOT, 'docs', 'shouni_data.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    # 計算ロジックは app/calc.js をそのまま画面に置く（画面とテストで同じものを使う）
-    shutil.copyfile(os.path.join(W, 'app', 'calc.js'), os.path.join(ROOT, 'docs', 'shouni_calc.js'))
+    json.dump(pub, open(os.path.join(W, 'approved', 'shouni_data.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'承認 {len(products)} 品目（entry {sum(len(x["entries"]) for x in products)}）／入れなかった {len(skipped)}')
     for yj, why in skipped:
         print('  -', yj, why)
-    print('→ 小児散剤/approved/approved.json, docs/shouni_data.json')
+    print('→ 小児散剤/approved/approved.json, 小児散剤/approved/shouni_data.json')
 
 
 if __name__ == '__main__':
