@@ -317,6 +317,64 @@ function checkTop(p,ind,rxp){
  return {rows,st,r:null,top:true,why};
 }
 
+
+/* ================= 併用チェック（添付文書 10.1 併用禁忌） =================
+   A の併用禁忌の表に、B の成分名・商品名が出てくるかを見る（逆も）。
+   ・名前の左がカタカナで続くとき（レレバクタム の中の バクタ など）は別の語とみなす
+   ・「エルゴタミン・無水カフェイン・…」のような配合剤やパックの成分の一部だけが合うときは数えない
+   ・「（注射剤、経口剤、吸入剤…）」と剤形を限っているときは、剤形が違えば参考にとどめる */
+const KATA=/[ァ-ヶー]/;
+const ROUTEW=/(注射剤|経口剤|内服剤|吸入剤|注腸剤|坐剤|外用剤|点眼剤|点鼻剤|貼付剤)/g;
+function routeOf(p){const n=N(p.n);if(/吸入|エアゾール|タービュヘイラー|エリプタ|ディスカス|インヘラー|エアロスフィア|ブリーズヘラー/.test(n))return ["吸入剤"];if(/坐剤/.test(n))return ["坐剤"];if(/注/.test(n))return ["注射剤"];if(/点鼻/.test(n))return ["点鼻剤"];if(/点眼|眼軟膏|眼科/.test(n))return ["点眼剤"];if(/テープ|パップ|パッチ|プラスター/.test(n))return ["貼付剤","外用剤"];if(p.f==="内服")return ["経口剤","内服剤"];return ["外用剤"]}
+function ccMatch(A,B){
+ const out=[],keys=(B.ck||[]).slice().sort((a,b)=>b.length-a.length);
+ (A.cc||[]).forEach((e,ei)=>{
+  const T=N(e.n);let got=null;
+  for(const k of keys){
+   let i=-1;
+   while((i=T.indexOf(k,i+1))>=0){
+    if(i>0&&KATA.test(T[i-1]))continue;
+    const a=Math.max(T.lastIndexOf("\n",i),T.lastIndexOf("、",i),T.lastIndexOf("(",i),T.lastIndexOf(")",i),T.lastIndexOf("/",i))+1;
+    let b=T.slice(i).search(/[\n、()/]/);b=b<0?T.length:i+b;
+    const seg=T.slice(a,b);
+    if(seg.includes("・")&&seg.split("・").some(x=>x.trim()&&!keys.some(kk=>x.includes(kk))))continue;
+    const la=T.lastIndexOf("\n",i)+1;let lb=T.indexOf("\n",i);lb=lb<0?T.length:lb;
+    const nx=T.slice(lb+1).split("\n")[0]||"";
+    const wa=Math.max(la,i-40),wb=Math.min(lb,i+k.length+60);
+    got={k,line:(wa>la?"…":"")+T.slice(wa,wb)+(wb<lb?"…":(/^[(（]/.test(nx)||nx.length<=20)&&nx?" "+nx:"")};break;
+   }
+   if(got)break;
+  }
+  if(!got)return;
+  const rw=[...new Set(T.match(ROUTEW)||[])];
+  let lv="ng",rn="";
+  if(rw.length>=2){const r=routeOf(B);if(!r.some(x=>rw.includes(x)||(x==="経口剤"&&rw.includes("内服剤"))||(x==="内服剤"&&rw.includes("経口剤")))){lv="chk";rn=`添付文書は${rw.join("・")}が対象で、この薬は${r[0]}`}}
+  out.push({ei,e,k:got.k,line:got.line.trim(),lv,rn});
+ });
+ return out;
+}
+function comboHits(cards){
+ const cs=cards.filter(c=>c.p),res=[];
+ for(let x=0;x<cs.length;x++)for(let y=x+1;y<cs.length;y++){
+  const A=cs[x],B=cs[y];if(A.p===B.p)continue;
+  const ab=ccMatch(A.p,B.p).map(m=>({...m,from:A,to:B})),ba=ccMatch(B.p,A.p).map(m=>({...m,from:B,to:A}));
+  const ms=[...ab,...ba];if(!ms.length)continue;
+  res.push({A,B,ms,lv:ms.some(m=>m.lv==="ng")?"ng":"chk"});
+ }
+ return res;
+}
+function comboHTML(cards,CH){
+ const cs=cards.filter(c=>c.p);
+ let h=`<section class="pane combo" aria-label="併用チェック"><div class="ttl"><h2>併用チェック</h2><span>貼った薬どうしを、添付文書の併用禁忌（10.1）で照らし合わせます</span></div>`;
+ if(cs.length<2)h+=`<p class="cbn">2剤以上を貼ると照らし合わせます。</p>`;
+ else if(!CH.length)h+=`<p class="cbn ok"><span class="pill p-ok">なし</span>貼った ${cs.length} 剤のあいだに、併用禁忌に当たる組み合わせは見つかりませんでした。</p>`;
+ else h+=CH.map(r=>`<div class="cbx${r.lv==="ng"?" ng":""}"><div class="cbh"><span class="pill ${r.lv==="ng"?"p-ng":"p-warn"}">${r.lv==="ng"?"併用禁忌":"要確認"}</span><a href="#${r.A.id}">${nmh(r.A.p.n)}</a><span class="x">×</span><a href="#${r.B.id}">${nmh(r.B.p.n)}</a></div>`+
+  r.ms.map(m=>`<div class="cbm"><p class="cbl"><b>${esc(short(m.from.p.n))}の添付文書：</b>${esc(cut(m.line,160))}</p>${m.rn?`<p class="cbr">${esc(m.rn)}。剤形が違うので参考です。</p>`:""}${m.e.s?`<p class="cbs">${esc(m.e.s)}</p>`:""}${m.e.m?`<details><summary>機序・危険因子</summary><p>${esc(m.e.m)}</p></details>`:""}</div>`).join("")+`</div>`).join("");
+ const nod=cs.filter(c=>!c.p.rev).map(c=>short(c.p.n));
+ h+=`<p class="note">薬の名前と成分名で照らしています。「CYP3Aを強く阻害する薬剤」のような分類の書き方は、例として挙がった薬名でしか拾えません。併用注意は入れていません。${nod.length?`電子添文のデータがない薬：${esc(nod.join("・"))}。`:""}</p></section>`;
+ return h;
+}
+
 /* ================= 患者さんの状態 ================= */
 const BAND={"45-60":[45,60],"30-45":[30,45],"lt30":[0,30],"low":[0,60]};
 const BANDL={"45-60":"eGFR 45〜60未満","30-45":"eGFR 30〜45未満","lt30":"eGFR 30未満・透析","low":"腎機能低下（eGFR不明）"};
@@ -439,7 +497,12 @@ function buildCards(){
  if(S.mode==="rx"){
   const {items}=parseRx(S.text);
   items.forEach((it,i)=>cards.push(card(it,i)));
- }else if(S.sel!=null){cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
+  S.combo=comboHits(cards);
+  for(const r of S.combo)for(const [me,ot] of [[r.A,r.B],[r.B,r.A]]){
+   me.hits.push({lv:r.lv,kind:"併用禁忌",text:`${short(ot.p.n)}と併用禁忌`+(r.lv==="chk"?"（剤形が違うので参考）":""),src:"添付文書 10.1"});
+   if(r.lv==="ng"&&me.st!=="ng"){me.st0=me.st;me.st="ng"}else if(r.lv==="chk"&&!["ng","look"].includes(me.st))me.st="warn";
+  }
+ }else{S.combo=[];if(S.sel!=null)cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
  return cards;
 }
 function card(it,i){
@@ -512,9 +575,12 @@ function cardHTML(c){
  /* ひとこと */
  const rs=[];
  if(it.note)rs.push(["m",it.note]);
- if(c.st==="ng")rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${[...new Set(c.hits.filter(x=>x.lv==="ng").map(x=>x.kind))].join("・")}）。`]);
+ if(c.st==="ng"){const ks=[...new Set(c.hits.filter(x=>x.lv==="ng").map(x=>x.kind))];const kc=ks.filter(k=>k!=="併用禁忌");
+  if(kc.length)rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${kc.join("・")}）。`]);
+  if(ks.includes("併用禁忌"))rs.push(["n","一緒に貼った薬と併用禁忌です。上の併用チェックで確認してください。"])}
  if(c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
- if(c.hits.some(x=>x.lv==="chk"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
+ if(c.hits.some(x=>x.lv==="chk"&&x.kind!=="併用禁忌"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
+ if(c.hits.some(x=>x.lv==="chk"&&x.kind==="併用禁忌"))rs.push(["w","一緒に貼った薬が併用禁忌の欄に出てきます（剤形が違うので参考）。上の併用チェックで確認してください。"]);
  if(c.why&&!it.look)rs.push(["m",`照合なし：${c.why}。添付文書の用法の文を下に出しています。`]);
  rs.forEach(([k,t])=>h+=`<p class="reason ${k}">${esc(t)}</p>`);
  /* 当てはまる */
@@ -566,7 +632,7 @@ function cardHTML(c){
 
 /* ================= 画面 ================= */
 /* 見つけやすくするための印（Lucide のアイコン・ISCライセンス。どのPCでも同じ形で出る） */
-const ICP={"腎機能": "<path d=\"M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402\"/><path d=\"M5.341 10.62a4 4 0 1 0 5.279-5.28\"/>", "肝障害": "<path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"/><path d=\"M6.453 15h11.094\"/><path d=\"M8.5 2h7\"/>", "妊娠": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>", "授乳": "<path d=\"M8 2h8\"/><path d=\"M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2\"/><path d=\"M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0\"/>", "緑内障": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "前立腺肥大": "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\"/><path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"/>", "喘息・COPD": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "パーキンソン病": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><path d=\"M4 13h4\"/>", "QT延長": "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>", "心不全": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>", "てんかん": "<path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\"/>", "消化性潰瘍": "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\"/>"};
+const ICP={"併用禁忌": "<path d=\"M9 17H7A5 5 0 0 1 7 7\"/><path d=\"M15 7h2a5 5 0 0 1 4 8\"/><line x1=\"8\" x2=\"12\" y1=\"12\" y2=\"12\"/><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"/>", "腎機能": "<path d=\"M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402\"/><path d=\"M5.341 10.62a4 4 0 1 0 5.279-5.28\"/>", "肝障害": "<path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"/><path d=\"M6.453 15h11.094\"/><path d=\"M8.5 2h7\"/>", "妊娠": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>", "授乳": "<path d=\"M8 2h8\"/><path d=\"M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2\"/><path d=\"M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0\"/>", "緑内障": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "前立腺肥大": "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\"/><path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"/>", "喘息・COPD": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "パーキンソン病": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><path d=\"M4 13h4\"/>", "QT延長": "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>", "心不全": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>", "てんかん": "<path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\"/>", "消化性潰瘍": "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\"/>"};
 const ICON=Object.fromEntries(Object.entries(ICP).map(([k,v])=>[k,`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${v}</svg>`]));
 const kindIc=k=>k.split("・").map(x=>ICON[x]||ICON[k]||"").filter((v,i,a)=>v&&a.indexOf(v)===i).join("");
 function drawCond(){
@@ -594,9 +660,9 @@ function render(){
   h+=`<section class="pane sum" aria-label="まとめ"><div class="ttl"><h2>${esc(parts.join("・"))}</h2><span>${cards.length} 剤。カードを押すとその薬へ移ります</span></div><div class="chips">`+
    cards.map(c=>{const [sc,st]=ST[c.st];const ak=c.alerts?[...new Set(c.alerts.filter(x=>!x.gl).map(x=>x.kind))].join("・"):"";return `<a href="#${c.id}"><span class="pill ${sc}">${st}</span><span style="font-weight:500">${esc(short(c.p?c.p.n:c.it.name))}</span>${ak?`<em>${esc(ak)}</em>`:""}</a>`}).join("")+`</div></section>`;
  }
+ if(S.mode==="rx"&&cards.length)h+=comboHTML(cards,S.combo||[]);
  if(cards.length)h+=cards.map(cardHTML).join("");
  else h+=`<div class="empty">${S.mode==="rx"?(S.text.trim()?"薬の名前が読み取れませんでした。1行に1剤の名前、その下に用法の行がある形で貼ってください。":"左の欄に処方を貼り付けると、薬ごとのカードがここに並びます。"):"左の欄に薬の名前を入れて、候補から選んでください。"}</div>`;
- if(S.mode==="rx")h+=`<section class="later" aria-label="併用チェック（次の段階）"><h2>併用チェック <span class="pill" style="background:var(--c-ink);color:#fff">次の段階で追加</span></h2><p>貼った薬どうしを、添付文書の「併用禁忌」から照らし合わせてここに出す予定です。</p></section>`;
  $("#main").innerHTML=h;
  if(fk){const el=$("#main").querySelector(fk);if(el)el.focus({preventScroll:true})}
  if(S.mode==="lk")drawCands();
