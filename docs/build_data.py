@@ -23,7 +23,7 @@ def prod(name):
     return P[k]
 
 # 採用薬リスト（品名と使用量だけ。使用量は候補の並び順にだけ使う）
-f = glob.glob(f'{SRC}/用法早見表/input/採用薬リスト*.xlsx')[0]
+f = f'{SRC}/用法早見表/input/採用薬リスト_2026-11-08.xlsx'  # 使用量の列を使う（_作業用.xlsx には使用量がない。扱いはユーザー確認待ち）
 for r in list(openpyxl.load_workbook(f, read_only=True, data_only=True).worksheets[0].iter_rows(values_only=True))[1:]:
     if r[0]:
         p = prod(r[0]); p['yj'] = c(r[3])

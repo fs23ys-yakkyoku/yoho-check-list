@@ -1,6 +1,6 @@
 """小児散剤アプリの対象薬リストを作る（フェーズ0 ステップ0-2）。外部サイトにはアクセスしない。
 使い方（リポジトリの直下で）:  python 小児散剤/scripts/make_targets.py
-入力: 小児散剤/input/薬価基準_内用薬.xlsx（ユーザー配置）、用法早見表/input/採用薬リスト_2026-11-08.xlsx、
+入力: 小児散剤/input/薬価基準_内用薬.xlsx（ユーザー配置）、用法早見表/input/採用薬リスト_2026-11-08_作業用.xlsx、
       特殊条件/input/pmda_xml/（採用薬）と 小児散剤/input/pmda_xml/（採用していない薬）
 出力: 小児散剤/targets/ の targets.csv、判定保留.csv、対象外_件数.csv、mylist_import.csv、xml照合.csv
 
@@ -18,7 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 W = os.path.join(ROOT, '小児散剤')
 OUT = os.path.join(W, 'targets')
 YAKKA = os.path.join(W, 'input', '薬価基準_内用薬.xlsx')
-ADOPT = os.path.join(ROOT, '用法早見表', 'input', '採用薬リスト_2026-11-08.xlsx')
+ADOPT = os.path.join(ROOT, '用法早見表', 'input', '採用薬リスト_2026-11-08_作業用.xlsx')  # 店舗の情報の列を除いたもの
 # 採用薬は共通の置き場、採用していない薬は 小児散剤/input/pmda_xml/（CLAUDE.md 第2-2節・案A）
 XMLDIRS = [os.path.join(ROOT, '特殊条件', 'input', 'pmda_xml'), os.path.join(W, 'input', 'pmda_xml')]
 NS = '{http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0}'
@@ -114,7 +114,9 @@ def main():
     codes = {str(r[1]).strip() for r in yakka}
 
     aw = openpyxl.load_workbook(ADOPT, read_only=True, data_only=True).worksheets[0]
-    adopt = {str(r[3]).strip(): str(r[0]).strip() for r in list(aw.iter_rows(values_only=True))[1:] if r[0] and r[3]}
+    ah, *arows = list(aw.iter_rows(values_only=True))
+    ni, yi = list(ah).index('薬品名'), list(ah).index('YJコード')  # 列は見出しで探す
+    adopt = {str(r[yi]).strip(): str(r[ni]).strip() for r in arows if r[ni] and r[yi]}
 
     idx = xml_index()
     targets, hold, out = [], [], collections.Counter()
