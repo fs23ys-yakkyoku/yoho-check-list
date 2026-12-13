@@ -1,0 +1,538 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2649722N1027_3_02</PackageInsertNo>
+  <CompanyIdentifier>530113</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872649</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">鎮痒剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">オイラックスクリーム10%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2649722N1027</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Eurax Cream 10%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>おいらっくすくりーむ10%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10490000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1957-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">5年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">クロタミトン</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>クロタミトン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mg（10%）</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ステアリン酸、パラフィン、グリセリン、サラシミツロウ、アンモニア、トリエタノールアミン、ステアリルアルコール、モノステアリン酸エチレングリコール、ラウリル硫酸ナトリウム、パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、オキシキノリン硫酸塩水和物、香料、ベンジルアルコール、フェニルエチルアルコール、安息香酸ベンジル</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～黄白色のクリームで芳香がある</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">湿疹、じん麻疹、神経皮膚炎、皮膚そう痒症、小児ストロフルス</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">炎症症状が強い浸出性の皮膚炎の場合には、適切な外用剤を使用し、その炎症が軽減後もかゆみが残る場合に使用すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常症状により適量を1日数回患部に塗布または塗擦する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。大量又は長期にわたる広範囲の使用は避けること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">乳幼児・小児に使用する場合には広範囲の部位に使用しないこと。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">大量又は長期にわたる広範囲の使用は避けること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="574px">
+            <Col width="78.14px" />
+            <Col width="230.42px" />
+            <Col width="243.44px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 皮膚の刺激感（熱感、ひりひり感等）・接触性皮膚炎（発赤等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> そう痒、発疹、湿疹、紅斑、血管浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">過量投与によりメトヘモグロビン血症を起こすおそれがある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">メトヘモグロビン血症の症状は通常、薬剤の中止により消失するが、重症の場合はメチレンブルーの投与等、適切な処置を行うこと。<HeaderRef ref="HDR_PrecautionsForApplication_OtherInformation_2_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation id="HDR_PMDA_PrecautionsForApplication_20230817132050_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は金属に触れると変質することがあるので金属ベラ、金属容器の使用はできるだけ避けること。なお、ステンレス軟膏ベラを使用して小分けをすることはさしつかえない。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_2_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">誤飲により悪心、嘔吐、口腔・食道・胃粘膜の刺激感、下痢、意識消失、血圧低下、痙攣等の急性中毒症状、メトヘモグロビン血症があらわれるおそれがあるので、本剤を内服しないこと。誤飲した場合は一般的な処置と対症療法を行うこと。<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_2_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">眼あるいは眼周囲及び粘膜には使用しないこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与後の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">塗布直後、軽い熱感を生じることがあるが、通常短時間のうちに消失する。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">国内17施設における一般臨床試験において、各種皮膚疾患、1,048例のそう痒に1日1～数回塗布し、74%の有効率（有効以上）が認められている。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">適応疾患別臨床効果（止痒効果）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="25%" />
+              <Col width="25%" />
+              <Col width="25%" />
+              <Col width="25%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">疾患名</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">有効以上例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">有効率（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">湿疹</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">448</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">330</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">73.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">じん麻疹</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">43</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">69.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">神経皮膚炎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">34</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">28</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">82.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">皮膚そう痒症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">50</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">40</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">80.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">小児ストロフルス</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">67</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">51</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">76.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤はモルモットにヒスタミンを投与して起こしたショック症状に対し何等の抑制作用を示さず、モルモット摘出回腸においても認むべき抗ヒスタミン作用を示さないこと、またヒトの皮膚感覚のうちそう痒感を抑制するが、他の皮膚感覚には影響を与えないことなどから、抗ヒスタミン剤、局所麻酔剤とは作用機序を異にすると考えられる。<?enter?>一般には、皮膚に軽い灼熱感を与え、温覚に対するこの刺激が競合的にそう痒感を消失させるといわれている<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">鎮痒作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">Heubnerの表皮十字切法に従い、健康成人の皮膚にジオニン又はヒスタミン1,000倍液を用いて生じたそう痒感に対し、オイラックスクリーム10%はすぐれた鎮痒作用を示す。また、健康成人の皮膚面で、温覚、冷覚、触覚、痛覚及び擽覚に対するオイラックスクリーム10%塗布の影響はみられていない<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">クロタミトン（Crotamiton）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Crotonyl-N-ethyl-o-toluidine</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>13</Sub>H<Sub>17</Sub>NO</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">203.28</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">無色～淡黄色澄明の液で、低温において一部又は全部が固化することがあり、わずかに特異なにおいがある。メタノール、エタノール（95）、アセトン、ジエチルエーテル、クロロホルム、シクロヘキサン又は石油エーテルと混和する。水に溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530113_2649722N1027_3_02_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">屈折率n<Sup>20</Sup><Sub>D</Sub></Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">1.540～1.543</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection />
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤をプラスチック容器に小分けして長期間保存した場合、変色等がみられることがあるので、できるだけ早期に使用すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：10g×10<?enter?>瓶：500g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Kwoczek,J.：Hautarzt.1951；2：506-512</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Burckhardt,W.：Praxis.1961；50（40）：1048-1050</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Burckhardt,W.：Dtsch.Med.Wochenschr.1969；94（2）：86-87</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日新製薬株式会社　安全管理部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒994-0069　山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 023-655-2131　FAX 023-655-3419<?enter?>E-mail：d-info@yg-nissin.co.jp</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日新製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

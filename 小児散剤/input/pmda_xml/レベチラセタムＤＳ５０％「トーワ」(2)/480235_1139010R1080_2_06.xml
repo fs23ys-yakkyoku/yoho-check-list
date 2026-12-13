@@ -1,0 +1,3363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1139010-S0003" referenceOfPrecautionsForHandling="1139010-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1139010R1080_2_06</PackageInsertNo>
+  <CompanyIdentifier>480235</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871139</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗てんかん剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">レベチラセタムDS50%「トーワ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1139010R1080</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>LEVETIRACETAM DS 50% “TOWA”</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30300AMX00416</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2021-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">レベチラセタムドライシロップ</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分又はピロリドン誘導体に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">レベチラセタム…</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">500mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、ポビドン、軽質無水ケイ酸、アスパルテーム（L-フェニルアラニン化合物）、アセスルファムカリウム、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">粉末及び粒状のドライシロップである。また、分包品もある。用時溶解するとき、わずかに白濁した液になる。</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色～微黄白色</Lang>
+            </ColorTone>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">てんかん患者の部分発作（二次性全般化発作を含む）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">成人：通常、成人にはレベチラセタムとして1日1000mg（ドライシロップとして2g）を1日2回に分けて用時溶解して経口投与する。なお、症状により1日3000mg（ドライシロップとして6g）を超えない範囲で適宜増減するが、増量は2週間以上の間隔をあけて1日用量として1000mg（ドライシロップとして2g）以下ずつ行うこと。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">小児：通常、4歳以上の小児にはレベチラセタムとして1日20mg/kg（ドライシロップとして40mg/kg）を1日2回に分けて用時溶解して経口投与する。なお、症状により1日60mg/kg（ドライシロップとして120mg/kg）を超えない範囲で適宜増減するが、増量は2週間以上の間隔をあけて1日用量として20mg/kg（ドライシロップとして40mg/kg）以下ずつ行うこと。ただし、体重50kg以上の小児では、成人と同じ用法・用量を用いること。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤を強直間代発作に対して使用する場合には、他の抗てんかん薬と併用すること。強直間代発作に対する本剤単独投与での臨床試験は実施していない。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">腎機能障害を有する成人患者に本剤を投与する場合は、下表に示すクレアチニンクリアランス値を参考として本剤の投与量及び投与間隔を調節すること。また、血液透析を受けている成人患者では、クレアチニンクリアランス値に応じた1日用量に加えて、血液透析を実施した後に本剤の追加投与を行うこと。なお、ここで示している用法及び用量はシミュレーション結果に基づくものであることから、患者ごとに慎重に観察しながら、用法及び用量を調節すること。また、腎機能障害を有する小児患者についても腎機能の程度に応じて、本剤の投与量及び投与間隔を調節するなど慎重に投与すること。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_2" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_SpecificPopulation_1" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+        </Detail>
+        <TblBlock>
+          <WidthDefinition totalWidth="582.12px">
+            <Col width="126.07px" />
+            <Col width="70.00px" />
+            <Col width="70.00px" />
+            <Col width="70.00px" />
+            <Col width="70.00px" />
+            <Col width="87.43px" />
+            <Col width="88.62px" />
+          </WidthDefinition>
+          <SimpleTable>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">クレアチニンクリアランス（mL/min）</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">≥80</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">≥50-&lt;80</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">≥30-&lt;50</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">&lt;30</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">透析中の腎不全患者</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">血液透析後の補充用量</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1日投与量</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1000～3000mg</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1000～2000mg</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">500～1500mg</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">500～1000mg</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">500～1000mg</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle" />
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">通常投与量</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回500mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回500mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回250mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回250mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回500mg<?enter?>1日1回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">250mg</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">最高投与量</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回1500mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回1000mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回750mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回500mg<?enter?>1日2回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1回1000mg<?enter?>1日1回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">500mg</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+          </SimpleTable>
+        </TblBlock>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重度の肝機能障害のある患者では、肝臓でのクレアチン産生が低下しており、クレアチニンクリアランス値からでは腎機能障害の程度を過小評価する可能性があることから、より低用量から開始するとともに、慎重に症状を観察しながら用法及び用量を調節すること。<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_SpecificPopulation_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">連用中における投与量の急激な減量ないし投与中止により、てんかん発作の増悪又はてんかん重積状態があらわれることがあるので、投与を中止する場合には、少なくとも2週間以上かけて徐々に減量するなど慎重に行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail modified="今回">
+          <Lang xml:lang="ja">眠気、注意力・集中力・反射運動能力等の低下が起こることがある。自動車の運転等危険を伴う機械操作の適否は、関連学会の留意事項<ReferenceBookRef ref="DOC_01" />を十分理解の上、医師が慎重に判断し、危険を伴う機械操作を行う場合には十分な注意が必要であることを適切に患者に指導すること。また、眠気等があらわれた場合には、自動車の運転等危険を伴う機械の操作に従事しないよう、患者に指導すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">易刺激性、錯乱、焦燥、興奮、攻撃性等の精神症状があらわれ、自殺企図に至ることもあるので、本剤投与中は患者の状態及び病態の変化を注意深く観察すること。<HeaderRef ref="HDR_ImportantPrecautions_4" />,<HeaderRef ref="HDR_SeriousAdverseEvents_6" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">患者及びその家族等に攻撃性、自殺企図等の精神症状発現の可能性について十分説明を行い、医師と緊密に連絡を取り合うよう指導すること。<HeaderRef ref="HDR_ImportantPrecautions_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_6" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フェニルケトン尿症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤は1g中30mgのアスパルテーム（L-フェニルアラニン化合物）を含有するため、フェニルケトン尿症の症状を増悪させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液透析を受けている末期腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重度肝機能障害のある患者（Child-Pugh分類C）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><HeaderRef ref="HDR_InfoPrecautionsDosage_3" />,<HeaderRef ref="HDR_SpecificPopulation_3" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPregnant_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、以下のようなリスクを考慮し治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ヒトにおいて、妊娠中にレベチラセタムの血中濃度が低下したとの報告があり、第3トリメスター期間に多く、最大で妊娠前の60%となったとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ラットにおいて胎児移行性が認められている。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">動物実験において、ラットではヒトへの曝露量と同程度以上の曝露で骨格変異及び軽度の骨格異常の増加、成長遅延、児の死亡率増加が認められ、ウサギでは、ヒトへの曝露量の4～5倍の曝露で胚致死、骨格異常の増加及び奇形の増加が認められている。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_UseInPregnant_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤を投与した妊婦から出生した児において、新生児薬物離脱症候群があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。<?enter?>ヒト乳汁中へ移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児又は新生児を対象とした臨床試験は国内・海外ともに実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">クレアチニンクリアランス値を参考に投与量、投与間隔を調節するなど慎重に投与すること。高齢者では腎機能が低下していることが多い。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_1" />,<HeaderRef ref="HDR_SpecificPopulation_4" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、紅斑、水疱・びらん、そう痒、咽頭痛、眼充血、口内炎等の異常が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">薬剤性過敏症症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">初期症状として発疹、発熱がみられ、更に肝機能障害、リンパ節腫脹、白血球増加、好酸球増多、異型リンパ球出現等を伴う遅発性の重篤な過敏症状があらわれることがある。なお、ヒトヘルペスウイルス6（HHV-6）等のウイルスの再活性化を伴うことが多く、投与中止後も発疹、発熱、肝機能障害等の症状が再燃あるいは遷延化することがあるので注意すること<ReferenceBookRef ref="DOC_02" />。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">重篤な血液障害（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">汎血球減少、無顆粒球症、白血球減少、好中球減少、血小板減少があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝不全、肝炎（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">肝不全、肝炎等の重篤な肝障害があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header>
+              <Lang xml:lang="ja">膵炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">激しい腹痛、発熱、嘔気、嘔吐等の症状があらわれたり、膵酵素値の上昇が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">攻撃性、自殺企図（いずれも1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">易刺激性、錯乱、焦燥、興奮、攻撃性等の精神症状があらわれ、自殺企図に至ることもある。<HeaderRef ref="HDR_ImportantPrecautions_3" />,<HeaderRef ref="HDR_ImportantPrecautions_4" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">横紋筋融解症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">筋肉痛、脱力感、CK上昇、血中及び尿中ミオグロビン上昇等があらわれた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">悪性症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、筋強剛、血清CK上昇、頻脈、血圧の変動、意識障害、発汗過多、白血球の増加等があらわれた場合には投与を中止し、体冷却、水分補給、呼吸管理等の適切な処置を行うこと。また、ミオグロビン尿を伴う腎機能の低下がみられることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.12px">
+            <Col width="70.84px" />
+            <Col width="115.85px" />
+            <Col width="107.17px" />
+            <Col width="172.83px" />
+            <Col width="115.43px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿・生殖器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">代謝及び栄養</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE10">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE11">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE12">
+              <Detail>
+                <Lang xml:lang="ja">感覚器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE13">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">3%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～3%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">浮動性めまい（10.4%）、頭痛（11.8%）、不眠症、傾眠（27.9%）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">感覚鈍麻、気分変動、振戦、易刺激性、痙攣、抑うつ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">激越、健忘、注意力障害、幻覚、運動過多、記憶障害、錯感覚、思考異常、平衡障害、感情不安定、異常行動、協調運動異常、怒り、ジスキネジー、不安、体位性めまい、睡眠障害、緊張性頭痛、精神病性障害、パニック発作、譫妄</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">錯乱状態、敵意、気分動揺、神経過敏、人格障害、精神運動亢進、舞踏アテトーゼ運動、嗜眠、てんかん増悪、強迫性障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">複視、結膜炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">霧視、眼精疲労、眼そう痒症、麦粒腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">好中球数減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">貧血、血中鉄減少、鉄欠乏性貧血、血小板数減少、白血球数増加、白血球数減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">心電図QT延長、高血圧</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、便秘、下痢、胃腸炎、悪心、口内炎、嘔吐、齲歯</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">歯肉炎、痔核、胃不快感、歯痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">消化不良、口唇炎、歯肉腫脹、歯周炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ALP増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">肝機能異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">膀胱炎、尿中ブドウ糖陽性、尿中血陽性、尿中蛋白陽性、月経困難症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">鼻咽頭炎（30.2%）、咽喉頭疼痛、上気道の炎症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">気管支炎、咳嗽、鼻漏、咽頭炎、インフルエンザ、鼻炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">鼻出血、肺炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">湿疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚炎、そう痒症、発疹、ざ瘡</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">脱毛症、単純ヘルペス、帯状疱疹、白癬感染</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">多形紅斑、血管性浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">背部痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">肩痛、筋肉痛、筋骨格硬直、関節痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頸部痛、四肢痛、筋力低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">耳鳴</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">回転性めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、発熱、体重減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血中トリグリセリド増加、胸痛、体重増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">無力症、疲労、末梢性浮腫、抗痙攣剤濃度増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">事故による外傷（皮膚裂傷等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">外国の市販後報告において、レベチラセタムを一度に15～140g服用した例があり、傾眠、激越、攻撃性、意識レベルの低下、呼吸抑制及び昏睡が報告されている。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤は血液透析により除去可能であり、発現している症状の程度に応じて血液透析の実施を考慮すること。<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnClinicalUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">海外で実施された本剤を含む複数の抗てんかん薬における、てんかん、精神疾患等を対象とした199のプラセボ対照臨床試験の検討結果において、自殺念慮及び自殺企図の発現のリスクが、抗てんかん薬の服用群でプラセボ群と比較して約2倍高く（抗てんかん薬服用群：0.43%、プラセボ群：0.24%）、抗てんかん薬の服用群では、プラセボ群と比べ1000人あたり1.9人多いと計算された（95%信頼区間：0.6-3.9）。また、てんかん患者のサブグループでは、プラセボ群と比べ1000人あたり2.4人多いと計算されている。<HeaderRef ref="HDR_ImportantPrecautions_3" />,<HeaderRef ref="HDR_ImportantPrecautions_4" />,<HeaderRef ref="HDR_SeriousAdverseEvents_6" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国人成人てんかん患者1208例を対象としたプラセボ対照臨床試験の併合解析において、非精神病性行動症状の有害事象（攻撃性、激越、怒り、不安、無力感、離人症、抑うつ、情動不安定、敵意、運動過多、易刺激性、神経過敏、神経症、人格障害）の発現率は本剤群で13.3%、プラセボ群で6.2%であった。同様に、外国人小児てんかん患者（4～16歳）198例を対象としたプラセボ対照臨床試験における当該有害事象の発現率は本剤群で37.6%、プラセボ群で18.6%であった。<?enter?>また、外国人小児てんかん患者（4～16歳）98例を対象とした認知機能及び行動に対する影響を評価するプラセボ対照臨床試験において、探索的な検討であるが、プラセボ群と比較して攻撃的行動の悪化が示唆された。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">成人</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_BloodLevel_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">単回投与</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">健康成人にレベチラセタム250、500、1000、1500、2000、3000、4000<CommentRef ref="TBLFN_01" />、5000mg<CommentRef ref="TBLFN_01" />（各投与量6例）を空腹時に単回経口投与したとき、すべての投与量でレベチラセタムの血漿中濃度は投与後ほぼ1時間に最高値を示し、消失半減期（t<Sub>1/2</Sub>）は投与量にかかわらず7～9時間であった。<ReferenceBookRef ref="DOC_03" /></Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">単回投与時の薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="581.07px">
+                  <Col width="74.69px" />
+                  <Col width="121.38px" />
+                  <Col width="104.93px" />
+                  <Col width="157.57px" />
+                  <Col width="122.50px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与量<?enter?>（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>max</Sub><?enter?>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-48h</Sub><?enter?>（μg・h/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">250</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6.9±1.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.0±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">56.7±6.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6.9±0.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">500</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">16.4±4.8</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.0±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">148.7±18.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.9±1.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1000</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">29.7±9.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.8±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">288.9±34.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.9±1.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1500</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">40.8±7.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.8±0.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">458.1±50.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.1±0.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2000</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">53.3±8.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.8±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">574.6±71.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.0±0.8</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3000</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">82.9±7.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.6±0.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">925.2±102.1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.8±0.8</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4000<CommentRef ref="TBLFN_01" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">114.1±11.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.9±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1248.2±152.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.6±1.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5000<CommentRef ref="TBLFN_01" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">115.1±14.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.0±0.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1363.3±151.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.1±0.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">各投与量6例、平均値±SD</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>：最高血中濃度　t<Sub>max</Sub>：最高血中濃度到達時間</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">AUC：血中薬物濃度-時間曲線下面積　t<Sub>1/2</Sub>：消失半減期</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">国内で承認された本剤の1日最高投与量は3000mgである。</Lang></Comment></Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_BloodLevel_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">反復投与</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">健康成人にレベチラセタムとして1回1000mg又は1500mg（各投与量6例）を1日2回7日間投与したとき、投与1日目（初回投与時）と7日目（最終回投与時）の血漿中濃度は共に投与後約2～3時間にC<Sub>max</Sub>を示し、その後約8時間の消失半減期で低下した。また、血漿中濃度は投与3日目には定常状態に達すると推測された。<ReferenceBookRef ref="DOC_04" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="140.00px" />
+                  <Col width="110.53px" />
+                  <Col width="110.53px" />
+                  <Col width="110.53px" />
+                  <Col width="110.60px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">薬物動態<?enter?>パラメータ</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">2000mg/日（N=6）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">3000mg/日（N=6）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">初回投与時</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">最終回投与時</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">初回投与時</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">最終回投与時</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">24.1±3.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">36.3±5.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">33.3±3.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">52.0±4.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.2±1.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.8±1.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.2±0.8</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.5±1.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-12h</Sub>（μg・h/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">191.3±26.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">318.3±63.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">253.7±30.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">445.6±56.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.0±1.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.3±0.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.5±0.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.7±0.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">平均値±SD</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_BloodLevel_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">点滴静脈内投与と経口投与の比較</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">健康成人25例にレベチラセタム1500mgを15分間点滴静脈内投与又は経口投与したとき、レベチラセタムの薬物動態パラメータは以下のとおりであった。経口投与時と比較して、点滴静脈内投与時のC<Sub>max</Sub>は約1.6倍高く、AUC及びt<Sub>1/2</Sub>は類似していた。なお、レベチラセタム経口投与時の生物学的利用率は約100%であった。<ReferenceBookRef ref="DOC_05" /></Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">単回投与時の薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="582.05px">
+                  <Col width="137.27px" />
+                  <Col width="148.26px" />
+                  <Col width="148.26px" />
+                  <Col width="148.26px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">薬物動態<?enter?>パラメータ</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">点滴静脈内投与<?enter?>（N=25）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">経口投与<?enter?>（N=25）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">幾何平均比<CommentRef ref="TBLFN_02" /><?enter?>（90%信頼区間）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">97.0［27.6］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">58.9［37.0］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.64（1.47-1.83）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-t</Sub>（μg・h/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">472.3［15.4］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">487.4［15.9］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.97（0.95-0.99）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.25（0.17-0.27）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.75（0.50-3.00）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">－</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.11［11.7］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.23［12.7］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">－</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">幾何平均値［CV（%）］、t<Sub>max</Sub>は中央値（最小値-最大値）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja"><Comment id="TBLFN_02"><Lang xml:lang="ja">点滴静脈内投与/経口投与</Lang></Comment></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item id="HDR_BloodLevel_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">小児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">6～12歳の小児てんかん患者にレベチラセタムとして20mg/kgを単回経口投与したとき、レベチラセタムの血漿中濃度は投与後ほぼ2時間に最高値を示し、消失半減期は6時間であった（外国人データ)。<ReferenceBookRef ref="DOC_06" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="577.64px">
+              <Col width="102.48px" />
+              <Col width="113.12px" />
+              <Col width="135.45px" />
+              <Col width="144.97px" />
+              <Col width="81.62px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量<?enter?>（mg/kg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24h</Sub><?enter?>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25.8±8.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.0（1.0-4.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">226±64</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.0±1.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">24例（t<Sub>1/2</Sub>：23例）、平均値±SD、t<Sub>max</Sub>は中央値（最小値-最大値）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">母集団薬物動態解析</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人：日本人及び外国人の健康成人及びてんかん患者（クレアチニンクリアランス：49.2～256.8mL/min）から得られた血漿中レベチラセタム濃度データを用いて、母集団薬物動態解析を行った。その結果、見かけの全身クリアランス（CL/F）に対して、体重、性別、CL<Sub>CR</Sub>及び併用抗てんかん薬、見かけの分布容積（V/F）に対して体重、併用抗てんかん薬及び被験者の健康状態（健康成人又はてんかん患者）が統計学的に有意な因子として推定された。<ReferenceBookRef ref="DOC_07" /></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">小児：小児（4～16歳）及び成人（16～55歳）のてんかん患者から得られた血漿中レベチラセタム濃度データを用いて、母集団薬物動態解析を行った。その結果、CL/Fに対して体重及び併用抗てんかん薬、V/Fに対して体重が統計学的に有意かつ臨床的に意味のある因子として推定された。小児及び成人てんかん患者の血漿中薬物濃度をシミュレーションした結果、小児てんかん患者に10～30mg/kgを1日2回投与した際の血漿中薬物濃度は、成人てんかん患者に500～1500mg 1日2回投与した際と同様と予測された。<ReferenceBookRef ref="DOC_08" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レベチラセタムDS50%「トーワ」とイーケプラドライシロップ50%を、クロスオーバー法によりそれぞれ1g（レベチラセタムとして500mg）健康成人男子に絶食単回経口投与して血漿中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）について90%信頼区間法にて統計解析を行った結果、いずれもlog(0.80)～log(1.25)の範囲内であり、両剤の生物学的同等性が確認された。<ReferenceBookRef ref="DOC_09" /></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480235_1139010R1080_2_06_fig01.gif" scale="100" />
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="161.00px" />
+              <Col width="113.75px" />
+              <Col width="113.82px" />
+              <Col width="96.81px" />
+              <Col width="96.81px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24h</Sub><?enter?>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">レベチラセタムDS50%「トーワ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">140.1±13.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.13±5.77</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.67±0.65</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.22±0.87</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">イーケプラドライシロップ50%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">132.2±14.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.93±4.80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.52±0.37</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.30±0.74</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">23例、平均値±SD</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">血漿中濃度並びにAUC、C<Sub>max</Sub>等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人12例に、レベチラセタム1500mgを空腹時又は食後に単回経口投与したとき、空腹時と比べて、食後投与時ではt<Sub>max</Sub>が約1.3時間延長し、C<Sub>max</Sub>は30%低下したが、AUCは同等であった。<ReferenceBookRef ref="DOC_10" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">日本人てんかん患者の見かけの分布容積は、母集団薬物動態解析の結果、0.64L/kgと推定され、体内総水分量に近い値となった。外国人健康成人17例を対象にレベチラセタム1500mgを単回静脈内投与したとき、分布容積の平均値は41.1L（0.56L/kg）であり、体内総水分量に近い値であった。<?enter?><Italic>in vitro</Italic>及び<Italic>ex vivo</Italic>試験の結果、レベチラセタム及び主代謝物であるucb L057の血漿たん白結合率は、10%未満である。<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /></Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">レベチラセタムは、肝チトクロームP450系代謝酵素では代謝されない。主要な代謝経路はアセトアミド基の酵素的加水分解であり、これにより生成されるのは主代謝物のucb L057（カルボキシル体）である。なお、本代謝物に薬理学的活性はない。<ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><?enter?><Italic>in vitro</Italic>試験において、レベチラセタム及びucb L057はCYP（3A3/4、2A6、2C9、2C19、2D6、2E1及び1A2）、UDP-グルクロン酸転移酵素（UGT1A1及びUGT1A6）及びエポキシドヒドロラーゼに対して阻害作用を示さなかった。また、バルプロ酸ナトリウムのグルクロン酸抱合にも影響を及ぼさなかった。<ReferenceBookRef ref="DOC_17" /></Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人（各投与量6例）にレベチラセタム250～5000mg<CommentRef ref="TBLFN_03" />を空腹時に単回経口投与したとき、投与48時間後までの投与量に対する尿中排泄率の平均値は、未変化体として56.3～65.3%、ucb L057として17.7～21.9%であった。<ReferenceBookRef ref="DOC_03" /><?enter?>外国人健康成人男性4例に<Sup>14</Sup>C-レベチラセタム500mgを単回経口投与したとき、投与48時間後までに投与量の92.7%の放射能が尿中から、0.1%が糞中から回収された。投与48時間後までの投与量に対する尿中排泄率は、未変化体として65.9%、ucb L057として23.7%であった。<ReferenceBookRef ref="DOC_12" /><?enter?>レベチラセタムの排泄には糸球体ろ過及び尿細管再吸収が、ucb L057には糸球体ろ過と能動的尿細管分泌が関与している。<ReferenceBookRef ref="DOC_18" /></Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja"><Comment id="TBLFN_03"><Lang xml:lang="ja">国内で承認された本剤の1日最高投与量は3000mgである。</Lang></Comment></Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎機能の程度の異なる成人被験者を対象に、レベチラセタムを単回経口投与したとき、見かけの全身クリアランスは腎機能正常者（CL<Sub>CR</Sub>：≧80mL/min/1.73m<Sup>2</Sup>）と比較して、軽度低下者（CL<Sub>CR</Sub>：50～&lt;80mL/min/1.73m<Sup>2</Sup>）では40%、中等度低下者（CL<Sub>CR</Sub>：30～&lt;50mL/min/1.73m<Sup>2</Sup>）で52%、重度低下者（CL<Sub>CR</Sub>：&lt;30mL/min/1.73m<Sup>2</Sup>）で61%低下した。レベチラセタムの腎クリアランスはクレアチニンクリアランスと有意に相関した。<ReferenceBookRef ref="DOC_19" /><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="153.86px" />
+              <Col width="106.40px" />
+              <Col width="107.31px" />
+              <Col width="107.31px" />
+              <Col width="107.31px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">薬物動態<?enter?>パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="4">
+                  <Detail>
+                    <Lang xml:lang="ja">腎機能の程度</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">正常<?enter?>（N=6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">軽度<?enter?>（N=6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">中等度<?enter?>（N=6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">重度<?enter?>（N=6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL<Sub>CR</Sub>（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">≧80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">50-&lt;80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">30-&lt;50</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">&lt;30</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">500mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">500mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">250mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">250mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" cspan="5">
+                  <Detail>
+                    <Lang xml:lang="ja">レベチラセタム</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.9［31.2］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.5［25.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.8［24.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.2［30.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5（0.5-2.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0（0.5-2.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5（0.5-1.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5（0.5-1.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-t</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">166［16.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">248［16.9］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">169［16.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">212［19.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.6［6.9］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.6［11.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.5［17.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.7［26.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">51.5［7.8］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">30.9［14.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.6［15.0］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.3［20.9］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL<Sub>R</Sub>（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">31.6［28.5］<CommentRef ref="TBLFN_04" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.3［22.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.7［23.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.0［53.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" cspan="5">
+                  <Detail>
+                    <Lang xml:lang="ja">ucb L057</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.36［9.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75［25.8］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.57［26.0］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.06［29.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.0（2.0-8.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.0（6.0-12.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.0（8.0-12.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.0（12.0-24.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-t</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.9［9.7］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.6［45.9］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.7［53.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">57.8［57.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.4（11.3-15.3）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.0（17.3-19.9）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.3（19.7-23.6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26.8（17.2-33.3）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">幾何平均値［CV(%)］、t<Sub>max</Sub>及びucb L057のt<Sub>1/2</Sub>は中央値（最小値-最大値）</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">CL/F：見かけの全身クリアランス　CL<Sub>R</Sub>：腎クリアランス</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_04"><Lang xml:lang="ja">N=4</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液透析を受けている末期腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血液透析を受けている末期腎機能障害の成人被験者にレベチラセタム500mgを透析開始44時間前に単回経口投与したとき、レベチラセタムの非透析時の消失半減期は34.7時間であったが、透析中は2.3時間に短縮した。レベチラセタム及びucb L057の透析による除去効率は高く、81%及び87%であった。<ReferenceBookRef ref="DOC_19" /><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_2" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.12px">
+              <Col width="271.74px" />
+              <Col width="155.19px" />
+              <Col width="155.19px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">レベチラセタム</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ucb L057</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.7［8.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.84［7.0］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.7（0.4-1.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">44.0（44.0-44.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">34.7（29.2-38.6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-44h</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">462［10.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">230［7.8］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.9（9.4-13.1）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ダイアライザーの除去効率（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">81［7.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">87［7.2］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">血液透析中の消失半減期（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.3（2.1-2.6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.1（1.9-2.6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">血液透析クリアランス（mL/min）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">115.4［8.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">122.9［7.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N=6、幾何平均値［CV(%)］</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">t<Sub>max</Sub>、t<Sub>1/2</Sub>、CL/F、血液透析中の消失半減期は中央値（最小値-最大値）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_SpecificPopulation_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">軽度及び中等度（Child-Pugh分類A及びB）の成人肝機能低下者にレベチラセタムを単回経口投与したとき、レベチラセタムの全身クリアランスに変化はみられなかった。重度（Child-Pugh分類C）の肝機能低下者では、全身クリアランスが健康成人の約50%となった（外国人データ)。<ReferenceBookRef ref="DOC_20" /><Sup>,</Sup><ReferenceBookRef ref="DOC_21" /><HeaderRef ref="HDR_InfoPrecautionsDosage_3" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.12px">
+              <Col width="178.92px" />
+              <Col width="82.11px" />
+              <Col width="107.03px" />
+              <Col width="107.03px" />
+              <Col width="107.03px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">薬物動態<?enter?>パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人<?enter?>（N=5）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">肝機能低下者</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Child-Pugh<?enter?>分類A<?enter?>（N=5）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Child-Pugh<?enter?>分類B<?enter?>（N=6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Child-Pugh<?enter?>分類C<?enter?>（N=5）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL<Sub>CR</Sub>（mL/min/1.73m<Sup>2</Sup>)<CommentRef ref="TBLFN_05" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">93.1±13.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">120.8±11.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">99.6±13.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">63.5±13.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" cspan="5">
+                  <Detail>
+                    <Lang xml:lang="ja">レベチラセタム</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">23.1±1.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">23.6±4.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.7±3.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.1±3.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.8±0.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.6±0.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5±0.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.6±1.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">234±49</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">224±25</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">262±58</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">595±220</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.6±1.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.6±0.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.7±1.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.4±7.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">63.4±9.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62.5±8.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">55.4±10.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">29.2±13.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±SD</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_05"><Lang xml:lang="ja">レベチラセタム投与後の値</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高齢者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高齢者におけるレベチラセタムの薬物動態について、クレアチニンクリアランスが30～71mL/minの被験者16例（年齢61～88歳）を対象として評価した結果、高齢者では消失半減期が約34%延長し、約10時間となった（外国人データ)。<ReferenceBookRef ref="DOC_22" /><HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フェニトイン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">フェニトインの単剤治療で十分にコントロールできない部分発作又は強直間代発作を有する成人てんかん患者6例を対象に、レベチラセタム3000mg/日を併用投与したとき、フェニトインの血清中濃度や薬物動態パラメータに影響を及ぼさなかった。フェニトインもレベチラセタムの薬物動態に影響を及ぼさなかった（外国人データ）。<ReferenceBookRef ref="DOC_23" /><Sup>,</Sup><ReferenceBookRef ref="DOC_24" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">バルプロ酸ナトリウム</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人16例を対象に、バルプロ酸ナトリウムの定常状態下においてレベチラセタムを1500mg単回経口投与したとき、バルプロ酸ナトリウムはレベチラセタムの薬物動態に影響を及ぼさなかった。レベチラセタムもバルプロ酸ナトリウムの薬物動態に影響を及ぼさなかった（外国人データ)。<ReferenceBookRef ref="DOC_25" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">経口避妊薬（エチニルエストラジオール及びレボノルゲストレルの合剤）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人女性18例を対象に、経口避妊薬（エチニルエストラジオール0.03mg及びレボノルゲストレル0.15mgの合剤を1日1回）及びレベチラセタムを1回500mg1日2回21日間反復経口投与したとき、レベチラセタムはエチニルエストラジオール及びレボノルゲストレルの薬物動態パラメータに影響を及ぼさなかった。各被験者の血中プロゲステロン及び黄体形成ホルモン濃度は低濃度で推移し、経口避妊薬の薬効に影響を及ぼさなかった。経口避妊薬は、レベチラセタムの薬物動態に影響を及ぼさなかった（外国人データ)。<ReferenceBookRef ref="DOC_26" /><Sup>,</Sup><ReferenceBookRef ref="DOC_27" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ジゴキシン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人11例を対象に、ジゴキシン（1回0.25mgを1日1回）及びレベチラセタム1回1000mg1日2回7日間反復経口投与したとき、レベチラセタムはジゴキシンの薬物動態パラメータに影響を及ぼさなかった。ジゴキシンもレベチラセタムの薬物動態に影響を及ぼさなかった（外国人データ)。<ReferenceBookRef ref="DOC_28" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ワルファリン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">プロトロンビン時間の国際標準比（INR）を目標値の範囲内に維持するよう、ワルファリンの投与を継続的に受けている健康成人26例を対象に、ワルファリン（2.5～7.5mg/日）及びレベチラセタム1回1000mg1日2回7日間反復経口投与したとき、レベチラセタムはワルファリン濃度に影響を及ぼさず、プロトロンビン時間も影響を受けなかった。ワルファリンもレベチラセタムの薬物動態に影響を及ぼさなかった（外国人データ)。<ReferenceBookRef ref="DOC_29" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">プロベネシド</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人23例を対象に、プロベネシド（1回500mgを1日4回）及びレベチラセタム1回1000mg1日2回4日間反復経口投与したとき、プロベネシドはレベチラセタムの薬物動態には影響を及ぼさなかったが、主代謝物ucb L057の腎クリアランスを61%低下させた（外国人データ)。<ReferenceBookRef ref="DOC_30" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈イーケプラ錠500mg、イーケプラドライシロップ50%〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人26例にレベチラセタム500mg（ドライシロップ50%を1g又は500mg錠を1錠）を空腹時単回投与したとき、レベチラセタムの薬物動態パラメータは以下のとおりであった。ドライシロップ50%と500mg錠は生物学的に同等であることが確認された。<ReferenceBookRef ref="DOC_31" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">単回投与時の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="153.51px" />
+              <Col width="143.50px" />
+              <Col width="140.98px" />
+              <Col width="144.20px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">薬物動態<?enter?>パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ドライシロップ<?enter?>（N=26）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">錠剤<?enter?>（N=26）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">製剤間の比較<?enter?>幾何平均比<CommentRef ref="TBLFN_06" /><?enter?>（90%信頼区間）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.9<?enter?>［24.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.6<?enter?>［28.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0680<?enter?>（0.9689, 1.1772）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-t</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">149<?enter?>［15.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">151<?enter?>［15.2］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.9871<?enter?>（0.9701, 1.0044）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.500<?enter?>（0.233-1.50）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.633<?enter?>（0.250-2.00）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">C<Sub>max</Sub>及びAUC<Sub>0-t</Sub>は幾何平均値［幾何CV（%）］</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">t<Sub>max</Sub>は中央値（最小値-最大値）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_06"><Lang xml:lang="ja">ドライシロップ50%/500mg錠</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈てんかん患者の部分発作（二次性全般化発作を含む）〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（成人、単剤療法）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">最近てんかんと診断された部分発作を有する16歳以上の患者を対象として、レベチラセタム1000～2000mg/日（1000mg/日を投与中に発作がみられた場合は2000mg/日に増量）又は3000mg/日（発作の有無にかかわらず、3000mg/日に強制漸増）を単剤にて経口投与したとき、主要評価項目である1000～2000mg/日群の最終評価用量における6ヵ月間発作消失患者の割合は、73.8%（45/61例）であった。1000～2000mg/日群の最終評価用量での1年間発作消失患者の割合は59.0%（36/61例）であった。また、3000mg/日群における6ヵ月間発作消失患者の割合は22.2%（2/9例）、1年間発作消失患者の割合は11.1%（1/9例）であった。<?enter?>副作用発現頻度は54.9%（39/71例）であった。主な副作用は傾眠32.4%（23/71例）であった。<ReferenceBookRef ref="DOC_32" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験（成人、併用療法）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">レベチラセタム1000mg/日、3000mg/日及びプラセボを12週間経口投与（既存の抗てんかん薬との併用）した場合、主要評価項目である週あたりの部分発作回数減少率は下表のとおりであり、プラセボ群とレベチラセタム群（1000及び3000mg/日）並びにレベチラセタム1000mg/日群の間で統計学的な有意差が認められた（それぞれp&lt;0.001並びにp=0.006、投与群を因子、観察期間における対数変換した週あたりの部分発作回数を共変量とする共分散分析）。なお、各群における50%レスポンダーレート（週あたりの部分発作回数が観察期間と比べて50%以上改善した患者の割合）は、プラセボ群13.8%（9/65例）、1000mg/日群31.3%（20/64例）、3000mg/日群28.6%（18/63例）であった。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="96.81px" />
+                  <Col width="46.69px" />
+                  <Col width="70.00px" />
+                  <Col width="70.00px" />
+                  <Col width="70.00px" />
+                  <Col width="109.76px" />
+                  <Col width="118.93px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" rspan="2" />
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">例数<CommentRef ref="TBLFN_07" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">週あたりの部分発作回数<CommentRef ref="TBLFN_08" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群に対する減少率<CommentRef ref="TBLFN_09" /><Sup>,</Sup><CommentRef ref="TBLFN_10" /><?enter?>［95%信頼区間］<?enter?>（p値）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">観察期間</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">評価期間</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">減少率(%)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">65</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.73</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.67</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6.11</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1000mg/日群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">64</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.58</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.25</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">19.61</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">20.9<?enter?>［10.2, 30.4］<?enter?>（p&lt;0.001）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">18.8<?enter?>［6.0, 29.9］<?enter?>（p=0.006）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3000mg/日群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">63</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.44</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.08</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">27.72</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">23.0<?enter?>［10.7, 33.6］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_07"><Lang xml:lang="ja">観察期間及び評価期間の両データが揃っている症例数</Lang></Comment></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_08"><Lang xml:lang="ja">中央値</Lang></Comment></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_09"><Lang xml:lang="ja">対数化調整済平均値に基づく減少率</Lang></Comment></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_10"><Lang xml:lang="ja">投与群を因子、観察期間における対数変換した週あたりの部分発作回数を共変量とする共分散分析</Lang></Comment></Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">増量期間及び評価期間の副作用発現頻度は1000mg/日投与群で56.9%（41/72例）、3000mg/日投与群で54.9%（39/71例）であった。主な副作用は1000mg/日投与群で、傾眠13.9%（10/72例）、鼻咽頭炎8.3%（6/72例）、浮動性めまい8.3%（6/72例）、3000mg/日投与群で傾眠9.9%（7/71例）、鼻咽頭炎8.5%（6/71例）、浮動性めまい5.6%（4/71例）であった。<ReferenceBookRef ref="DOC_33" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（成人、併用療法）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">レベチラセタム500mg/日、1000mg/日、2000mg/日、3000mg/日及びプラセボを12週間経口投与（既存の抗てんかん薬との併用）した場合、評価期間における観察期間からの週あたりの部分発作回数減少率（中央値）は、それぞれ12.92%、18.00%、11.11%、31.67%及び12.50%であり、主要評価項目であるレベチラセタム1000mg/日群、3000mg/日群及びプラセボ群の3群間での評価期間における観察期間からの週あたりの部分発作回数減少率に、統計学的な有意差は認められなかった（p=0.067、Kruskal-Wallis検定）。なお、各群における50%レスポンダーレートは、プラセボ群11.6%（8/69例）、500mg/日群19.1%（13/68例）、1000mg/日群17.6%（12/68例）、2000mg/日群16.2%（11/68例）、3000mg/日群33.3%（22/66例）であった。<?enter?>増量期間及び評価期間の副作用発現頻度は、500mg/日投与群60.6%（43/71例）、1000mg/日投与群61.4%（43/70例）、2000mg/日投与群58.6%（41/70例）、3000mg/日投与群64.3%（45/70例）であった。主な副作用は500mg/日投与群で、鼻咽頭炎14.1%（10/71例）、下痢9.9%（7/71例）、浮動性めまい7.0%（5/71例）、傾眠7.0%（5/71例）、1000mg/日投与群で、鼻咽頭炎18.6%（13/70例）、傾眠10.0%（7/70例）、2000mg/日投与群で、傾眠17.1%（12/70例）、鼻咽頭炎15.7%（11/70例）、挫傷7.1%（5/70例）、3000mg/日投与群で鼻咽頭炎21.4%（15/70例）、傾眠17.1%（12/70例）、好中球数減少7.1%（5/70例）であった。<ReferenceBookRef ref="DOC_34" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内長期継続投与試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験（成人、併用療法）を完了した患者151例を対象として、レベチラセタム1000～3000mg/日を1日2回に分けて経口投与したときの部分発作回数は以下のとおりであった。<?enter?>本試験に参加した被験者のうち、76例がその後計画された継続試験に移行し本試験を終了した（24～36ヵ月で1例、36～48ヵ月で47例、48ヵ月以降で28例）。</Lang>
+              </Detail>
+              <Graphic>
+                <GraphicBody gfname="480235_1139010R1080_2_06_fig02.gif" scale="100" />
+              </Graphic>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度は92.1%（139/151例）であった。主な副作用は鼻咽頭炎55.6%（84/151例）、頭痛24.5%（37/151例）、傾眠22.5%（34/151例）であった。<ReferenceBookRef ref="DOC_35" /><Sup>,</Sup><ReferenceBookRef ref="DOC_36" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（小児）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">既存の抗てんかん薬で十分な発作抑制効果が得られない部分発作を有する4歳以上16歳未満の小児てんかん患者73例を対象として、レベチラセタム40又は60mg/kg/日（体重50kg以上は2000又は3000mg/日）を1日2回に分けて14週間経口投与（既存の抗てんかん薬との併用）したとき、主要評価項目である観察期間からの週あたりの部分発作回数減少率の中央値（95%信頼区間）は、43.21%（26.19%，52.14%）であり、発作頻度の減少が認められた。<?enter?>また、小児てんかん患者55例に14週以降もレベチラセタム20～60mg/kg/日（体重50kg以上は1000～3000mg/日）を1日2回に分けて継続投与したときの部分発作回数は以下のとおりであった。</Lang>
+              </Detail>
+              <Graphic>
+                <GraphicBody gfname="480235_1139010R1080_2_06_fig03.gif" scale="100" />
+              </Graphic>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度は58.9%（43/73例）であった。主な副作用は、傾眠42.5%（31/73例）であった。また、臨床検査値異常（副作用）は、好中球数減少1.4%（1/73例）、白血球数増加1.4%（1/73例）であった。<ReferenceBookRef ref="DOC_37" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈他の抗てんかん薬で十分な効果が認められないてんかん患者の強直間代発作に対する抗てんかん薬との併用療法〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_6" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国際共同第Ⅲ相試験（成人）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">既存の抗てんかん薬で十分な発作抑制効果が得られない強直間代発作を有する16歳以上のてんかん患者251例（日本人43例を含む）を対象として、レベチラセタム1000若しくは3000mg/日（1000mg/日から投与を開始し、投与8週までに発作がみられた場合は2週間隔で1000mg/日ずつ3000mg/日に増量）又はプラセボを28週間経口投与（既存の抗てんかん薬との併用）したとき、主要評価項目である観察期間からの週あたりの強直間代発作回数減少率は下表のとおりであり、プラセボ群とレベチラセタム群の間で統計学的な有意差が認められた（p&lt;0.0001、投与群及び国を因子、観察期間における週あたりの強直間代発作回数を共変量とする共分散分析）。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="118.02px" />
+                  <Col width="54.67px" />
+                  <Col width="72.24px" />
+                  <Col width="72.24px" />
+                  <Col width="102.13px" />
+                  <Col width="162.89px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2" />
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">例数<CommentRef ref="TBLFN_11" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">週あたりの強直間代発作回数<CommentRef ref="TBLFN_12" /></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群との差<CommentRef ref="TBLFN_13" /><?enter?>［95%信頼区間］<?enter?>（p値）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">観察期間</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">治療期間</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">減少率（%）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">109</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.83</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.65</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">19.64</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">56.13<?enter?>［44.02, 68.24］<?enter?>（p&lt;0.0001）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">レベチラセタム群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">117</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.89</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.16</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">76.98</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_11"><Lang xml:lang="ja">Full Analysis Set</Lang></Comment></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_12"><Lang xml:lang="ja">中央値</Lang></Comment></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja"><Comment id="TBLFN_13"><Lang xml:lang="ja">投与群及び国を因子、観察期間における週あたりの強直間代発作回数を共変量とする共分散分析</Lang></Comment></Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度は23.8%（30/126例）であった。主な副作用は傾眠2.4%（3/126例）であった。また、主な臨床検査値異常（副作用）は、尿中蛋白陽性7.1%（9/126例）、血小板数減少4.0%（5/126例）、好中球数減少3.2%（4/126例）であった。<ReferenceBookRef ref="DOC_38" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_7" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（小児）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">既存の抗てんかん薬で十分な発作抑制効果が得られない強直間代発作を有する4歳以上16歳未満の小児てんかん患者13例を対象として、レベチラセタム40又は60mg/kg/日(体重50kg以上は2000又は3000mg/日)を24週間経口投与(既存の抗てんかん薬との併用)したとき、主要評価項目である観察期間からの週あたりの強直間代発作回数減少率の中央値(95%信頼区間)は、56.52%(-15.74%,98.18%)であった。<?enter?>副作用発現頻度は38.5%(5/13例)であった。副作用は傾眠23.1%(3/13例)、運動緩慢7.7%(1/13例)、頭痛7.7%(1/13例)、下痢7.7%(1/13例)であった。また、臨床検査値異常(副作用)は、心電図QT延長7.7%(1/13例)であった。<ReferenceBookRef ref="DOC_39" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_8" heading="free">
+              <Header>
+                <Lang xml:lang="ja">長期継続投与試験（成人及び小児）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">国際共同第Ⅲ相試験若しくは小児国内第Ⅲ相試験を完了、又は国際共同第Ⅲ相試験を効果不十分のため投与20週以降に中止した日本人患者44例を対象として、成人（16歳以上）ではレベチラセタム1000～3000mg/日、小児ではレベチラセタム20～60mg/kg/日（体重50kg以上は1000～3000mg/日）を経口投与したとき、強直間代発作回数は以下のとおりであった。</Lang>
+              </Detail>
+              <Graphic>
+                <GraphicBody gfname="480235_1139010R1080_2_06_fig04.gif" scale="100" />
+              </Graphic>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度は38.6%（17/44例）であった。主な副作用は傾眠11.4%（5/44例）であった。また、臨床検査値異常（副作用）は、心電図QT延長4.5%（2/44例）、アラニンアミノトランスフェラーゼ増加2.3%（1/44例）、アスパラギン酸アミノトランスフェラーゼ増加2.3%（1/44例）、C-反応性蛋白増加2.3%（1/44例）、体重増加2.3%（1/44例）であった。<ReferenceBookRef ref="DOC_40" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">レベチラセタムは、各種受容体及び主要なイオンチャネルとは結合しないが、神経終末のシナプス小胞たん白質2A（SV2A）との結合、N型Ca<Sup>2＋</Sup>チャネル阻害、細胞内Ca<Sup>2＋</Sup>の遊離抑制、GABA及びグリシン作動性電流に対するアロステリック阻害の抑制、神経細胞間の過剰な同期化の抑制などが確認されている。SV2Aに対する結合親和性と各種てんかん動物モデルにおける発作抑制作用との間には相関が認められることから、レベチラセタムとSV2Aの結合が、発作抑制作用に寄与しているものと考えられる。<ReferenceBookRef ref="DOC_41" /><Sup>,</Sup><ReferenceBookRef ref="DOC_42" /><Sup>,</Sup><ReferenceBookRef ref="DOC_43" /><Sup>,</Sup><ReferenceBookRef ref="DOC_44" /><Sup>,</Sup><ReferenceBookRef ref="DOC_45" /><Sup>,</Sup><ReferenceBookRef ref="DOC_46" /><Sup>,</Sup><ReferenceBookRef ref="DOC_47" /></Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">てんかん発作に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">古典的スクリーニングモデルである最大電撃けいれんモデル及び最大ペンチレンテトラゾール誘発けいれんモデルなどでは、けいれん抑制作用を示さなかったが、角膜電気刺激キンドリングマウス、ペンチレンテトラゾールキンドリングマウス、ピロカルピン又はカイニン酸を投与のラット、ストラスブール遺伝性欠神てんかんラット（GAERS）、聴原性発作マウスなどの部分発作、全般発作を反映したてんかん動物モデルにおいて、発作抑制作用を示した。<ReferenceBookRef ref="DOC_48" /><Sup>,</Sup><ReferenceBookRef ref="DOC_49" /><Sup>,</Sup><ReferenceBookRef ref="DOC_50" /></Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗てんかん原性作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">扁桃核電気刺激キンドリングラットにおいて、キンドリング形成を抑制した。<ReferenceBookRef ref="DOC_51" /></Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">中枢神経に対するその他の作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットのMorris水迷路試験において認知機能に影響を及ぼさず、ローターロッド試験では運動機能に影響を及ぼさなかった。また、中大脳動脈結紮ラットにおいて神経細胞保護作用を示した。<ReferenceBookRef ref="DOC_48" /><Sup>,</Sup><ReferenceBookRef ref="DOC_52" /><Sup>,</Sup><ReferenceBookRef ref="DOC_53" /></Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">レベチラセタム（Levetiracetam）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>S</Italic>)-2-(2-Oxopyrrolidine-1-yl)butyramide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>14</Sub>N<Sub>2</Sub>O<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">170.21</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～淡灰白色の結晶性の粉末である。<?enter?>水に極めて溶けやすく、エタノール（99.5）に溶けやすい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480235_1139010R1080_2_06_fig05.gif" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1g×100包［分包］<?enter?>100g［バラ、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01" modified="今回">
+      <Lang xml:lang="ja">日本てんかん学会：抗てんかん発作薬を服用しているてんかんのある人において、自動車運転や危険を伴う機械操作を行う際の留意事項（2026年3月17日）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">厚生労働省：重篤副作用疾患別対応マニュアル　薬剤性過敏症症候群</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">日本人健康成人におけるレベチラセタム単回投与時の薬物動態（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.3）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">日本人健康成人におけるレベチラセタム反復投与時の薬物動態（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.3）</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">日本人健康成人におけるレベチラセタム錠及び注射剤の単回投与時の比較（イーケプラ点滴静注：2014年7月4日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">外国小児てんかん患者におけるレベチラセタム単回投与時の薬物動態（イーケプラ錠・ドライシロップ：2013年5月31日承認、申請資料概要2.7.6.2、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">レベチラセタムに関する母集団薬物動態解析-1（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Toublanc N,et al.：Drug Metab Pharmacokinet．2014；29：61-68</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">中村卓 他：医学と薬学．2021；78(10)：1191-1205</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">日本人健康成人におけるレベチラセタムの薬物動態に及ぼす食事の影響（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Ramael S,et al.：Clin Ther．2006；28：734-744</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Strolin Benedetti M,et al.：Eur J Clin Pharmacol．2003；59：621-630</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">バイオアベイラビリティ(イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">分布（イーケプラ錠：2010年7月23日承認、申請資料概要2.6.4.1）</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">代謝（イーケプラ錠：2010年7月23日承認、申請資料概要2.4.3.3）</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">代謝物の薬理試験（イーケプラ錠：2010年7月23日承認、申請資料概要2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">薬物動態学的薬物相互作用（イーケプラ錠：2010年7月23日承認、申請資料概要2.6.4.7）</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">排泄（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.2.3）</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">Yamamoto J,et al.：Clin.Drug Investig．2014；34：819-828</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Brockmöller J,et al.：Clin Pharmacol Ther．2005；77：529-541</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">肝機能低下者(外国人)におけるレベチラセタム単回投与時の薬物動態（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.4)</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">高齢者(外国人)におけるレベチラセタム単回及び反復経口投与時の薬物動態（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.4）</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">Browne T R,et al.：J Clin Pharmacol．2000；40：590-595</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">レベチラセタム及びフェニトインが相互の薬物動態に及ぼす影響（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">Coupez R,et al.：Epilepsia．2003；44：171-178</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">Ragueneau-Majlessi I,et al.：Epilepsia．2002；43：697-702</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">レベチラセタム及び経口避妊薬が相互の薬物動態に及ぼす影響（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">Levy R H,et al.：Epilepsy Res．2001；46：93-99</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">Ragueneau-Majlessi I,et al.：Epilepsy Res．2001；47：55-63</Lang>
+    </Reference>
+    <Reference id="DOC_30">
+      <Lang xml:lang="ja">レベチラセタム及び代謝物の薬物動態に及ぼすプロベネシドの影響（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_31">
+      <Lang xml:lang="ja">ドライシロップと錠剤の生物学的同等性試験（イーケプラ錠・ドライシロップ：2013年5月31日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_32">
+      <Lang xml:lang="ja">日本における部分発作単剤療法の第Ⅲ相試験（イーケプラ錠・ドライシロップ・点滴静注：2015年2月20日承認、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_33">
+      <Lang xml:lang="ja">日本における部分発作併用療法のプラセボ対照比較試験(国内第Ⅱ/Ⅲ相試験(成人、併用療法))（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.7）</Lang>
+    </Reference>
+    <Reference id="DOC_34">
+      <Lang xml:lang="ja">日本における部分発作併用療法のプラセボ対照比較試験(国内第Ⅲ相試験(成人、併用療法))（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.7）</Lang>
+    </Reference>
+    <Reference id="DOC_35">
+      <Lang xml:lang="ja">八木和一 他：てんかん研究．2012；29：441-454</Lang>
+    </Reference>
+    <Reference id="DOC_36">
+      <Lang xml:lang="ja">日本における部分発作併用療法の長期継続投与試験（イーケプラ錠：2010年7月23日承認、申請資料概要2.7.6.8、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_37">
+      <Lang xml:lang="ja">日本における部分発作併用療法の小児第Ⅲ相試験（イーケプラ錠・ドライシロップ：2013年5月31日承認、申請資料概要2.7.4.7、2.7.6.4）</Lang>
+    </Reference>
+    <Reference id="DOC_38">
+      <Lang xml:lang="ja">日本及び中国における強直間代発作併用療法のプラセボ対照比較試験（イーケプラ錠・ドライシロップ・点滴静注：2016年2月29日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_39">
+      <Lang xml:lang="ja">日本における強直間代発作併用療法の小児第Ⅲ相試験（イーケプラ錠・ドライシロップ・点滴静注：2016年2月29日承認、申請資料概要2.7.6.2）</Lang>
+    </Reference>
+    <Reference id="DOC_40">
+      <Lang xml:lang="ja">日本における強直間代発作併用療法の長期継続投与試験（イーケプラ錠・ドライシロップ・点滴静注：2016年2月29日承認、申請資料概要2.7.6.2、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_41">
+      <Lang xml:lang="ja">Noyer M,et al.：Eur J Pharmacol．1995；286：137-146</Lang>
+    </Reference>
+    <Reference id="DOC_42">
+      <Lang xml:lang="ja">Lynch B A,et al.：Proc Nat Acad Sci U.S.A．2004；101：9861-9866</Lang>
+    </Reference>
+    <Reference id="DOC_43">
+      <Lang xml:lang="ja">Lukyanetz E A,et al.：Epilepsia．2002；43：9-18</Lang>
+    </Reference>
+    <Reference id="DOC_44">
+      <Lang xml:lang="ja">Pisani A,et al.：Epilepsia．2004；45：719-728</Lang>
+    </Reference>
+    <Reference id="DOC_45">
+      <Lang xml:lang="ja">Rigo J M,et al.：Br J Pharmacol．2002；136：659-672</Lang>
+    </Reference>
+    <Reference id="DOC_46">
+      <Lang xml:lang="ja">Margineanu D G,et al.：Pharmacol Res．2000；42：281-285</Lang>
+    </Reference>
+    <Reference id="DOC_47">
+      <Lang xml:lang="ja">Kaminski R M,et al.：Neuropharmacology．2008；54：715-720</Lang>
+    </Reference>
+    <Reference id="DOC_48">
+      <Lang xml:lang="ja">Klitgaard H,et al.：Eur J Pharmacol．1998；353：191-206</Lang>
+    </Reference>
+    <Reference id="DOC_49">
+      <Lang xml:lang="ja">Gower A J,et al.：Epilepsy Res．1995；22：207-213</Lang>
+    </Reference>
+    <Reference id="DOC_50">
+      <Lang xml:lang="ja">Gower A J,et al.：Eur J Pharmacol．1992；222：193-203</Lang>
+    </Reference>
+    <Reference id="DOC_51">
+      <Lang xml:lang="ja">Löscher W,et al.：J Pharmacol Exp Ther．1998；284：474-479</Lang>
+    </Reference>
+    <Reference id="DOC_52">
+      <Lang xml:lang="ja">Lamberty Y,et al.：Epilepsy Behav．2000；1：333-342</Lang>
+    </Reference>
+    <Reference id="DOC_53">
+      <Lang xml:lang="ja">Hanon E,et al.：Seizure．2001；10：287-293</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">共創未来ファーマ株式会社　お客様相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="前回">
+        <Lang xml:lang="ja">〒155-8655　東京都世田谷区代沢4-43-11</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL：050-3383-3846</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東和薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府門真市新橋町2番11号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">共創未来ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都品川区広町1-4-4</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

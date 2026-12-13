@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2699709-S0001" referenceOfPrecautionsForHandling="2699709-T0001" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2699709M1028_4_07</PackageInsertNo>
+  <CompanyIdentifier>730155</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2021-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872699</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アトピー性皮膚炎治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">プロトピック軟膏0.1％</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2699709M1028</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Protopic Ointment</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぷろとぴっくなんこう0.1％</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21100AMY00151000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1999-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">24箇月</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">タクロリムス水和物軟膏</Lang>
+    </Detail>
+  </GenericName>
+  <!--１.警告-->
+  <Warnings id="HDR_Warnings" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_Warnings_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用は、アトピー性皮膚炎の治療法に精通している医師のもとで行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_Warnings_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">潰瘍、明らかに局面を形成しているびらんに使用する場合には、血中濃度が高くなり、腎障害等の副作用が発現する可能性があるので、あらかじめ処置を行い、潰瘍、明らかに局面を形成しているびらんの改善を確認した後、本剤の使用を開始すること。<HeaderRef ref="HDR_ContraIndications_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </Warnings>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">患部に潰瘍、明らかに局面を形成しているびらんのある患者<HeaderRef ref="HDR_Warnings_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">高度の腎障害、高度の高カリウム血症の患者<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">魚鱗癬様紅皮症を呈する疾患（Netherton症候群等）の患者［経皮吸収が高く、本剤の血中濃度が高くなり、腎障害等の副作用が発現する可能性がある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">小児等<HeaderRef ref="HDR_PediatricUse_1" />,<HeaderRef ref="HDR_PediatricUse_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">PUVA療法等の紫外線療法を実施中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" />,<HeaderRef ref="HDR_InformationBasedOnNonclinicalStudies_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中　日局タクロリムス水和物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">1.02mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">タクロリムスとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">1mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">炭酸プロピレン、サラシミツロウ、流動パラフィン、パラフィン、白色ワセリン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～微黄色の軟膏剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アトピー性皮膚炎</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="3" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ステロイド外用剤等の既存療法では効果が不十分又は副作用によりこれらの投与ができないなど、本剤による治療がより適切と考えられる場合に使用する。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="3" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には1日1～2回、適量を患部に塗布する。なお、1回あたりの塗布量は5gまでとする。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="3" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">皮疹の増悪期には角質層のバリア機能が低下し、血中濃度が高くなる可能性があるので、本剤の使用にもかかわらず2週間以内に皮疹の改善が認められない場合には使用を中止すること。また、皮疹の悪化をみる場合にも使用を中止すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">症状改善により本剤塗布の必要がなくなった場合は、速やかに塗布を中止し、漫然と長期にわたって使用しないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">1日2回塗布する場合はおよそ12時間間隔で塗布すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重度の皮疹もしくは塗布面積が広範囲にわたる場合は、血中濃度が高くなる可能性があるので、本剤使用開始の2～4週間後に1回、その後は必要に応じて適宜腎機能検査を行い、異常が認められた場合には、直ちに使用を中止し、適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail modified="前回">
+          <Lang xml:lang="ja">本剤の免疫抑制作用により潜在的な発がんリスクがある。0.03%製剤で実施された長期の国内製造販売後調査において、悪性リンパ腫、皮膚がん等の悪性腫瘍の報告はなく、長期の海外疫学研究においても、本剤の使用による発がんリスクの上昇は認められなかった。一方、本剤使用例において関連性は明らかではないが、悪性リンパ腫、皮膚がんの発現が報告されている。本剤の使用にあたっては、これらの情報を患者に対して説明し、理解したことを確認した上で使用すること。<HeaderRef ref="HDR_InformationBasedOnClinicalUse" /><HeaderRef ref="HDR_PostMarketingSurveylancesEtc_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">密封法及び重層法での臨床使用経験はないので、密封法及び重層法は行わないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤使用時は日光への曝露を最小限にとどめること。また、日焼けランプ／紫外線ランプの使用を避けること。<HeaderRef ref="HDR_InformationBasedOnNonclinicalStudies_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">皮膚感染症を伴うアトピー性皮膚炎患者には使用しないことを原則とするが、やむを得ず使用する場合には、感染部位を避けて使用するか、又はあらかじめ適切な抗菌剤、抗ウイルス剤、抗真菌剤による治療を行う、もしくはこれらとの併用を考慮すること。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">使用後、一過性に皮膚刺激感（灼熱感、ほてり感、疼痛、そう痒感等）が高頻度に認められるが、通常、皮疹の改善とともに発現しなくなるので、皮膚刺激感があることについて患者に十分説明すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高カリウム血症の患者（高度の高カリウム血症の患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高カリウム血症が増悪する可能性がある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">全身に皮疹を認める紅皮症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">経皮吸収が高く、広範囲の使用により、本剤の血中濃度が上昇する可能性がある。<HeaderRef ref="HDR_ContraIndications_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">皮膚感染症を伴う患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">皮膚感染症が増悪するおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_5" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高度の腎障害の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">使用しないこと。腎障害が増悪する可能性がある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎障害の患者（高度の腎障害の患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎障害が増悪する可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高度の肝障害の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">薬物代謝能が低下し、本剤の血中濃度が上昇する可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。動物実験（ウサギ、経口投与）で催奇形作用、胎児毒性が認められたとの報告がある<ReferenceBookRef ref="DOC_01" />。ヒト（経口投与）で胎盤を通過することが報告されている<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。ヒトで母乳中へ移行する可能性がある<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PediatricUse_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生後6カ月未満の乳児等</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">使用しないこと。低出生体重児、新生児又は生後6カ月未満の乳児を対象とした臨床試験は実施していない。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PediatricUse_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生後6カ月以上の小児等</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">より低濃度の0.03%製剤を使用し、本剤は使用しないこと。血中濃度の上昇により副作用が発現する可能性がある。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <Instructions>
+          <Detail>
+            <Lang xml:lang="ja">本剤使用中にPUVA療法等の紫外線療法を行わないこと。<HeaderRef ref="HDR_ContraIndications_6" />,<HeaderRef ref="HDR_InformationBasedOnNonclinicalStudies_1" /></Lang>
+          </Detail>
+        </Instructions>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には使用を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.12px">
+            <Col width="108.50px" />
+            <Col width="140.00px" />
+            <Col width="210.00px" />
+            <Col width="123.62px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">適用部位の皮膚刺激感<Sup>注1）</Sup></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚感染症<Sup>注2）</Sup></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他の皮膚症状</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">皮膚以外の症状</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">熱感（灼熱感、ほてり感等）（44.3%）、疼痛（ヒリヒリ感、しみる等）（23.6%）、そう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">細菌性感染症（毛嚢炎、伝染性膿痂疹等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ウイルス性感染症（単純疱疹、カポジ水痘様発疹症等）、真菌性感染症（白癬等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ざ瘡、ざ瘡様皮疹、皮膚乾燥、丘疹、接触皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">紅斑、酒さ様皮膚炎、適用部位浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、頭重感、皮膚以外の感染症（上気道炎、リンパ節炎等）<Sup>注3）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）刺激感は入浴時に増強することがある。通常、塗布後一過性に発現し、皮疹の改善とともに発現しなくなるが、ときに使用期間中持続することがある。高度の刺激感が持続する場合は、休薬もしくは中止すること。<?enter?>注2）このような症状があらわれた場合には、適切な抗菌剤、抗ウイルス剤、抗真菌剤等を併用し、症状が速やかに改善しない場合には、本剤の使用を中止すること。<?enter?>注3）皮膚以外の感染症が発現し、遷延する場合には本剤の使用を中止すること。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">皮膚以外の部位（粘膜等）及び外陰部には使用しないこと。また、眼の周囲に使用する場合には眼に入らないように注意すること。万一、眼に入った場合には刺激感を認めることがあるので直ちに水で洗い流すこと。また、洗い流した後にも刺激感が持続する場合は、医療機関を受診し治療を受けるよう指導すること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail modified="前回">
+        <Lang xml:lang="ja">長期的な発がんリスクを評価するために、海外で小児アトピー性皮膚炎患者を対象とした疫学研究（10年間の前向きコホート研究）が実施された。延べ観察期間44,629人・年において悪性腫瘍が6例に報告され、年齢及び性別の合致する集団における予測発生率5.95例に対する標準化罹患比は1.01（95%信頼区間0.37-2.20）であった<ReferenceBookRef ref="DOC_04" />。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アルビノ無毛マウスに40週間にわたりUVA及びUVBを照射し、その後12週間無処置期間を設けて観察すると試験動物のすべてに皮膚腫瘍が発生するが、この試験系において紫外線照射と並行して本剤を塗布すると皮膚腫瘍の発生時期が早まることが示されている。<HeaderRef ref="HDR_ContraIndications_6" />,<HeaderRef ref="HDR_ImportantPrecautions_4" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">マウス塗布がん原性試験で高い血中濃度の持続に基づいたリンパ腫の増加が認められた。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ラット（1.0～3.0mg/kg、皮下投与）で、精子数の減少及び精子運動能の低下が、また高用量群では繁殖能の軽度低下が認められた。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回塗布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人アトピー性皮膚炎患者各3例に本剤をそれぞれ1.25g、5g、10g<CommentRef ref="TBLFN_01" />単回塗布し、72時間後まで経時的に血中濃度を測定したところ、いずれも塗布後6時間までに最高血中濃度に達し、その平均値はそれぞれ0.4、1.0及び7.5ng/mLであった<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復塗布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人アトピー性皮膚炎患者5例に本剤1回5gを1日2回、7日間反復塗布したところ、2日後に中止した1例を除き、血中濃度は塗布開始3日後の0.93～4.4ng/mLを最高に、その後は低下した。また、成人アトピー性皮膚炎患者3例に本剤1回10g<CommentRef ref="TBLFN_01" />を1日2回、7日間反復塗布したところ、1例で塗布開始翌日に20ng/mLの血中濃度を検出したが、以後漸減し、塗布開始7日後には3.9ng/mLとなった。他の2例ではいずれも塗布開始3日後の0.97～4.7ng/mLを最高に、その後は低下した<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">長期使用時</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人アトピー性皮膚炎患者568例に本剤を1回最大10g<CommentRef ref="TBLFN_01" />、1日1～2回塗布し52週後まで血中濃度を測定したところ次のとおりであった<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表　長期使用時の血中濃度</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="482.09px">
+              <Col width="85.96px" />
+              <Col width="85.96px" />
+              <Col width="164.99px" />
+              <Col width="145.18px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">測定時期</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">測定例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">血中濃度（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均値±標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">最小値～最大値</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3日後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">131</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.85±2.62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N.D.～14.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1週後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">501</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.72±1.13</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N.D.～7.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2週後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">496</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.56±0.93</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N.D.～7.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26週後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">337</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.30±0.93</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N.D.～12.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">52週後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">70</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.38±0.87</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N.D.～5.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">N.D.:定量限界（0.50ng/mL）以下</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットの角質層を除去した損傷皮膚に0.5%<Sup>14</Sup>C-タクロリムス軟膏320mg/kgを密封法で単回塗布したときの組織中放射能は投与30分後で、肺及び副腎、褐色脂肪、心臓、甲状腺、腎臓、肝臓及び脾臓、血漿、膀胱及び眼球、大脳及び睾丸の順で高く認められた<ReferenceBookRef ref="DOC_07" />。<?enter?>ヒト血漿蛋白との結合率は、1.0及び10ng/mLの濃度において、それぞれ&gt;98.5%及び99.0±0.2%（平均値±標準偏差）であった<ReferenceBookRef ref="DOC_08" />（<Italic>in vitro</Italic>、平衡透析法）。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は主として薬物代謝酵素CYP3A4で代謝される<ReferenceBookRef ref="DOC_09" />（<Italic>in vitro</Italic>）。<?enter?>外国人肝移植患者での血中、尿中代謝物は主として脱メチル体であったが、胆汁中代謝物は主として水酸化体であった<ReferenceBookRef ref="DOC_10" />（外国人データ）。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットの健常皮膚及び角質層を除去した損傷皮膚に0.5%<Sup>14</Sup>C-タクロリムス軟膏320mg/kgを密封法で単回塗布したときの168時間までの尿及び糞中への放射能排泄率は、健常皮膚で各々0.4%、4.2%、損傷皮膚で各々2.4%、53.6%であった。また、ラット健常皮膚への単純塗布法では各々0.5%、5.1%であった<ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">本剤の承認された用法・用量は、1回5gまでで1日1～2回塗布である。</Lang></Comment></Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験（躯幹・四肢）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人アトピー性皮膚炎患者を対象に、本剤又はステロイド外用剤を躯幹・四肢に1日2回3週間単純塗布した比較試験<ReferenceBookRef ref="DOC_11" />において、最終全般改善度評価の「中等度改善」以上の改善率は93.6%（73/78例）であった。<?enter?>本剤群の副作用は、塗布部位の刺激感（ほてり感、ヒリヒリ感、そう痒感等）59.1%（52/88例）、感染症5.7%（5/88例）であった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験（顔面・頸部）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人アトピー性皮膚炎患者を対象に、本剤又はステロイド外用剤を顔面・頸部に1日2回1週間単純塗布した比較試験<ReferenceBookRef ref="DOC_12" />において、最終全般改善度評価の「中等度改善」以上の改善率は97.3%（71/73例）であった。<?enter?>本剤群の主な副作用は、塗布部位の刺激感（ほてり感、ヒリヒリ感、そう痒感等）80%（60/75例）、ざ瘡4.0%（3/75例）であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.２ 製造販売後調査等-->
+    <PostMarketingSurveylancesEtc id="HDR_PostMarketingSurveylancesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PostMarketingSurveylancesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内製造販売後長期観察調査（0.03%製剤）</Lang>
+          </Header>
+          <Detail modified="前回">
+            <Lang xml:lang="ja">0.03%製剤で、長期使用例における悪性腫瘍の発現状況を検討するために、小児アトピー性皮膚炎患者を対象とした3つの長期観察調査（長期特別調査、治験症例の追跡調査及び小児科追跡調査；観察期間10年間）を実施した結果、対象症例2,337例、延べ観察期間12,060人・年において、悪性腫瘍の報告はなかった<ReferenceBookRef ref="DOC_13" />。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PostMarketingSurveylancesEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">サイトカイン産生抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト・ヘルパーT細胞によるIL-2、IL-3、IL-4、IL-5、インターフェロンγ、GM-CSF等のサイトカインの産生をステロイドと同等もしくはより強く抑制する<ReferenceBookRef ref="DOC_14" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肥満細胞脱顆粒抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">抗IgE抗体刺激によるヒト肥満細胞からのヒスタミン遊離をステロイドより強く抑制する<ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">好酸球脱顆粒抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">カルシウムイオノフォア刺激によるヒト好酸球からの塩基性蛋白（ECP）の遊離をステロイドより強く抑制する<ReferenceBookRef ref="DOC_17" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">抗原提示能抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト皮膚ランゲルハンス細胞をタクロリムスで前処理することにより、ランゲルハンス細胞を抗原提示細胞とする混合リンパ球反応を抑制する<ReferenceBookRef ref="DOC_18" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">実験的アレルギー性皮膚炎抑制作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒトのアトピー性皮膚炎に類似した病態を形成するラット皮膚炎及びNCマウス自然発症皮膚炎における皮膚局所炎症反応、真皮での炎症性細胞の増加を抑制する<ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">Ⅳ型アレルギー反応（遅延型アレルギー反応）を強く抑制する<ReferenceBookRef ref="DOC_21" /><Sup>,</Sup><ReferenceBookRef ref="DOC_22" />（マウス）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">Ⅰ型アレルギー反応の即時型反応には無効であるが、遅発型反応に対しては軽度の抑制効果を有する<ReferenceBookRef ref="DOC_21" /><Sup>,</Sup><ReferenceBookRef ref="DOC_23" />（マウス）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">タクロリムス水和物（Tacrolimus Hydrate）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(3<Italic>S</Italic>,4<Italic>R</Italic>,5<Italic>S</Italic>,8<Italic>R</Italic>,9<Italic>E</Italic>,12<Italic>S</Italic>,14<Italic>S</Italic>,15<Italic>R</Italic>,16<Italic>S</Italic>,18<Italic>R</Italic>,19<Italic>R</Italic>,26a<Italic>S</Italic>)-5,19-Dihydroxy-3-{(1<Italic>E</Italic>)-2-[(1<Italic>R</Italic>,3<Italic>R</Italic>,4<Italic>R</Italic>)-4-hydroxy-3-methoxycyclohexyl]-1-methylethenyl}-14,16-dimethoxy-4,10,12,18-tetramethyl-8-(prop-2-en-1-yl)-15,19-epoxy-5,6,8,11,12,13,14,15,16,17,18,19,24,25,26,26a-hexadecahydro-3<Italic>H</Italic>-pyrido[2,1-c][1,4]oxaazacyclotricosine-1,7,20,21(4<Italic>H</Italic>,23<Italic>H</Italic>)-tetrone monohydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>44</Sub>H<Sub>69</Sub>NO<Sub>12</Sub>・H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">822.03</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末である。<?enter?>メタノール又はエタノール（99.5）に極めて溶けやすく、<Italic>N</Italic>,<Italic>N</Italic>‐ジメチルホルムアミド又はエタノール（95）に溶けやすく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="730155_2699709M1028_4_07_fig01.png" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：5g×10</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Saegusa T., et al.：基礎と臨床 1992; 26（3）: 969-981［11111112-5330］</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Zheng S., et al.：Br. J. Clin. Pharmacol. 2013; 76（6）: 988-996［11111112-5409］</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Jain A., et al.：Transplantation 1997; 64（4）: 559-565［11111112-5323］</Lang>
+    </Reference>
+    <Reference id="DOC_04" modified="前回">
+      <Lang xml:lang="ja">Paller A.S., et al.：J. Am. Acad. Dermatol. 2020; 83（2）: 375-381［11111112-5441］</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">川島　眞ら: 臨床医薬 1997; 13（6）: 1483-1492［11111112-5261］</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">FK506軟膏研究会：臨床医薬 1998; 14（13）: 2405-2432［11111112-5274］</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Iwasaki K., et al.：薬物動態 1999; 14（1）: 1-10［11111112-5278］</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Iwasaki K., et al.：Res. Commun. Mol. Pathol. Pharmacol. 1996; 94（3）: 251-257［11111112-5322］</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Shiraga T., et al.：Biochem. Pharmacol. 1994; 47（4）: 727-735［11111112-5326］</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Christians U., et al.：Transplant. Proc. 1991; 23（6）: 2741-2744［11111112-5325］</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">FK506軟膏研究会：西日本皮膚科 1997; 59（6）: 870-879［11111112-5268］</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">FK506軟膏研究会：皮膚科紀要 1997; 92（3）: 277-288［11111112-5266］</Lang>
+    </Reference>
+    <Reference id="DOC_13" modified="前回">
+      <Lang xml:lang="ja">社内資料：プロトピック軟膏0.03％小児用　製造販売後調査結果概要［20211119-1001］</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Sakuma S., et al.：Int. Immunopharmacol. 2001; 1（6）: 1219-1226［11111112-5288］</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">de Paulis A., et al.：J. Invest. Dermatol. 1992; 99（6）: 723-728［11111112-5258］</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Cohan V.L., et al.：Am. Rev. Respir. Dis. 1989; 140: 951-954［11111112-5321］</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">社内資料：ヒト好酸球・薬理作用（<Italic>in vitro</Italic>）［20240901-0159］</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Panhans-Groß A., et al.：J. Allergy Clin. Immunol. 2001; 107（2）: 345-352［11111112-5284］</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">藤井康友ら：基礎と臨床 1997; 31（8）: 2693-2700［11111112-5264］</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Hiroi J., et al.：Jpn. J. Pharmacol. 1998; 76（2）: 175-183［11111112-5269］</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">仙石隆則ら：日本薬理学雑誌 1998; 112（3）: 221-232［11111112-5270］</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">Meingassner J.G., et al.：Int. Arch. Allergy Immunol. 1992; 99（2-4）: 486-489［11111112-5259］</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">Katayama I., et al.：Int. Arch. Allergy Immunol. 1996; 109: 390-397［11111112-5263］</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">マルホ株式会社　　製品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒531-0071　大阪市北区中津1-11-1</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL：0120-12-2834</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">マルホ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区中津1-5-22</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

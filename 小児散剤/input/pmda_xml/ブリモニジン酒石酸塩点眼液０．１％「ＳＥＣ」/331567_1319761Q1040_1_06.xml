@@ -1,0 +1,1004 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319761Q1040_1_06</PackageInsertNo>
+  <CompanyIdentifier>331567</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アドレナリンα<Sub>2</Sub>受容体作動薬　<?enter?>緑内障・高眼圧症治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ブリモニジン酒石酸塩点眼液0.1%「SEC」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319761Q1040</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Brimonidine Tartrate ophthalmic solution 「SEC」</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30300AMX00050</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2021-08</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ブリモニジン酒石酸塩点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200304101919_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">低出生体重児、新生児、乳児又は2歳未満の幼児<HeaderRef ref="HDR_PMDA_PediatricUse_20200304101919_8" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>ブリモニジン酒石酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">1mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ホウ酸、ホウ砂、塩化ナトリウム、塩化カリウム、塩化マグネシウム、塩化カルシウム水和物、カルメロースナトリウム、亜塩素酸ナトリウム液、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.9～7.5</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">0.9～1.1</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">微黄緑〜黄緑色澄明、無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">次の疾患で、他の緑内障治療薬が効果不十分または使用できない場合：<?enter?>緑内障、高眼圧症</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="3" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈緑内障、高眼圧症〉</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+    <OrderedList numberContinued="false">
+      <Item id="HDR_EfficacyRelatedPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">プロスタグランジン関連薬やβ-遮断剤等の他の緑内障治療で効果不十分又は副作用等で使用できない場合に本剤の使用を検討すること。<HeaderRef ref="HDR_EfficacyAndSafety_2" />,<HeaderRef ref="HDR_EfficacyAndSafety_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+    <SimpleList>
+      <Item>
+        <Header modified="今回">
+          <Lang xml:lang="ja">〈チソツマブ　ベドチン（遺伝子組換え）投与に伴う眼障害軽減〉</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+    <OrderedList numberContinued="true">
+      <Item id="HDR_EfficacyRelatedPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">チソツマブ　ベドチン（遺伝子組換え）の電子添文を参照すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="3" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1回1滴、1日2回点眼する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ImportantPrecautions_20200304101919_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">全身的に吸収されるため、α<Sub>2</Sub>-作動剤の全身投与時と同様の副作用（眠気、めまい、徐脈、低血圧等）があらわれることがあるので、留意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20200304101919_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">眠気、めまい、霧視等を起こすことがあるので、本剤投与中の患者には、自動車の運転等危険を伴う機械の操作に従事する場合は注意させること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20240530155846_01" heading="free">
+        <Detail modified="前回">
+          <Lang xml:lang="ja">本剤の投与により血管新生等を伴う角膜混濁があらわれることがあるので<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /> 、患者を定期的に診察し、十分観察すること。また、充血、視力低下、霧視等の自覚症状があらわれた場合には、直ちに受診するよう患者に十分指導すること。<HeaderRef ref="HDR_PMDA_SeriousAdverse_20240530155916_01" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200304101919_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">脳血管障害、起立性低血圧のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血圧低下により、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200304101919_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">心血管系疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血圧及び脈拍数の変動により、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット：経口投与）で乳汁中に移行することが報告されている<ReferenceBookRef ref="DOC_08" />  。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_PediatricUse_20200304101919_7" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_PediatricUse_20200304101919_8" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">低出生体重児、新生児、乳児又は2歳未満の幼児には投与しないこと。外国での市販後において、ブリモニジン酒石酸塩点眼液を投与した乳児に無呼吸、徐脈、昏睡、低血圧、低体温、筋緊張低下、嗜眠、蒼白、呼吸抑制及び傾眠があらわれたとの報告がある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_PediatricUse_20200304101919_9" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国での臨床試験において、0.2%ブリモニジン酒石酸塩点眼液を1日3回投与した場合、2〜7歳の幼児及び小児に高頻度（25〜83%）で傾眠が認められている<ReferenceBookRef ref="DOC_09" />  。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="700px">
+            <Col width="214.31px" />
+            <Col width="229.34px" />
+            <Col width="234.35px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja"> 降圧剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja"> 降圧作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja"> 相加的に降圧作用が増強されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja"> 中枢神経抑制剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">バルビツール酸誘導体</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">オピオイド系鎮痛剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">鎮静剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">麻酔剤　等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アルコール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja"> 鎮静作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja"> 相加的に鎮静作用が増強されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン酸化酵素阻害剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血圧変動に影響する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ノルアドレナリンの代謝及び再取り込みに影響すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverse_20240530155916_01" heading="free">
+            <Header modified="前回">
+              <Lang xml:lang="ja">角膜混濁（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20240530155846_01" />
+              </Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="700px">
+            <Col width="59.18px" />
+            <Col width="108.33px" />
+            <Col width="101.31px" />
+            <Col width="215.64px" />
+            <Col width="181.54px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail modified="前回">
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">感染症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 接触皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">丘疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">発疹、紅斑、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">点状角膜炎、眼瞼炎（アレルギー性眼瞼炎を含む）<CommentRef ref="TBLFN_PMDA_02" /> 、結膜炎（アレルギー性結膜炎を含む）<CommentRef ref="TBLFN_PMDA_02" /></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">結膜充血、眼そう痒症、眼の異常感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">眼瞼紅斑、眼瞼浮腫、マイボーム腺梗塞、結膜浮腫、結膜濾胞、結膜蒼白、結膜出血、乾性角結膜炎、眼脂、眼刺激、眼痛、眼の異物感、霧視、視覚障害、眼精疲労、眼乾燥、流涙増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">眼瞼下垂、眼瞼障害、麦粒腫、角膜炎、角膜びらん、虹彩炎、白内障、硝子体剝離、硝子体浮遊物、視野欠損、視力低下、縮瞳、灼熱感、羞明</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">徐脈、頻脈、低血圧、高血圧、動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">鼻刺激感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">咳嗽、呼吸困難、気管支炎、咽頭炎、鼻炎、副鼻腔炎、鼻乾燥</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">浮動性めまい、回転性めまい、頭痛、耳鳴、傾眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">不眠症、うつ病、失神</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">口内乾燥、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">胃腸障害、悪心、味覚異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">インフルエンザ症候群、感冒、呼吸器感染</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">疣贅、貧血、血中ビリルビン増加、血中ブドウ糖増加、血中トリグリセリド増加、血中尿酸増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">無力症、疲労、高コレステロール血症、気分不良</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_02">
+              <Lang xml:lang="ja">長期投与において、アレルギー性結膜炎・眼瞼炎の発現頻度が高くなる傾向が認められている。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20200304101919_10">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1〜5分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">健康成⼈男性に0.15%⼜は0.2%ブリモニジン酒⽯酸塩点眼液<CommentRef ref="TBLFN_02" />  （各6例）を両眼に1回1滴、1⽇2回7⽇間反復点 眼したとき、7⽇目の⾎漿中ブリモニジン濃度は0.15%点眼液が点眼後平均1.1時間で最⾼濃度38.57±11.22pg/mL （平均値±標準偏差）を⽰し、0.2%点眼液では、平均0.6時間で最⾼濃度44.25±14.94pg/mLを⽰した。⾎漿中濃 度は点眼液の濃度に依存して上昇したが、検出された濃度はわずかであり、最終点眼24時間後には定量下限値 （2pg/mL）未満であった<ReferenceBookRef ref="DOC_10" /> 。<Comment id="TBLFN_02"><Lang xml:lang="ja">本剤が承認されている濃度は、0.1%である。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">サルの両眼に0.5%<Sup>14</Sup>C-ブリモニジン酒石酸塩点眼液35μLを単回点眼 したとき、各眼組織における最高濃度は、虹彩、結膜、角膜、強膜、毛様体、網脈絡膜、房水、水晶体、硝子体の順に高かった。また、1日2回2週間反復点眼したとき、最高濃度は虹彩で最も高く、ついで下結膜、毛様体、網脈絡膜の順であった。虹彩、上強膜、硝子体、毛様体及び網脈絡膜においては、単回点眼時の5〜17倍高かった<ReferenceBookRef ref="DOC_11" /> 。<?enter?>ヒト血漿におけるブリモニジン（0.2～200ng/mL）の蛋白結合率は約21%であった<ReferenceBookRef ref="DOC_12" /> （<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ブリモニジンは肝臓で迅速に代謝され、それにはアルデヒドオキシダーゼの関与が示唆されている<ReferenceBookRef ref="DOC_13" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </Metabolism>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤は、標準製剤（アイファガン点眼液0.1%）の分析結果に基づき添加剤の種類及び含量（濃度）が標準製剤と同一になるよう処方設計を行ったものであり、pH、粘度、浸透圧などの物理化学的性質が近似することから、生物学的に同等とみなされた。<?enter?><?enter?></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相比較試験（非劣性試験）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">原発開放隅角緑内障（広義）又は高眼圧症患者を対象に、0.1％ブリモニジン酒石酸塩点眼液又は0.5%チモロール点眼液を両眼に1回1滴、1日2回4週間点眼した無作為化単遮蔽（評価者遮蔽）並行群間比較試験において、非劣性を検証した。その結果、投与終了時（点眼4週後）の眼圧変化値（0時間値と2時間値の平均値）及び両群間の差とその95%信頼区間は表1のとおりであり、95%信頼区間の上限値は非劣性限界値（Δ=1.2）を上回り、非劣性は検証されなかった<ReferenceBookRef ref="DOC_14" /> 。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1　投与終了時の眼圧変化値（0時間値と2時間値の平均値）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="600px">
+              <Col width="350px" />
+              <Col width="161.56px" />
+              <Col width="192.67px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">薬剤(例数)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">眼圧変化値<?enter?>(mmHg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">差の平均値(mmHg)<?enter?>［95%両側信頼区間］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.1％ブリモニジン酒石酸塩点眼液群(103)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-4.0±2.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.7<?enter?>［0.1～1.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5%チモロール点眼液群(93)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-4.7±2.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">眼圧変化値：平均値±標準偏差<?enter?>有意水準：片側2.5%、非劣性限界値：Δ=1.2</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">0.1%ブリモニジン酒石酸塩点眼液群の副作用は109例中20例（18.4%）に認められ、主な副作用は点状角膜炎6例（5.5%）、眼そう痒症3例（2.8%）、結膜充血2例（1.8%）、眼脂2例（1.8%）、眼の異常感2例（1.8%）、眼痛2例（1.8%）であった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相比較試験（優越性試験）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">プロスタグランジン関連薬（PG）の治療期間が90日以上で、眼圧値が18.0mmHg以上の原発開放隅角緑内障（広義）又は高眼圧症患者を対象に、0.1％ブリモニジン酒石酸塩点眼液又はプラセボを両眼に1回1滴、1日2回、PGと併用して4週間点眼した無作為化二重遮蔽並行群間比較試験において、優越性を検証した。その結果、眼圧変化値（0時間値と2時間値の平均値）は図のとおりであり、投与4週後の眼圧変化値は両群間で統計学的に有意な差を示し、プラセボに対する優越性が検証された（差の平均値：-0.7mmHg、95%両側信頼区間：-1.2〜-0.3mmHg、P=0.0010）<ReferenceBookRef ref="DOC_15" /> 。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" /><?enter?><?enter?><?enter?><?enter?></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="graph1712.gif" scale="100" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">♯：P&lt;0.05（t検定）<?enter?>平均値±標準偏差<?enter?>図　眼圧変化値（0時間値と2時間値の平均値）の推移<?enter?><?enter?>0.1％ブリモニジン酒石酸塩点眼液群の副作用は134例中26例（19.4%）で認められ、主な副作用は点状角膜炎10例（7.5%）、眼そう痒症6例(4.5%)、結膜充血2例（1.5%）及び結膜変色2例(1.5%)であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">国内第Ⅲ相長期投与試験</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">原発開放隅角緑内障（広義）又は高眼圧症患者を対象に、0.1%ブリモニジン酒石酸塩点眼液単剤又はプロスタグランジン関連薬（PG）と併用して0.1％ブリモニジン酒石酸塩点眼液を両眼に1回1滴、1日2回最長52週間点眼した非対照非遮蔽試験において、長期投与の有効性及び安全性を検討した。その結果、眼圧変化値（0時間値と2時間値の平均値）の推移は表2のとおりであり、52週間を通して安定した眼圧下降作用を示した<ReferenceBookRef ref="DOC_07" /> 。 <HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" /></Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表2　眼圧変化値（0時間値と2時間値の平均値）の推移</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="600px">
+          <Col width="146.75px" />
+          <Col width="146.75px" />
+          <Col width="146.75px" />
+          <Col width="146.75px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja">薬剤</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="3">
+              <Detail>
+                <Lang xml:lang="ja">眼圧変化値(mmHg)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">12週間後</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">28週間後</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">52週間後</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">単剤群</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-4.8±2.5（77）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-4.7±2.8（74）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-4.8±2.7（62）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">PG併用群</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-3.1±2.1（45）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-3.3±1.9（41）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-2.7±1.7（34）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja">平均値±標準偏差　　　　　　　　　　　　　　　　　　　　　　　　　　（　）：例数</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <?enter?>
+          <?enter?>0.1％ブリモニジン酒石酸塩点眼液単剤群の副作用は98例中38例（38.8%）で認められ、主な副作用はアレルギー性結膜炎18例（18.4%）、眼瞼炎9例（9.2%）、点状角膜炎7例（7.1%）、結膜充血7例（7.1%）、結膜炎3例（3.1%）、接触皮膚炎3例（3.1％）、霧視2例（2.0%）、アレルギー性眼瞼炎2例（2.0%）及び結膜濾胞2例（2.0%）であった。また、0.1％ブリモニジン酒石酸塩点眼液とPGの併用群の副作用は59例中31例（52.5%）で認められ、主な副作用はアレルギー性結膜炎14例（23.7%）、眼瞼炎9例（15.3%）、結膜充血5例（8.5%）、点状角膜炎3例（5.1%）、結膜炎3例（5.1%）及び頭痛2例（3.4%）であった。</Lang>
+      </Detail>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相比較試験（臨床薬理試験）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">循環器系又は呼吸器系疾患を有さない高齢者を対象に、0.1％ブリモニジン酒石酸塩点眼液又は0.5%チモロール点眼液を両眼に1回1滴、1日2回4週間点眼した無作為化単遮蔽（評価者遮蔽）並行群間比較試験において、循環器系及び呼吸器系への影響を検討した。その結果、投与4週後の1秒量（FEV<Sub>1.0</Sub>）は、投与開始日と比較して両群とも低下し、その前後比（投与開始日に対する比）は2時間値において0.1％ブリモニジン酒石酸塩点眼液群と比較して0.5%チモロール点眼液群で統計学的に有意に低下した（P=0.046、t検定）。ほとんどの観察時点で脈拍数は投与開始日と比較して両群とも低下しており、その前後差（投与開始日との差）は0.1％ブリモニジン酒石酸塩点眼液群と比較して0.5％チモロール点眼液群のほとんどの観察時点で統計学的に有意に低下した（P&lt;0.05、t検定）。また、ほとんどの観察時点で、収縮期及び拡張期血圧は0.1％ブリモニジン酒石酸塩点眼液群でのみ投与開始日と比較して有意に低下した（P&lt;0.05、t検定）<ReferenceBookRef ref="DOC_16" /> 。<?enter?>0.1％ブリモニジン酒石酸塩点眼液群の副作用は50例中25例（50.0%）に認められ、主な副作用は点状角膜炎6例（12.0%）、眼そう痒症5例（10.0%）、徐脈3例（6.0%）、血圧低下3例（6.0%）、眼精疲労2例（4.0%）、眼の異常感2例（4.0%）、肺機能検査異常2例（4.0%）であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ブリモニジンは、アドレナリンα<Sub>2</Sub>-受容体に作用し、房水産生の抑制及びぶどう膜強膜流出路を介した房水流出の促進により眼圧を下降させると考えられている<ReferenceBookRef ref="DOC_17" /> 。</Lang>
+      </Detail>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">房水産生抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ウサギの片眼に0.3%ブリモニジン酒石酸塩溶液を単回点眼した試験（フルオロフォトメトリー法）では、点眼1時間後に点眼前に比べて最大43.9%の有意な房水産生の抑制が認められた<ReferenceBookRef ref="DOC_18" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">房水流出促進作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高眼圧症患者の片眼に0.2%ブリモニジン酒石酸塩点眼液を点眼した試験（フルオロフォトメトリー法）において、房水産生の抑制及びぶどう膜強膜流出路からの房水流出の促進が認められた<ReferenceBookRef ref="DOC_03" /> （外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">眼圧下降作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ウサギに0.000015%〜0.15%ブリモニジン酒石酸塩溶液を単回点眼した結果、濃度依存的な眼圧下降作用が認められた<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ブリモニジン酒石酸塩（Brimonidine Tartrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">5-Bromo-<Italic>N</Italic>-(4,5-dihydro-1<Italic>H</Italic>-imidazol-2-yl)quinoxalin-6-amine mono-(2<Italic>R</Italic>,3<Italic>R</Italic>)-tartrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>11</Sub>H<Sub>10</Sub>BrN<Sub>5</Sub>・C<Sub>4</Sub>H<Sub>6</Sub>O<Sub>6</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja"> 442.22</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">本品は白色〜微黄色の粉末である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="331567_1319761Q1040.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器 　5mL×5本、5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Maruyama Y, et al.：Cornea. 2017；36：1567-1569 〔66941〕</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Tsujinaka A, et al.：Acta Ophthalmol. 2019；97：e948-e949 〔66942〕</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Manabe Y, et al.：Eur J Ophthalmol. 2020；30：NP23-NP25 〔66943〕</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Chikama T, et al.：Ocul Immunol Inflamm.2023；31：1842-1847 〔66944〕</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">排泄（2012年1月18日承認、アイファガン点眼液0.1%　CTD2.6.4.6） 〔66601〕</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">第Ⅲ相試験（190342-015試験）［非日本人対象］（2012年1月18日承認、アイファガン点眼液0.1%　CTD2.7.6.27）　〔66602〕</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">第Ⅰ相試験（1-01試験）（2012年1月18日承認、アイファガン点眼液0.1% CTD2.7.6.1）　〔66603〕</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">サルにおける単回及び反復点眼投与（2012年1月18日承認、アイファガン点眼液0.1%　CTD2.6.4.4）　〔66604〕</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">
+        <Italic>In vitro</Italic>血漿タンパク結合（2012年1月18日承認、アイファガン点眼液0.1%　CTD2.6.4.4）　〔66605〕</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Acheampong AA, et al.：Xenobiotica, 1996；26：1035-1055　〔66477〕</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">新家　眞　他：日本眼科学会雑誌, 2012；116：955-966　〔63393〕</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">第Ⅲ相試験（3-04試験）（2012年1月18日承認、アイファガン点眼液0.1%　CTD2.7.6.4）　〔66606〕</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">新家　眞　他：あたらしい眼科, 2012；29：679-686 〔66618〕</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">新家　眞　他：日本眼科学会雑誌, 2012；116：623-634 〔63174〕</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Burke J, et al.：Surv Ophthalmol, 1996；41（S-1）：S9-S18 〔66450〕</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">房水産生に及ぼす影響（2012年1月18日承認、アイファガン点眼液0.1% CTD 2.6.2.2）　〔66607〕</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Toris CB, et al.：Arch Ophthalmol, 1995；113：1514-1517 〔66451〕</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">正常眼圧ウサギにおける用量反応性（2012年1月18日承認、アイファガン点眼液0.1% CTD 2.6.2.2）　〔66608〕</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">参天製薬株式会社　製品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒530-8552（個別郵便番号）　大阪市北区大深町4-20</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-921-839　06-7664-8624</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">受付時間　9：00〜17：00（土・日・祝日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">参天アイケア株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区大深町4-20</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">参天製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区大深町4-20</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

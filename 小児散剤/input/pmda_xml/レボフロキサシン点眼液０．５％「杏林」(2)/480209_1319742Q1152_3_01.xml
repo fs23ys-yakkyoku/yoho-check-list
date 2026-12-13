@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319742-S0002" referenceOfPrecautionsForHandling="1319742-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319742Q1152_3_01</PackageInsertNo>
+  <CompanyIdentifier>480209</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回" created="1">
+      <YearMonth>2026-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">広範囲抗菌点眼剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">レボフロキサシン点眼液0.5％「杏林」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319742Q1152</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>LEVOFLOXACIN Ophthalmic Solution 0.5％“KYORIN”</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>れぼふろきさしんてんがんえき0.5％「きょーりん」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30800AMX00138000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2026-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">レボフロキサシン点眼液</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">レボフロキサシン</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分、オフロキサシン及びキノロン系抗菌剤に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1mL中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局レボフロキサシン水和物 5mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">塩化ナトリウム、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.2～6.8</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">1.0～1.1（生理食塩液に対する比）</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">微黄色～黄色澄明、無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">〈適応菌種〉<?enter?>本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、腸球菌属、ミクロコッカス属、モラクセラ属、コリネバクテリウム属、クレブシエラ属、エンテロバクター属、セラチア属、プロテウス属、モルガネラ・モルガニー、インフルエンザ菌、ヘモフィルス・エジプチウス（コッホ・ウィークス菌）、シュードモナス属、緑膿菌、ステノトロホモナス（ザントモナス）・マルトフィリア、アシネトバクター属、アクネ菌<?enter?>〈適応症〉<?enter?>眼瞼炎、涙嚢炎、麦粒腫、結膜炎、瞼板腺炎、角膜炎（角膜潰瘍を含む）、眼科周術期の無菌化療法</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤におけるメチシリン耐性黄色ブドウ球菌（MRSA）に対する有効性は証明されていないので、MRSAによる感染症が明らかであり、臨床症状の改善が認められない場合、速やかに抗MRSA作用の強い薬剤を投与すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1回1滴、1日3回点眼する。なお、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"> 紅斑、発疹、呼吸困難、血圧低下、眼瞼浮腫等の症状が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="514.57px">
+            <Col width="76.44px" />
+            <Col width="200.06px" />
+            <Col width="238.07px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眼刺激、結膜炎、眼のそう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">びまん性表層角膜炎等の角膜障害、眼痛、眼瞼炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹、発疹、そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">遮光して保存すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ウサギ眼組織内薬物移行動態</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">レボフロキサシン点眼液0.5%「杏林」とクラビット点眼液0.5%について、ウサギの左眼にはレボフロキサシン点眼液0.5%「杏林」を、右眼にはクラビット点眼液0.5%をそれぞれ50μL（レボフロキサシン水和物として0.25mg）点眼し、房水中のレボフロキサシン濃度を測定した。得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）について統計解析を行った結果、有意差は認められず、両製剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">レボフロキサシン水和物はニューキノロン系抗菌薬である。キノロン系及びニューキノロン系抗菌薬の作用機序は、細菌のDNAジャイレース（DNA複製時にらせん状のDNA鎖を一度切断し、その後再結合する酵素）の活性阻害によるDNAの複製阻害であり、殺菌的に作用する<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">実験的緑膿菌角膜感染症に対する治療効果</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">レボフロキサシン点眼液0.5%「杏林」とクラビット点眼液0.5%について、右眼に緑膿菌を接種したウサギに対し、菌接種6時間後から、1回50μL（レボフロキサシン水和物として0.25mg）、1日6回、3日間点眼し、感染症による角膜混濁のスコア判定を行ったところ、プラセボ（生理食塩液）と比較して両製剤とも同様の有意な治療効果が認められた。また、統計解析を行った結果、両製剤の治療効果に有意差は認められず、両製剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">レボフロキサシン水和物（Levofloxacin Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(3<Italic>S</Italic>)-9-Fluoro-3-methyl-10-(4-methylpiperazin-1-yl)-7-oxo-2,3-dihydro-7<Italic>H</Italic>-pyrido[1,2,3-<Italic>de</Italic>][1,4]benzoxazine-6-carboxylic acid hemihydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>20</Sub>FN<Sub>3</Sub>O<Sub>4</Sub>・1/2H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">370.38</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡黄白色～黄白色の結晶又は結晶性の粉末である。<?enter?>酢酸（100）に溶けやすく、水又はメタノールにやや溶けにくく、エタノール（99.5）に溶けにくい。<?enter?>0.1mol/L塩酸試液に溶ける。<?enter?>光によって徐々に暗淡黄白色になる。<?enter?>融点：約226℃（分解）</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480209_1319742Q1152_3_01_fig01.gif" scale="89" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は、遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器　5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">キョーリンリメディオ株式会社社内資料：<?enter?>レボフロキサシン点眼液0.5%「杏林」の生物学的同等性試験に関する資料</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">第十七改正日本薬局方解説書,廣川書店, 2016；C5957-C5961</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">キョーリンリメディオ株式会社　学術部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒920-0017　金沢市諸江町下丁287番地1</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-960189</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX 0120-189099</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">キョーリンリメディオ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県南砺市井波885番地<?enter?></Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">杏林製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都千代田区大手町一丁目3番7号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

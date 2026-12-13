@@ -1,0 +1,443 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" referenceOfPrecautionsForUse="2344004-S0001" referenceOfPrecautionsForHandling="2344004-T0001" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2344004X1186_1_08</PackageInsertNo>
+  <CompanyIdentifier>480034</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872344</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">制酸剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">炭酸水素ナトリウム「東海」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2344004X1186</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Sodium Bicarbonate</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>15900AMZ01015000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1955-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">炭酸水素ナトリウム</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">炭酸水素ナトリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20211012170820_1">
+        <Detail>
+          <Lang xml:lang="ja">ナトリウム摂取制限を必要とする患者（高ナトリウム血症、浮腫、妊娠高血圧症候群等）［ナトリウム貯留増加により、症状が悪化するおそれがある。］<HeaderRef ref="HDR_PMDA_UseInPregnant_20211012170820_7" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20211012170820_2">
+        <Detail>
+          <Lang xml:lang="ja">ヘキサミンを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中　日局炭酸水素ナトリウム1g</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、特異な塩味がある。<?enter?>湿った空気中で徐々に分解する。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">〈経口〉</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患における制酸作用と症状の改善<?enter?>胃・十二指腸潰瘍、胃炎（急・慢性胃炎、薬剤性胃炎を含む）、上部消化管機能異常（神経性食思不振、いわゆる胃下垂症、胃酸過多症を含む）</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">アシドーシスの改善、尿酸排泄の促進と痛風発作の予防</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+    <Detail>
+      <Lang xml:lang="ja">〈含嗽・吸入〉</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">上気道炎の補助療法（粘液溶解）</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈胃・十二指腸潰瘍、胃炎、上部消化管機能異常における制酸作用と症状の改善、アシドーシスの改善、尿酸排泄の促進と痛風発作の予防〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> 炭酸水素ナトリウムとして、通常、成人1日3～5gを数回に分割経口投与する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈含嗽、吸入〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">含嗽、吸入には1回量1～2％液100mLを1日数回用いる。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <Detail>
+        <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211012170820_3">
+          <Header>
+            <Lang xml:lang="ja">重篤な消化管潰瘍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">胃酸の二次的分泌（リバウンド現象） により症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211012170820_4">
+          <Header>
+            <Lang xml:lang="ja">心機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ナトリウムの貯留により症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211012170820_5">
+          <Header>
+            <Lang xml:lang="ja">肺機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211012170820_6">
+          <Header>
+            <Lang xml:lang="ja">低クロル性アルカローシス等の電解質失調のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">ナトリウムの貯留により症状が悪化するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20211012170820_7">
+          <Header>
+            <Lang xml:lang="ja">妊娠高血圧症候群の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。<HeaderRef ref="HDR_PMDA_ContraIndications_20211012170820_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20211012170820_8">
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions heading="fixing" id="HDR_Interactions">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations heading="fixing" id="HDR_ContraIndicatedCombinations">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミン（ヘキサミン静注液）<HeaderRef ref="HDR_PMDA_ContraIndications_20211012170820_2" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤はヘキサミンの効果を減弱させることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミンは酸性尿中でホルムアルデヒドとなり抗菌作用を発現するが、本剤は尿のpHを上昇させヘキサミンの効果を減弱させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations heading="fixing" id="HDR_PrecautionsForCombinations">
+      <PrecautionsForCombination>
+        <Instructions>
+          <Detail>
+            <Lang xml:lang="ja">本剤は制酸作用等を有しているので、他の薬剤の吸収・排泄にも影響を与えることがある。</Lang>
+          </Detail>
+        </Instructions>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">大量の牛乳、カルシウム製剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">milk-alkali syndrome（高カルシウム血症、高窒素血症、アルカローシス等）があらわれるおそれがあるので、観察を十分に行い、このような症状があらわれた場合には投与を中止すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序：代謝性アルカローシスが持続することにより、尿細管でのカルシウム再吸収が増加する。<?enter?>危険因子：高カルシウム血症、代謝性アルカローシス、腎機能障害のある患者。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="470px">
+            <Col width="106.72px" />
+            <Col width="347.28px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">代謝異常</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> アルカローシス、ナトリウム蓄積による浮腫等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 胃部膨満、胃酸の二次的分泌（リバウンド現象）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">速効性、全身性の制酸作用を示す。ただし、胃液のアルカリ化によるペプシンの失活及び発生したCO<Sub>2</Sub>（NaHCO<Sub>3</Sub>＋HCl→NaCl＋H<Sub>2</Sub>O＋CO<Sub>2</Sub>）により胃粘膜を刺激して二次的に胃液分泌を促す。また、粘液をアルカリ化することにより局所性の粘液溶解作用を示す。更に尿のpHをアルカリ性にし、尿酸の排泄を促進し、尿路結石を予防する<Sup>1)</Sup>。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">炭酸水素ナトリウム（Sodium Bicarbonate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Sodium Bicarbonate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">NaHCO<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">84.01</Lang>
+        </Detail>
+      </MolecularWeight>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書．廣川書店．2021：C-3131-C-3135</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">東海製薬株式会社　情報室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒454-0954　愛知県名古屋市中川区江松一丁目105番地</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 052-302-8501</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX 052-302-8503</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東海製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">愛知県名古屋市中川区江松一丁目105番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

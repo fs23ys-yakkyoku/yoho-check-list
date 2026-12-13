@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2529701-S0002" referenceOfPrecautionsForHandling="2529701-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2529701H1058_1_10</PackageInsertNo>
+  <CompanyIdentifier>790005</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2022-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2021-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872529</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">卵胞ホルモン製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">エストリール腟錠0.5mg</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2529701H1058</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>ESTRIEL Vaginal Tablets 0.5mg</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>えすとりーるちつじょう0.5mg</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX01387000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1961-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">エストリオール</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">エストロゲン依存性悪性腫瘍（例えば、乳癌、子宮内膜癌）及びその疑いのある患者［腫瘍の悪化あるいは顕性化を促すことがある。］<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail modified="今回">
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中　日局　エストリオール</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">0.5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">酒石酸、炭酸水素ナトリウム、バレイショデンプン、ステアリン酸マグネシウム、乳糖水和物</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <IdCode>
+              <Lang xml:lang="ja">MO204</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色のだ円形の素錠（発泡腟錠）</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">外形（mm）</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja"><InlineGraphic gfname="790005_2529701H1058_1_10_fig01.jpg" scale="100" /></Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">重量（mg）</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">300</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">腟炎（老人、小児及び非特異性）、子宮頸管炎並びに子宮腟部びらん</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">エストリオールとして、通常成人1日1回0.5～1.0mgを腟内に挿入する。なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">定期的に婦人科的検査（乳房を含めて）等を実施すること。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" /></Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">乳癌の既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">乳癌が再発するおそれがある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">乳癌家族素因が強い患者、乳房結節のある患者、乳腺症の患者又は乳房レントゲン像に異常がみられた患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が増悪するおそれがある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">未治療の子宮内膜増殖症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">子宮内膜増殖症は細胞異型を伴う場合がある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">子宮筋腫のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">子宮筋腫の発育を促進するおそれがある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">子宮内膜症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が増悪するおそれがある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">骨成長が終了していない可能性がある患者、思春期前の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">骨端の早期閉鎖、性的早熟をきたすおそれがある。<HeaderRef ref="HDR_PediatricUse" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPregnant_1" heading="free">
+          <Detail modified="今回">
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。経口投与による動物実験（ラット）において、着床障害が認められている。<HeaderRef ref="HDR_ContraIndications_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPregnant_2" heading="free">
+          <Detail modified="今回">
+            <Lang xml:lang="ja">卵胞ホルモン剤を妊娠動物（マウス）に投与した場合、児の成長後、腟上皮及び子宮内膜の癌性変性を示唆する結果が報告されている<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。また、新生児（マウス）に投与した場合、児の成長後、腟上皮の癌性変性を認めたとの報告がある<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja"><HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" /></Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック（頻度不明）、アナフィラキシー（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発疹、潮紅、呼吸困難、血圧低下等の異常が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">血栓症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">長期連用により、血栓症が起こることが報告されている。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="581.07px">
+            <Col width="117.67px" />
+            <Col width="463.40px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">乳房</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">乳房痛、乳房緊満感等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は腟内に投与させること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">生理的月経の発現に障害を及ぼすような投与を避けること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">卵胞ホルモン剤を長期間（約1年以上）使用した閉経期以降の女性では、子宮内膜癌を発生する危険度が対照群の女性に比較して高く、この危険度の上昇は使用期間、使用量と相関性があることを示唆する疫学調査の結果が報告されている<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">エストリオールは、エストラジオールの代謝産物で、エストロゲン作用を示す<ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">子宮及び腟に対する作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">子宮体部に対するエストリオールの作用はエストラジオールに比べてはるかに弱いのに対し<ReferenceBookRef ref="DOC_08" />（ラット）、頸管粘液の分泌増加や子宮口開大等の作用は強く、エストラジオールが主として子宮体部に作用するのに対し、エストリオールは子宮頸部及び腟に選択的に作用する<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />（女性患者）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">エストリオールはエストロゲンの分泌不足による腟の自浄作用の低下を回復させ、腟粘膜細胞の角化を促進し、炎症に対する腟の抵抗力を強める<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">エストリオールは他のエストロゲンとともに少量用いると、相手のエストロゲン作用を抑制する“anti-estrogenic”作用を有する<ReferenceBookRef ref="DOC_12" />（マウス）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">エストリオール（Estriol）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Estra-1,3,5(10)-triene-3,16α,17β-triol</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>24</Sub>O<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">288.38</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail modified="前回">
+          <Lang xml:lang="ja">白色の結晶性の粉末で、においはない。メタノールにやや溶けにくく、エタノール（99.5）に溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="790005_2529701H1058_1_10_fig02.jpg" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">281～286℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">SP：100錠（10錠×10）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">安田佳子 他：医学のあゆみ. 1976；98（8）：537-538</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">安田佳子 他：医学のあゆみ. 1976；99（8）：611-612</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">守　隆夫：医学のあゆみ. 1975；95（11）：599-602</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Ziel, H. K. et al.：N. Engl. J. Med. 1975；293（23）：1167-1170</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Smith, D. C. et al.：N. Engl. J. Med. 1975；293（23）：1164-1167</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Mack, T. M. et al.：N. Engl. J. Med. 1976；294（23）：1262-1267</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021. C－859-863</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Sealey, J. L. et al.：Endocrinology. 1941；29：356-362</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Puck, A. et al.：Dtsch. Med. Wochenschr. 1957；82（44）：1864-1866</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Puck, A. et al.：Geburtshilfe Frauenheilkd. 1958；18（8）：998-1003</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">梅原千治 他：ステロイドホルモン Ⅲ 卵胞ホルモン. 南江堂；1966. 175</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Wicks, A. E. et al.：Proc. Soc. Exp. Biol. Med. 1956；93（2）：270-273</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">持田製薬株式会社　くすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">東京都新宿区四谷1丁目7番地　〒160-8515</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 03-5229-3906　 0120-189-522<?enter?>FAX 03-5229-3955</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">持田製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都新宿区四谷1丁目7番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,795 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319767-S0001" referenceOfPrecautionsForHandling="1319767-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319767Q1020_1_02</PackageInsertNo>
+  <CompanyIdentifier>380086</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回" created="1">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1 版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ドライアイ治療剤（TRPV1<Sup>※</Sup>拮抗薬）<?enter?>※ Transient receptor potential cation channel subfamily V member 1</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">アバレプト懸濁性点眼液0.3%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319767Q1020</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>AVAREPT OPHTHALMIC SUSPENSION 0.3%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>あばれぷとけんだくせいてんがんえき0.3%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30700AMX00260</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2026-04</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">上向き・室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">モツギバトレプ</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中 モツギバトレプ</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">3mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">チロキサポール、メチルセルロース、ホウ酸、塩化亜鉛、ホウ砂</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">7.2～7.7</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">生理食塩液に対する比：0.9～1.1</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">振り混ぜるとき、白色の無菌水性懸濁性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ドライアイ</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1回1滴、1日4回点眼する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20251223113957_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の点眼後、一時的に目がかすむことがあるので、機械類の操作や自動車等の運転には注意させること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_2">
+        <Detail>
+          <Lang xml:lang="ja">TRPV1拮抗薬は、血漿中薬物濃度依存的に、重度の発熱を含む体温上昇及び熱痛知覚閾値上昇等の温度覚の異常を引き起こす可能性がある。特に小児等を含む低体重の患者では、本剤投与時に血漿中モツギバトレプ濃度が上昇する可能性があるので、これらの患者に投与する場合にはリスクとベネフィットを十分に考慮すること。また、熱痛知覚閾値上昇により、熱源に気づかずに低温熱傷を含む熱傷に至る可能性があるので、熱源によって低温熱傷を含む熱傷が生じることを理解し、温度覚の異常があらわれた場合でも熱源を避けることができる患者であることを確認すること。<HeaderRef ref="HDR_PediatricUse_2" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_5" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_6" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <Detail>
+        <Lang xml:lang="ja">肝機能障害のある患者に本剤を投与した場合の薬物動態は検討されていない。<HeaderRef ref="HDR_Excretion" /></Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20251223113957_3">
+          <Detail>
+            <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PediatricUse_2">
+          <Detail>
+            <Lang xml:lang="ja">保護者等に対し、温度覚の異常に関するリスクを十分に理解させ、体温を慎重に確認するとともに、熱傷を負うおそれのある熱源に誤って近づかないように対策を講じるよう指導すること。<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_5" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_6" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">一般に高齢者では生理機能等が低下している。<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_5" />,<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_6" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="392px">
+            <Col width="44.38px" />
+            <Col width="75.63px" />
+            <Col width="135.1px" />
+            <Col width="108.89px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眼部冷感、霧視</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">アレルギー性結膜炎、角膜びらん、眼そう痒症、眼の異常感、眼の異物感、眼部不快感、流涙増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">眼部熱感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口の錯感覚</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">アレルギー性鼻炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">冷感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">温度覚鈍麻、体温上昇、熱感、異常感覚、ほてり</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20251223114511_7">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">使用時、キャップを閉じたままよく振ってからキャップを開けて点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1～5分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤は、保管の仕方によっては振り混ぜても粒子が分散しにくくなる場合があるので、開栓前までは上向きに保管すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_5">
+          <Detail>
+            <Lang xml:lang="ja">モツギバトレプを単回経口投与した海外臨床試験において血漿中モツギバトレプ濃度依存的な体温上昇及び熱痛知覚閾値上昇が認められている<ReferenceBookRef ref="DOC_01" />。<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PediatricUse_2" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20251223113957_6">
+          <Detail>
+            <Lang xml:lang="ja">他のTRPV1拮抗薬を経口投与したとき、ときに40℃に至る体温上昇が認められたとの報告がある<ReferenceBookRef ref="DOC_02" />。<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PediatricUse_2" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">ドライアイ患者の両眼に0.03%、0.1%、0.3%又は1%モツギバトレプ懸濁性点眼液<CommentRef ref="TBLFN_01" />を1滴ずつ単回点眼したとき（各コホート順に6、6、5及び4例）、血漿中モツギバトレプ濃度は投与後3 ～12時間で最高濃度に達し、その後緩やかに低下又は同程度の濃度で推移した。C<Sub>max</Sub>及びAUC<Sub>0-last</Sub>は、概ね用量依存的に増加し、0.3%モツギバトレプ懸濁性点眼液を点眼したときのC<Sub>max</Sub>及びAUC<Sub>0-last</Sub>の平均値はそれぞれ0.102ng/mL及び0.854ng · h/mLであった<ReferenceBookRef ref="DOC_03" />（外国人データ）。</Lang>
+      </Detail>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">ドライアイ患者の両眼に0.3%又は1%モツギバトレプ懸濁性点眼液<CommentRef ref="TBLFN_01" />を1回1滴、1日4回、28日間反復点眼したとき、日本人（6例）と外国人（6例）で投与後2、4及び8日のC<Sub>trough</Sub>に大きな差は認められなかった<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表　モツギバトレプ懸濁性点眼液を反復投与後2、4 及び8日のC<Sub>trough</Sub></Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="0%">
+          <Col width="20%" />
+          <Col width="20.45%" />
+          <Col width="19.54%" />
+          <Col width="20%" />
+          <Col width="20%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja">C<Sub>trough</Sub><?enter?>（ng/mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">0.3%</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">1 %</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">日本人<?enter?>（ 6 例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">外国人<?enter?>（ 6 例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">日本人<?enter?>（ 6 例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">外国人<?enter?>（ 6 例）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後2 日</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.521±0.397</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.691±0.432</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.12±0.75</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.84±0.87</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後4 日</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.923±0.827</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.04±0.45</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.98±1.84</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2.61±1.36</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後8 日</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.48±0.98</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.16±0.39</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">3.31±2.95</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">4.13±2.33</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">平均値±標準偏差</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">白色ラット及び有色ラットに<Sup>14</Sup>C-モツギバトレプを3mg/kgの用量で単回経口投与したとき、ほとんどの組織中放射能濃度は、両者で同程度であったことから、メラニン含有組織に対して強い親和性を有さないことが示唆された<ReferenceBookRef ref="DOC_04" />。ヒト血漿におけるモツギバトレプの平均タンパク結合率（モツギバトレプ濃度：1～100μmol/L）は99.33%であった<ReferenceBookRef ref="DOC_05" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ヒト肝細胞を用いた代謝反応において、主要代謝物は2 種類の一水酸化体及び一水酸化ケトン体であると推定された<ReferenceBookRef ref="DOC_06" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラット及びイヌに、それぞれ3mg/kg及び5mg/kgの<Sup>14</Sup>C-モツギバトレプを単回経口投与したとき、投与168時間後までに排泄された放射能の投与量に対する割合は、糞中に86.0%及び83.1%、尿中に3.8%及び4.9%であった。また、イヌに1mg/kgの<Sup>14</Sup>C-モツギバトレプを単回静脈内投与したとき、投与約48時間後までに排泄された放射能の投与量に対する割合は、糞中に75.3%、尿中に4.1%であったことから、モツギバトレプは胆汁を介して糞中に排泄されると考えられた<ReferenceBookRef ref="DOC_07" />。<HeaderRef ref="HDR_PatientsWithHepaticImpairment" /></Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認された濃度は0.3%である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相比較試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ドライアイ患者536例を対象にプラセボを対照とした無作為化二重遮蔽並行群間比較試験で、本剤又はプラセボを両眼に1回1滴、1日4回、8週間点眼した。その結果、主要評価項目である投与4週後のドライアイQOL質問票（DEQS）合計スコア<CommentRef ref="TBLFN_02" />のベースラインからの変化量で本剤群のプラセボ群に対する優越性が検証された<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表　投与4週後のDEQS合計スコアのベースラインからの変化量（FAS）</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="100%">
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ベースラインからの変化量<Sup>a）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">プラセボ群との差<Sup>a）</Sup><?enter?>p値<Sup>a）, b）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">本剤群<?enter?>（268例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">－16.76<?enter?>［－18.40, －15.12］</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja">－2.40<?enter?>［－4.72, －0.07］<?enter?>p=0.0433</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">プラセボ群<?enter?>（267例）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">－14.36<?enter?>［－16.01, －12.72］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">最小二乗平均値［95%信頼区間］<?enter?>a）投与群、来院、投与群と来院の交互作用を固定効果、治療期開始時のDEQS合計スコアを共変量、時点間の共分散構造に無構造を仮定したMMRM<?enter?>b）有意水準両側5%</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja">本剤群の副作用は269例中15例（5.6%）に認められ、主な副作用は冷感6例（2.2%）、眼部冷感3例（1.1%）、霧視3例（1.1%）であった。 <Comment id="TBLFN_02"><Lang xml:lang="ja">ドライアイQOL質問票（DEQS）は、目の症状、日常生活への影響に関する15項目の質問で構成される。総合的なQOL障害度は合計スコアで評価され、スコアが高いほど状態が悪いことを示す。</Lang></Comment></Lang>
+      </Detail>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">モツギバトレプは三叉神経節細胞、角膜上皮細胞、T細胞のTRPV1を阻害することでドライアイに伴う自覚症状及び他覚所見を改善すると考えられる<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">TRPV1阻害作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">モツギバトレプはヒト及びラットTRPV1に対して阻害活性（IC<Sub>50</Sub>=0.6635nmol/L及び0.4588nmol/L）を示した<ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">瞬目回数増加の抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">乾燥環境で誘発されるドライアイモデルラットの瞬目回数の増加を、モツギバトレプ懸濁液は単回点眼投与30分後に抑制し、その効果は0.1～1.0%の範囲で用量依存的であった<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">角膜上皮障害改善作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">0.3%モツギバトレプ懸濁液を1日4回、14日間点眼投与することでドライアイモデルラットの角膜上皮障害が改善した<ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">モツギバトレプ（Motugivatrep）〔JAN〕</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>E</Italic>)-<Italic>N</Italic>-[(7<Italic>R</Italic>)-7-Hydroxy-5,6,7,8-tetrahydronaphthalen-1-yl]-2-[7-(trifluoromethyl)-2,3-dihydro-4<Italic>H</Italic>-1-benzopyran-4-ylidene]acetamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>22</Sub>H<Sub>20</Sub>F<Sub>3</Sub>NO<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">403.39</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">モツギバトレプは白色の粉末である。<?enter?>エタノール（99.5）にやや溶けにくく、アセトニトリルに溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="380086_1319767Q1020_1_F19_202512.jpg" scale="60" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約234℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+    </Detail>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器 5mL×10、5mL×50</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：第Ⅰ相経口投与試験（承認年月日：2025年12月22日、CTD2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Kort ME, et al.：Prog Med Chem, 2012；51：57-70</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：海外第Ⅰ/Ⅱ相試験（承認年月日：2025年12月22日、CTD2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：ラットにおける単回経口投与後の全身分布（承認年月日：2025年12月22日、CTD2.6.4.4）</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">社内資料：血漿タンパク結合（承認年月日：2025年12月22日、CTD2.6.4.4）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料：肝細胞を用いた<Italic>in vitro</Italic>代謝物検索（承認年月日：2025年12月22日、CTD2.6.4.1）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料：ラット及びイヌにおける排泄（承認年月日：2025年12月22日、CTD2.6.4.6）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">社内資料：国内第Ⅲ相比較試験（承認年月日：2025年12月22日、CTD2.7.6.3）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">社内資料：三叉神経節細胞に対する作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">社内資料：ヒト角膜上皮細胞に対する作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">社内資料：T細胞に対する作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">社内資料：ヒト及びラットTRPV1発現細胞に対する作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">社内資料：ドライアイモデルラットに対する瞬目回数増加の抑制作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">社内資料：ドライアイモデルラットに対する他覚所見改善作用（承認年月日：2025年12月22日、CTD2.6.2.2）</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">千寿製薬株式会社　カスタマーサポート室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-0048　大阪市中央区瓦町三丁目1番9号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-069-618　FAX 06-6201-0577</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">受付時間　9：00～17：30（土、日、祝日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２５.保険給付上の注意-->
+  <AttentionOfInsurance id="HDR_AttentionOfInsurance" heading="fixing">
+    <ContentOfAttentionOfInsurance>
+      <Detail>
+        <Lang xml:lang="ja">本剤は新医薬品であるため、厚生労働省告示第107号（平成18年3月6日付）に基づき、2027年3月末日までは、投薬は1回14日分が限度とされている。</Lang>
+      </Detail>
+    </ContentOfAttentionOfInsurance>
+  </AttentionOfInsurance>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">千寿製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区瓦町三丁目1番9号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

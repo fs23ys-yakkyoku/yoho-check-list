@@ -1,0 +1,691 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1249009F1465_1_04</PackageInsertNo>
+  <CompanyIdentifier>400278</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回" />
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871249</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">γ-系筋緊張・循環改善剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">エペリゾン塩酸塩錠50mg「TCK」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1249009F1465</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>EPERISONE HYDROCHLORIDE Tablets 「TCK」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>えぺりぞんえんさんえんじょう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22700AMX00271000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1990-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">エペリゾン塩酸塩錠</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230620092951_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">エペリゾン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">結晶セルロース、トウモロコシデンプン、ヒドロキシプロピルセルロース、ステアリン酸マグネシウム、白糖、炭酸カルシウム、タルク、ポリオキシエチレンポリオキシプロピレングリコール、アラビアゴム末、ゼラチン、酸化チタン、カルナウバロウ</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">糖衣錠</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色</Lang>
+            </ColorTone>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="400278_1249009F1465_1_fig01.gif" />
+                </Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="400278_1249009F1465_1_fig02.gif" />
+                </Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="400278_1249009F1465_1_fig03.gif" />
+                </Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">7.4mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">4.3mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">175mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">
+                <InlineGraphic gfname="400278_1249009F1465_1_fig04.gif" />
+              </Lang>
+            </IdCode>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患による筋緊張状態の改善</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">頸肩腕症候群、肩関節周囲炎、腰痛症</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患による痙性麻痺</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">脳血管障害、痙性脊髄麻痺、頸部脊椎症、術後後遺症（脳・脊髄腫瘍を含む）、外傷後遺症（脊髄損傷、頭部外傷）、筋萎縮性側索硬化症、脳性小児麻痺、脊髄小脳変性症、脊髄血管障害、スモン（SMON）、その他の脳脊髄疾患</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常成人には1日量として3錠を3回に分けて食後に経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <Detail>
+      <Lang xml:lang="ja">本剤投与中に脱力感、ふらつき、眠気等が発現することがあるので、その場合には減量又は休薬すること。なお、本剤投与中の患者には自動車の運転など危険を伴う機械の操作には従事させないように注意すること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230620092951_2">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で乳汁中へ移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">生理機能が低下しているので減量するなど注意すること。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions heading="fixing" id="HDR_Interactions">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations heading="fixing" id="HDR_PrecautionsForCombinations">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">メトカルバモール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">類似薬のトルペリゾン塩酸塩で、眼の調節障害があらわれたとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明である。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents heading="fixing" id="HDR_SeriousAdverseEvents">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230620092951_3">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発赤、瘙痒感、蕁麻疹、顔面等の浮腫、呼吸困難等の異常が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230620092951_4">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、紅斑、水疱、瘙痒感、眼充血、口内炎等の症状が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">全身症状</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST、ALT、Al-Pの上昇等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">蛋白尿、BUNの上昇等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">貧血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">瘙痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">多形滲出性紅斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気、不眠、頭痛、四肢のしびれ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">体のこわばり、四肢のふるえ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐、食欲不振、胃部不快感、腹痛、下痢、便秘、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口内炎、腹部膨満感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">尿閉、尿失禁、残尿感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">脱力感、ふらつき、全身倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">筋緊張低下、めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ほてり</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発汗、浮腫、動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">しゃっくり</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は製造販売後調査を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics heading="fixing" id="HDR_Pharmacokinetics">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja"> 生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> エペリゾン塩酸塩錠50mg「TCK」とミオナール錠50mgを、クロスオーバー法によりそれぞれ1錠（エペリゾン塩酸塩50mg）健康成人男子に絶食単回経口投与して血清中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、Cmax）について95％信頼区間法にて統計解析を行った結果、±20％の範囲内であり、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja" />
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">判定パラメータ</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">参考パラメータ</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">AUC<Sub>0→8hr</Sub><?enter?>(ng・hr/mL)</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">Cmax<?enter?>(ng/mL)</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">Tmax<?enter?>(hr)</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>(hr)</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">エペリゾン塩酸塩錠50mg「TCK」</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">5.83±2.46</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2.25±1.34</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.75±0.43</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.65±0.31</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ミオナール錠50mg</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">5.95±2.55</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2.37±1.22</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.61±0.35</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.62±0.41</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">（Mean±S.D.，n=14）</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <Graphic>
+        <GraphicBody gfname="400278_1249009F1465_1_fig05.gif" />
+      </Graphic>
+      <Detail>
+        <Lang xml:lang="ja">血清中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+      </Detail>
+    </BloodLevel>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">脊髄において単及び多シナプス反射を抑制すると共に、γ-運動ニューロンの自発発射を減少させ、筋紡錘の感度を低下させることで、メフェネシンよりも強力な骨格筋弛緩作用を発揮する。また、中脳毛様体及び後部視床下部を介する脳波覚醒反応を抑制する作用や、血管平滑筋のCa<Sup>2+</Sup>チャネル遮断や交感神経活動の抑制を介して、皮膚・筋や脳への血流量を増大させる作用もある。脊髄レベルにおける鎮痛作用も有する<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">エペリゾン塩酸塩（Eperisone Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>RS</Italic> )-1-(4-Ethylphenyl)-2-methyl-3-piperidin-1-ylpropan-1-one monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>17</Sub>H<Sub>25</Sub>NO・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">295.85</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。<?enter?>水、メタノール又は酢酸（100）に溶けやすく、エタノール（99.5）にやや溶けやすい。<?enter?>メタノール溶液（1→100）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400278_1249009F1465_1_fig06.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約167℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アルミニウム袋開封後は防湿して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠（10錠×10）<?enter?>1,000錠（10錠×100）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">第十八改正 日本薬局方解説書．廣川書店．2021：C1040-C1043.</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">辰巳化学株式会社　薬事・学術課</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒921-8164　金沢市久安3丁目406番地</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　076-247-2132<?enter?>FAX　076-247-5740</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">辰巳化学株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">金沢市久安3丁目406番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

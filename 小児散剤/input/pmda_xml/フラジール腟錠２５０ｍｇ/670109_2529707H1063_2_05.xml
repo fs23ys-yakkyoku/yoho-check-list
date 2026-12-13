@@ -1,0 +1,494 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2529707-S0001" referenceOfPrecautionsForHandling="2529707-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2529707H1063_2_05</PackageInsertNo>
+  <CompanyIdentifier>670109</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-07</YearMonth>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-11</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872529</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗トリコモナス剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">フラジール腟錠250mg</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2529707H1063</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Flagyl vaginal tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX00666</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1961-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">メトロニダゾール</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">既往に本剤の成分に対する過敏症を起こした患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中　日局 メトロニダゾール</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">250mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">酒石酸、ホウ酸、酒石酸水素カリウム、炭酸水素ナトリウム、コムギデンプン、メチルセルロース、タルク</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="670109_2529707H1063_fig01.gif" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <OtherSize>
+                <SizeDetail>
+                  <Lang xml:lang="ja">直径　約15.0mm<?enter?>厚さ　約4.0mm</Lang>
+                </SizeDetail>
+              </OtherSize>
+            </Size>
+            <IdCode>
+              <Lang xml:lang="ja">FJ761</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色円形の錠剤で水によって発泡する。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">重量</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">約0.95g</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">トリコモナス腟炎</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">細菌性腟症</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Header>
+              <Lang xml:lang="ja">〈適応菌種〉</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">本剤に感性のペプトストレプトコッカス属、バクテロイデス・フラジリス、プレボテラ・ビビア、モビルンカス属、ガードネラ・バジナリス</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Header>
+              <Lang xml:lang="ja">〈適応症〉</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">細菌性腟症</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈トリコモナス腟炎〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">メトロニダゾールとして、通常成人1クールとして1日1回250mgを10～14日間腟内に挿入する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈細菌性腟症〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人にはメトロニダゾールとして、1日1回250mgを7～10日間腟内に挿入する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230710134308_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="15%" />
+            <Col width="35%" />
+            <Col width="50%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">生殖器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上又は頻度不明</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒感、腟壁充血等の局所刺激、局所の発赤</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">
+                  <Italic>Candida albicans</Italic>の出現</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230710134308_2">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤はPTPシートから取り出して腟内にのみ使用するよう指導すること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">2、4時間後に測定した血中濃度は、妊娠後期女性の1例の2時間値に2μg/mL以下が測定されただけで、その他は全く血中移行を認めなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">4時間後の健康女性10例の腟内残存率は70〜95%（平均83.0%）であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">4時間後に測定した尿中濃度は、健康女性8例において0～3μg/mL（平均1.13μg/mL）であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康女性12例、妊娠初期女性16例、妊娠後期女性10例、骨盤内性器感染女性9例を対象として、1日1回メトロニダゾール腟錠250mg（1錠）を腟内に挿入して生物学的定量法により体内移行を検討した。<?enter?>本剤は局所集中性が強く血中濃度、尿中排泄としてみるべきほどの移行を示さなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">トリコモナス腟炎に対する再評価結果における有効性評価対象例332例中、治癒率は97.9%（325例）であり、原虫再出現率は有効性評価対象例270例中、29.3%（79例）であった<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">メトロニダゾールは原虫又は菌体内の酸化還元系によって還元を受け、ニトロソ化合物（R-NO）に変化する。このR-NOが抗原虫作用及び抗菌作用を示す。また、反応の途中で生成したヒドロキシラジカルがDNAを切断し、DNAらせん構造の不安定化を招く<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Italic>Trichomonas vaginalis</Italic>に対し、抗原虫作用を示す<ReferenceBookRef ref="DOC_16" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">メトロニダゾール （Metronidazole）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-(2-Methyl-5-nitro-1<Italic>H</Italic>-imidazol-1-yl)ethanol</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>6</Sub>H<Sub>9</Sub>N<Sub>3</Sub>O<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">171.15</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶又は結晶性の粉末である。<?enter?>酢酸（100）に溶けやすく、エタノール（99.5）又はアセトンにやや溶けにくく、水に溶けにくい。<?enter?>希塩酸に溶ける。<?enter?>光によって黄褐色になる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="670109_2529707H1063_fig02.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">159～163℃</Lang>
+        </Detail>
+      </MeltingPoint>
+      <PartitionCoefficient>
+        <Detail>
+          <Lang xml:lang="ja">0.81 ［pH7.4、1-オクタノール/緩衝液］</Lang>
+        </Detail>
+      </PartitionCoefficient>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は湿気、光を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">60錠［6錠（PTP）×10］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">青河寛次 他：産婦人科の世界.1976； 28（3）： 231‐237</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">青河寛次：ファルマシア.1971； 7（3）： 205‐211</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">長峰敏治 他：臨床婦人科産科.1961；15（9）：769‐775</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">大川知之：日本産科婦人科学会雑誌.1962；14（11）：57‐66</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">松本道夫 他：臨床婦人科産科.1962；16（2）：151‐155</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">小森昭：産婦人科の世界.1962；14（3）：276‐277</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">伊藤敬 他：産科と婦人科.1963；30（10）：1273‐1278</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">野中正寛：産婦人科の世界.1963；15（3）：395‐398</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">辻　啓 他：新薬と臨床.1965；14（1）：63‐71</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">山田文夫：産科と婦人科.1963；38（9）：1136‐1144</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">飯田和質 他：北陸産科婦人科学会雑誌.1963；5（3‐4）：40‐42</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">富山忠彦 他：産婦中四会.1964；13（1）：11‐17</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Osato, MS.：Curr Pharm Des.2000；6（15）：1545‐1555</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">山本達男 他：日本臨牀.2005；63（S‐11）：376‐381</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Upcroft P,et al.：Clin Microbiol Rev.2001；14（1）：150‐164</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Jennison R F,et al.：J Clin Pathol.1961；14：431‐435</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">富士製薬工業株式会社　くすり相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒939-3515　富山県富山市水橋辻ヶ堂1515番地</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">（TEL） 0120-956-792<?enter?>（FAX） 076-478-0336</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">富士製薬工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市水橋辻ヶ堂1515番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

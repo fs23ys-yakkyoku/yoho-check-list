@@ -1,0 +1,597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2234001F1363_1_02</PackageInsertNo>
+  <CompanyIdentifier>300119</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872234</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">気道粘液溶解剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ブロムヘキシン塩酸塩錠4mg「サワイ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2234001F1363</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>BROMHEXINE HYDROCHLORIDE Tablets [SAWAI]</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぶろむへきしんえんさんえんじょう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22700AMX00050000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ブロムヘキシン塩酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1錠中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局ブロムヘキシン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">4mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ステアリン酸Mg、トウモロコシデンプン、乳糖、ポビドン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">素錠</Lang>
+            </Formulation>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="300119_2234001F1363_1_fig01.jpg" />
+                    <?enter?>
+                    <InlineGraphic gfname="300119_2234001F1363_1_fig02.jpg" />
+                    <?enter?>
+                    <InlineGraphic gfname="300119_2234001F1363_1_fig03.jpg" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">5.0mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">2.4mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約50mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">SW 120</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">下記疾患の去痰<?enter?>急性気管支炎、慢性気管支炎、肺結核、塵肺症、手術後</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常成人には、1回1錠（ブロムヘキシン塩酸塩として4mg）を1日3回経口投与する。<?enter?>なお、年齢・症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverse_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発疹、血管浮腫、気管支痙攣、呼吸困難、そう痒感等があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="295px">
+            <Col width="52.4px" />
+            <Col width="69.52px" />
+            <Col width="64.48px" />
+            <Col width="80.6px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心、食欲不振、胃部不快感、腹痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">下痢、嘔気、嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血痰</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）再評価結果を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">喀痰量の一時的増加を来し神経質な患者では不安感を訴えることがある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">動物実験で大量を長期間にわたり連続投与した場合に血清トランスアミナーゼ値の上昇することが報告されている。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ブロムヘキシン塩酸塩錠4mg「サワイ」とビソルボン錠4mgを健康成人男子にそれぞれ3錠<CommentRef ref="TBLFN_01" />（ブロムヘキシン塩酸塩として12mg）空腹時単回経口投与（クロスオーバー法）し、血漿中ブロムヘキシン濃度を測定した。得られた薬物動態パラメータ（AUC、Cmax）について統計解析を行った結果、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">各製剤3錠投与時の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12hr</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ブロムヘキシン塩酸塩錠4mg「サワイ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.07±3.62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0±0.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.7±2.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">30.69±10.23</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ビソルボン錠4mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.39±4.75</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.1±0.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.0±2.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">31.78±8.30</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D.）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="300119_2234001F1363_1_fig04.jpg" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度ならびにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。<?enter?><Comment id="TBLFN_01"><Lang xml:lang="ja">本剤の承認用量は1回4mgを1日3回である。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">経口投与した場合、各臓器へ分布したが、特に肺、肝、副腎皮質、眼窩内涙腺、腎及び血液に高濃度に認められた（ラッ卜）<ReferenceBookRef ref="DOC_02" />。胎児へはほとんど移行しなかった（マウス）<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人に経口投与した場合、120時間で88％が尿中に、4％が糞中に排泄される<ReferenceBookRef ref="DOC_03" />（外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">気道粘膜及び粘膜下気管腺の分泌を活性化し、漿液性分泌を増加させる。また、気管分泌細胞リソソーム顆粒から遊離されたリソソーム酵素の関与で酸性糖蛋白の線維網を溶解低分子化する。肺表面活性物質の分泌促進作用や繊毛運動亢進作用を有する<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">漿液性分泌増加作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">Perry及びBoydの方法により、漿液性分泌増加作用が認められている（ウサギ）<ReferenceBookRef ref="DOC_05" />。また、走査電子顕微鏡により形態学的に観察した試験で、気管支粘膜及び粘膜下気管腺の分泌が活性化し、漿液性分泌の増加が認められている（イヌ）<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">酸性糖蛋白溶解・低分子化作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">健康成人において、酸性糖蛋白の線維網が溶解低分子化することが顕微鏡下に認められている<ReferenceBookRef ref="DOC_07" />。この作用は、気管分泌細胞内で発現し、その機序は、リゾゾーム顆粒から遊離されたリゾゾーム酵素が関与すると考えられている（イヌ）<ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">肺表面活性物質の分泌促進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">肺胞Ⅱ型細胞内層状封入体（ラット）<ReferenceBookRef ref="DOC_09" />及び肺のリン脂質含量（ウサギ）<ReferenceBookRef ref="DOC_10" />の増加が認められている。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">繊毛運動亢進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">In vitroの試験で、気管繊毛のビート回数及び振幅を増大させることが認められている（イヌ）<ReferenceBookRef ref="DOC_11" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ブロムヘキシン塩酸塩（Bromhexine Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Amino-3,5-dibromo-<Italic>N</Italic>-cyclohexyl-<Italic>N</Italic>-methylbenzylamine monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>14</Sub>H<Sub>20</Sub>Br<Sub>2</Sub>N<Sub>2</Sub>・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">412.59</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末である。ギ酸に溶けやすく、メタノールにやや溶けにくく、水又はエタノール（95）に溶けにくい。飽和水溶液のpHは3.0～5.0である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="300119_2234001F1363_1_fig05.jpg" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約239℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">PTP：100錠（10錠×10）、1,000錠（10錠×100）<?enter?>バラ：1,000錠</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Kopitar, Z. et al.：Arzneimittelforschung, 1971；21：914-918</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Jauch, R. et al.：Arzneimittelforschung, 1975；25：1954-1958</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書, 廣川書店, 2021；C-5118-5122</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Engelhorn, R. et al.：Arzneimittelforschung, 1963；13：474-480</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">原田康夫他：耳鼻臨床, 1976；69：553-562</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Bruce, R. A. et al.：Br. J. Clin. Pract., 1968；22：289-292</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Takeda, H. et al.：Jpn. J. Pharmacol., 1983；33：455-461</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Gil, J. et al.：Respiration, 1971；28：438-456</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Wichert, P. V. et al.：Pneumonologie, 1971；144：323-327</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Yanaura, S. et al.：Jpn. J. Pharmacol., 1981；31：957-965</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">沢井製薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒532-0003　大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail modified="今回">
+          <Lang xml:lang="ja">TEL：0120-381-999　FAX：06-7708-8966</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">沢井製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

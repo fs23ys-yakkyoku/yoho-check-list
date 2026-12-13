@@ -1,0 +1,762 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="6290702-S0001" referenceOfPrecautionsForHandling="6290702-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6290702Q1037_1_02</PackageInsertNo>
+  <CompanyIdentifier>202742</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回" created="1">
+      <YearMonth>2025-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87629</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">爪白癬治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">エフィナコナゾール爪外用液10%「科研」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6290702Q1037</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Efinaconazole Topical Solution「KAKEN」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>えふぃなこなぞーるつめがいようえき10%「かけん」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30600AMX00026</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2025-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">エフィナコナゾール</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中エフィナコナゾール100mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">デカメチルシクロペンタシロキサン、アジピン酸ジイソプロピル、乳酸アルキル（C12-C15）、ジブチルヒドロキシトルエン、無水クエン酸、エデト酸ナトリウム水和物、エタノール</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">外用液剤</Lang>
+            </Formulation>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">外観</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～微黄色澄明の液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">皮膚糸状菌（トリコフィトン属）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">爪白癬</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20220304140536_1">
+        <Detail>
+          <Lang xml:lang="ja">直接鏡検又は培養等に基づき爪白癬であると確定診断された患者に使用すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_EfficacyRelatedPrecautions_2">
+        <Detail>
+          <Lang xml:lang="ja">重症患者における本剤の有効性及び安全性は確認されていない。<HeaderRef ref="HDR_EfficacyAndSafety_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1日1回罹患爪全体に塗布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <Detail>
+      <Lang xml:lang="ja">本剤を長期間使用しても改善が認められない場合は使用中止を考慮するなど、漫然と長期にわたって使用しないこと（48週を超えて使用した場合の有効性・安全性は確立していない）。</Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット皮下投与）で乳汁中へ移行することが報告されている<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした国内臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="40%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">適用部位<?enter?>（投与部位）</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.10～1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚炎、水疱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">紅斑、腫脹、疼痛、そう痒、皮膚剥脱、異常感覚、爪甲脱落、変色、湿疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">鼻咽頭炎、頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PrecautionsForApplication_OtherInformation_1">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し、次の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤は抗真菌薬のため、新しい爪が伸びてこない限り、一旦変色した爪所見を回復させるものではない。このため、治療には相応の期間（爪が生えかわるまでの期間）が必要になること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">爪白癬の原因菌は爪甲及びその下の皮膚に存在するため、この部位に薬剤が行きわたるよう皮膚との境界部も含め爪全体に十分に塗布し、周囲の皮膚に付着した薬剤は拭き取ること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">適用部位周辺に傷口がある場合には注意して使用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">爪白癬の罹患爪以外には使用しないこと。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">治療中の爪には化粧品等を使用しないこと。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">眼科用として角膜、結膜には使用しないこと。誤って眼に入った場合には、直ちによく水洗すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">保存及び使用の際には火気を避けること。<HeaderRef ref="HDR_PMDA_PrecautionsForHandling_20220304140536_6" /></Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">日本人健康成人の背部皮膚表面にエフィナコナゾール56.9mgを単回投与（48時間貼付）したとき、最高血漿中濃度は0.684±0.204ng/mL、最高血漿中濃度到達時間は22.4±4.9時間、消失半減期は算出できなかった<ReferenceBookRef ref="DOC_02" />。<?enter?>また、日本人爪真菌症患者を対象として、趾爪10個全てに本剤を1日1回就寝前に28日間塗布したところ、爪中濃度は5,961±3,895μg/gであった。28日間連日投与後の血漿中濃度は1.350±1.226ng/mLであった<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </BloodLevel>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国際共同第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">感染面積が20～50%の爪真菌症患者870例（日本人患者243例を含む）を対象に、本剤又は基剤を感染趾爪に1日1回48週間塗布する無作為化二重盲検並行群間比較試験を実施した。52週目の完全治癒率は、以下のとおりであり、本剤群と基剤群との対比較において、統計学的に有意な差が認められた<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">52週目の完全治癒率</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="25%" />
+              <Col width="25%" />
+              <Col width="25%" />
+              <Col width="25%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" />
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">基剤群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">群間差［95%信頼区間］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">全体</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">17.8%<?enter?>（117/656例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.3%<?enter?>（7/214例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.6［10.8,18.3］% <CommentRef ref="TBLFN_01" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">日本</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">28.8%<?enter?>（53/184例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.9%<?enter?>（7/59例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.9［6.4,27.5］%</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">完全治癒率：感染面積0%かつ真菌学的治癒（KOH直接鏡検と真菌培養検査がともに陰性）の割合<Comment id="TBLFN_01"><Lang xml:lang="ja">p&lt;0.001,解析センターを層とするCochran-Mantel-Haenszel検定</Lang></Comment></Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は本剤群で7.5%（49/653例）であった。主な副作用は適用部位にみられ、皮膚炎3.4%（22/653例）、水疱1.8%（12/653例）、紅斑0.8%（5/653例）、そう痒、異常感覚各0.6%（4/653例）、腫脹、疼痛、皮膚剥脱各0.5%（3/653例）等であった。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">海外第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">感染面積が20～50%の爪真菌症患者781例を対象に、本剤又は基剤を感染趾爪に1日1回48週間塗布する無作為化二重盲検並行群間比較試験を実施した。52週目の完全治癒率は、以下のとおりであり、本剤群と基剤群との対比較において、統計学的に有意な差が認められた<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">52週目の完全治癒率</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">基剤群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">群間差［95%信頼区間］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.2%<?enter?>（88/580例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.5%<?enter?>（11/201例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.7［5.4,14.0］% <CommentRef ref="TBLFN_03" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">完全治癒率：感染面積0%かつ真菌学的治癒（KOH直接鏡検と真菌培養検査がともに陰性）の割合<Comment id="TBLFN_03"><Lang xml:lang="ja">p&lt;0.001,解析センターを層とするCochran-Mantel-Haenszel検定</Lang></Comment></Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は本剤群で5.1%（29/574例）であった。主な副作用は適用部位にみられ、水疱1.0%（6/574例）、皮膚炎、紅斑、腫脹、疼痛、皮膚剥脱各0.7%（4/574例）、そう痒、異常感覚、爪甲脱落各0.5%（3/574例）等であった。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">皮膚刺激性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">日本人健康成人を対象としたパッチテストで塗布局所の皮膚刺激性を検討した結果、軽度な皮膚刺激性がみられた<ReferenceBookRef ref="DOC_02" />。<?enter?>また、外国人健康成人を対象として接触感作性を検討した結果、接触感作の誘導はみられなかった<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">エフィナコナゾールは、真菌細胞膜のエルゴステロール生合成経路上におけるラノステロールの14位メチル基の脱メチル化反応を阻害し、抗真菌作用を発揮する<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗真菌作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">抗真菌活性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">エフィナコナゾールは<Italic>Trichophyton rubrum</Italic>や<Italic>Trichophyton mentagrophytes</Italic>に対して抗真菌活性を示した<ReferenceBookRef ref="DOC_10" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">菌種</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">株数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">MIC<Sub>50</Sub>/MIC<Sub>90</Sub>（μg/mL）<?enter?>（最小～最大）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <Italic>T.rubrum</Italic>
+                    </Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">130</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.002/0.008<?enter?>（0.001～0.015）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <Italic>T.mentagrophytes</Italic>
+                    </Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">129</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.004/0.015<?enter?>（0.001～0.03）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">また、上記以外の<Italic>Trichophyton</Italic>属の皮膚糸状菌に対しても抗真菌活性を示した（MIC：0.0039～0.063μg/mL）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">実験的爪白癬に対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>T.mentagrophytes</Italic>によるモルモット爪白癬モデルに、エフィナコナゾ－ル10%液剤を1日1回4週間反復爪塗布したところ、感染無処置対照群に比べて有意な爪中菌数の減少を示した<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">爪における抗真菌活性作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">爪中及び爪甲下での抗真菌活性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト爪を用いた<Italic>in vitro</Italic>試験において、爪中や爪甲下で増殖する<Italic>T.rubrum</Italic>に対して、爪上面への塗布により有意な菌数の減少を示した<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ケラチン親和性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">爪の主成分であるケラチンに対するエフィナコナゾールの親和性を検討した結果、吸着率は添加量に対し85.7%、遊離率は吸着量に対し46.0%であった。<?enter?>一方、同様の方法で検討したアモロルフィン塩酸塩、シクロピロクス オラミン、テルビナフィン塩酸塩及びイトラコナゾールの吸着率は98.1～99.5%、遊離率は1.7～6.9%であった<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤耐性</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">エフィナコナゾール存在下で12代継代培養した<Italic>T.rubrum</Italic>は感受性を示した<ReferenceBookRef ref="DOC_13" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">エフィナコナゾール（Efinaconazole）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（2<Italic>R</Italic>,3<Italic>R</Italic>）-2-（2,4-Difluorophenyl）-3-（4-methylenepiperidin-1-yl）-1-（1<Italic>H</Italic>-1,2,4-triazol-1-yl）butan-2-ol</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>22</Sub>F<Sub>2</Sub>N<Sub>4</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">348.39</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄色の結晶、結晶性の粉末又は塊である。<?enter?>アセトニトリル、<Italic>N,N</Italic>-ジメチルホルムアミド、メタノール、エタノール（95）、無水酢酸又はジエチルエーテルに溶けやすく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="202742_6290702Q1037_1_02_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">86～89℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20220304140536_4">
+        <Detail>
+          <Lang xml:lang="ja">開封後はしっかりとキャップをしめ保存すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20220304140536_5">
+        <Detail>
+          <Lang xml:lang="ja">開封後12週間経過した場合は、残液を使用しないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20220304140536_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤は可燃性である。（第一石油類　危険等級Ⅱ　水溶性　火気厳禁）<HeaderRef ref="HDR_PrecautionsForApplication_OtherInformation_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">3.56g（4mL）［5、10本］<?enter?>7.12g（8mL）［5本］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：エフィナコナゾールの薬物動態試験（クレナフィン爪外用液10％：2014年7月4日承認、CTD2.6.4）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：日本人健康成人における第Ⅰ相臨床試験（KP-103-02）（クレナフィン爪外用液10％：2014年7月4日承認、CTD2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：日本人爪真菌症患者における第Ⅰ相臨床試験（KP-103-03）（クレナフィン爪外用液10％：2014年7月4日承認、CTD2.7.6.5）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Sakamoto M, et al.：J Drugs Dermatol.2014；13（11）：1388-1392</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">渡辺晋一 他：西日本皮膚.2015；77（3）：256-264</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Elewski BE, et al.：J Am Acad Dermatol.2013；68（4）：600-608</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料：臨床的有効性（クレナフィン爪外用液10％：2014年7月4日承認、CTD2.7.3）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">James Q Del Rosso, et al.：J Clin Aesthet Dermatol.2013；6（3）：20-24</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Tatsumi Y, et al.：Antimicrob Agents Chemother.2013；57（5）：2405-2409</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Jo Siu WJ, et al.：Antimicrob Agents Chemother.2013；57（4）：1610-1616</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Sugiura K, et al.：Antimicrob Agents Chemother.2014；58（7）：3837-3842</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">社内資料：エフィナコナゾールの薬理試験（クレナフィン爪外用液10％：2014年7月4日承認、CTD2.6.2）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Iwata A, et al.：Antimicrob Agents Chemother.2014；58（8）：4920-4922</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">科研製薬株式会社　医薬品情報サービス室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒113-8650　東京都文京区本駒込二丁目28番8号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-519-874</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">科研ファルマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都文京区本駒込二丁目28番8号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">科研製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都文京区本駒込二丁目28番8号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

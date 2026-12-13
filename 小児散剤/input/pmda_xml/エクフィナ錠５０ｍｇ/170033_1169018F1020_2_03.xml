@@ -1,0 +1,2258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1169018-S0001" referenceOfPrecautionsForHandling="1169018-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1169018F1020_2_03</PackageInsertNo>
+  <CompanyIdentifier>170033</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2020-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+      <ReasonForRevision>
+        <Lang xml:lang="ja">保険給付上の注意に関する情報削除</Lang>
+      </ReasonForRevision>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-01</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第5版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871169</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">パーキンソン病治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">エクフィナ錠50mg</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1169018F1020</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Equfina TABLETS 50mg</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>えくふぃなじょう50mg</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30100AMX00245000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2019-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">サフィナミドメシル酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ContraIndications_20190920164053_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">他のMAO阻害剤（セレギリン塩酸塩、ラサギリンメシル酸塩）を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ContraIndications_20190920164053_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ペチジン塩酸塩含有製剤、トラマドール塩酸塩含有製剤又はタペンタドール塩酸塩を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ContraIndications_20190920164053_3" heading="free">
+        <Detail modified="今回">
+          <Lang xml:lang="ja">三環系抗うつ剤（アミトリプチリン塩酸塩、アモキサピン、イミプラミン塩酸塩、クロミプラミン塩酸塩、ドスレピン塩酸塩、トリミプラミンマレイン酸塩、ノルトリプチリン塩酸塩、ロフェプラミン塩酸塩）、四環系抗うつ剤（マプロチリン塩酸塩、ミアンセリン塩酸塩、セチプチリンマレイン酸塩）、選択的セロトニン再取り込み阻害剤（フルボキサミンマレイン酸塩、パロキセチン塩酸塩水和物、セルトラリン塩酸塩、エスシタロプラムシュウ酸塩）、セロトニン再取り込み阻害・セロトニン受容体調節薬（ボルチオキセチン臭化水素酸塩）、セロトニン・ノルアドレナリン再取り込み阻害剤（ミルナシプラン塩酸塩、デュロキセチン塩酸塩、ベンラファキシン塩酸塩）、選択的ノルアドレナリン再取り込み阻害剤（アトモキセチン塩酸塩）又はノルアドレナリン・セロトニン作動性抗うつ剤（ミルタザピン）、フェンフルラミン塩酸塩、中枢神経刺激剤（メチルフェニデート塩酸塩、リスデキサンフェタミンメシル酸塩、メタンフェタミン塩酸塩）、マジンドール、トラマゾリン塩酸塩、塩酸テトラヒドロゾリン・プレドニゾロン、ナファゾリン硝酸塩、アプラクロニジン塩酸塩を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重度の肝機能障害（Child-Pugh分類C）のある患者<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20190920164053_13" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ContraIndications_20190920164053_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中<?enter?>サフィナミドメシル酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">65.88mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">サフィナミドとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">50mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、トウモロコシデンプン、デンプングリコール酸ナトリウム、ヒドロキシプロピルセルロース、軽質無水ケイ酸、ステアリン酸マグネシウム、ヒプロメロース、D−マンニトール、マクロゴール6000、タルク、カルナウバロウ</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">フィルムコーティング錠</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色</Lang>
+            </ColorTone>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="170033_1169018F1020_2_03_fig01.gif" />
+                </Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="170033_1169018F1020_2_03_fig02.gif" />
+                </Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="170033_1169018F1020_2_03_fig03.gif" />
+                </Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">約7.1mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">約3.5mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約130.0mg</Lang>
+            </Weight>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">レボドパ含有製剤で治療中のパーキンソン病におけるwearing off現象の改善</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <Detail>
+      <Lang xml:lang="ja">レボドパ含有製剤の投与量又は投与回数の調節を行ってもwearing off現象が認められる患者に対して使用すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">本剤は、レボドパ含有製剤と併用する。通常、成人にはサフィナミドとして50mgを1日1回経口投与する。なお、症状に応じて100mgを1日1回経口投与できる。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_InfoPrecautionsDosage_20190920164053_7">
+        <Detail>
+          <Lang xml:lang="ja">レボドパ含有製剤との併用によりレボドパ由来の副作用（ジスキネジア等）があらわれることがある。このため、本剤の投与開始時又は増量時には患者の状態を十分観察し、このような副作用が認められた場合は、本剤あるいはレボドパ含有製剤の用量を調節すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_InfoPrecautionsDosage_2">
+        <Detail>
+          <Lang xml:lang="ja">中等度の肝機能障害（Child-Pugh分類B）のある患者には1日50mgを超えて投与しないこと。<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ImportantPrecautions_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与により日中の傾眠、前兆のない突発的睡眠があらわれることがあるため、本剤投与中の患者には自動車の運転、機械の操作、高所での作業等、危険を伴う作業に従事させないように注意すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190920164053_16" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_2">
+        <Detail>
+          <Lang xml:lang="ja">病的賭博（個人的生活の崩壊等の社会的に不利な結果を招くにもかかわらず、持続的にギャンブルを繰り返す状態）、病的性欲亢進、強迫性購買、暴食等の衝動制御障害があらわれることがあるため、このような症状が認められた場合には、投与を中止するなど適切な処置を行うこと。また、患者及び家族等にこのような衝動制御障害の症状について説明すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20190920164053_17" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20190920164053_11">
+        <Detail>
+          <Lang xml:lang="ja">起立性低血圧又は低血圧があらわれることがあるため、めまい、立ちくらみ、ふらつき等の症状が認められた場合には、投与を中止するなど適切な処置を行うこと。パーキンソン病患者では運動機能障害による転倒リスクが高く、起立性低血圧があらわれた場合には、転倒により骨折又は外傷に至るおそれがある。<HeaderRef ref="HDR_OtherAdverseEvents" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20190920164053_12" heading="free">
+          <Header>
+            <Lang xml:lang="ja">網膜に関連する疾患又はその既往のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">網膜変性、ぶどう膜炎、遺伝性網膜症又は重度の進行性糖尿病網膜症のある患者、網膜への影響が生じるリスクが高いと考えられる眼疾患の既往のある患者（遺伝性網膜疾患の家族歴、色素性網膜炎、あらゆる活動性網膜症など）、及び白子症の患者については、視力・視野に関する症状の変化を定期的に観察すること。当該患者は臨床試験では除外されている。<?enter?>動物実験では、反復経口投与毒性試験（ラット）及びがん原性試験（マウス及びラット）において、用量及び期間に依存した網膜変性が認められ、光曝露による増強がラットで確認された。この変化はサルでは認められなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_PatientsWithHepaticImpairment_20190920164053_13" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重度の肝機能障害のある患者（Child-Pugh分類C）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。本剤の血中濃度が上昇するおそれがある。当該患者は臨床試験では除外されている。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">中等度の肝機能障害のある患者（Child-Pugh分類B）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤の血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.４ 生殖能を有する者-->
+    <MalesAndFemalesOfReproductivePotential id="HDR_MalesAndFemalesOfReproductivePotential" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">妊娠する可能性のある女性には、本剤投与中及び最終投与後5日間において避妊する必要性及び適切な避妊法について説明すること。<?enter?>動物実験（ラット）では、生殖発生毒性試験において雌ラットに黄体数及び着床数の軽度の減少が認められた<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </MalesAndFemalesOfReproductivePotential>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。<HeaderRef ref="HDR_ContraIndications_6" /><?enter?>動物実験では、妊娠ラットの器官形成期に投与したところ、胎児に異所性精巣及び泌尿器系の変化（尿管拡張、腎盂拡張）、並びに骨格異常が認められた。また、レボドパ／カルビドパとの併用により、骨格奇形（肩甲骨の湾曲、長骨の短縮／湾曲／肥厚）の発現率が増加した。ウサギにおいては、レボドパ／カルビドパとの併用により、レボドパ／カルビドパの単独投与で認められた心血管系奇形（心室中隔欠損、心臓直結の1血管の拡張）の発現率が増加したことに加え、胚・胎児死亡率の増加が認められた。母動物（ラット）に出生前及び出生後に投与した試験では、出生児に死亡率の増加、及び肝胆道系の障害による変化（皮膚及び頭蓋骨の黄色／橙色化）が認められた<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤投与中は授乳を避けさせること。<?enter?>動物実験（ラット）では、授乳中の母動物にサフィナミドを投与した結果、哺乳児の肝細胞に空胞及びグリコーゲンの減少が認められた。また、哺乳児の血漿中にサフィナミドが検出され、乳汁中への移行が示唆された<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="19.8478%" />
+            <Col width="40.1522%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">MAO阻害剤<?enter?>セレギリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エフピー</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ラサギリンメシル酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アジレクト</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_1" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高血圧クリーゼ及びセロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤はMAO-B阻害作用を有することから、相加作用のおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">ペチジン塩酸塩含有製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ペチロルファン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">トラマドール塩酸塩含有製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トラマール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">トラムセット</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">ワントラム</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">ツートラム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">タペンタドール塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">タペンタ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_2" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、トラマドール塩酸塩含有製剤の投与を中止してから本剤の投与を開始するまでに、2～3日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、相加作用のおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">三環系抗うつ剤<?enter?>アミトリプチリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トリプタノール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アモキサピン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アモキサン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">イミプラミン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トフラニール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">イミドール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">クロミプラミン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アナフラニール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ドスレピン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プロチアデン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">トリミプラミンマレイン酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">スルモンチール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ノルトリプチリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ノリトレン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ロフェプラミン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アンプリット</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">他のMAO-B阻害剤との併用により、高血圧、失神、不全収縮、発汗、てんかん、動作・精神障害の変化及び筋強剛等の副作用があらわれ、さらに死亡例も報告されている。<?enter?>本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも2～3日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、相加・相乗作用のおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">四環系抗うつ剤<?enter?>マプロチリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ルジオミール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ミアンセリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">テトラミド</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">セチプチリンマレイン酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">テシプール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">他のMAO-B阻害剤との併用により、高血圧、失神、不全収縮、発汗、てんかん、動作・精神障害の変化及び筋強剛等の副作用があらわれ、さらに死亡例も報告されている。<?enter?>本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも2～3日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、相加・相乗作用のおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">選択的セロトニン再取り込み阻害剤<?enter?>フルボキサミンマレイン酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">デプロメール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">ルボックス</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">パロキセチン塩酸塩水和物</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">パキシル</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">セルトラリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジェイゾロフト</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">エスシタロプラムシュウ酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レクサプロ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、フルボキサミンマレイン酸塩は少なくとも7日間、パロキセチン塩酸塩水和物、セルトラリン塩酸塩及びエスシタロプラムシュウ酸塩は少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン再取り込み阻害作用により、脳内セロトニン濃度が高まるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">セロトニン再取り込み阻害・セロトニン受容体調節薬</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">ボルチオキセチン臭化水素酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トリンテリックス</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン再取り込み阻害作用により、脳内セロトニン濃度が高まるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン・ノルアドレナリン再取り込み阻害剤<?enter?>ミルナシプラン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トレドミン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">デュロキセチン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">サインバルタ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ベンラファキシン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イフェクサー</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、ミルナシプラン塩酸塩は2～3日間、デュロキセチン塩酸塩は少なくとも5日間、ベンラファキシン塩酸塩は少なくとも7日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン神経伝達物質の分解が抑制され、脳内のモノアミン総量が増加するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">選択的ノルアドレナリン再取り込み阻害剤<?enter?>アトモキセチン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ストラテラ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン神経伝達物質の分解が抑制され、脳内のモノアミン総量が増加するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ノルアドレナリン・セロトニン作動性抗うつ剤<?enter?>ミルタザピン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リフレックス</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">レメロン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内ノルアドレナリン、セロトニンの神経伝達が高まり、脳内のモノアミン総量が増加するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">フェンフルラミン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フィンテプラ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。また、左記薬剤の投与を中止してから本剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内セロトニン濃度が高まるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経刺激剤<?enter?>メチルフェニデート塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リタリン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">コンサータ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">リスデキサンフェタミンメシル酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ビバンセ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">メタンフェタミン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ヒロポン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高血圧クリーゼ等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内モノアミン総量が増加するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">マジンドール</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">サノレックス</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高血圧クリーゼ等の重篤な副作用発現のおそれがある。本剤の投与を中止してから左記薬剤の投与を開始するまでに、少なくとも14日間の間隔を置くこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内モノアミン総量が増加するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">トラマゾリン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トラマゾリン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">塩酸テトラヒドロゾリン・プレドニゾロン</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">コールタイジン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">ナファゾリン硝酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プリビナ</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">アプラクロニジン塩酸塩</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アイオピジン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20190920164053_3" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急激な血圧上昇を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">カテコールアミンの蓄積をおこし、左記薬剤の交感神経刺激作用を増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="40%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">トラゾドン塩酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">トラゾドン塩酸塩の中止直後に本剤を投与又は併用する場合には、脳内セロトニン濃度が高まるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン再取り込み阻害作用により、脳内のセロトニン濃度が高まるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">レセルピン誘導体</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レセルピン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱されるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内ドパミンを減少させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェノチアジン系薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クロルプロマジン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">ブチロフェノン系薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ハロペリドール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">スルピリド<?enter?>メトクロプラミド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱されるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内ドパミン受容体を遮断する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">デキストロメトルファン臭化水素酸塩水和物</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セロトニン症候群が発現するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内セロトニン濃度を上昇させる作用を有するため、脳内セロトニン濃度が更に上昇するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リネゾリド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高血圧クリーゼを含む血圧上昇等が発現するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">非選択的、可逆的MAO阻害作用を有するリネゾリドとの併用により、相加作用のおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">交感神経刺激剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エフェドリン塩酸塩<?enter?>メチルエフェドリン塩酸塩<?enter?>プソイドエフェドリン塩酸塩含有医薬品<?enter?>フェニルプロパノールアミン塩酸塩含有医薬品</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高血圧クリーゼを含む血圧上昇が発現するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">MAO-B選択性が低下した場合、交感神経刺激作用が増強されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20190920164053_15">
+            <Header>
+              <Lang xml:lang="ja">幻覚等の精神症状</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">幻視（3.2％）、幻覚（1.1％）等があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20190920164053_16">
+            <Header>
+              <Lang xml:lang="ja">傾眠（1.9％）、突発的睡眠（0.4％）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">日中の傾眠や前兆のない突発的睡眠があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20190920164053_17">
+            <Header>
+              <Lang xml:lang="ja">衝動制御障害（0.2％）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">病的賭博、病的性欲亢進、強迫性購買、暴食等の衝動制御障害があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20190920164053_18">
+            <Header>
+              <Lang xml:lang="ja">セロトニン症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">不安、焦燥、興奮、錯乱、発熱、ミオクローヌス、発汗、頻脈等のセロトニン症候群の症状が認められた場合には、投与を中止し、体温冷却及び補液等の全身管理とともに、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20190920164053_19">
+            <Header>
+              <Lang xml:lang="ja">悪性症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急激な減量又は中止により、高熱、意識障害、高度の筋硬直、不随意運動、血清CK上昇等があらわれるおそれがある。このような症状が認められた場合には、体温冷却及び補液等の全身管理とともに、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">感染症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">代謝</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">感覚器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE10">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE11">
+              <Detail>
+                <Lang xml:lang="ja">全身症状</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE12">
+              <Detail>
+                <Lang xml:lang="ja">臨床検査</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5％以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">1％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">歯肉炎、上咽頭炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">肺炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">貧血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">食欲減退</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ジスキネジア（12.4%）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">不眠症、頭痛、浮動性めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">せん妄、レム睡眠異常、側反弓、パーキンソン病、下肢静止不能症候群</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">激越、不安、錯乱状態、うつ病、落ち着きのなさ、無動、平衡障害、運動過多、振戦</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">回転性めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">白内障、複視、霧視、視力低下、視力障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">低血圧</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">高血圧、起立性低血圧</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">呼吸困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪心、便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">消化不良、胃炎、嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">腹部不快感、腹痛、下痢、嘔気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">紅斑、多汗症、光線過敏性反応</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">背部痛、姿勢異常、変形性脊椎症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">関節痛、筋固縮、筋痙縮</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">転倒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">歩行障害、末梢性浮腫、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">無力症、状態悪化、疲労、倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ALT増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">AST増加、ALP増加、γ-GTP増加、血中カリウム増加、尿中ブドウ糖陽性、血圧低下、体重減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">血圧上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20190920164053_20">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">日本人健康成人にサフィナミド50mg、100mg及び200mgを絶食下単回経口投与したときのサフィナミドの血漿中濃度推移及び血漿中薬物動態パラメータは以下のとおりであった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="170033_1169018F1020_2_03_fig04.gif" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">図1 　日本人健康成人における絶食下単回経口投与時のサフィナミドの血漿中濃度推移</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1 　日本人健康成人における絶食下単回経口投与時のサフィナミドの血漿中薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<Sup>a）</Sup><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">50mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3.5<?enter?>（1.0-6.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">463.02<?enter?>±52.54</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">14343.2<?enter?>±3085.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">24.16<?enter?>±2.37</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0<?enter?>（1.0-5.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">1006.71<?enter?>±209.13</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">24440.0<?enter?>±2178.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">22.39<?enter?>±2.36</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">1.5<?enter?>（1.0-5.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">2172.88<?enter?>±298.69</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">53845.3<?enter?>±8751.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">20.44<?enter?>±2.85</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">a）中央値及び範囲（最小値-最大値）<?enter?>平均値±標準偏差<?enter?>注）本剤の承認された1日用量は通常50mg、最大100mgである。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">日本人健康成人にサフィナミド50mg、100mg及び200mgを食後に1日1回7日間反復経口投与（第7日のみ絶食）したとき、最終投与後のサフィナミドの血漿中薬物動態パラメータは以下のとおりであった。サフィナミドを反復投与したときのCmax及びAUCは、投与量に比例して増加した。Cmax及びAUC<Sub>0-24</Sub>の累積係数（第7日／第1日の比）は1.9～2.0であり、各用量とも蓄積性はなく、投与開始6日目には定常状態となった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表2 　日本人健康成人における反復経口投与時のサフィナミドの血漿中薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量<?enter?>（評価例数）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<Sup>a）</Sup><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24h</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">50mg<?enter?>（8例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第1日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.0<?enter?>（0.5-4.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">398.51<?enter?>±72.98</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5647.5<?enter?>±793.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.67<?enter?>±2.97</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第7日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0<?enter?>（1.0-6.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">745.84<?enter?>±93.40</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11434.4<?enter?>±1758.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.61<?enter?>±1.92</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">100mg<?enter?>（7例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第1日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.0<?enter?>（3.0-5.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">936.06<?enter?>±154.02</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13989.5<?enter?>±2325.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.90<?enter?>±3.52</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第7日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0<?enter?>（0.5-6.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1819.01<?enter?>±451.92</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">28754.7<?enter?>±7215.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.56<?enter?>±2.91</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg<?enter?>（8例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第1日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.0<?enter?>（2.0-4.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1842.86<?enter?>±214.24</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26595.0<?enter?>±2479.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.16<?enter?>±1.45</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">第7日</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0<?enter?>（1.0-5.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3632.43<?enter?>±547.66</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">53976.0<?enter?>±5553.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.39<?enter?>±2.16</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">a）中央値及び範囲（最小値-最大値）<?enter?>平均値±標準偏差<?enter?>注）本剤の承認された1日用量は通常50mg、最大100mgである。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">日本人健康成人への絶食条件下における単回及び反復経口投与時には、サフィナミドの吸収は速やかであり、tmaxは1.0~3.5時間であった<ReferenceBookRef ref="DOC_03" /><HeaderRef ref="HDR_BloodLevel" />。また、健康成人にサフィナミド50mgを単回経口投与したときの生物学的利用率は95％であった<ReferenceBookRef ref="DOC_04" />（外国人データ）。<?enter?>日本人健康成人（8例）に、空腹時及び食後にサフィナミド50mgを単回経口投与したときの血漿中薬物動態パラメータ（Cmax、tmax、t<Sub>1/2</Sub>及びAUC<Sub>0-t</Sub>）を比較した結果、食事の影響は認められなかった<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人にサフィナミド50mgを単回静脈内投与したときの分布容積は165Lであった<ReferenceBookRef ref="DOC_04" />（外国人データ）。ヒト血漿蛋白結合率は89％であった<ReferenceBookRef ref="DOC_06" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">サフィナミドは主に代謝により体内より消失する。サフィナミドは非特異的細胞質アミダーゼやCYP3A4により代謝され、中間代謝物の代謝にはMAO-A及びアルデヒド脱水素酵素が関与していると示唆された。サフィナミド代謝能は、CYP3A4よりも非ミクロソーム酵素（細胞質アミダーゼ／MAO-A）による寄与が大きいと推察された<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />（<Italic>in vitro</Italic>、外国人データ）。<HeaderRef ref="HDR_DrugAndDrugInteractions" /></Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人に<Sup>14</Sup>C-サフィナミド400mgを単回経口投与したとき、総放射能の78％が排泄された（尿中に76％、糞中に1.5％）。投与後48時間以内の尿中に検出される未変化体は投与量の僅かでありサフィナミドの多くが代謝を受けることが示された<ReferenceBookRef ref="DOC_09" />（外国人データ）。<?enter?>日本人健康成人にサフィナミド50mg、100mg及び200mgを単回経口投与したとき、投与96時間後までに、未変化体として4.5～4.9％が尿中に排泄され、各代謝物の投与96時間までの累積尿中排泄率はプロピオン酸体が31.5～34.3％、安息香酸体が0.22～0.25％及びグルクロン酸抱合体が28.4～32.8％であった<ReferenceBookRef ref="DOC_03" />。<?enter?>注）本剤の承認された1日用量は通常50mg、最大100mgである。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">中等度腎機能低下者（eGFR30～59mL/分）及び重度腎機能低下者（eGFR&lt;30 mL/分で血液透析を必要としない）にサフィナミド50mgを単回経口投与した時、血漿中薬物動態パラメータは腎機能正常者（eGFR&gt;90mL/分）と同程度であった<ReferenceBookRef ref="DOC_10" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">軽度及び中等度肝機能障害者（Child-Pugh分類A及びB）にサフィナミド50mgを単回経口投与した時、肝機能正常者と比較してAUC<Sub>0-∞</Sub>はそれぞれ32％及び82％増加した<ReferenceBookRef ref="DOC_11" />（外国人データ）。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ケトコナゾール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（14例）にケトコナゾール（CYP3A4阻害剤）200mgを1日2回6日間反復投与し、サフィナミド100mgを単回投与した時、サフィナミド単独投与時と比較して、Cmax及びAUC<Sub>0-∞</Sub>はそれぞれ6.6％及び12.9％増加した<ReferenceBookRef ref="DOC_08" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ミダゾラム</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（16例）を対象にサフィナミド100mgを1日1回14日間反復投与し、ミダゾラム（CYP3A4基質）7.5mgを単回投与した時、ミダゾラム単独投与時と比較して、Cmax及びAUC<Sub>0-t</Sub>はそれぞれ2％及び20％減少した<ReferenceBookRef ref="DOC_12" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">カフェイン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（16例）を対象にサフィナミド100mgを1日1回14日間反復投与し、カフェイン（CYP1A2基質）200mgを単回投与した時、カフェイン単独投与時と比較して、Cmax及びAUC<Sub>0-t</Sub>はそれぞれ7％及び13％増加した<ReferenceBookRef ref="DOC_13" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ロスバスタチン</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人（24例）を対象にサフィナミド100mgを1日1回11日間反復投与し、ロスバスタチンカルシウム（BCRP基質）20mgを単回投与した時、ロスバスタチンカルシウム単独投与時と比較して、Cmax及びAUC<Sub>0-t</Sub>はそれぞれ29％及び21％増加した<ReferenceBookRef ref="DOC_14" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">レボドパ／カルビドパ</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">パーキンソン病患者（24例）にレボドパ／カルビドパ投与下でサフィナミド100mgを1日1回6日間反復投与した時、レボドパ／カルビドパ単独投与時と比較して、レボドパのCmax及びAUC<Sub>0-6</Sub>はそれぞれ0.6％及び7.2％減少した<ReferenceBookRef ref="DOC_15" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">CYPの誘導</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト肝細胞を用いた酵素誘導試験において、サフィナミドは1μM以上の濃度でCYP2B6のmRNA発現をコントロール群の2倍以上に増加させたことから、サフィナミドはCYP2B6を誘導する可能性が示唆された<ReferenceBookRef ref="DOC_16" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レボドパ含有製剤で治療中のwearing off現象を有する日本人のパーキンソン病患者を対象とした無作為化二重盲検比較試験において、最終評価時における1日平均on時間のベースラインからの変化量について、プラセボ群と比較して本剤50mg群及び100mg群でそれぞれ統計学的に有意な増加が認められた<ReferenceBookRef ref="DOC_17" />（p=0.0002及びp&lt;0.0001）。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1　最終評価時における1日平均on時間のベースラインからの変化量</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群<?enter?>（評価例数）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">最終評価時‐ベースライン<Sup>a）</Sup><?enter?>（時間）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ群との比較<Sup>b）</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">変化量の群間差<?enter?>［95％信頼区間,下限,上限］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">p値</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ群<?enter?>（136例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.17±0.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤50mg群<?enter?>（131例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.22±0.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.39<?enter?>［0.67, 2.11］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.0002</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤100mg群<?enter?>（128例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.49±0.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.66<?enter?>［0.93,2.39］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">&lt;0.0001</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">a）最小二乗平均値±標準誤差<?enter?>b）ベースラインからの変化量を反応変数とし、投与群、評価時点及び投与群と評価時点の交互作用を固定効果、ベースライン値を共変量としたmixed model for repeated measure（MMRM）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現率は、50mg群で31.6％（42/133例）、100mg群で30.3％（40/132例）であった。主な副作用は、50mg群でジスキネジア8.3％（11/133例）、幻視3.0％（4/133例）、頭痛2.3％（3/133例）、傾眠2.3％（3/133例）及び悪心2.3％（3/133例）、100mg群でジスキネジア10.6％（14/132例）、幻視4.5％（6/132例）、傾眠2.3％（3/132例）、悪心2.3％（3/132例）、体重減少2.3％（3/132例）及び食欲減退2.3％（3/132例）であった<ReferenceBookRef ref="DOC_17" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レボドパ含有製剤で治療中のwearing off現象を有する日本人のパーキンソン病患者を対象とした非盲検長期投与試験において、本剤50～100mg/日投与における1日平均on時間のベースラインからの変化量（平均値±標準偏差）は、投与4週後で1.05±1.74時間（193例）、52週後で1.42±2.72時間（142例）であり、長期投与時も効果が持続した<ReferenceBookRef ref="DOC_18" />。<?enter?>副作用発現率は、38.9％（79/203例）であった。主な副作用は、ジスキネジア16.3％（33/203例）、転倒3.4％（7/203例）、便秘3.0％（6/203例）、幻視2.5％（5/203例）、不眠症2.5％（5/203例）及び悪心2.5％（5/203例）であった<ReferenceBookRef ref="DOC_18" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">QT間隔に対する影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人を対象にサフィナミド100及び350mgを1日1回6日間反復投与した時、QTc間隔は投与1時間後に最小値となり、プラセボ群との差はそれぞれ-5.4及び-15.5msecであった。この作用はサフィナミドの血漿中濃度と相関性を示した<ReferenceBookRef ref="DOC_19" />（外国人データ）。<?enter?>注）本剤の承認された1日用量は通常50mg、最大100mgである。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">サフィナミドは、選択的かつ可逆的なMAO-B阻害作用を有し、内因性及びレボドパ製剤由来のドパミンの脳内濃度を高める。このMAO-B阻害作用がサフィナミドの主要な作用機序と考えられる。また、サフィナミドは非ドパミン作動性作用（電位依存性ナトリウムチャネル阻害作用を介するグルタミン酸放出抑制作用）を併せ持つ。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">MAO-B阻害作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">サフィナミドのMAO-Bに対する阻害作用はヒト脳でIC<Sub>50</Sub>=79nM、ラット脳でIC<Sub>50</Sub>=98nMであり、MAO-A阻害作用よりヒト脳で約1000倍、ラット脳で約6000倍強かった<ReferenceBookRef ref="DOC_20" />（<Italic>in vitro</Italic>）。サフィナミドのMAO-B阻害作用は可逆的であった<ReferenceBookRef ref="DOC_20" />（<Italic>in vitro</Italic>、<Italic>in vivo</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">電位依存性ナトリウムチャネル阻害作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">サフィナミドは電位依存性ナトリウムチャネルを活動状態依存的に阻害し、ヒト型Navサブタイプ（Nav1.1～1.8）において、静止状態でのIC<Sub>50</Sub>値は13～82μM、不活性化状態でのIC<Sub>50</Sub>値は1.6～4.9μMであった<ReferenceBookRef ref="DOC_20" />（<Italic>in vitro</Italic>）。ラット海馬の微小透析試験では、ナトリウムチャネル開口薬が誘発するグルタミン酸放出を有意に抑制した<ReferenceBookRef ref="DOC_20" />（<Italic>in vivo</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">パーキンソン病モデルにおける効果</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">6-ヒドロキシドパミン（6-OHDA）を処置したラットにレボドパとベンセラジドを併用投与すると回転運動が観察されるが、レボドパとベンセラジドの反復投与により回転運動は減少する（wearing off現象）。サフィナミドはこの回転運動の減少を有意に回復させた<ReferenceBookRef ref="DOC_20" />。<?enter?>1-メチル-4-フェニル-1,2,3,6-テトラヒドロピリジン（MPTP）が誘発するカニクイザルのパーキンソン病モデルにサフィナミドを投与したところ、レボドパのパーキンソン病治療効果持続時間が延長した<ReferenceBookRef ref="DOC_20" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">サフィナミドメシル酸塩（Safinamide Mesilate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（<Italic>S</Italic>）-2-［（｛4-［（3-Fluorophenyl）methoxy］phenyl｝methyl）amino］propanamide monomethanesulfonate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>17</Sub>H<Sub>19</Sub>FN<Sub>2</Sub>O<Sub>2</Sub>・CH<Sub>4</Sub>O<Sub>3</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">398.45</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="170033_1169018F1020_2_03_fig05.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約216～217℃</Lang>
+        </Detail>
+      </MeltingPoint>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">分配係数（logP）</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">2.4（1-オクタノール／水）</Lang>
+        </Detail>
+      </OtherInformation>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">溶解性</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">水、メタノール及びジメチルスルホキシドに溶けやすい。アセトンに極めて溶けにくい。エタノールにやや溶けにくい。</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">アルミピロー又は瓶開封後は湿気を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+    </Detail>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠［10錠（PTP）×10シート、乾燥剤入り］<?enter?>500錠［瓶、バラ、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：反復投与毒性試験等（2019年9月20日承認、CTD2.6.6.3、2.6.6.5）[EQF-0016]</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：生殖発生毒性試験（2019年9月20日承認、CTD 2.6.6.6）[EQF-0017]</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：健康成人における薬物動態試験（2019年9月20日承認、CTD2.7.6.6）[EQF-0018]</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：生物学的利用率試験（2019年9月20日承認、CTD2.7.6.2）[EQF-0019]</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">社内資料：食事の影響試験（2019年9月20日承認、CTD2.7.6.1）[EQF-0020]</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料：In vitro血漿蛋白結合率試験（2019年9月20日承認、CTD2.6.4.4.8）[EQF-0021]</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料：In vitro代謝試験（2019年9月20日承認、CTD2.6.4.5）[EQF-0022]</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">社内資料：薬物相互作用試験（ケトコナゾール）（2019年9月20日承認、CTD2.7.6.14）[EQF-0023]</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">社内資料：健康成人におけるマスバランス試験（2019年9月20日承認、CTD2.7.6.10）[EQF-0024]</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">社内資料：腎機能障害者における薬物動態試験（2019年9月20日承認、CTD2.7.6.11）[EQF-0025]</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">社内資料：肝機能障害者における薬物動態試験（2019年9月20日承認、CTD2.7.6.12）[EQF-0026]</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">社内資料：薬物相互作用試験（ミダゾラム）（2019年9月20日承認、CTD2.7.6.15）[EQF-0027]</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">社内資料：薬物相互作用試験（カフェイン）（2019年9月20日承認、CTD2.7.6.15）[EQF-0028]</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">社内資料：薬物相互作用試験（ロスバスタチン）（2019年9月20日承認、CTD2.7.6.19）[EQF-0029]</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">社内資料：薬物相互作用試験（レボドパ／カルビドパ）（2019年9月20日承認、CTD2.7.6.16）[EQF-0030]</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">社内資料：In vitro酵素誘導試験（2019年9月20日承認、CTD2.6.4.7）[EQF-0031]</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">社内資料：国内第Ⅱ/Ⅲ相試験（2019年9月20日承認、CTD2.7.6.25）[EQF-0032]</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">社内資料：国内長期投与試験（2019年9月20日承認、CTD 2.7.6.35）[EQF-0033]</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">社内資料：QT/QTc評価試験（2019年9月20日承認、CTD 2.7.6.20）[EQF-0034]</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">社内資料：薬効薬理試験（2019年9月20日承認、CTD2.6.2.2）[EQF-0035]</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">エーザイ株式会社　hhcホットライン</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒112-8088 東京都文京区小石川4-6-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル 0120-419-497</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">エーザイ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都文京区小石川4-6-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

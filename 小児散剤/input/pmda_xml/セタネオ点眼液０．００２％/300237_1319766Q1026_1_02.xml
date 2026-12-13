@@ -1,0 +1,718 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319766-S0001" referenceOfPrecautionsForHandling="1319766-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319766Q1026_1_02</PackageInsertNo>
+  <CompanyIdentifier>300237</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-11</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">二環式プロスタグランジン誘導体</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">緑内障・高眼圧症治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">セタネオ点眼液0.002%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319766Q1026</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>SETANEO ophthalmic solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30700AMX00203</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2025-10</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">セペタプロスト点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20250828100441_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>セペタプロスト</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">20μg<?enter?><?enter?></Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ポリソルベート80、D-マンニトール、クエン酸ナトリウム水和物、ベンザルコニウム塩化物、エデト酸ナトリウム水和物、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.2～6.8</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">0.9～1.1</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色澄明、無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">緑内障、高眼圧症</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="3" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1回1滴、1日1回点眼する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ImportantPrecautions_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与により、虹彩や眼瞼への色素沈着（メラニンの増加）による色調変化、あるいは眼周囲の多毛化があらわれることがある。これらは投与の継続によって徐々に進行し、投与中止により停止する。眼瞼色調変化及び眼周囲の多毛化については、投与中止後徐々に消失、あるいは軽減する可能性があるが、虹彩色調変化については投与中止後も消失しないことが報告されている。混合色虹彩の患者では虹彩の色調変化は明確に認められるが、暗褐色の単色虹彩の患者（日本人に多い）においても変化が認められている。特に片眼投与の場合、左右眼で虹彩の色調に差が生じる可能性がある。これらの症状については、長期的な情報が十分に得られていないので、患者を定期的に診察し、十分観察すること。投与に際しては、これらの症状について患者に十分説明し、また、眼瞼色調変化、眼周囲の多毛化の予防あるいは軽減のため、投与の際に液が眼瞼皮膚等についた場合には、よくふき取るか、洗顔するよう患者を指導すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20250828100441_7" /><HeaderRef ref="HDR_PrecautionsForApplication_OtherInformation_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20250828100441_3">
+        <Detail>
+          <Lang xml:lang="ja">角膜上皮障害（点状表層角膜炎、糸状角膜炎、角膜びらん）があらわれることがあるので、しみる、そう痒感、眼痛等の自覚症状が持続する場合には、直ちに受診するよう患者に指導すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20250828100441_4">
+          <Header>
+            <Lang xml:lang="ja">無水晶体眼又は眼内レンズ挿入眼の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">嚢胞様黄斑浮腫を含む黄斑浮腫、及びそれに伴う視力低下を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20250828100441_5">
+          <Header>
+            <Lang xml:lang="ja">眼内炎（虹彩炎、ぶどう膜炎）のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">FP受容体作動薬で眼圧上昇がみられたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20250828100441_6">
+          <Header>
+            <Lang xml:lang="ja">閉塞隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">使用経験がない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。妊娠ウサギに静脈内投与した場合、母動物への影響として、0.04μg/kg/日（ヒト点眼時の2倍の曝露量（AUC））で、流産及び外陰部出血が認められ、0.1μg/kg/日（ヒト点眼時の5.8倍の曝露量（AUC））では黄体退行が認められた。胚・胎児への影響としては0.1μg/kg/日（ヒト点眼時の5.8倍の曝露量（AUC））で全胚死亡や高頻度の着床後胚死亡に伴う胎児生存率の減少が認められ、胎児体重の減少も認められた。また、非妊娠のサルを用いて静脈内投与した場合の子宮収縮への影響を評価したところ、0.2μg/kg/日（ヒト点眼時の4倍の曝露量（AUC））で軽微な自発収縮の亢進が認められた。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット：静脈内投与）で乳汁中への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20250828100441_7">
+            <Header>
+              <Lang xml:lang="ja">虹彩色素沈着（0.3%）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ImportantPrecautions_1" />
+              </Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col width="49.18px" />
+            <Col width="154.52px" />
+            <Col width="146.49px" />
+            <Col width="130.44px" />
+            <Col width="108.37px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 結膜充血（29.6%）、睫毛の異常（睫毛が長く、太く、多くなる等）（18.2%）、眼瞼部多毛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 眼瞼色素沈着、眼瞼炎、点状角膜炎等の角膜障害、眼乾燥感、眼刺激</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja"> 眼のそう痒感、結膜浮腫、眼脂</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja"> 黄斑浮腫、眼瞼溝深化</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PrecautionsForApplication_OtherInformation_1">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤に含まれているベンザルコニウム塩化物はソフトコンタクトレンズに吸着されることがあるので、ソフトコンタクトレンズを装用している場合には、点眼前にレンズを外し、点眼後少なくとも5～10分間の間隔をあけて再装用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1～5分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">点眼したときに液が眼瞼皮膚等についた場合には、すぐにふき取るか、洗顔すること。<HeaderRef ref="HDR_ImportantPrecautions_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤を健康成人（8例）の両眼に1回1滴、1日1回7日間反復点眼したとき、セペタプロストの血漿中濃度はすべての被験者及び測定時点において定量下限（5.00pg/mL）未満であった。活性代謝物であるONO-AG-367の薬物動態パラメータは下表のとおりであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表　本剤点眼時の血漿中ONO-AG-367の薬物動態パラメータ</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="100%">
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+          <Col width="20%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">測定日</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（pg/mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（h）<Sup>a）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（h）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">AUC<Sub>inf</Sub><?enter?>（pg·h/mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1日目</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.0±4.58</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.17<?enter?>（0.17, 0.33）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.51±0.12</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">11.9±3.29</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">7日目</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">11.5±3.38</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.17<?enter?>（0.08, 0.33）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.40±0.17</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">6.91±2.17</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">平均値±標準偏差、a）中央値（最小値, 最大値）</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">組織移行性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">0.008% <Sup>3</Sup>H-セペタプロスト点眼液をサルの両眼に単回点眼したとき、眼組織中<Sup>3</Sup>H濃度は角膜、虹彩、眼瞼結膜で高く、房水では点眼後2時間、その他の眼組織では点眼後0.5時間にC<Sub>max</Sub>に達した後、減少した<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">蛋白結合及び血球移行</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ONO-AG-367のヒト血清蛋白結合率は83.9%～85.4%であり、ヒト血球移行率は0%～0.4%であった（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">セペタプロストは生体内のエステラーゼにより活性代謝物のONO-AG-367に代謝される。次いでβ酸化によりONO-AG-450に代謝されたのち、さらに水酸化、還元、タウリン抱合、グルクロン酸抱合及びそれらの反応の組み合わせによって代謝されると推測された<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Metabolism>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> 原発開放隅角緑内障又は高眼圧症患者を対象に、0.005%ラタノプロスト点眼液を対照とした無作為化評価者遮蔽並行群間比較試験において、本剤又は0.005%ラタノプロスト点眼液を1回1滴、1日1回、両眼に3ヵ月間点眼した。有効性の主要評価項目である投与4週後のベースラインからの平均日中眼圧値（9時、13時及び17時の3時点の眼圧値の平均値）の変化量は下表のとおりであり、本剤群と対照薬群の群間差の95%信頼区間の上限値（0.769mmHg）が非劣性マージン1.5mmHgを下回ったことから、本剤群の対照薬群に対する非劣性が検証された。また、ベースラインからの平均日中眼圧変化量の推移は下図のとおりであった。<?enter?>副作用は、本剤群162例中59例（36.4%）に認められ、主な副作用は結膜充血29.6%（48/162例）であった<ReferenceBookRef ref="DOC_05" />。<?enter?><?enter?><InlineGraphic gfname="13197D5Q1024_1_fig01.gif" /><?enter?><?enter?></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表　眼圧値の比較（mmHg）</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="100%">
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">本剤<?enter?>（N=162）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">対照薬<?enter?>（N=163）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ベースラインの平均日中眼圧<?enter?>（平均値±標準偏差）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">23.32±1.473</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">23.12±1.224</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後4週のベースラインからの平均日中眼圧変化量<?enter?>（平均値±標準偏差）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-5.82±2.203</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-6.07±1.902</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後4週のベースラインからの平均日中眼圧変化量の調整済み平均値<Sup>注）</Sup><?enter?>（最小二乗平均値±標準誤差）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-5.77±0.160</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">-6.10±0.159</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">投与後4週の群間差（本剤－対照薬）<Sup>注）</Sup><?enter?>［95%信頼区間］</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">0.32<?enter?>［-0.120, 0.769］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja"> 注）投与群、評価時点、投与群と評価時点の交互作用を固定効果、ベースラインの平均日中眼圧を共変量としたMixed-effects Model for Repeated Measures（MMRM）</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">プロスタノイド受容体に対する親和性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">活性代謝物であるONO-AG-367は、ヒトFP及びヒトEP3受容体に対して結合（FP受容体に対するKi値は0.727nmol/L、EP3受容体に対するKi値は25.0nmol/L）し、アゴニスト活性（FP受容体に対するEC<Sub>50</Sub>値は22.3nmol/L、EP3受容体に対するEC<Sub>50</Sub>値は28.6nmol/L）を示した（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_06" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">房水動態</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レーザー誘発高眼圧サルを用いて、0.002%セペタプロスト点眼液を1日1回7日間反復点眼した時の房水動態をフルオロフォトメトリー法により検討したところ、房水産生量に変化は認められず、房水流出率（線維柱帯流出路を介すると推測される）及びぶどう膜強膜流出量を増大させた<ReferenceBookRef ref="DOC_07" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">眼圧下降作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">正常眼圧イヌ及び正常眼圧サルにセペタプロスト点眼液を単回投与したとき、0.0001%以上の濃度において、濃度依存的な、有意な眼圧下降作用が認められた。正常眼圧サルにセペタプロスト点眼液を1日1回14日間反復点眼したとき、0.0001%以上の濃度において、濃度依存的な、有意な眼圧下降作用が認められ、投与期間を通じて眼圧下降作用が持続した<ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">セペタプロスト（Sepetaprost）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Propan-2-yl 4-{(3<Italic>S</Italic>,5a<Italic>R</Italic>,6<Italic>R</Italic>,7<Italic>R</Italic>,8a<Italic>S</Italic>)-6-[(1<Italic>E</Italic>,3<Italic>R</Italic>)-4-(2,5-difluorophenoxy)-3-hydroxybut-1-en-1-yl]-7-hydroxyoctahydro-2<Italic>H</Italic>-cyclopenta[<Italic>b</Italic>]oxepin-3-yl}butanoate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>26</Sub>H<Sub>36</Sub>F<Sub>2</Sub>O<Sub>6</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">482.56</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">本品は白色の結晶性の粉末又は粉末である。<?enter?>本品はメタノールに極めて溶けやすく、1-メチル-2-ピロリジノン又はエタノール（99.5）に溶けやすく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="13197D5Q1024_1_fig02.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+    </Detail>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器：2.5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：第Ⅰ相PK試験（101260007LT）（2025年8月25日承認、CTD2.7.2.2.2.1） 〔67101〕</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：サル眼組織及び全身組織分布（2025年8月25日承認、CTD2.6.4.4.1） 〔67102〕</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：ヒト生体材料を用いた<Italic>in vitro</Italic>試験（2025年8月25日承認、CTD2.7.2.2.1） 〔67116〕</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：推定代謝経路（2025年8月25日承認、CTD2.6.4.5.3） 〔67103〕</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">社内資料：第III相検証試験（101260005LT）（2025年8月25日承認、CTD2.7.6.5） 〔67104〕</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料：受容体親和性及び選択性に関する試験（2025年8月25日承認、CTD2.6.2.2.1） 〔67105〕</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料：眼圧下降作用に関する試験（2025年8月25日承認、CTD2.6.2.2.2） 〔67106〕</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">参天製薬株式会社　製品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒530-8552（個別郵便番号）　大阪市北区大深町4-20</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-921-839 06-7664-8624<?enter?>受付時間 9:00～17:00（土・日・祝日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">参天製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区大深町4-20</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

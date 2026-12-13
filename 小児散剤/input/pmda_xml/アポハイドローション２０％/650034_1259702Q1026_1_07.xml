@@ -1,0 +1,928 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1259702-S0001" referenceOfPrecautionsForHandling="1259702-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1259702Q1026_1_07</PackageInsertNo>
+  <CompanyIdentifier>650034</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第5版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871259</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">原発性手掌多汗症治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">アポハイドローション20%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1259702Q1026</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>APOHIDE Lotion 20%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>あぽはいどろーしょん20%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30500AMX00113000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2023-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife modified="今回">
+          <Lang xml:lang="ja">36カ月</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">オキシブチニン塩酸塩ローション</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230526151724_1">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［抗コリン作用により眼圧が上昇し、症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">下部尿路閉塞疾患（前立腺肥大等）による排尿障害のある患者［抗コリン作用により排尿時の膀胱収縮が抑制され、症状が悪化するおそれがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230526151724_22" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230526151724_3">
+        <Detail>
+          <Lang xml:lang="ja">重篤な心疾患のある患者［抗コリン作用により頻脈、心悸亢進を起こし心臓の仕事量が増加するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_4">
+        <Detail>
+          <Lang xml:lang="ja">腸閉塞又は麻痺性イレウスのある患者［抗コリン作用により胃腸の平滑筋の収縮及び運動が抑制され、症状が悪化するおそれがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230526151724_21" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230526151724_5">
+        <Detail>
+          <Lang xml:lang="ja">重症筋無力症の患者［抗コリン作用により筋緊張の低下がみられ症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230526151724_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>日局オキシブチニン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">200mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">アジピン酸ジイソプロピル、精製水、無水エタノール、その他1成分を含有する。</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <IdCode>
+              <Lang xml:lang="ja">HP219L</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～微黄色澄明の液である。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">原発性手掌多汗症</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1日1回、就寝前に適量を両手掌全体に塗布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <Detail>
+      <Lang xml:lang="ja">1回の塗布量は、両手掌に対しポンプ5押し分を目安とすること。</Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230526151724_7">
+        <Detail>
+          <Lang xml:lang="ja">抗コリン作用により、眼の調節障害（視力障害、霧視等）、めまい、眠気があらわれることがあるので、自動車の運転等、危険を伴う機械の操作に従事する際には注意するよう患者に十分に説明すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230526151724_8">
+        <Detail>
+          <Lang xml:lang="ja">発汗が促進される環境下では、本剤の発汗抑制作用により、体温が上昇するおそれがある。熱中症を疑う症状があらわれた場合には、適切な処置を行うよう患者に指導すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230526151724_9">
+        <Detail>
+          <Lang xml:lang="ja">抗コリン作用により、胃腸の平滑筋の収縮及び運動が抑制され、消化管運動が低下するおそれがある。消化器症状があらわれた場合は使用を中止し、医療機関を受診するよう患者に指導すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1">
+          <Header>
+            <Lang xml:lang="ja">下部尿路閉塞疾患（前立腺肥大症等）を合併している患者（排尿障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">抗コリン作用により、尿閉を誘発するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230526151724_22" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_11">
+          <Header>
+            <Lang xml:lang="ja">甲状腺機能亢進症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">抗コリン作用により、頻脈等の交感神経興奮症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_12">
+          <Header>
+            <Lang xml:lang="ja">うっ血性心不全の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">代償性交感神経系の亢進を更に亢進させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_13">
+          <Header>
+            <Lang xml:lang="ja">不整脈のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">頻脈性の不整脈を有している患者では、副交感神経遮断作用により交感神経が優位にたち、心拍数の増加等が起こるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_14">
+          <Header>
+            <Lang xml:lang="ja">潰瘍性大腸炎の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">中毒性巨大結腸があらわれるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_15">
+          <Header>
+            <Lang xml:lang="ja">パーキンソン症状又は脳血管障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状の悪化あるいは精神神経症状があらわれるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_16">
+          <Header>
+            <Lang xml:lang="ja">認知症又は認知機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">抗コリン作用により、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230526151724_17">
+          <Header>
+            <Lang xml:lang="ja">塗布部位に創傷や湿疹・皮膚炎等がみられる患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">創傷や湿疹、皮膚炎等がある部位への使用は避けること。体内移行量が増加し、抗コリン作用に基づく副作用があらわれやすくなる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230526151724_18">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎排泄が遅延するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_1">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">主として肝で代謝されるため、副作用が発現しやすくなるおそれがある。<HeaderRef ref="HDR_Metabolism" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には使用しないことが望ましい。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で乳汁への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">12歳未満の小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、主として肝の薬物代謝酵素CYP3A4により代謝される。<HeaderRef ref="HDR_Metabolism" /></Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">抗コリン作用を有する薬剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">三環系抗うつ剤</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">フェノチアジン系薬剤</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">モノアミン酸化酵素阻害剤</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">口内乾燥、便秘、排尿困難等があらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">抗コリン作用が増強されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">CYP3A4を阻害する薬剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ケトコナゾール</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">イトラコナゾール等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">口内乾燥、便秘、排尿困難等があらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤はCYP3A4を強力に阻害し、併用によりオキシブチニンの血漿中濃度が上昇する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には使用を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20230526151724_20" heading="free">
+            <Header>
+              <Lang xml:lang="ja">血小板減少（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20230526151724_21" heading="free">
+            <Header>
+              <Lang xml:lang="ja">麻痺性イレウス（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">著しい便秘、腹部膨満等があらわれた場合には使用を中止し、適切な処置を行うこと。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20230526151724_22" heading="free">
+            <Header>
+              <Lang xml:lang="ja">尿閉（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="40%" />
+            <Col width="20%" />
+            <Col width="20%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">適用部位皮膚炎、適用部位そう痒感、適用部位湿疹、皮脂欠乏症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">適用部位紅斑、皮膚剥脱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口角口唇炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">尿中ブドウ糖陽性</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">代償性発汗</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20230526151724_23">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">視力障害、頻脈、尿閉等</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20230526151724_24">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用を中止し、医療機関を受診するよう患者に指導すること。各症状に応じて適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_25">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_26">
+          <Detail>
+            <Lang xml:lang="ja">本剤を就寝前に塗布した後は、本剤が意図せず洗い流されないよう、手の濡れる行為は避けること。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_27">
+          <Detail>
+            <Lang xml:lang="ja">起床後、手を洗うまでの間は、塗布部位以外（眼等）に触れないようにすること。万一、塗布時に眼に入った場合は、直ちに水で洗い流すこと。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_28">
+          <Detail>
+            <Lang xml:lang="ja">本剤塗布後に気密性の高い手袋等で手掌を覆って密封しないこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_29">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230526151724_30">
+          <Detail>
+            <Lang xml:lang="ja">小児等が誤って本剤を使用しないよう、小児等の手の届かない場所に保管すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性に本剤500μLを1日1回8時間、両手掌部に14日間反復経皮投与したときのオキシブチニン及び活性代謝物である<Italic>N</Italic>-デスエチルオキシブチニン（DEO）の血漿中濃度推移は下図、投与14回目のオキシブチニン及びDEOの血漿中薬物動態パラメータは下表のとおりであった。また、反復投与時において、血漿中オキシブチニン濃度は投与後72時間までに、血漿中DEO濃度は投与後168時間までに定常状態に達すると考えられた<ReferenceBookRef ref="DOC_01" /> 。<?enter?>なお、本剤塗布時の全身曝露量は、オキシブチニン塩酸塩経口剤3mg単回投与時の全身曝露量を超えることがある。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="fig01.gif" scale="50" />
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">投与14回目の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24</Sub><?enter?>（ng・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub><Sup>a）</Sup><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">オキシブチニン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">17.5±8.98</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">241±115</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8（1, 20）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">27.2±18.0<Sup>b）</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">DEO</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.27±1.83</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62.0±32.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1, 24（1, 24）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">27.4±4.48</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差、n=18<?enter?>a）最頻値（最小値, 最大値）、DEOは最頻値が2つ<?enter?>b）n=17</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">組織分布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">SD系雄性ラットの背部皮膚に［<Sup>14</Sup>C］オキシブチニン塩酸塩を含有する経皮製剤を48時間単回貼付したとき、放射能は組織に広く分布し、その中で特に貼付部位皮膚、ハーダー腺、白色脂肪及び肝臓で高濃度を示した。製剤剥離後、各組織の放射能濃度は血漿中放射能濃度と同様に減少した。また、反復貼付による投与部位皮膚への蓄積性も認められなかった<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">胎児移行</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">妊娠ラットに［<Sup>14</Sup>C］オキシブチニン塩酸塩を経口投与したとき、胎児の組織中に分布が認められたが、その濃度は母動物の血中濃度より低いことが報告されている<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血漿蛋白結合</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>In vitro</Italic>試験において、ヒト血漿蛋白結合率はオキシブチニン及びDEOのいずれも99%以上（血漿中濃度400ng/mL）であることが報告されている<ReferenceBookRef ref="DOC_05" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">オキシブチニンは主に肝臓で代謝され、活性代謝物であるDEOなどに代謝される。また、ヒト肝ミクロゾームを用いた検討により、オキシブチニンの代謝には主にCYP3A4及びCYP3A5が関与していることが報告されている<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /> （<Italic>in vitro</Italic>）。<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_Interactions" /></Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性にオキシブチニン塩酸塩52.5mgを含有する経皮製剤を下腹部に1日1回7日間反復貼付したとき、貼付開始後144～168時間（貼付7回目）の尿中排泄率（オキシブチニン及び4種の代謝物）は、投与量に対して1.4%であった。また、その内訳は3.8%がフェニルシクロヘキシルグリコール酸、30.8%が4-水酸化<Italic>N</Italic>-デスエチルオキシブチニン、65.4%が4-水酸化フェニルシクロヘキシルグリコール酸であり、オキシブチニン及びDEOはほとんどみられなかった。105mgを含有する経皮製剤貼付時においても同様の傾向が認められた<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第III相比較試験（原発性手掌多汗症患者を対象としたプラセボ対照二重盲検比較試験）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">12～77歳の原発性手掌多汗症患者（HDSS<CommentRef ref="TBLFN_01" /> が2以上かつ手掌の発汗量が一定以上）を対象に、本剤又はプラセボを両手掌部に1日1回（就寝前）5プッシュ（約500μL、オキシブチニン塩酸塩として約96mg）、4週間投与した。<?enter?>有効性の主要評価項目である4週における発汗量のレスポンダー（ベースラインから発汗量が50%以上改善した患者）の割合は、本剤群で52.8%（76/144例）、プラセボ群で24.3%（34/140例）であり、プラセボ群と比較して本剤群で有意に高かった（p&lt;0.001）。<?enter?>本剤群の副作用発現頻度は12.5%（18/144例）であり、主な副作用は適用部位皮膚炎4.2%（6/144例）、口渇3.5%（5/144例）、適用部位そう痒感2.1%（3/144例）等であった<ReferenceBookRef ref="DOC_09" /> 。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Comment id="TBLFN_01">
+                <Lang xml:lang="ja">HDSS：Hyperhidrosis disease severity scale（多汗症疾患重症度評価尺度）</Lang>
+              </Comment>
+            </Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第III相長期投与試験（原発性手掌多汗症患者を対象とした長期投与試験）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">12～69歳の原発性手掌多汗症患者を対象に、本剤を両手掌部に1日1回（就寝前）5プッシュ（約500μL、オキシブチニン塩酸塩として約96mg）し、52週間投与した。なお、本試験は国内第III相比較試験を完了した患者も継続して参加可能とした。<?enter?>有効性の主要評価項目である発汗量のレスポンダー（ベースラインから発汗量が50%以上改善した患者）の割合は、52週で72.6%（85/117例）であった。<?enter?>副作用発現頻度は36.0%（45/125例）であり、主な副作用は適用部位皮膚炎8.8%（11/125例）、適用部位湿疹6.4%（8/125例）、口渇3.2%（4/125例）、皮脂欠乏症3.2%（4/125例）等であった<ReferenceBookRef ref="DOC_10" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">オキシブチニン塩酸塩は、エクリン汗腺に発現するムスカリン受容体に対して抗コリン作用を有することにより、抑汗作用を示すと考えられる。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ムスカリン受容体に対する親和性</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ヒトムスカリン受容体（M<Sub>1</Sub>、M<Sub>2</Sub>、M<Sub>3</Sub>、M<Sub>4</Sub>、M<Sub>5</Sub>）を用いた結合実験において、オキシブチニンは［<Sup>3</Sup>H］<Italic>N</Italic>-メチルスコポラミン結合を競合的に阻害し、ムスカリンM<Sub>3</Sub>及びM<Sub>4</Sub>受容体に対して高い親和性を示した<ReferenceBookRef ref="DOC_11" /> （<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗コリン作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラット、モルモット及びヒトの摘出組織を用いた実験において、オキシブチニンはカルバコール等による膀胱収縮及びカルバコールによる心拍数低下を抑制した<ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /> （<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">オキシブチニン塩酸塩（Oxybutynin Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">4-(Diethylamino)but-2-yn-1-yl(2<Italic>RS</Italic>)-2-cyclohexyl-2-hydroxy-2-phenylacetate monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>22</Sub>H<Sub>31</Sub>NO<Sub>3</Sub>・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">393.95</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">本品は白色の結晶性の粉末である。本品は水又はエタノール（99.5）に溶けやすい。本品の水溶液（1→50）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig02.gif" scale="52" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">124～129℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">本剤は可燃性であるため、保存及び使用の際には火気を避けること。<?enter?>（第二石油類　危険等級III　非水溶性　火気厳禁）</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+    </Detail>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">4.5mL（4.32g）（プラスチック容器）×10本<?enter?>4.5mL（4.32g）（プラスチック容器）×20本<?enter?>18mL（17.28g）（プラスチック容器）×4本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">久光製薬社内資料. 健康成人を対象とした反復投与試験（2023年3月27日承認、CTD2.7.6.2）.</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">久光製薬社内資料. ラットにおける単回投与組織分布試験（ネオキシテープ73.5mg、2013年3月25日承認、CTD2.6.4.4.1.1）.</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">久光製薬社内資料. ラットにおける反復投与組織分布試験（ネオキシテープ73.5mg、2013年3月25日承認、CTD2.6.4.4.1.2）.</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">秋本義雄 ほか: 医薬品研究 1984; 15(4): 519-35.</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Mizushima H, et al.: Xenobiotica 2007; 37(1): 59-73.</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Lukkari E, et al.: Pharmacol Toxicol 1998; 82(4): 161-6.</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Yaïch M, et al.: Pharmacogenetics 1998; 8(5): 449-51.</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">久光製薬社内資料. 第I相反復投与試験（ネオキシテープ73.5mg、2013年3月25日承認、CTD2.7.6.3）.</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">久光製薬社内資料. 原発性手掌多汗症患者を対象とした第III相試験（2023年3月27日承認、CTD2.7.6.4）.</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">久光製薬社内資料. 原発性手掌多汗症患者を対象とした長期投与試験（2023年3月27日承認、CTD2.7.6.5）.</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Maruyama S, et al.: J Urol 2006; 175(1): 365-9.</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Noronha-Blob L, et al.: J Pharmacol Exp Ther 1991; 256(2): 562-7.</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Uchida M, et al.: J Pharmacol Sci 2004; 94(2): 122-8.</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Mizushima H, et al.: Biol Pharm Bull 2007; 30(5): 955-62.</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Smith ER, et al.: Arzneimittelforschung 1998; 48(10): 1012-8.</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Waldeck K, et al.: J Urol 1997; 157(3): 1093-7.</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">久光製薬株式会社　お客様相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒135-6008 東京都江東区豊洲三丁目3番3号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL. 0120-381332<?enter?>FAX.（03）5293-1723<?enter?>受付時間／9:00−17:50（土日・祝日・会社休日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">久光製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">〒841-0017 鳥栖市田代大官町408番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

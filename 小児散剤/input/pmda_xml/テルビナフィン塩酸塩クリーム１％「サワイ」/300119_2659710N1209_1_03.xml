@@ -1,0 +1,521 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2659710-S0002" referenceOfPrecautionsForHandling="2659710-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2659710N1209_1_03</PackageInsertNo>
+  <CompanyIdentifier>300119</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872659</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アリルアミン系抗真菌剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">テルビナフィン塩酸塩クリーム1％「サワイ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2659710N1209</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>TERBINAFINE HYDROCHLORIDE Cream [SAWAI]</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>てるびなふぃんえんさんえんくりーむ</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX00949000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2005-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">テルビナフィン塩酸塩クリーム</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">テルビナフィン塩酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1g中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局テルビナフィン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ステアリルアルコール、セタノール、パルミチン酸セチル、ベンジルアルコール、ポリソルベート60、ミリスチン酸イソプロピル、l-メントール、モノステアリン酸ソルビタン、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">クリーム剤</Lang>
+            </Formulation>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">下記の皮膚真菌症の治療</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">白癬：足白癬、体部白癬、股部白癬</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">皮膚カンジダ症：指間びらん症、間擦疹（乳児寄生菌性紅斑を含む）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">癜風</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1日1回患部に塗布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児又は新生児を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="15%" />
+            <Col width="28%" />
+            <Col width="23%" />
+            <Col width="35%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">適用部位</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1%～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">そう痒症、紅斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">－</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、血管浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">接触皮膚炎、発赤、刺激感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">鱗屑、落屑、皮膚亀裂</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">湿疹、皮膚乾燥、疼痛、色素沈着、皮膚灼熱感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">眼科用として角膜、結膜には使用しないよう指導すること。誤って眼に入った場合は、刺激症状があらわれることがあるので、流水で十分に目をすすぐよう指導すること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">動物実験（モルモット）において、本剤に弱い光毒性が認められている。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人背部にテルビナフィン塩酸塩1%クリームを塗布し、24時間にわたって血漿中濃度を測定したところ、いずれの測定時点においても検出限界（1ng/mL）以下であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人背部にテルビナフィン塩酸塩1%クリームを塗布し、24時間にわたって血漿中濃度を測定した結果、薬剤の回収率から推定される吸収率は約5%であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ケラチンへの吸着性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">角質層の主要構成成分であるヒトケラチンへのテルビナフィン塩酸塩の吸着性を検討したところ、73～98%の吸着率が得られた。一方、一旦ケラチンに吸着されたテルビナフィン塩酸塩は、緩衝液で洗浄することにより遊離され、ほぼ100%の薬剤活性が回収されたことから、ケラチンがテルビナフィン塩酸塩の貯蔵器として活性型薬剤の濃度維持に役立っていると考えられる（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PharmacokineticsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">テルビナフィン塩酸塩クリーム1%「サワイ」とラミシールクリーム1%を健康成人男子7例にそれぞれ約0.04g（テルビナフィン塩酸塩として0.4mg）3ヶ所ずつ塗布し、4時間後に角層を剥離して角層中テルビナフィン量を測定した。得られた平均薬物回収量について統計解析を行った結果、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_21" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">白癬（足部白癬、体部白癬、股部白癬）患者33例（解析対象例数）を対象にテルビナフィン塩酸塩1%クリーム1日1回塗布による有効性及び安全性を検討した結果、有効率（「有効」以上）は足部白癬81.8%、体部白癬91.7%、股部白癬90.0%であった。テルビナフィン塩酸塩1%クリーム塗布による副作用は認められなかった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">白癬（足部白癬（手部白癬を含む）、体部白癬、股部白癬）、カンジダ症（指間びらん症、間擦疹（乳児寄生菌性紅斑を含む）及び癜風患者315例（1日1回塗布群148例、2回塗布群167例）を対象に実施した二重盲検比較試験において、テルビナフィン塩酸塩1%クリームを1日1回塗布又は1日2回塗布による有効性及び安全性を検討した結果、有効率（「有効」以上）は足部白癬で1日1回塗布群は72.2%、2回塗布群78.4%、体部白癬は1日1回塗布群75.0%、2回塗布群82.6%、股部白癬は1日1回塗布群88.9%、2回塗布群87.5%、カンジダ症は指間びらん症で1回塗布群60.0%、2回塗布群81.8%、間擦疹（乳児寄生菌性紅斑を含む）は1回塗布群89.7%、2回塗布群88.2%、癜風は1回塗布群93.3%、2回塗布群86.5%であった。いずれも両群間に有意差は認められなかった。<?enter?>副作用発現率は、1回塗布群で2.7%（4/148例）、2回塗布群で3.6%（6/167例）であり、副作用は、1回塗布群で搔痒・発赤の悪化1.4%（2/148例）、発赤の悪化及び接触皮膚炎が各0.7%（1/148例）、2回塗布群で接触皮膚炎1.2%（2/167例）、搔痒の悪化、発赤、水疱の悪化、紅斑、刺激感が各0.6%（1/167例）であった<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">白癬（足部白癬（手部白癬を含む）、体部白癬、股部白癬）、カンジダ症（指間びらん症）、間擦疹（乳児寄生菌性紅斑を含む）及び癜風患者544例（テルビナフィン塩酸塩群265例、ビフォナゾール群279例）を対象に、ビフォナゾール1%クリームを対照薬にテルビナフィン塩酸塩1%クリーム1日1回塗布による有効性及び安全性を検討するため二重盲検比較試験を実施した結果、有効率（「有効」以上）は足部白癬でテルビナフィン塩酸塩群73.2%、ビフォナゾール群74.2%、体部白癬はテルビナフィン塩酸塩群81.6%、ビフォナゾール群77.3%、股部白癬はテルビナフィン塩酸塩群92.1%、ビフォナゾール群74.3%、カンジダ症は指間びらん症でテルビナフィン塩酸塩群85.7%、ビフォナゾール群90.5%、間擦疹（乳児寄生菌性紅斑を含む）はテルビナフィン塩酸塩群94.9%、ビフォナゾール群80.0%、癜風はテルビナフィン塩酸塩群80.6%、ビフォナゾール群84.6%であった。テルビナフィン塩酸塩群の副作用発現率は、1.1%（3/265例）であり、副作用は、発赤の悪化、搔痒感及び刺激が各0.4%（1/265例）であった<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人の無傷背部皮膚表面にテルビナフィン塩酸塩1%クリーム及び基剤を用いたパッチテスト並びに光パッチテストの結果では、皮膚刺激性は認められていない<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">テルビナフィン塩酸塩は真菌細胞内のスクアレンエポキシダーゼを選択的に阻害し、スクアレンの蓄積並びにエルゴステロール含量の低下をもたらし抗真菌作用を示す<ReferenceBookRef ref="DOC_22" /><Sup>,</Sup><ReferenceBookRef ref="DOC_23" />。皮膚糸状菌に対しては低濃度で細胞膜構造を破壊し、殺真菌的に作用する<ReferenceBookRef ref="DOC_23" /><Sup>,</Sup><ReferenceBookRef ref="DOC_24" />。また、<Italic>C.albicans</Italic>に対しては低濃度から部分的発育阻止効果を示し、高濃度では直接的細胞膜障害作用により抗真菌活性をあらわす<ReferenceBookRef ref="DOC_25" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗真菌作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">テルビナフィン塩酸塩は広い抗真菌スペクトルをもち、皮膚糸状菌（トリコフィトン属、ミクロスポルム属、エピデルモフィトン属）、カンジダ属及び癜風菌（<Italic>Malassezia furfur</Italic>）に対して優れた抗真菌活性が認められている（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">テルビナフィン塩酸塩は皮膚糸状菌（<Italic>T.rubrum</Italic>、<Italic>T.mentagrophytes</Italic>）に対して0.001～0.01μg/mLの最小発育阻止濃度（MIC）を示す<ReferenceBookRef ref="DOC_11" />。また、<Italic>T.mentagrophytes</Italic>発芽分生子に対し低濃度で明らかな殺真菌作用を示す（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">テルビナフィン塩酸塩は<Italic>C.albicans</Italic>に対して0.098μg/mL以上の濃度で酵母形から菌糸形への変換を阻止し<ReferenceBookRef ref="DOC_12" />、1μg/mL以上の濃度では酵母形増殖に対し静真菌作用を示す（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_25" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">実験的白癬に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">モルモットの<Italic>T.mentagrophytes</Italic>感染に対しテルビナフィン塩酸塩1%外用剤1日1回塗布により、治療開始4日目には明らかな症状の改善がみられ、2週間後には優れた真菌学的治療効果が認められている<ReferenceBookRef ref="DOC_13" />。また、テルビナフィン塩酸塩1%外用剤を<Italic>T.mentagrophytes</Italic>接種1～3日前に局所に単回塗布した場合、感染後14日間経過する期間を通して発症は全くみられなかったことから、薬効の持続性が示された。これはテルビナフィン塩酸塩の良好な皮膚貯留性に基づくものと考えられる<ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">テルビナフィン塩酸塩（Terbinafine Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>E</Italic>)-<Italic>N</Italic>,6,6-Trimethyl-<Italic>N</Italic>-(naphthalen-1-ylmethyl)hept-2-en-4-yn-1-amine monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>21</Sub>H<Sub>25</Sub>N・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">327.89</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶性の粉末である。メタノール、エタノール（99.5）又は酢酸（100）に溶けやすく、水に溶けにくい。1.0gを水1000mLに溶かした液のpHは3.5～4.5である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="300119_2659710N1209_1_fig01.jpg" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約205℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail modified="今回">
+      <Lang xml:lang="ja">チューブ：10g×10</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書, 廣川書店, 2021；C-3413-3417</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">内田勝久他：日本医真菌学会雑誌, 1993；34（2）：207-212</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">香川三郎他：西日本皮膚科, 1991；53（5）：1033-1037</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">福代良一他：西日本皮膚科, 1991；53（4）：785-806</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Terbinafine研究会：西日本皮膚科, 1991；53（6）：1268-1287</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">中山秀夫他：西日本皮膚科, 1991；53（5）：1043-1053</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">大畑恵之他：西日本皮膚科, 1991；53（5）：1038-1042</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">Ryder, N. S.：Antimicrob. Agents Chemother., 1985；27（2）：252-256</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">Ryder, N. S.：Clin. Exp. Dermatol., 1989；14（2）：98-100</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">西山彌生他：日本医真菌学会雑誌, 1991；32（2）：165-175</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">平谷民雄他：日本医真菌学会雑誌, 1992；33（1）：9-18</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Petranyi, G. et al.：Antimicrob. Agents Chemother., 1987；31（9）：1365-1368</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">平谷民雄他：日本医真菌学会雑誌, 1991；32（4）：323-332</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">内田勝久他：日本医真菌学会雑誌, 1991；32（4）：343-346</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Schuster, I. et al.：“Preclinical characteristics of allylamines.”；in Berg, D. et al. eds. Sterol Biosynthesis Inhibitors：Pharmaceutical and Agrochemical Aspects.：Pbl.：Ellis Horwood Ltd., Chichester（UK）, 1988：449-470</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Schaude, M. et al.：Mykosen, 1987；30（6）：281-287</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">内田勝久他：日本医真菌学会雑誌, 1991；32（4）：333-342</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">内田勝久他：日本医真菌学会雑誌, 1993；34（2）：199-206</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">沢井製薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒532-0003　大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail modified="今回">
+          <Lang xml:lang="ja">TEL：0120-381-999　FAX：06-7708-8966</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">沢井製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

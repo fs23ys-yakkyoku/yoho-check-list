@@ -1,0 +1,461 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" referenceOfPrecautionsForUse="1311705-S0001" referenceOfPrecautionsForHandling="1311705-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1311705Q1048_1_08</PackageInsertNo>
+  <CompanyIdentifier>300237</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2022-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871311</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">調節麻痺・散瞳点眼剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ミドリンM点眼液0.4％</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1311705Q1048</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Mydrin-M ophthalmic solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10061</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1964-02</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">トロピカミド点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210802185610_1">
+        <Detail>
+          <Lang xml:lang="ja">緑内障及び狭隅角や前房が浅いなどの眼圧上昇の素因のある患者［急性閉塞隅角緑内障の発作を起こすおそれがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>トロピカミド</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">4mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">塩化ナトリウム、ポリビニルアルコール（部分けん化物）、ベンザルコニウム塩化物、エデト酸ナトリウム水和物、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">4.5～5.8</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">0.9～1.1</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色澄明、無菌水性点眼剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">診断または治療を目的とする散瞳と調節麻痺</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="3">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">診断または治療を目的とする散瞳には1日1回、1回1～2滴宛、調節麻痺には3～5分おきに2～3回、1回1滴宛点眼する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210802185610_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の点眼後、散瞳又は調節麻痺が起こるので、その症状が回復するまで機械類の操作や自動車等の運転には従事させないよう注意すること。また、サングラスを着用する等太陽光や強い光を直接見ないよう指導すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には診断又は治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">診断又は治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20210802185610_3">
+          <Detail>
+            <Lang xml:lang="ja">全身の副作用が起こりやすい。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20210802185610_4">
+          <Detail>
+            <Lang xml:lang="ja">低出生体重児では、必要に応じて本剤を希釈して使用することが望ましい。低出生体重児の眼底検査において、徐脈、無呼吸等が起こるとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20210802185610_5">
+          <Detail>
+            <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">一般に生理機能が低下している。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="466px">
+            <Col width="86.2px" />
+            <Col width="363.8px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 眼圧上昇、結膜炎、眼刺激、眼瞼炎、眼のそう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> そう痒、発疹、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20210802185610_6">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤に含まれているベンザルコニウム塩化物はソフトコンタクトレンズに吸着されることがあるので、ソフトコンタクトレンズを装用している場合には、点眼前にレンズを外し、点眼後少なくとも5～10分間の間隔をあけて再装用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜嚢内に点眼し、1～5分間閉瞼して涙嚢部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials heading="fixing" id="HDR_ResultsOfClinicalTrials">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験（散瞳作用）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">正視の男性3例に本剤を1回1滴点眼後、経時的に瞳孔径を測定すると、15～30分で瞳孔径は最大に達し30～65分間持続したのち縮瞳しはじめ、5～8時間後には回復した<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験（調節麻痺作用）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">正視の男性3例に本剤を1回1滴点眼すると、20～30分後に最小近距離視力となり、3例の最大近点延長率（最大の近点距離と点眼前の近点距離の差と点眼前の近点距離の比）はそれぞれ0.50、0.947及び1.60を示した<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">副交感神経においてアセチルコリンを拮抗的に阻害し、瞳孔括約筋の弛緩による散瞳、及び毛様体筋（特にMüller筋）の弛緩による調節麻痺を発現させる。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">散瞳作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">0.5%トロピカミド点眼液<CommentRef ref="TBLFN_01" /> 50μLを白色ウサギに点眼すると約15分後に瞳孔径は最大となり約2時間持続する<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">調節麻痺作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">眼疾患のない7例に0.5%トロピカミド点眼液<CommentRef ref="TBLFN_01" /> を1滴ずつ3分毎に3回点眼すると、20～30分で著明な調節麻痺が起こり以後急速に回復し、2.5時間で90%、24時間では完全に回復する<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤が承認されている濃度は0.4%である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">トロピカミド（Tropicamide）</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </GeneralName>
+      <ChemicalName>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">(2<Italic>RS</Italic>)-<Italic>N</Italic>-Ethyl-3-hydroxy-2-phenyl-<Italic>N</Italic>-(pyridin-4-ylmethyl)propanamide</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </ChemicalName>
+      <MolecularFormula>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">C<Sub>17</Sub>H<Sub>20</Sub>N<Sub>2</Sub>O<Sub>2</Sub></Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </MolecularFormula>
+      <MolecularWeight>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">284.35</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">本品は白色の結晶性の粉末で、においはなく、味は苦い。<?enter?>本品はエタノール（95）又はクロロホルムに溶けやすく、水又はジエチルエーテルに溶けにくく、石油エーテルにほとんど溶けない。<?enter?>本品は希塩酸に溶ける。<?enter?>本品1.0gを水500mLに溶かした液のpHは6.5～8.0である。</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">
+                <InlineGraphic gfname="1311705Q1048_1_fig01.gif" />
+              </Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package heading="fixing" id="HDR_Package">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器 5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">山地良一他：日本眼科学会雑誌 1963；67：1889-1895〔52482〕</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：ミドリンPの薬理学的研究（Ⅰ） 家兎瞳孔および家兎摘出虹彩筋に対する作用〔52480〕</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">所敬他：眼科臨床医報 1961；55：274-278〔52481〕</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">参天製薬株式会社　製品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒530-8552（個別郵便番号）　大阪市北区大深町4-20</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　0120-921-839　06-7664-8624<?enter?>受付時間　9:00～17:00（土・日・祝日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">参天製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区大深町4-20</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

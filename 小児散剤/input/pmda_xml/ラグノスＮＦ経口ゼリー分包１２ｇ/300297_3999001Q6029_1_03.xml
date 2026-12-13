@@ -1,0 +1,901 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3999001Q6029_1_03</PackageInsertNo>
+  <CompanyIdentifier>300297</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2022-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872359</SccjNo>
+    <SccjNo>873999</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">生理的腸管機能改善剤・高アンモニア血症用剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ラグノスNF経口ゼリー分包12g</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3999001Q6029</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>LAGNOS NF JELLY for Oral Administration Divided Pack 12g</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>23000AMX00798000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2019-02</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ラクツロース製剤</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ガラクトース血症の患者［本剤はガラクトース（1%以下）及び乳糖（1%以下）を含有する。］</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>結晶ラクツロース</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">541.67mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">ラクツロースとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">〔本剤1包（12g）中にラクツロース6.5gを含有する。〕</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <IndividualAdditives>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">カンテン末</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">カロブビーンガム</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">pH調節剤</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">ソルビン酸K</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+              </IndividualAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">ゼリー様</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">無色～淡褐色</Lang>
+            </ColorTone>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">慢性便秘症（器質的疾患による便秘を除く）</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">高アンモニア血症に伴う下記症候の改善</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">精神神経障害、手指振戦、脳波異常</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">産婦人科術後の排ガス・排便の促進</Lang>
+        </Header>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈慢性便秘症（器質的疾患による便秘を除く）〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人には本剤24g（本剤2包）を1日2回経口投与する。症状により適宜増減するが、1日最高用量は72g（本剤6包）までとする。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈高アンモニア血症に伴う症候の改善〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人には本剤12～24g（本剤1～2包）を1日3回（1日量として本剤3～6包）経口投与する。年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈産婦人科術後の排ガス・排便の促進〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人には本剤12～36g（本剤1～3包）を1日2回（1日量として本剤3～6包）経口投与する。年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤投与中に下痢があらわれるおそれがあるので、症状に応じて減量、休薬又は中止を考慮し、本剤を漫然と継続投与しないよう、定期的に本剤の投与継続の必要性を検討すること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">少量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions heading="fixing" id="HDR_Interactions">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations heading="fixing" id="HDR_PrecautionsForCombinations">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33%" />
+            <Col width="35%" />
+            <Col width="32%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">α-グルコシダーゼ阻害剤<?enter?>（アカルボース、ボグリボース、ミグリトール）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">消化器系副作用が増強される可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">α-グルコシダーゼ阻害剤により増加する未消化多糖類およびラクツロースは、共に腸内細菌で分解されるため、併用により腸内ガスの発生や下痢等が増加する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="18%" />
+            <Col width="32%" />
+            <Col width="25%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1〜5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢<CommentRef ref="TBLFN_01" />、腹部膨満、腹痛、鼓腸、腹鳴</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_01">
+              <Lang xml:lang="ja">水様便が惹起された場合には減量するか、又は投与を中止すること。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">分包製品の使用後、残薬は廃棄し、保存しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例にラクツロースシロップ剤30mL（ラクツロースとして19.5g）を経口投与した結果、吸収されたラクツロースは4時間で最高血中濃度（平均56.8μg/mL）となり、12時間後の血中にはほとんど検出されなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例にラクツロースシロップ剤30mL（ラクツロースとして19.5g）を経口投与した結果、ラクツロースの吸収は極めて微量であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例にラクツロースシロップ剤30mL（ラクツロースとして19.5g）を経口投与した結果、尿中排泄は0～4時間で最高（93.0±30.6mg/4h）となり、12時間で投与量の0.65%が未変化のまま排泄された<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials heading="fixing" id="HDR_ResultsOfClinicalTrials">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈慢性便秘症（器質的疾患による便秘を除く）〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">自発排便回数が平均3回/週未満の状態が6カ月以上持続している日本人慢性便秘症患者を対象に、本剤1回12g、24g、36g（ラクツロースとして1回6.5g、13g、19.5g）又はプラセボを1日2回2週間経口投与した。その結果、主要評価項目である投与第1週の自発排便回数のベースラインからの変化量は、本剤48g/日群及び72g/日群でプラセボ群に対して有意な増加を認めた<ReferenceBookRef ref="DOC_02" />。<?enter?>副作用発現頻度は、本剤24g/日群が3.2%（2/63例）、本剤48g/日群が6.3%（4/63例）、本剤72g/日群が21.0%（13/62例）であった。発現した副作用は、本剤24g/日群では腹部膨満、鼓腸、胃炎がそれぞれ1.6%（1/63例）、本剤48g/日群では咽頭炎、腹部膨満、腹痛、鼓腸、胃腸音異常、蕁麻疹がそれぞれ1.6%（1/63例）、本剤72g/日群では下痢が9.7%（6/62例）、腹部膨満、腹痛、胃腸音異常がそれぞれ3.2%（2/62例）、腹部不快感、鼓腸、悪心、血中カリウム増加がそれぞれ1.6%（1/62例）であった。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">投与第1週の自発排便回数のベースラインからの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="23%" />
+                  <Col width="31%" />
+                  <Col width="30%" />
+                  <Col width="16%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ベースラインからの変化量<Sup>♯</Sup>（回/週）<?enter?>［95%信頼区間］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群との差<?enter?>［95%信頼区間］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">p値<?enter?>（閉手順）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群<?enter?>（n=62）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.04<?enter?>［1.21～2.87］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">—</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">—</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">本剤24g/日群<?enter?>（n=63）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.17<?enter?>［1.35～2.99］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.13<?enter?>［-1.04～1.30］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">p=0.826</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">本剤48g/日群<?enter?>（n=63）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.78<?enter?>［2.96～4.61］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.74<?enter?>［0.57～2.92］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">p=0.003</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">本剤72g/日群<?enter?>（n=62）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5.06<?enter?>［4.23～5.89］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.02<?enter?>［1.84～4.19］</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">p＜0.001</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">検定方法：ベースラインの自発排便回数を共変量とした共分散分析</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">♯：最小二乗平均</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">自発排便回数が平均3回/週未満の状態が6カ月以上持続している日本人慢性便秘症患者を対象に、本剤1回24g（ラクツロースとして1回13g）1日2回より投与を開始し、その後症状により本剤24～72g/日の範囲内で用量調節を行い4週間経口投与した。その結果、自発排便回数のベースラインからの変化量はいずれの時期も増加を認め、4週間にわたり効果が持続した<ReferenceBookRef ref="DOC_03" />。<?enter?>副作用発現頻度は、13.0%（7/54例）であった。発現した副作用は、腹痛が5.6%（3/54例）、腹部膨満、胃腸音異常、軟便、浮腫、白血球数増加、血中アルカリホスファターゼ増加がそれぞれ1.9%（1/54例）であった。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">各評価時期の自発排便回数のベースラインからの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="33%" />
+                  <Col width="37%" />
+                  <Col width="30%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">評価時期</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ベースラインからの変化量（回/週）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">95%信頼区間</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与第1週（n=54）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.70±2.46</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.03～4.37</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与第2週（n=54）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.69±2.17</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.10～4.28</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与第3週（n=54）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.60±2.54</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.91～4.29</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与第4週（n=54）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.84±2.09</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3.27～4.41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（Mean±S.D.）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈高アンモニア血症に伴う症候の改善〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ラクツロース末を投与した評価対象35例中の臨床症状有効率は94.3%（33/35例）であり、副作用は悪心が1例に認められた<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（治療学的同等性）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ラクツロース製剤にて治療中の高アンモニア血症患者を対象に、ラグノスNF経口ゼリー分包12g又はモニラック・シロップ65%との2週間投与によるクロスオーバー試験を実施した。分散分析の結果、両薬剤の血中アンモニア濃度、Number Connection Test（NCT）値に、有意な差を認めなかった<ReferenceBookRef ref="DOC_05" />。<?enter?>ラグノスNF経口ゼリー分包12g投与時における副作用発現頻度は、4.7%（2/43例）であり、発現した副作用は、下痢が4.7%（2/43例）であった。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="30%" />
+                  <Col width="43%" />
+                  <Col width="27%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">血中アンモニア濃度測定値の変化量（%）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">NCT値の変化量（秒）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ラグノスNF経口ゼリー分包<?enter?>12g（n=43）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-12.49±54.78</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-3.72±8.96</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">モニラック・シロップ65%<?enter?>（n=44）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.13±54.47<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-2.63±9.96</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（Mean±S.D.）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">変化量：15日目-1日目、<Sup>注）</Sup>n=43</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈産婦人科術後の排ガス・排便の促進〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ラクツロース末を投与した評価対象46例中の排ガスに関する有効率は50.0%（23/46例）、排便に関する有効率は89.1%（41/46例）であり、副作用は下痢が2例、腹痛と嘔気が各1例に認められた<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒト消化管粘膜にはラクツロースを単糖類に分解する酵素がないので、経口投与されたラクツロースの大部分は消化吸収されることなく下部消化管に達し、細菌による分解をうけて有機酸（乳酸、酢酸等）を生成しpHを低下させた。その結果、pH値酸性側で十分生育できるLactobacillusは増加し、Bacteroides、E. coli等は減少した<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">下部消化管に達したラクツロースは、その浸透圧作用により緩下作用を発揮するが、さらにウサギ腸管を用いた実験によりラクツロースの分解により生成した有機酸が腸管運動を亢進させることが示された<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒト腸管ではpHが高いほどアンモニアの腸管吸収率の高いことが認められているが、ラクツロースの分解によって生成した有機酸により腸管内pHが低下するため、腸管でのアンモニア産生及びアンモニアの腸管吸収が抑制され、血中のアンモニアが低下した<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒトの高アンモニア血症等の肝障害に対しては、多くの場合食事性蛋白の制限を必要とするがラクツロースの経口投与により蛋白摂取の増量が可能となり、血清アルブミン値の改善が認められた<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">高アンモニア血症に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">高アンモニア血症モデルラットを用いた試験で、本剤群では対照群（無処置）と比較して血中アンモニア濃度の有意な低下が認められた<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">糞便pHの低下作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットを用いた試験で、本剤群では対照群（無処置）と比較して糞便pHの有意な低下が認められた<ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">緩下作用及び糞便排泄量に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">便秘症モデルラットを用いた試験で、本剤群では対照群（無処置）と比較して緩下作用の増強及び糞便排泄量の有意な増加が認められた<ReferenceBookRef ref="DOC_15" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ラクツロース（Lactulose）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">β-D-Galactopyranosyl-（1→4）-D-fructose</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>12</Sub>H<Sub>22</Sub>O<Sub>11</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">342.30</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">結晶ラクツロースは、白色～微黄色の結晶性の粉末である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="3999001Q6029_fig01.gif" scale="100" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤は天然の成分を含有するため、色調に変化がみられることがあるが、服用上さしつかえない。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">12g×84包</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">日野原好和 他. 応用薬理. 1974；8(4)：417-420</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：第Ⅱ/Ⅲ相試験</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：一般臨床試験−日本人慢性便秘症患者−</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">林　茂樹 他. 診療と新薬. 1999；36（5)：383-397</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Yoshiji H, et al.：Hepatol Res. 2018；48（13)：1178-1183</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">矢島正純 他. 臨床婦人科産科. 1997；51(12)：1359-1364</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Hoffmann K, et al. Klin Wochenschr. 1964；42(3)：126-130</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Hoffmann K, et al. Schweiz Med Wochenschr. 1969；99(16)：608-609</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">柿本守夫 他. 産婦人科の世界. 1978；30(5)：531-539</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Vince A, et al. Gut. 1973；14(3)：171-177</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Castell DO, et al. Gastroenterology. 1971；60(1)：33-42</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">満谷夏樹 他. 肝臓. 1973；14(12)：761-71</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">社内資料：高アンモニア血症に対する作用</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">社内資料：糞便pHに対する作用</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">社内資料：緩下作用及び糞便排泄量に対する作用</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">株式会社三和化学研究所　コンタクトセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒461-8631　名古屋市東区東外堀町35番地</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-19-8130　FAX（052）950-1305</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">株式会社三和化学研究所</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">名古屋市東区東外堀町35番地　〒461-8631</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

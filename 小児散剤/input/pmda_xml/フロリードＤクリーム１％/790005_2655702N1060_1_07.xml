@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2655702-S0001" referenceOfPrecautionsForHandling="2655702-T0001" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2655702N1060_1_07</PackageInsertNo>
+  <CompanyIdentifier>790005</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2021-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872655</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗真菌剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">フロリードDクリーム1%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2655702N1060</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>FLORID<Sup>Ⓡ</Sup>-D Cream 1%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ふろりーどDくりーむ1%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10717000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-01</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">5年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ミコナゾール硝酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中　日局　ミコナゾール硝酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ポリオキシエチレンセチルエーテル、自己乳化型モノステアリン酸グリセリン、パラオキシ安息香酸プロピル、パラオキシ安息香酸メチル、ミリスチン酸イソプロピル、軽質流動パラフィン、セタノール</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <IdCode>
+              <Lang xml:lang="ja">MO258</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色のクリーム剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">におい</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">わずかに特異なにおい</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記の皮膚真菌症の治療</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">白癬：体部白癬（斑状小水疱性白癬、頑癬）、股部白癬（頑癬）、足部白癬（汗疱状白癬）</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">カンジダ症：指間びらん症、間擦疹、乳児寄生菌性紅斑、爪囲炎、外陰カンジダ症、皮膚カンジダ症</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">癜風</Lang>
+        </Header>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1日2～3回患部に塗布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦（3ヵ月以内）又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="703.50px">
+            <Col width="231.0px" />
+            <Col width="262.50px" />
+            <Col width="210.0px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ワルファリンカリウム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ワルファリンの作用を増強することがある（皮膚からの吸収はほとんど認められていないが、外国において、ワルファリンとの併用により出血を来した症例が報告されている）。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ミコナゾール硝酸塩がCYP3A及びCYP2C9を阻害することによると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="633.57px">
+            <Col width="100.87px" />
+            <Col width="240.80px" />
+            <Col width="291.90px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発赤・紅斑、そう痒感、乾燥・亀裂、丘疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">接触性皮膚炎、びらん、刺激感、小水疱、落屑、腫脹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤の基剤として使用されている油脂性成分は、コンドーム等の避妊用ラテックスゴム製品の品質を劣化・破損する可能性があるため、これらとの接触を避けさせること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">眼科用として、角膜、結膜には使用しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康人3例の正常皮膚に本剤1回0.5gを1日2回14日間連日塗布した結果並びに足部白癬患者4例の障害皮膚に本剤1回0.5gを1日2回14～21日間連日塗布したときの投与7日目の結果より、皮膚からの吸収はほとんど認められていない。</Lang>
+      </Detail>
+    </Absorption>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅱ/Ⅲ相試験及び一般臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">皮膚真菌症患者を対象に、本剤を1日2～3回塗布した二重盲検試験及び一般臨床試験（29施設、611例）の概要は次のとおりである。<?enter?>有効性解析対象560例における疾患名別の効果を下表に示した<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="711.90px">
+              <Col width="39.76px" />
+              <Col width="147.21px" />
+              <Col width="174.93px" />
+              <Col width="174.93px" />
+              <Col width="175.07px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">疾患名</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">真菌学的効果<?enter?>＜真菌消失率＞</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">臨床効果<CommentRef ref="TBLFN_01" /><?enter?>＜改善率＞</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">総合効果<CommentRef ref="TBLFN_01" /><?enter?>＜有効率＞</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">白癬</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">体部白癬</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">89%（70/79例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">98%（49/50例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">88%（44/50例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">股部白癬</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">93%（63/68例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">97%（37/38例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">92%（35/38例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">足部白癬</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">75%（76/101例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">92%（61/66例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">82%（54/66例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="6">
+                  <Detail>
+                    <Lang xml:lang="ja">カンジダ症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">指間びらん症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96%（51/53例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（34/34例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">97%（33/34例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">間擦疹</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">95%（72/76例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">95%（73/77例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">91%（70/77例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">乳児寄生菌性紅斑</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96%（53/55例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96%（53/55例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">95%（52/55例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">爪囲炎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">77%（23/30例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">80%（24/30例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">77%（23/30例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">外陰<?enter?>カンジダ症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（20/20例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（20/20例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（20/20例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">皮膚<?enter?>カンジダ症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（28/28例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（28/28例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">100%（28/28例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">癜風</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">89%（42/47例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96%（22/23例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96%（22/23例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">二重盲検試験ではアナログスケールにより評価したため、集計から除外</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ミコナゾール硝酸塩の抗菌作用<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />、生化学的作用<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />及び超微形態学的作用<ReferenceBookRef ref="DOC_18" />を検討した結果、ミコナゾール硝酸塩は低濃度では主として膜系（細胞膜並びに細胞壁）に作用して、細胞の膜透過性を変化させることにより抗菌作用を示す。また、高濃度では細胞の壊死性変化をもたらし、殺菌的に作用する<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗菌作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">真菌に対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ミコナゾール硝酸塩は白癬の起因菌である白癬菌属、小胞子菌属、表皮菌属やカンジダ症の起因菌であるカンジダ属をはじめ、アスペルギルス属、クリプトコックス・ネオフォルマンス等の諸菌種に対しても強い抗真菌作用を有する<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。<?enter?>各種真菌に対する最小発育阻止濃度（MIC）は下表のとおりであった<ReferenceBookRef ref="DOC_13" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="581.07px">
+              <Col width="349.44px" />
+              <Col width="231.63px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">菌種</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">MIC（µg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Trichophyton mentagrophytes</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.16～0.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Trichophyton rubrum</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.32</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Trichophyton violaceum</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.08</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Microsporum audouinii</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.25</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Microsporum gypseum</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Candida albicans</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.08～5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Aspergillus fumigatus</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.63～1.25</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"><Italic>Cryptococcus neoformans</Italic></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.16～0.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">培地：Bacto-Yeast Morphology agar</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">細菌に対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">Heart infusion agar及びBrain-heart infusion agarを用いた実験では、グラム陽性菌に対するミコナゾール硝酸塩のMICは球菌、桿菌とも2.5～10µg/mLであり、特に嫌気性菌に対しては0.32～0.63µg/mLであるが、グラム陰性菌に対しては感受性は認められない<ReferenceBookRef ref="DOC_13" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">感染治療実験</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">モルモットの<Italic>T.mentagrophytes</Italic>感染に対しミコナゾール硝酸塩の1%クリームを1日1回連日塗布すると、投与6日目から症状の消退が認められ、2週間後には組織内の菌は陰性化した<ReferenceBookRef ref="DOC_21" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ミコナゾール硝酸塩（Miconazole Nitrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">1-[(2<Italic>RS</Italic>)-2-(2,4-Dichlorobenzyloxy)-2-(2,4-dichlorophenyl)ethyl]-1<Italic>H</Italic>-imidazole mononitrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>14</Sub>Cl<Sub>4</Sub>N<Sub>2</Sub>O・HNO<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">479.14</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミドに溶けやすく、メタノールにやや溶けにくく、エタノール（95）、アセトン又は酢酸（100）に溶けにくく、水又はジエチルエーテルに極めて溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="790005_2655702N1060_1_07_fig01.jpg" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約180℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：10g×20本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">福代良一 他：皮膚. 1979；21（3）：325-339</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">斉藤文雄：基礎と臨床. 1979；13（4）：317-322</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">渡辺　靖 他：基礎と臨床. 1979；13（4）：327-334</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">山田　実 他：基礎と臨床. 1979；13（4）：323-326</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">藤田恵一 他：基礎と臨床. 1979；13（4）：335-340</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">山本一哉 他：基礎と臨床. 1979；13(4）：345-348</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">富沢尊儀：基礎と臨床. 1979；13（4）：341-344</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">亀田　洋 他：西日本皮膚科. 1979；41（5）：986-987</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">田中道雄 他：西日本皮膚科. 1979；41（5）：988-989</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">岡島晶子：基礎と臨床. 1979；13（4）：349-351</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">眞崎治行 他：西日本皮膚科. 1979；41（5）：983-985</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">古沢嘉衛：基礎と臨床. 1979；13（10）：348-350</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">江川朝生 他：真菌と真菌症. 1977；18（1）：65-72</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Van Cutsem, J. M. et al.：Chemotherapy. 1972；17（6）：392-404</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">青河寛次 他：産婦人科の世界. 1977；29（2）：67-71</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Van den Bossche, H.：Biochem. Pharmacol. 1974；23（4）：887-899</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Sreedhara Swamy, K. H. et al.：Antimicrob. Agents Chemother. 1974；5（4）：420-425</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">De Nollin, S. et al.：Sabouraudia. 1974；12（3）：341-351</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">De Nollin, S. et al.：Antimicrob. Agents Chemother. 1975；7（5）：704-711</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Van den Bossche, H. et al.：Sabouraudia. 1975；13（1）：63-73</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">江川朝生 他：真菌と真菌症. 1979；20（1）：10-19</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">持田製薬株式会社　くすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">東京都新宿区四谷1丁目7番地　〒160-8515</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 03-5229-3906　 0120-189-522<?enter?>FAX 03-5229-3955</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">持田製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都新宿区四谷1丁目7番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

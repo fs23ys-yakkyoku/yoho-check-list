@@ -1,0 +1,928 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3919100-S0003" referenceOfPrecautionsForHandling="3919100-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3919100F1150_1_08</PackageInsertNo>
+  <CompanyIdentifier>750315</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873919</SccjNo>
+    <SccjNo>87449</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">肝臓疾患用剤・アレルギー用薬</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">グリチロン配合錠</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3919100F1150</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>GLYCYRON Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぐりちろんはいごうじょう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX01481000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1991-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">グリチルリチン酸一アンモニウム・グリシン・<Sub>DL-</Sub>メチオニン配合錠</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20240301132441_1">
+        <Detail>
+          <Lang xml:lang="ja">血清アンモニウム値の上昇傾向にある末期肝硬変症の患者［本剤に含まれる<Sub>DL</Sub>-メチオニンの代謝物が尿素合成を抑制し、アンモニア処理能を低下させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20240301132441_2">
+        <Detail>
+          <Lang xml:lang="ja">アルドステロン症、ミオパシー、低カリウム血症の患者［低カリウム血症、高血圧症等を悪化させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <OverviewOfComposition>
+        <Lang xml:lang="ja">本剤は、1錠中に次の成分を含有する。</Lang>
+      </OverviewOfComposition>
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">グリチルリチン酸一アンモニウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">35mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">グリチルリチン酸として</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">25mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局グリシン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">25mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">
+                  <Sub>DL-</Sub>メチオニン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">25mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">沈降炭酸カルシウム、乳糖水和物、結晶セルロース、カルメロースカルシウム、タルク、ステアリン酸マグネシウム、ヒプロメロース、エチルセルロース、軽質無水ケイ酸、グリセリン脂肪酸エステル、白糖、ゼラチン、ポビドン、アラビアゴム末、ポリオキシエチレン（105）ポリオキシプロピレン（5）グリコール、カルナウバロウ、パラフィン、白色セラック</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">糖衣錠</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色</Lang>
+            </ColorTone>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="fig01.gif" scale="80" />
+                </Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="fig02.gif" scale="80" />
+                </Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja">
+                  <InlineGraphic gfname="fig03.gif" scale="80" />
+                </Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">8.1mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">5.0mm</Lang>
+              </SizeThickness>
+            </Size>
+            <IdCode>
+              <Lang xml:lang="ja">GL</Lang>
+            </IdCode>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">湿疹・皮膚炎、小児ストロフルス、円形脱毛症、口内炎</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">慢性肝疾患における肝機能異常の改善</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には1回2～3錠、小児には1錠を1日3回食後経口投与する。なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <Detail>
+      <Lang xml:lang="ja">甘草を含有する製剤との併用は本剤に含まれるグリチルリチン酸が重複し、偽アルドステロン症があらわれやすくなるので注意すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20240301132441_3" /></Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。グリチルリチン酸一アンモニウムを大量投与したときの動物実験（ラット）において腎奇形等が認められている<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。グリチルリチン酸一アンモニウムを投与した時の動物実験（ラット）において乳汁移行が認められている<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。臨床での使用経験において、高齢者に低カリウム血症等の副作用の発現率が高い傾向が認められる。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33%" />
+            <Col width="33%" />
+            <Col width="34%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ループ利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エタクリン酸<?enter?>フロセミド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">低カリウム血症（脱力感、筋力低下等）があらわれるおそれがあるので、観察（血清カリウム値の測定等）を行うなど十分に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの利尿作用が本剤に含まれるグリチルリチン酸のカリウム排泄作用を増強し、血清カリウム値の低下があらわれやすくなる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">チアジド系及びその類似降圧利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トリクロルメチアジド<?enter?>クロルタリドン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">低カリウム血症（脱力感、筋力低下等）があらわれるおそれがあるので、観察（血清カリウム値の測定等）を行うなど十分に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの利尿作用が本剤に含まれるグリチルリチン酸のカリウム排泄作用を増強し、血清カリウム値の低下があらわれやすくなる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">モキシフロキサシン塩酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">心室性頻拍（Torsade de pointesを含む）、QT延長を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤が有するカリウム排泄作用により血清カリウム濃度が低下すると、モキシフロキサシン塩酸塩による心室性頻拍（Torsade de pointesを含む）、QT延長が発現するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20240301132441_3">
+            <Header>
+              <Lang xml:lang="ja">偽アルドステロン症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">低カリウム血症、血圧上昇、ナトリウム・体液の貯留、浮腫、尿量減少、体重増加等があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20240301132441_4">
+            <Header>
+              <Lang xml:lang="ja">横紋筋融解症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">脱力感、筋力低下、筋肉痛、四肢痙攣・麻痺等の横紋筋融解症の症状があらわれることがあるので、CK上昇、血中及び尿中のミオグロビン上昇が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="70%">
+            <Col width="30%" />
+            <Col width="70%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">体液・電解質</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血清カリウム値の低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血圧上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">※使用成績調査（効能追加承認時）を含む</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20231110115516_5">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人に本剤4錠（グリチルリチン酸100mg含有）<CommentRef ref="TBLFN_01" /> を経口投与した場合、血中グリチルリチン酸濃度は誤差範囲で明確にできなかったが、グリチルリチン酸の加水分解物グリチルレチン酸は、濃度のピークが2回あらわれ、第1のピークは1～4時間、第2のピークは10～24時間であらわれた<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認用量は1回最大3錠（グリチルリチン酸75mg）である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">マウスに<Sup>3</Sup>H-グリチルリチン酸を用いて調製した本剤を経口投与した場合、血中濃度は1時間後に最高値に達し、以後ゆるやかに減少し6時間後最高値の59%を示した。投与12時間後に血中濃度の再上昇が認められた後は、徐々に減少した<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">マウスに<Sup>3</Sup>H-グリチルリチン酸を経口投与した場合、10分後には採取した臓器すべてに分布が認められた。最も分布の多い臓器は肝臓で、投与後2時間で最高となり、この時点で投与<Sup>3</Sup>H-グリチルリチン酸の2.8%を示し、以下、肺、腎、心臓、副腎の順であった<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Excretion_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">尿中排泄</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人に本剤を経口投与した場合、10時間までの尿中にはグリチルリチン酸、グリチルレチン酸のいずれもほとんど検出されなかった<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈慢性肝疾患における肝機能異常の改善〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">慢性肝炎についての二重盲検比較試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">国内19施設における慢性肝炎224例に対して本剤1日9錠、連日12週間経口投与を行った二重盲検比較試験の成績は、次のとおりで、本剤投与群はプラセボ群に比し有意に肝機能の改善が認められた<ReferenceBookRef ref="DOC_05" /> 。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="33.33%" />
+                  <Col width="33.33%" />
+                  <Col width="33.33%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">薬剤／有効率（%）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">有効以上</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">やや有効以上</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">本剤投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">22.3%（23/103）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">46.6%（48/103）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">11.8%（12/102）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">27.5%（28/102）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈湿疹・皮膚炎、小児ストロフルス、円形脱毛症、口内炎の治療〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">各種アレルギー性疾患・炎症性疾患に対する臨床試験の有効率は次のとおりである。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="33.33%" />
+                  <Col width="33.33%" />
+                  <Col width="33.33%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">疾患名／有効率（%）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">有効以上</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">やや有効以上</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">湿疹</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">60.2%（133/221）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">83.7%（185/221）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">皮膚炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">72.0%（77/107）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">89.7%（96/107）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">小児ストロフルス</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">58.3%（28/48）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">81.3%（39/48）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">円形脱毛症</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">56.7%（131/231）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">73.6%（170/231）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">口内炎</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">82.3%（107/130）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">86.9%（113/130）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">抗炎症作用</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_MechanismOfAction_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">抗アレルギー作用</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">グリチルリチン酸は、ウサギにおけるアルツス反応抑制<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /> 及びシュワルツマン反応抑制<ReferenceBookRef ref="DOC_07" /> 等の抗アレルギー作用を有する。また、コルチゾンの作用に対し、ストレス反応抑制作用を増強、抗肉芽作用及び胸腺萎縮作用に拮抗的に作用し、抗浸出作用に対しては影響を及ぼさなかった<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_MechanismOfAction_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">アラキドン酸代謝系酵素の阻害作用</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">グリチルリチン酸は、アラキドン酸代謝系の初発酵素であるホスホリパーゼA<Sub>2</Sub><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /> とアラキドン酸から炎症性ケミカルメディエーターを産生するリポキシゲナーゼ<ReferenceBookRef ref="DOC_11" /> に直接結合する。グリチルリチン酸は、これらの酵素のリン酸化を介する活性化を選択的に阻害する<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /> 。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item id="HDR_MechanismOfAction_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">免疫調節作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">グリチルリチン酸は、<Italic>in vitro</Italic>の実験系において、（1）T細胞活性化調節作用<ReferenceBookRef ref="DOC_12" /> 、（2）インターフェロン-γ誘起作用<ReferenceBookRef ref="DOC_13" /> 、（3）NK細胞活性化作用<ReferenceBookRef ref="DOC_14" /> 、（4）胸腺外Tリンパ球分化増強作用<ReferenceBookRef ref="DOC_15" /> 等の作用が示されている。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">実験的肝細胞障害抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">グリチルリチン酸は、ラットの初代培養肝細胞を用いた<Italic>in vitro</Italic>の実験系で、四塩化炭素による肝細胞障害を抑制することが示されている<ReferenceBookRef ref="DOC_16" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝細胞増殖促進作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">グリチルリチン酸、ならびにグリチルレチン酸は、ラットの初代培養肝細胞を用いた<Italic>in vitro</Italic>の実験系において、肝細胞の増殖促進作用を有することが示されている<ReferenceBookRef ref="DOC_17" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ウイルス増殖抑制・不活化作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">マウスでのMHV（マウス肝炎ウイルス）の感染実験で、グリチルリチン酸投与により生存日数の延長が認められ、また、ウサギにおけるワクシニアウイルス発痘の阻止実験で発痘を抑制した<ReferenceBookRef ref="DOC_18" /> 。また、<Italic>in vitro</Italic>の実験系で、ヘルペスウイルス等の増殖抑制・不活化作用が示されている<ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">グリシン、<Sub>DL-</Sub>メチオニンの作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">グリシン及び<Sub>DL-</Sub>メチオニンは、ラットのグリチルリチン酸経口投与によりみられた尿量及びナトリウム排泄量の減少を抑制することが報告されている<ReferenceBookRef ref="DOC_21" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.1 グリチルリチン酸一アンモニウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">グリチルリチン酸一アンモニウム<?enter?>（Monoammonium glycyrrhizinate）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monoammonium of 20<Italic>β</Italic>-carboxy-11-oxo-30-norolean-12-en-3<Italic>β</Italic>-yl-2-<Italic>O</Italic>-<Italic>β</Italic>-<Sub>D</Sub>-glucopyranuronosyl-<Italic>β</Italic>-<Sub>D</Sub>-glucopyranosiduronic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>42</Sub>H<Sub>65</Sub>NO<Sub>16</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">839.96</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶又は結晶性の粉末で、特有の甘味を有する。アンモニア試液に溶けやすく、希エタノールにやや溶けにくく、酢酸（100）に極めて溶けにくく、水、メタノール又はエタノール（99.5）にほとんど溶けない。吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig04.gif" scale="50" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.2 グリシン</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">グリシン（JAN）（別名アミノ酢酸）<?enter?>（Glycine, Aminoacetic acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>2</Sub>H<Sub>5</Sub>NO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">75.07</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、味は甘い。水又はギ酸に溶けやすく、エタノール（95）にほとんど溶けない。結晶多形が認められる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig05.gif" scale="50" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.3 <Sub>DL-</Sub>メチオニン</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Sub>DL-</Sub>メチオニン<?enter?>（<Sub>DL-</Sub>Methionine）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Amino-4-（methylthio）butyric acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>5</Sub>H<Sub>11</Sub>NO<Sub>2</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">149.21</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、特異なにおいがあり、僅かに甘味がある。ギ酸に溶けやすく、水にやや溶けやすく、エタノール（99.5）に極めて溶けにくい。希塩酸に溶ける。<?enter?>6mol/L塩酸試液溶液（1→50）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig06.gif" scale="50" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">PTP：乾燥剤入り　100錠（10錠×10）、500錠（10錠×50）、2,100錠（21錠×100）<?enter?>ボトル：乾燥剤入り　1,000錠バラ</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Mantovani, A., et al.：Food Chem. Toxicol., 1988; 26: 435-440.</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Yoshida, T., et al.：薬理と治療, 2011; 39: 309-327.</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">中野直子 ほか：薬理と治療, 1980; 8: 4171-4174.</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">三宅輝明 ほか：Minophagen Med. Rev., 1979; 24: 263-272.</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">矢野右人 ほか：臨牀と研究, 1989; 66: 2629-2644.</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">市川　收 ほか：ミノファーゲン研究部報告, 1950; 160号: 1-36.</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">畔柳武雄：Minophagen Med. Rev., 1967; 12: 29-40.</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">熊谷　朗：代謝, 1973; 10（臨時増刊号）: 632-645.</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">沖増英治 ほか：医学のあゆみ, 1982; 122: 174-177.</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Ohtsuki, K., et al.：Biol. Pharm. Bull., 1998; 21: 574-578.</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Shimoyama, Y., et al.：FEBS Lett., 1996; 391: 238-242.</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Zhang, Y., et al.：Immunol. Lett., 1992; 32: 147-152.</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Abe, N., et al.：Microbiol. Immunol., 1982; 26: 535-539.</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">熊谷勝男：Minophagen Med. Rev., 1987; Suppl. 17: 21-25.</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Kimura, M., et al.：Biotherapy, 1992; 5: 167-176.</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">ヒキノヒロシ：薬学雑誌, 1985; 105: 109-118.</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Kimura, M., et al.：Eur. J. Pharm., 2001; 431: 151-161.</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">飯島　登 ほか：Minophagen Med. Rev., 1970; 15: 121-122.</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">Pompei, R., et al.：Nature, 1979; 281: 689-690.</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Baba, M., et al.：Antiviral Res., 1987; 7: 99-107.</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">森　武雄 ほか：応用薬理, 1987; 34: 293-301.</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">株式会社ミノファーゲン製薬 くすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 03（5909）2322　FAX 03（5909）2324</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">株式会社ミノファーゲン製薬</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都新宿区西新宿3-2-11</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,1876 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1169006-S0001" referenceOfPrecautionsForHandling="1169006-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1169006F1027_2_01</PackageInsertNo>
+  <CompanyIdentifier>400093</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-08</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871169</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ノルアドレナリン作動性神経機能改善剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ドプスOD錠100mg</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1169006F1027</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>DOPS OD Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22300AMX00109</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2011-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+    <DetailBrandName id="BRD_Drug2">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ドプスOD錠200mg</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1169006F2023</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>DOPS OD Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22300AMX00110</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2011-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ドロキシドパ</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220224130734_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤に対し過敏症の患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220224130734_2">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［眼圧を上昇させる。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220224130734_3">
+        <Detail>
+          <Lang xml:lang="ja">本剤を投与中の患者には、ハロタン等のハロゲン含有吸入麻酔剤を投与しないこと<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220224130734_4">
+        <Detail>
+          <Lang xml:lang="ja">イソプレナリン等のカテコールアミン製剤を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_5">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20220224130734_6">
+        <Detail>
+          <Lang xml:lang="ja">重篤な末梢血管病変（糖尿病性壊疽等）のある血液透析患者［症状が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中日局ドロキシドパ</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、トウモロコシデンプン、アルファー化デンプン、アスパルテーム（L-フェニルアラニン化合物）、ステアリン酸マグネシウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+      <CompositionForBrand ref="BRD_Drug2">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中日局ドロキシドパ</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">200mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、トウモロコシデンプン、アルファー化デンプン、アスパルテーム（L-フェニルアラニン化合物）、ステアリン酸マグネシウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="400093_1169006C1039_fig01.gif" scale="80" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">約8mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">約3.6mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約200mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">DS053</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～淡褐色の素錠</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+      <PropertyForBrand ref="BRD_Drug2">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <OtherShape>
+                <ShapeDetail>
+                  <Lang xml:lang="ja">
+                    <InlineGraphic gfname="400093_1169006C1039_fig02.gif" />
+                  </Lang>
+                </ShapeDetail>
+              </OtherShape>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">約10mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">約4.7mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約400mg</Lang>
+            </Weight>
+            <IdCode>
+              <Lang xml:lang="ja">DS054</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">割線入りの白色～淡褐色の素錠</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">パーキンソン病（Yahr重症度ステージⅢ）におけるすくみ足、たちくらみの改善</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患における起立性低血圧、失神、たちくらみの改善</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">シャイドレーガー症候群、家族性アミロイドポリニューロパチー </Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">起立性低血圧を伴う血液透析患者における下記症状の改善</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">めまい・ふらつき・たちくらみ、倦怠感、脱力感 </Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈パーキンソン病の場合〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20220224130734_7">
+            <Detail>
+              <Lang xml:lang="ja">Yahr重症度分類でステージⅢと判定された患者への適用であること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20220224130734_8">
+            <Detail>
+              <Lang xml:lang="ja">他剤の治療効果が不十分で、すくみ足又はたちくらみが認められる患者にのみ本剤の投与を考慮すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈血液透析患者の場合〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20220224130734_9">
+            <Detail>
+              <Lang xml:lang="ja">透析終了後の起立時に収縮期血圧が15mmHg以上低下する患者への適用であること。なお、本薬の作用機序は不明であり、治療後の血圧低下の減少度は個体内変動を超えるものではない。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈パーキンソン病の場合〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常成人に対し、ドロキシドパとして1日量100mg、1日1回の経口投与より始め、隔日に100mgずつ増量、最適投与量を定め維持量とする（標準維持量は1日600mg、1日3回分割投与）。<?enter?>なお、年齢、症状により適宜増減するが、1日900mgを超えないこととする。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈シャイドレーガー症候群、家族性アミロイドポリニューロパチーの場合〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常成人に対し、ドロキシドパとして1日量200～300mgを2～3回に分けて経口投与より始め、数日から1週間毎に1日量100mgずつ増量、最適投与量を定め維持量とする（標準維持量は1日300～600mg、1日3回分割投与）。<?enter?>なお、年齢、症状により適宜増減するが、1日900mgを超えないこととする。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈血液透析患者の場合〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常成人に対し、ドロキシドパとして1回量200～400mgを透析開始30分から1時間前に経口投与する。<?enter?>なお、年齢、症状により適宜減量する。1回量は400mgを超えないこととする。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈血液透析患者の場合〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">1ヵ月間投与しても効果が認められない場合には、投与を中止すること。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20220224130734_10">
+            <Detail>
+              <Lang xml:lang="ja">本剤の投与は、少量から開始し観察を十分に行い慎重に維持量まで増量すること。ただし、その他の抗パーキンソン剤、昇圧剤の投与を中止する必要はない。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_ImportantPrecautions_2">
+            <Detail>
+              <Lang xml:lang="ja">過度の昇圧反応を起こすことがあるので、過量投与にならないように注意すること。<HeaderRef ref="HDR_PMDA_OverDosage_20220224130734_32" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈パーキンソン病の場合〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20220224130734_12">
+            <Detail>
+              <Lang xml:lang="ja">効果が認められない場合には、漫然と投与しないよう注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈血液透析患者の場合〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20220224130734_13">
+            <Detail>
+              <Lang xml:lang="ja">用法（透析開始30分から1時間前に経口投与）及び用量を遵守し、透析後の追加など過剰投与（過度の昇圧反応が見られることがある）にならないように十分注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_14">
+          <Header>
+            <Lang xml:lang="ja">コカイン中毒の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上やむを得ないと判断される場合を除き、投与しないこと。コカインは神経終末においてカテコールアミンの再取り込みを阻害するため、本剤の作用が増強するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_15">
+          <Header>
+            <Lang xml:lang="ja">心室性頻拍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上やむを得ないと判断される場合を除き、投与しないこと。症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_16">
+          <Header>
+            <Lang xml:lang="ja">高血圧の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高血圧を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_17">
+          <Header>
+            <Lang xml:lang="ja">動脈硬化症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">過度の昇圧反応が起こるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_18">
+          <Header>
+            <Lang xml:lang="ja">甲状腺機能亢進症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">頻脈等の症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_19">
+          <Header>
+            <Lang xml:lang="ja">心疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_20">
+          <Header>
+            <Lang xml:lang="ja">重篤な肺疾患、気管支喘息又は内分泌系疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">これらの症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_21">
+          <Header>
+            <Lang xml:lang="ja">慢性開放隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">眼圧が上昇するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20220224130734_22">
+          <Header>
+            <Lang xml:lang="ja">糖尿病を合併した血液透析患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">糖尿病の程度（末梢循環、血圧、血糖管理などの状態や、血管合併症の程度など）に十分留意すること。重度の糖尿病を合併した血液透析患者では末梢循環障害を生じるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20220224130734_23">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎障害のある患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20220224130734_24">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝障害のある患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。動物実験で胎児の波状肋骨の増加が、また、他剤（<Italic>dl</Italic>-ノルアドレナリン）で子宮血管の収縮により胎児が仮死状態となることが報告されている。<HeaderRef ref="HDR_ContraIndications_5" /></Lang>
+      </Detail>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20220224130734_25">
+          <Header>
+            <Lang xml:lang="ja">器官形成期投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">SD系ラットに60、200、600mg/kg/日連続経口投与した実験で、200mg/kg以上で胎児の体重低値及び波状肋骨の発現頻度の増加が認められたが、生後に修復する程度のものであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20220224130734_26">
+          <Header>
+            <Lang xml:lang="ja">周産期・授乳期投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">SD系ラットに60、200、600mg/kg/日連続経口投与した実験で、600mg/kgで妊娠期間の短縮が認められた<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20220224130734_27">
+          <Header>
+            <Lang xml:lang="ja">胎児への移行</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">妊娠20日目のラットに<Sup>14</Sup>C-ドロキシドパを10mg/kg1回経口投与した場合、投与後1時間目の胎児の脳、肝臓、腎臓及び血清中の<Sup>14</Sup>C放射活性は母体と同じか少し低いレベルであった<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験で乳汁中への移行が、また、母獣への授乳期投与において児の発育抑制が報告されている。</Lang>
+      </Detail>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInNursing_20220224130734_28">
+          <Header>
+            <Lang xml:lang="ja">周産期・授乳期投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">SD系ラットに60、200、600mg/kg/日連続経口投与した実験で、60mg/kg以上で出生児の生後発育の抑制が認められた<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInNursing_20220224130734_29">
+          <Header>
+            <Lang xml:lang="ja">乳汁中への移行</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">授乳中の母ラットに<Sup>14</Sup>C-ドロキシドパを10mg/kg1回経口投与した場合、乳汁中に<Sup>14</Sup>Cの移行が認められた<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">過量投与にならないように注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ハロタン等のハロゲン含有吸入麻酔剤<?enter?><HeaderRef ref="HDR_PMDA_ContraIndications_20220224130734_3" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">頻脈、心室細動の危険が増大する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ハロゲン含有吸入麻酔剤は、心筋のノルアドレナリンに対する感受性を高める。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">イソプレナリン等のカテコールアミン製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イソメニール<?enter?>プロタノール　等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20220224130734_4" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">不整脈、場合により心停止を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加的に作用（心臓刺激作用）を増加させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン酸化酵素阻害剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が増強され、血圧の異常上昇をきたすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ノルアドレナリンの代謝が抑制され、ノルアドレナリンの濃度が増加する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">三環系抗うつ剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">イミプラミン<?enter?>アミトリプチリン　等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が増強され、血圧の異常上昇をきたすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">神経終末でのノルアドレナリンの再吸収が阻害され、ノルアドレナリンの濃度が増加する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">分娩促進剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">オキシトシン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">エルゴタミン<?enter?>抗ヒスタミン剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クロルフェニラミン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が増強され、血圧の異常上昇をきたすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加的に作用（末梢血管収縮作用）を増強させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">α<Sub>1</Sub>-受容体遮断作用のある薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">タムスロシン<?enter?>ドキサゾシン<?enter?>イフェンプロジル　等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱される可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤はα<Sub>1</Sub>受容体遮断作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アメジニウム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が増強され、血圧の異常上昇をきたすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">神経終末でのノルアドレナリンの再吸収・代謝が阻害され、ノルアドレナリンの濃度が増加する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">レセルピン誘導体</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レセルピン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱される可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">レセルピンは脳内ノルアドレナリン、ドパミンを減少させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">レボドパ<?enter?>アマンタジン　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">動物実験でレボドパ、アマンタジンの作用を増強することが認められている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェノチアジン系薬剤、ブチロフェノン系薬剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤は抗ドパミン作用のほかに末梢のα受容体遮断作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">鉄剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱される可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">動物実験でキレートを形成し、本剤の吸収が減少するとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20220224130734_30">
+            <Header>
+              <Lang xml:lang="ja">悪性症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">高熱、意識障害、高度の筋硬直、不随意運動、血清CKの上昇等があらわれることがあるので、このような場合には、投与開始初期の場合は中止し、また、継続投与中の用量変更・中止時の場合は一旦もとの投与量に戻した後慎重に漸減し、体冷却、水分補給等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20220224130734_31">
+            <Header>
+              <Lang xml:lang="ja">白血球減少、無顆粒球症、好中球減少、血小板減少（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="11.8699998855591%" />
+            <Col width="13.1700000762939%" />
+            <Col width="28.9400005340576%" />
+            <Col width="28.9400005340576%" />
+            <Col width="17.0699996948242%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="SKARJC_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="SKARJC_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="SKARJC_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.3～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.3%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="SKARJC_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE1" frequencyRef="SKARJC_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">幻覚、頭痛・頭重感（3.4%）、めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE1" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">妄想、神経過敏（いらいら感、焦燥感、興奮等）、不安、抑うつ、不眠、不随意運動、頭がぼーっとする</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE1" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">精神症状の増悪、悪夢、感情失禁、パーキンソン症状の増悪、知覚異常、振戦、固縮、すくみ、言語障害の悪化、眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE1" frequencyRef="SKARJC_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">夜間せん妄、健忘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE2" frequencyRef="SKARJC_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心、食欲不振、胃痛（胃部不快感等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE2" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐、口渇、腹痛、消化不良（胸やけ等）、便秘、下痢、流涎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE2" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">腹部膨満感、舌のあれ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE3" frequencyRef="SKARJC_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血圧上昇（2.2%）、動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE3" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">胸痛（胸部不快感、胸部絞扼感等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE3" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">不整脈、チアノーゼ、四肢冷感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE3" frequencyRef="SKARJC_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">狭心症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE4" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST、ALTの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE4" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">ALP、LDHの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE5" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE5" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE6" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">羞明</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE7" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻尿、尿失禁、尿閉</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE8" frequencyRef="SKARJC_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、ほてり（顔面潮紅等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE8" frequencyRef="SKARJC_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">浮腫、眼瞼浮腫、脱力感、発熱、両手の痛み、肩こり</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="SKARJC_TYPE8" frequencyRef="SKARJC_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">のぼせ、発汗、CK上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20220224130734_32">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">過度の昇圧反応を起こすことがある。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20220224130734_33">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈OD錠〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">自動分包機を使用する場合は欠けることがあるため、カセットのセット位置等に注意すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20220224130734_34">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈OD錠〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20220224130734_35">
+              <Detail>
+                <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+              </Detail>
+            </Item>
+            <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20220224130734_36">
+              <Detail>
+                <Lang xml:lang="ja">本剤は舌の上にのせて唾液を浸潤させると崩壊するため、水なしで服用可能である。また、水で服用することもできる。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈健康成人〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ドプスカプセル（販売中止）100mg又は300mgを1回経口投与した場合、未変化体の血漿中濃度は投与2時間後に最高値（それぞれ0.8μg/mL、2.2μg/mL）に達し、その後比較的速やかに減少し（半減期約1.5時間）、12時間後にはほとんど消失した。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja" />
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="20%" />
+                  <Col width="20%" />
+                  <Col width="20%" />
+                  <Col width="20%" />
+                  <Col width="20%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投 与 量<?enter?>（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例　数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">100</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.8</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">約1.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">300</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">約1.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">また、血漿中ノルアドレナリン濃度は未変化体の最高値到達時間より遅れ、投与4時間後に最高値（投与前値のそれぞれ約2倍、約3倍）に達した<ReferenceBookRef ref="DOC_03" />。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈パーキンソン病、シャイドレーガー症候群及び家族性アミロイドポリニューロパチー患者〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ドプスカプセル300mgを1回経口投与した場合、未変化体の最高値到達時間は投与4～5時間で健康成人に比べ遅れる傾向にあったが、最高血漿中濃度はほぼ同じ値を示した<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="28.5699996948242%" />
+                  <Col width="19.1100006103516%" />
+                  <Col width="9.64999961853027%" />
+                  <Col width="33.0200004577637%" />
+                  <Col width="9.64999961853027%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投 与 量<?enter?>（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">対　　　象</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">300</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">パーキンソン病</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">300</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">シャイドレーガー症候群等</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.56～1.89</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">300</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">家族性アミロイドポリニューロパチー</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.14</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈血液透析患者〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">血液透析患者5例にドプスカプセル1回300mgを透析開始1時間前に経口投与した場合、未変化体の血漿中濃度は投与6時間後に最高値（1.43μg/mL）を示し、投与36時間後に定量限界以下（0.05μg/mL）となった。また、血漿中ノルアドレナリン濃度は投与3時間以降、投与前値に対し有意な高値を認め、以後投与6～36時間まで持続した<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人4例にドプスカプセル1回300mg、1日2回、5日間反復経口投与した場合、投与開始後1、3及び5日目の投与4時間後の血漿中未変化体濃度はいずれも約1μg/mLであった。また、それぞれの投与前及び5日目の24時間後には血漿中からほとんど消失しており、反復投与による影響は認められなかった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">OD錠と細粒は生物学的に同等であることが確認された<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">（健康成人29例、空腹時ドロキシドパとして200mgを1回投与、測定:血漿中ドロキシドパ）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="25.5300006866455%" />
+              <Col width="18.6200008392334%" />
+              <Col width="18.6200008392334%" />
+              <Col width="18.6200008392334%" />
+              <Col width="18.6200008392334%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">剤形</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0～24hr</Sub><?enter?>（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">OD錠200mg<?enter?>（水で服用）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">OD錠200mg<?enter?>（水なしで服用）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">細粒20%<?enter?>（水で服用）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="400093_1169006C1039_fig03.gif" />
+          </Graphic>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">マウス、ラット、イヌ及びアカゲザルに<Sup>14</Sup>C-ドロキシドパを10mg/kg1回経口投与した場合、投与後1時間目（マウスでは0.5時間目）の組織中<Sup>14</Sup>C放射活性は腎臓、肝臓で高く、脳、脊髄への移行も認められた。なおマウス及びラットでは膵臓でも高かった<ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Excretion_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">健康成人にドプスカプセル100mg又は300mgを1回経口投与した場合、24時間までに、投与量の約15%が未変化体として、また約6%が3-メトキシ体として尿中に回収された<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Excretion_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">血液透析患者にドプスカプセル300mgを1回経口投与した場合、血液回路の動静脈側濃度差から算出した未変化体及びノルアドレナリンのダイアリザンスはクレアチニンとほぼ同程度であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈パーキンソン病（Yahr重症度ステージⅢ）〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">プラセボを対照薬とした二重盲検比較試験において、すくみ足、たちくらみを指標とした臨床改善度は29.4%（15/51）であった。また、上記二重盲検比較試験を含む臨床試験において、すくみ足、たちくらみを指標とした臨床改善度は、中等度改善以上31.6%（61/193）であった<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈シャイドレーガー症候群〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">プラセボを対照薬とした二重盲検比較試験において、起立性低血圧、失神、たちくらみを指標とした臨床改善度は、中等度改善以上40.9%（9/22）であった<ReferenceBookRef ref="DOC_11" />。また、上記二重盲検比較試験を含む臨床試験において、起立性低血圧、失神、たちくらみを指標とした臨床改善度は、中等度改善以上32.4%（22/68）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈家族性アミロイドポリニューロパチー〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">起立性低血圧、失神、たちくらみを指標とした臨床改善度は、中等度改善以上37.9%（11/29）であった<ReferenceBookRef ref="DOC_12" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈血液透析患者〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内後期第Ⅱ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">起立性低血圧症状を伴う透析患者152例を対象としたプラセボ対照二重盲検比較試験において、本剤200mg、400mg又はプラセボを透析開始約30分前（週3回）に4週間投与したとき、起立性低血圧を指標とした臨床改善度（中等度改善以上）は、プラセボ群12.8%（6/47）、本剤200mg群43.5%（20/46）、本剤400mg群60.4%（29/48）であった。本剤投与群の副作用発現頻度は200㎎群で4.1%（2/49例）、400mg群で5.9%（3/51例）であり、両群いずれにも発現した副作用は、頭重感、血圧上昇2.0%（各群1例）であった<ReferenceBookRef ref="DOC_13" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">起立性低血圧症状を伴う透析患者107例を対象としたプラセボ対照二重盲検比較試験において、本剤400mg又はプラセボを透析開始約30分前（週3回）に4週間投与したとき、起立性低血圧を指標とした臨床改善度（中等度改善以上）は、プラセボ群14.6%（6/41）、本剤400mg群53.3%（24/45）であった。本剤400mg投与群の副作用発現頻度は5.8%（3/52例）であり、2例以上発現した副作用は嘔気3.8%（2例）、倦怠感3.8%（2例）であった<ReferenceBookRef ref="DOC_14" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_6" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（長期投与試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">起立性低血圧症状を伴う透析患者76例を対象とした長期投与試験において、本剤200mg～400mgを透析開始約30分前（週3回）に6ヵ月以上（最長1年間）投与したとき、起立性低血圧を指標とした最終臨床改善度（中等度改善以上）は、48.4%（31/64）であった。副作用発現頻度は12.2%（9/74例）であり、主な副作用は血圧上昇5.4%（4例）、頭痛2.7%（2例）等であった<ReferenceBookRef ref="DOC_15" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は生体内に広く存在する芳香族L-アミノ酸脱炭酸酵素により直接<Italic>l</Italic>-ノルアドレナリンに変換され、薬理作用を示す<ReferenceBookRef ref="DOC_16" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">パーキンソン病におけるすくみ足、たちくらみの改善に関連する中枢作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤は血液脳関門を通過して脳内に移行することが認められている<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />。<?enter?>脳内ノルアドレナリン枯渇動物において、低下した脳内ノルアドレナリン量を回復させ、またノルアドレナリン作動性神経の機能低下に伴う諸症状を回復させる<ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /><Sup>,</Sup><ReferenceBookRef ref="DOC_21" /><Sup>,</Sup><ReferenceBookRef ref="DOC_22" />（マウス、ラット、ネコ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">モルモット前脳部ホモジネート又はヒト大脳皮質シナプトゾームを用いた実験（<Italic>in vitro</Italic>）で、本剤は神経終末部へ取り込まれることが認められている<ReferenceBookRef ref="DOC_23" />。<?enter?>また、脳切片（<Italic>in vitro</Italic>）及び生体標本を用いた実験で、神経終末部からのノルアドレナリンの遊離を促進させる<ReferenceBookRef ref="DOC_24" />（モルモット）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">シャイドレーガー症候群及び家族性アミロイドポリニューロパチーにおける起立性低血圧等の改善に関連する末梢作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">6-ハイドロキシドパミンにより交感神経終末を破壊した動物において血圧を上昇させる<ReferenceBookRef ref="DOC_25" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">DSP-4によりノルアドレナリン作動性神経終末を選択的に破壊した動物及びヘキサメトニウムにより自律神経節を遮断した動物において、体位変換に伴う起立性低血圧を抑制する<ReferenceBookRef ref="DOC_26" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">シャイドレーガー症候群患者を対象とし微小神経電図法により検討した試験で、体位変換時の筋支配交感神経活動（発射頻度）増加作用が認められている<ReferenceBookRef ref="DOC_27" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">起立性低血圧を伴う血液透析患者におけるめまい・ふらつき・たちくらみ、倦怠感、脱力感の改善に関連する作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">脱血（全血液量の約1/5量）により血圧を下降させた動物において、血圧を上昇させる<ReferenceBookRef ref="DOC_28" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">脱血による脳血流量低下を示す動物及び麻酔動物で脳血流量を増加させる<ReferenceBookRef ref="DOC_28" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">脱血による自発運動量の低下を示した動物において、運動抑制を改善させる<ReferenceBookRef ref="DOC_28" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">レセルピンによりノルアドレナリン作動性神経を障害した動物において、体位変換による血圧下降を抑制し、悪化した血圧の回復過程を改善させる<ReferenceBookRef ref="DOC_29" />（ウサギ）。また、DSP-4によりノルアドレナリン作動性神経終末を選択的に破壊した動物及びヘキサメトニウムにより自律神経節を遮断した動物において、体位変換に伴う起立性低血圧を抑制する<ReferenceBookRef ref="DOC_26" />（ラット）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ドロキシドパ（Droxidopa）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>S</Italic>,3<Italic>R</Italic>)-2-Amino-3-(3,4-dihydroxyphenyl)-3-hydroxypropanoic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>9</Sub>H<Sub>11</Sub>NO<Sub>5</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">213.19</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～淡褐色の結晶又は結晶性の粉末である。<?enter?>水に溶けにくく、エタノール（99.5）にほとんど溶けない。<?enter?>0.1mol/L塩酸試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400093_1169006C1039_fig04.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">220℃付近から茶褐色に変化し始め、225℃付近で融解が始まり、230℃付近で黒色となって液化し、融点又は分解点の測定は困難である。</Lang>
+        </Detail>
+      </MeltingPoint>
+      <PartitionCoefficient>
+        <Detail>
+          <Lang xml:lang="ja">1.22×10<Sup>-3</Sup>（1-オクタノール:水系、pH5）<?enter?>1.05×10<Sup>-3</Sup>（1-オクタノール:水系、pH7）</Lang>
+        </Detail>
+      </PartitionCoefficient>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈ドプスOD錠100mg〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">100錠［10錠（PTP）×10］<?enter?>500錠［10錠（PTP）×50］<?enter?>500錠［瓶、バラ］</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈ドプスOD錠200mg〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">100錠［10錠（PTP）×10］</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">広橋敦子ほか: 薬理と治療. 1987; 15（Suppl.2）: 283-299</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">水野佳子ほか: 薬物動態. 1987; 2: 509-518</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">鈴木友和ほか: 薬理と治療. 1987; 15（Suppl.2）: 381-400</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">鈴木友和ほか: Eur. J. Clin. Pharmacol. 1982; 23: 463-468</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">鈴木友和ほか: Neurology. 1984; 34: 1446-1450</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">椿原美治ほか: 医学と薬学. 1997; 37: 401-410</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料: OD錠と細粒の生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">庄野文章ほか: 薬物動態. 1987; 2: 53-70</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">楢林博太郎ほか: 臨床評価. 1987; 15: 423-457</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">楢林博太郎ほか: 薬理と治療. 1987; 15（Suppl.2）: 411-443</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">祖父江逸郎ほか: 医学のあゆみ. 1987; 141: 353-378</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">鈴木友和ほか: 厚生省特定疾患「原発性アミロイドーシス調査研究班」61年度報告書. 1987; 223-226</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">秋澤忠男ほか: 腎と透析. 1997; 42: 527-550</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">越川昭三ほか: 透析会誌. 1997; 30: 941-959</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">椿原美治ほか: 腎と透析. 1997; 43: 571-583</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">加藤照文ほか: Biochem. Pharmacol. 1987; 36: 3051-3057</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">中村三孝ほか: 薬理と治療. 1987; 15（Suppl.2）: 367-373</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">仙波純一ほか: Psychiatry Research. 1985; 15: 319-326</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">加藤照文ほか: Pharmacol. Biochem. Behav. 1987; 26: 407-411</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">笹　征史ほか: Brain Research. 1987; 420: 157-161</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">加藤照文ほか: Naunyn-Schmiedeberg's Arch. Pharmacol. 1986; 332: 243-246</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">勝山美智子ほか: Arch. Int. Pharmacodyn. Ther. 1986; 283: 61-70</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">直井　信ほか: J. Neural Transmission. 1987; 70: 51-61</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">西野直樹ほか: J. Pharmacol. Exp. Therap. 1987; 242: 621-628</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">荒木宏昌ほか: J. Pharm. Pharmacol. 1981; 33: 772-777</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">佐藤　進ほか: Arzneim.-Forsch./Drug Res. 1989; 39: 1123-1129</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">加知輝彦ほか: Neurology. 1988; 38: 1091-1094</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">相野博司ほか: 基礎と臨床. 1996; 30: 3141-3150</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">相野博司ほか: 基礎と臨床. 1996; 30: 3131-3139</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">住友ファーマ株式会社</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-0045　大阪市中央区道修町2-6-8</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">くすり情報センター<?enter?>TEL　0120-034-389</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">住友ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町2-6-8</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

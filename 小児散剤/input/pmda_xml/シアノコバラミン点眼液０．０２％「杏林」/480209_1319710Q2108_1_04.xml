@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1319710-S0001" referenceOfPrecautionsForHandling="1319710-T0001" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319710Q2108_1_04</PackageInsertNo>
+  <CompanyIdentifier>480209</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2022-12</YearMonth>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">調節機能改善点眼剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">シアノコバラミン点眼液0.02%「杏林」（旧製品）</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319710Q2108</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>CYANOCOBALAMIN Ophthalmic Solution 0.02%“KYORIN”</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>しあのこばらみんてんがんえき0.02%「きょーりん」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22900AMX00128000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2001-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">シアノコバラミン</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局シアノコバラミン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">0.2mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ベンザルコニウム塩化物、ホウ酸、ホウ砂、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">水性点眼剤</Lang>
+            </Formulation>
+            <IdCode>
+              <Lang xml:lang="ja">PH011</Lang>
+            </IdCode>
+            <pH>
+              <Lang xml:lang="ja">5.5～6.5</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">約1(生理食塩液に対する比)</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色調・性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">紅色澄明、無菌製剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">調節性眼精疲労における微動調節の改善</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">通常、1回1～2滴を1日3～5回点眼する。なお、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </UseInNursing>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="239.96px">
+            <Col width="93.38px" />
+            <Col width="146.58px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症状</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤に含まれているベンザルコニウム塩化物はソフトコンタクトレンズに吸着されることがあるので、ソフトコンタクトレンズを装用している場合には、点眼前にレンズを外し、点眼後少なくとも5～10分間の間隔をあけて再装用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">白色ウサギに標識したシアノコバラミン液を2分毎に15回、総量0.3mLを点眼したとき、最終点眼直後及び1時間後の眼内移行率は、シアノコバラミンの総投与量を100%とすると次のとおりであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表16-1 ウサギでの眼内移行率</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="568.61px">
+          <Col width="164.99px" />
+          <Col width="181.51px" />
+          <Col width="222.11px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">最終点眼直後（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">最終点眼1時間後（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">結膜</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.286</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.132</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">角膜</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.156</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.115</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">強膜（毛様体部）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.097</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.033</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">強膜後部</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.212</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.027</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">前房水</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.008</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.015</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">水晶体</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.007</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.008</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">虹彩</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.015</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.022</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">毛様体</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.045</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.036</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">硝子体</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.007</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.013</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">網脈絡膜</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.013</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.011</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </Distribution>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験①</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">調節性眼精疲労患者45例を対象に、0.02%シアノコバラミン点眼液又はプラセボ点眼液を1回1～2滴、1日4回両眼に2週間点眼した結果、0.02%シアノコバラミン点眼液はプラセボ点眼液と比較し、特に微動調節測定法において顕著な有意差が認められ（総合判定における改善率：0.02%シアノコバラミン点眼液群80.4%、プラセボ群13.6%）、有用性判定においても有意に優れている（0.02%シアノコバラミン点眼液群91.3%、プラセボ群22.7%）ことが確認された。<?enter?>副作用は認められなかった<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験②</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">眼精疲労患者972例においてビタミンB<Sub>12</Sub>点眼液の臨床効果を調査した結果、調節性眼精疲労（608例）に対しては、ビタミンB<Sub>12</Sub>点眼液単独療法で66.1%（162/245例）、併用療法（主としてビタミンB<Sub>1</Sub>含有製剤、ATP製剤）で62.5%（227/363例）の有効率であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">眼における酸素消費量を増し、ATP産生を増大させることにより調節性眼精疲労を改善する<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">調節機能改善作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">調節性眼精疲労患者における0.02%シアノコバラミン点眼液の調節機能に及ぼす影響をプラセボとの二重盲検比較により検討した結果、調節時間及び調節運動においては改善の傾向がみられ、微動調節ではプラセボと比べて有意な改善効果が認められた<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">組織呼吸増加作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">白色ウサギの網膜浮遊液中に0.0025、0.025、0.1、0.5、5.0、10.0、50.0、100.0μg/mLのコバマミド（補酵素型ビタミンB<Sub>12</Sub>）を添加すると、網膜の酸素消費量はいずれも増強し、その程度には用量依存性が認められた<ReferenceBookRef ref="DOC_06" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">神経興奮伝導に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">カエル及びウサギの坐骨神経を用い、補酵素型ビタミンB<Sub>12</Sub>（もしくはメチルコバラミン）の神経の興奮伝導に対する作用を調べた結果、低濃度では細胞膜を過分極の状態にし、活動電位の振幅を増大させ、高濃度では脱分極を引き起こし、活動電位の振幅を減少させることが示された。より高濃度ではこの脱分極は興奮伝導の遮断をもたらすが、この脱分極が閾値膜電位より小さければ神経細胞の興奮性は増大し、不応期が短縮する可能性のあることが示唆された<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">毛様体筋に及ぼす抗疲労効果を指標とした比較試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">眼精疲労に対する効果を、筋に対して繰り返し刺激を与えて減弱した張力に対する影響により検討するため、ウサギの毛様体筋をアセチルコリンにより刺激したときの張力から算出した収縮率で比較した。マグヌス管に懸垂した毛様体筋に対してアセチルコリンによる刺激を繰り返し、その後シアノコバラミン点眼液0.02%「杏林」及びサンコバ点眼液0.02%添加群、並びに対照としてシアノコバラミン点眼液0.02%「杏林」基剤及び無添加群において、再度アセチルコリンにより刺激したときの収縮率について、Tukeyの多重比較検定を行った。<?enter?>その結果、シアノコバラミン点眼液0.02%「杏林」及びサンコバ点眼液0.02%はいずれの対照群と比較しても収縮率の減弱を有意に抑制し、また両製剤間において有意な差は認められなかったことより、その効果はほぼ同等であると確認された<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">角膜炎症眼における結膜嚢内滞留時間及び眼内動態を指標とした薬効薬理比較試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">アルカリ性腐食角膜炎を惹起したウサギにシアノコバラミン点眼液0.02%「杏林」及びサンコバ点眼液0.02%を点眼し、その後涙液及び房水を採取してシアノコバラミン濃度を測定した。<?enter?>その結果、各時点のシアノコバラミン濃度についてAspin-Welch法による検定もしくはt検定を行ったところ、涙液及び房水のいずれにおいても、シアノコバラミン点眼液0.02%「杏林」及びサンコバ点眼液0.02%の濃度に有意な差は認められなかった。<?enter?>また濃度の実測値及び対数変換値から算出した薬物動態パラメータ（Cmax、AUCt、MRT）についてAspin-Welch法による検定もしくはt検定を行ったところ、いずれにおいても両製剤の平均値間に有意な差は認められなかったことより、生物学的な同等性が確認された<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">シアノコバラミン（Cyanocobalamin）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja"><Italic>Co</Italic>α-[α-(5,6-Dimethyl-1<Italic>H</Italic>-benzimidazol-1-yl)]-<Italic>Co</Italic>β-cyanocobamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>63</Sub>H<Sub>88</Sub>CoN<Sub>14</Sub>O<Sub>14</Sub>P</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">1355.37</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">暗赤色の結晶又は粉末である。<?enter?>水にやや溶けにくく、エタノール（99.5）に溶けにくい。<?enter?>吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480209_1319710Q2108_1_04_fig01.gif" scale="49" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">プラスチック点眼容器　5mL×10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">筒井純他：日本眼科紀要 1967；18：1156-1159</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">山地良一他：臨床眼科 1978；32：1013-1025</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">鈴村昭弘：眼科臨床医報 1976；70：36-42</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書 廣川書店．2021：C2147-C2152</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">鈴村昭弘：日本眼科紀要 1977；28：340-354</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">手島仁：日本眼科学会雑誌 1969；73：1711-1718</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">武重千冬他：ビタミン 1971；44：272-282</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">武重千冬他：ビタミン 1976；50：251-259</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">キョーリンリメディオ株式会社社内資料：<?enter?>シアノコバラミン点眼液0.02%「杏林」の生物学的同等性試験に関する資料</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">キョーリンリメディオ株式会社　学術部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒920-0017　金沢市諸江町下丁287番地1</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-960189</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX 0120-189099</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">キョーリンリメディオ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県南砺市井波885番地<?enter?></Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="今回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">杏林製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都千代田区大手町一丁目3番7号<?enter?></Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

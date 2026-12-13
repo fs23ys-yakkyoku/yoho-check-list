@@ -1,0 +1,537 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2639700N1032_1_07</PackageInsertNo>
+  <CompanyIdentifier>180078</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2020-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872639</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ニューキノロン系外用抗菌剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">アクアチムクリーム1％</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2639700N1032</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Acuatim cream 1％</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>あくあちむくりーむ1％</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21900AMX00059</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1993-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">36箇月</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ナジフロキサシンクリーム</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>ナジフロキサシン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ステアリルアルコール、セタノール、ジエタノールアミン、エデト酸ナトリウム水和物、白色ワセリン、軽質流動パラフィン、ポリオキシエチレンセチルエーテル、水酸化ナトリウム、濃グリセリン、精製水</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">クリーム</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色</Lang>
+            </ColorTone>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">その他</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">においはない</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤に感性のブドウ球菌属、アクネ菌</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">表在性皮膚感染症、深在性皮膚感染症、ざ瘡（化膿性炎症を伴うもの）</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">本品の適量を1日2回、患部に塗布する。なお、ざ瘡に対しては洗顔後、患部に塗布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈表在性皮膚感染症、深在性皮膚感染症〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">1週間で効果の認められない場合は使用を中止すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈ざ瘡（化膿性炎症を伴うもの）〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">4週間で効果の認められない場合は使用を中止すること。また、炎症性皮疹が消失した場合には継続使用しないこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の適用にとどめること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児、新生児、乳児又は幼児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="18.25%" />
+            <Col width="22.6200008392334%" />
+            <Col width="59.1300010681152%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="AXN4WO_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="AXN4WO_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1％以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="AXN4WO_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1％未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="AXN4WO_TYPE1" frequencyRef="AXN4WO_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">そう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="AXN4WO_TYPE1" frequencyRef="AXN4WO_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">刺激感、発赤、潮紅、丘疹、顔面の熱感、接触皮膚炎、皮膚乾燥、ほてり感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">皮膚のみに使用し、眼科用として角膜、結膜には使用しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">キノロン系合成抗菌剤の経口剤で光線過敏症が報告されている<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">微生物による復帰変異試験、チャイニーズハムスター由来培養細胞による遺伝子変異試験及び染色体異常試験は陰性であった。培養ヒト末梢血リンパ球による染色体異常試験は陽性であったが、マウスを用いる小核試験は陰性であった。また、光学異性体S（－）－ナジフロキサシンは染色体異常試験、小核試験において陽性であった。なお、他のニューキノロン剤でも染色体異常誘発性が認められるとの報告がある<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回塗布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性6例の背部に本剤10gを単回塗布した時の最高血漿中濃度は1.7ng/mLであり、半減期19.4時間で減少した<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復塗布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性6例の背部に本剤5gを1日2回、7日間反復塗布した時の血漿中濃度は5日目以降ほぼ一定となり、最終塗布後の血漿中濃度は塗布後8時間に最高血漿中濃度4.1ng/mLに達し、半減期23.2時間で減少した<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ヒト血漿蛋白結合率は、75～81％であった<ReferenceBookRef ref="DOC_07" />（<Italic>in vitro</Italic>、限外ろ過法、0.05～5µg/mL）。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性6例の背部に本剤10gを単回塗布した時の塗布後48時間までの尿中排泄率は0.09％であった。また、本剤5gを1日2回、7日間反復塗布した時の第7日目の尿中排泄率は0.16％であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈表在性皮膚感染症、深在性皮膚感染症〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">毛包炎、尋常性毛瘡患者78例を対象に本剤を1日2回1週間塗布した一般臨床試験における有効率（有効以上）は、81.0％（51/63例）であった<ReferenceBookRef ref="DOC_08" />。副作用発現頻度は76例中1例（1.3％）であり、副作用はそう痒であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈ざ瘡（化膿性炎症を伴うもの）〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">尋常性ざ瘡患者519例を対象に本剤を1日2回朝・夕、洗顔後、患部に4週間塗布した一般臨床試験及び二重盲検試験における有効率（有効以上）は、67.1％（348/519例）であった<ReferenceBookRef ref="DOC_09" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">多発性炎症性皮疹を有する尋常性ざ瘡患者112例を対象に本剤又は基剤を1日2回朝・夕、洗顔後、患部に4週間塗布した二重盲検比較試験における有効率（有効以上）は、基剤で30.9％（17/55例）であったのに対し、本剤では81.3％（39/48例）であり、炎症性皮疹の減少及び炎症程度の改善が認められた（p&lt;0.0001、Cochran-Mantel-Haenszel検定）<ReferenceBookRef ref="DOC_10" />。副作用発現頻度は49例中1例（2.0％）であり、副作用は発赤であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">第Ⅰ相試験（皮膚刺激性）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本邦パッチテスト研究班の基準に基づき、健康成人30例で上背部傍脊椎側の無傷皮膚表面に本剤及び基剤を用いたクローズドパッチテスト並びに光パッチテストを実施した結果、本剤の皮膚刺激性の弱いこと、また、光過敏反応を示さないことが確認された<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">細菌のDNAジャイレースに作用し、DNA複製を阻害することにより殺菌的に作用する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗菌スペクトラム</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ナジフロキサシンはアクネ菌及び表皮ブドウ球菌を含む、好気性グラム陽性菌、陰性菌及び嫌気性菌に対し、強い抗菌力と広い抗菌スペクトラムを有し、その作用は殺菌的である。<?enter?>ナジフロキサシンはMRSA（メチシリン耐性黄色ブドウ球菌）に対し、MSSA（メチシリン感受性黄色ブドウ球菌）と同様の強い抗菌力を示し、また、キノロン耐性MRSAに対しても良好な抗菌力を示し、既存のニューキノロン剤との間に交叉耐性はほとんど認められなかった<ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">動物モデルにおける抗菌活性</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤はアクネ菌及び表皮ブドウ球菌を用いた実験的マウス皮下感染症モデルに対し、クリーム基剤よりも優れた治療効果を示した<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">細菌学的効果</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">尋常性ざ瘡〔ざ瘡（化膿性炎症を伴うもの）〕患者を対象に塗布前後の毛包内細菌、アクネ菌の菌量を測定した結果、クリーム基剤塗布群に比して有意に菌量を減少させた。また、毛包炎（表在性皮膚感染症）及び尋常性毛瘡（深在性皮膚感染症）患者を対象に塗布前後に細菌学的検査を実施し、細菌学的効果を検討した結果、塗布前に検出された黄色ブドウ球菌、CNS、アクネ菌等の細菌の陰性化率は86.4％であった。これらの試験で分離されたアクネ菌（394株）、表皮ブドウ球菌（76株）、CNS（45株）及び黄色ブドウ球菌（24株）に対するナジフロキサシンの最小発育阻止濃度（MIC）はそれぞれ0.78、0.39、0.05及び0.39µg/mL以下であり、ナジフロキサシンはアクネ菌及びブドウ球菌属に対して良好な抗菌活性を示した。また、ナジフロキサシンに対する耐性菌の出現は認められなかった<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">耐性</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">継代培養による耐性獲得試験において、既存のニューキノロン系の合成抗菌剤に比べ、耐性が獲得されにくいことが認められた。また、自然耐性菌の出現頻度は、10<Sup>-8</Sup>以下と低率であった<ReferenceBookRef ref="DOC_12" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ナジフロキサシン〔Nadifloxacin（JAN）〕</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(±)-9-fluoro-6,7-dihydro-8-(4-hydroxy-1-piperidyl)-5-methyl-1-oxo-1<Italic>H</Italic>,5<Italic>H</Italic>-benzo［<Italic>ij</Italic>］quinolizine-2-carboxylic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>19</Sub>H<Sub>21</Sub>FN<Sub>2</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">360.38</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶又は結晶性の粉末で、においはない。<?enter?>ジメチルホルムアミドにやや溶けやすく、アセトニトリル、メタノール又はエタノール（95）に溶けにくく、水又はジエチルエーテルにほとんど溶けない。水酸化ナトリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="180078_2639700N1032_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">246～250℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">他の容器に移す場合には、遮光すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：10g×10本<?enter?>プラスチックボトル：100g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">上出良一：皮膚科の臨床．1992；34(9) 特32：1369-1377．</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">青儀　巧 ほか：医薬品研究．1990；21(4)：626-635．</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Takahashi, N. et al.：Arzneim-Forsh/Drug Res．1994；44(Ⅱ) (11)：1265-1268．</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">前川健郎 ほか：変異原性試験．1993；2(3)：154-161．</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Shimada, H. et al.：Arzneim-Forsh/Drug Res．1992；42(Ⅰ) (3a)：378-385．</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">朝田康夫 ほか：薬理と治療．1990；18(4)：1717-1730．</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">小池正己 ほか：医薬品研究．1990；21(5)：998-1021．</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">朝田康夫 ほか：西日本皮膚科．1996；58(2)：296-304．</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">朝田康夫 ほか：西日本皮膚科．1990；52(4)：802-813．</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">朝田康夫 ほか：臨床医薬．1992；8(10)：2453-2465．</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">早川律子 ほか：皮膚．1990；32(2)：217-230．</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">河端繁勝 ほか：Chemotherapy．1989；37(9)：1160-1178．</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">河端繁勝 ほか：Chemotherapy．1989；37(9)：1179-1183．</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">上野一恵 ほか：Chemotherapy．1990；38(10)：1048-1059．</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Kurokawa, I. et al.：J Am Acad Dermatol．1991；25(4)：674-681．</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">大塚製薬株式会社　医薬情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒108-8242　東京都港区港南2-16-4<?enter?>品川グランドセントラルタワー</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話　0120-189-840<?enter?>FAX　03-6717-1414</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">大塚製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都千代田区神田司町2-9</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

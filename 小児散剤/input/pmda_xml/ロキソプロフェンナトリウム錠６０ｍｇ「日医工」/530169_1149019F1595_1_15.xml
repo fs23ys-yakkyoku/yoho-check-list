@@ -1,0 +1,2017 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1149019-S0002" referenceOfPrecautionsForHandling="1149019-T0004" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1149019F1595_1_15</PackageInsertNo>
+  <CompanyIdentifier>530169</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-11</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871149</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">鎮痛・抗炎症・解熱剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ロキソプロフェンナトリウム錠60mg「日医工」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1149019F1595</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Loxoprofen Sodium Tablets</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ろきそぷろふぇんなとりうむじょう60mg「にちいこう」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22400AMX00908000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1998-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム錠</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">消化性潰瘍のある患者［プロスタグランジン生合成抑制により、胃の血流量が減少し消化性潰瘍が悪化することがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な血液の異常のある患者［血小板機能障害を起こし、悪化するおそれがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な肝機能障害のある患者<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な腎機能障害のある患者<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な心機能不全のある患者<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">アスピリン喘息（非ステロイド性消炎鎮痛剤等による喘息発作の誘発）又はその既往歴のある患者［アスピリン喘息発作を誘発することがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_8" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">妊娠後期の女性<HeaderRef ref="HDR_UseInPregnant_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1錠中<?enter?>ロキソプロフェンナトリウム水和物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">68.1mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">無水物として</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">60mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、低置換度ヒドロキシプロピルセルロース、トウモロコシデンプン、メタケイ酸アルミン酸マグネシウム、デンプングリコール酸ナトリウム、ヒドロキシプロピルセルロース、ステアリン酸マグネシウム、タルク、三二酸化鉄</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">片面に割線の入った素錠</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">ごく薄い紅色</Lang>
+            </ColorTone>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_1149019F1595_1_15_fig01.gif" scale="100" /></Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_1149019F1595_1_15_fig02.gif" scale="100" /></Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja"><InlineGraphic gfname="530169_1149019F1595_1_15_fig03.gif" scale="100" /></Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">8.0mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">3.0mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">190mg</Lang>
+            </Weight>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">本体コード</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja"><InlineGraphic gfname="530169_1149019F1595_1_15_fig04.gif" scale="100" />777</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">包装コード</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja"><InlineGraphic gfname="530169_1149019F1595_1_15_fig05.gif" scale="100" />777</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患並びに症状の消炎・鎮痛<?enter?>関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群、歯痛</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">手術後、外傷後並びに抜歯後の鎮痛・消炎</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患の解熱・鎮痛<?enter?>急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <TblBlock>
+        <WidthDefinition totalWidth="582.19px">
+          <Col width="203.98px" />
+          <Col width="378.21px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">効能又は効果</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">用法及び用量</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">下記疾患並びに症状の消炎・鎮痛</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">関節リウマチ、変形性関節症、腰痛症、肩関節周囲炎、頸肩腕症候群、歯痛</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="top" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にロキソプロフェンナトリウム（無水物として）1回60mg、1日3回経口投与する。頓用の場合は、1回60～120mgを経口投与する。<?enter?>なお、年齢、症状により適宜増減する。また、空腹時の投与は避けさせることが望ましい。</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">手術後、外傷後並びに抜歯後の鎮痛・消炎</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">下記疾患の解熱・鎮痛</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にロキソプロフェンナトリウム（無水物として）1回60mgを頓用する。<?enter?>なお、年齢、症状により適宜増減する。ただし、原則として1日2回までとし、1日最大180mgを限度とする。また、空腹時の投与は避けさせることが望ましい。</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">他の消炎鎮痛剤との併用は避けることが望ましい。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">消炎鎮痛剤による治療は原因療法ではなく対症療法であることに留意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">過度の体温下降、虚脱、四肢冷却等があらわれることがあるので、特に高熱を伴う高齢者又は消耗性疾患を合併している患者においては、投与後の患者の状態に十分注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">無顆粒球症、白血球減少、溶血性貧血、再生不良性貧血、血小板減少があらわれることがあるので、血液検査を行うなど観察を十分に行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">急性疾患に対し本剤を使用する場合には、次の事項を考慮すること。</Lang>
+        </Detail>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">急性炎症、疼痛及び発熱の程度を考慮し、投与すること。</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">原則として同一の薬剤の長期投与を避けること。</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">原因療法があればこれを行い、本剤を漫然と投与しないこと。</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">慢性疾患（関節リウマチ、変形性関節症等）に対し本剤を用いる場合には、次の事項を考慮すること。</Lang>
+        </Detail>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">長期投与する場合には定期的に尿検査、血液検査及び肝機能検査等を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">薬物療法以外の療法も考慮すること。</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">消化性潰瘍の既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">潰瘍を再発させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤の長期投与による消化性潰瘍のある患者で、本剤の長期投与が必要であり、かつミソプロストールによる治療が行われている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤を継続投与する場合には、十分経過を観察し、慎重に投与すること。ミソプロストールは非ステロイド性消炎鎮痛剤により生じた消化性潰瘍を効能・効果としているが、ミソプロストールによる治療に抵抗性を示す消化性潰瘍もある。<HeaderRef ref="HDR_ContraIndications_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液の異常又はその既往歴のある患者（重篤な血液の異常のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">溶血性貧血等の副作用が起こりやすくなる。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">心機能異常のある患者（重篤な心機能不全のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎のプロスタグランジン生合成抑制により浮腫、循環体液量の増加が起こり、心臓の仕事量が増加するため症状を悪化させるおそれがある。<HeaderRef ref="HDR_ContraIndications_5" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">気管支喘息の患者（アスピリン喘息又はその既往歴のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">病態を悪化させることがある。<HeaderRef ref="HDR_ContraIndications_7" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">潰瘍性大腸炎の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">病態を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">クローン病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">病態を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">感染症を合併している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">必要に応じて適切な抗菌剤を併用し、観察を十分に行い慎重に投与すること。感染症を不顕性化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。急性腎障害、ネフローゼ症候群等の副作用を発現することがある。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害又はその既往歴のある患者（重篤な腎機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">浮腫、蛋白尿、血清クレアチニン上昇、高カリウム血症等の副作用が起こることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。副作用として肝機能障害が報告されており、悪化するおそれがある。<HeaderRef ref="HDR_ContraIndications_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害又はその既往歴のある患者（重篤な肝機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能障害を悪化又は再発させることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPregnant_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">妊娠後期の女性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。動物実験（ラット）で分娩遅延及び胎児の動脈管収縮が報告されている。<HeaderRef ref="HDR_ContraIndications_8" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPregnant_2" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">妊婦（妊娠後期を除く）又は妊娠している可能性のある女性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。投与する際には、必要最小限にとどめ、羊水量、胎児の動脈管収縮を疑う所見を妊娠週数や投与日数を考慮して適宜確認するなど慎重に投与すること。シクロオキシゲナーゼ阻害剤（経口剤、坐剤）を妊婦に使用し、胎児の腎機能障害及び尿量減少、それに伴う羊水過少症が起きたとの報告がある。シクロオキシゲナーゼ阻害剤（全身作用を期待する製剤）を妊娠中期の妊婦に使用し、胎児の動脈管収縮が起きたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で乳汁中への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">少量から投与を開始するなど必要最小限の使用にとどめ患者の状態を観察しながら慎重に投与すること。副作用があらわれやすい。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="171.64px" />
+            <Col width="191.52px" />
+            <Col width="219.03px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クマリン系抗凝血剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ワルファリン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">抗凝血作用を増強するおそれがあるので注意し、必要があれば減量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤のプロスタグランジン生合成抑制作用により血小板凝集が抑制され血液凝固能が低下し、抗凝血作用に相加されるためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">第Xa因子阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エドキサバントシル酸塩水和物等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">出血の危険性を増大させるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">抗血栓作用を増強するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">スルホニル尿素系血糖降下剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クロルプロパミド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血糖降下作用を増強するおそれがあるので注意し、必要があれば減量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤のヒトでの蛋白結合率は、ロキソプロフェンで97.0%、trans-OH体で92.8%と高く、蛋白結合率の高い薬剤と併用すると血中に活性型の併用薬が増加し、作用が増強されるためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ニューキノロン系抗菌剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レボフロキサシン水和物等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">痙攣誘発作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ニューキノロン系抗菌剤は、中枢神経系の抑制性神経伝達物質であるGABAの受容体への結合を阻害し、痙攣誘発作用を起こす。本剤の併用により阻害作用を増強するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">メトトレキサート</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血中メトトレキサート濃度を上昇させ、作用を増強することがあるので、必要があれば減量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、本剤の腎におけるプロスタグランジン生合成抑制作用により、これらの薬剤の腎排泄が減少し血中濃度が上昇するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リチウム製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">炭酸リチウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血中リチウム濃度を上昇させ、リチウム中毒を起こすことがあるので血中のリチウム濃度に注意し、必要があれば減量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、本剤の腎におけるプロスタグランジン生合成抑制作用により、これらの薬剤の腎排泄が減少し血中濃度が上昇するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">チアジド系利尿薬</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ヒドロクロロチアジド等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">利尿・降圧作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の腎におけるプロスタグランジン生合成抑制作用により、水、ナトリウムの排泄を減少させるためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">降圧剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ACE阻害剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アンジオテンシンⅡ受容体拮抗剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">降圧作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤のプロスタグランジンの生合成抑制作用により、降圧作用を減弱させる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">降圧剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ACE阻害剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アンジオテンシンⅡ受容体拮抗剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">腎機能を悪化させるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤のプロスタグランジンの生合成抑制作用により、腎血流量が低下するためと考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック（頻度不明）、アナフィラキシー（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（血圧低下、蕁麻疹、喉頭浮腫、呼吸困難等）があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">無顆粒球症（頻度不明）、白血球減少（頻度不明）、溶血性貧血（頻度不明）、再生不良性貧血（頻度不明）、血小板減少（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_ImportantPrecautions_3" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）（頻度不明）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（頻度不明）、多形紅斑（頻度不明）、急性汎発性発疹性膿疱症（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害（頻度不明）、ネフローゼ症候群（頻度不明）、間質性腎炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急性腎障害に伴い高カリウム血症があらわれることがあるので、特に注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header>
+              <Lang xml:lang="ja">うっ血性心不全（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header modified="今回">
+              <Lang xml:lang="ja">心筋梗塞（頻度不明）、脳血管障害（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">心筋梗塞、脳血管障害等の心血管系血栓塞栓性事象があらわれることがある<ReferenceBookRef ref="DOC_01" />。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、咳嗽、呼吸困難、胸部X線異常、好酸球増多等を伴う間質性肺炎があらわれることがあるので、このような症状があらわれた場合には直ちに投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">消化性潰瘍（頻度不明）、消化管出血（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">重篤な消化性潰瘍又は小腸、大腸からの吐血、下血、血便等の消化管出血が出現し、それに伴うショックがあらわれることがあるので、これらの症状が認められた場合には直ちに投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">消化管穿孔（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">心窩部痛、腹痛等の症状が認められた場合には直ちに投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_10" heading="free">
+            <Header>
+              <Lang xml:lang="ja">小腸・大腸の狭窄・閉塞（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">小腸・大腸の潰瘍に伴い、狭窄・閉塞があらわれることがあるので、悪心・嘔吐、腹痛、腹部膨満等の症状が認められた場合には直ちに投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_11" heading="free">
+            <Header>
+              <Lang xml:lang="ja">劇症肝炎（頻度不明）、肝機能障害（頻度不明）、黄疸（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">肝機能障害（黄疸、AST上昇、ALT上昇、γ-GTP上昇等）、劇症肝炎があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_12" heading="free">
+            <Header>
+              <Lang xml:lang="ja">喘息発作（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">喘息発作等の急性呼吸障害があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_13" heading="free">
+            <Header>
+              <Lang xml:lang="ja">無菌性髄膜炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">無菌性髄膜炎（発熱、頭痛、悪心・嘔吐、項部硬直、意識混濁等）があらわれることがある。特にSLEや混合性結合組織病の患者に発現しやすい。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_14" heading="free">
+            <Header>
+              <Lang xml:lang="ja">横紋筋融解症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">筋肉痛、脱力感、CK上昇、血中及び尿中ミオグロビン上昇等が認められた場合には、投与を中止し、適切な処置を行うこと。また、横紋筋融解症による急性腎障害の発症に注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.12px">
+            <Col width="102.13px" />
+            <Col width="159.88px" />
+            <Col width="160.37px" />
+            <Col width="159.74px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症<CommentRef ref="TBLFN_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～2%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、そう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発熱、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、胃部不快感、食欲不振、悪心、下痢、便秘、胸やけ、口内炎、腹部膨満、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">消化性潰瘍<CommentRef ref="TBLFN_01" />、小腸・大腸の潰瘍<CommentRef ref="TBLFN_01" />、消化不良</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">動悸、血圧上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、めまい、しびれ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">貧血、白血球減少、血小板減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ALP上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">蛋白尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">血尿、排尿困難、尿量減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">浮腫、顔面熱感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">胸痛、倦怠感、発汗</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">投与を中止すること。</Lang></Comment></Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤を長期間投与されている女性において、一時的な不妊が認められたとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与時</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性16例にロキソプロフェンナトリウム錠60mgを単回経口投与したところ、速やかに吸収され、血中にはロキソプロフェン（未変化体）のほか、trans-OH体（活性代謝物）の型で存在した。最高血漿中濃度に到達する時間はロキソプロフェンで約30分、trans-OH体で約50分であり、半減期はいずれも約1時間15分であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">ロキソプロフェンナトリウム錠60mgを単回経口投与後の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="582.12px">
+              <Col width="96.04px" />
+              <Col width="29.40px" />
+              <Col width="74.69px" />
+              <Col width="68.25px" />
+              <Col width="68.25px" />
+              <Col width="85.82px" />
+              <Col width="79.66px" />
+              <Col width="80.01px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<?enter?>（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">吸収速度定数<?enter?>（hr<Sup>-1</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">消失速度定数<?enter?>（hr<Sup>-1</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ロキソプロフェン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">16</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">5.04±0.27</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.45±0.03</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">1.22±0.07</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">6.70±0.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">11.21±1.82</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">λ<Sub>1</Sub>=4.04±0.93</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">λ<Sub>2</Sub>=0.59±0.04</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">trans-OH体</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">16</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.85±0.02</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">0.79±0.02</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">1.31±0.05</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">2.02±0.05</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">3.56±0.21</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">λ<Sub>1</Sub>=0.99±0.07</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">λ<Sub>2</Sub>=0.54±0.02</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">mean±SE</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与時</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性5例にロキソプロフェンナトリウム80mgを1日3回5日間反復経口投与したとき、初回投与時と血漿中濃度に大きな差異はなく、蓄積性は認められなかった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム錠60mg「日医工」及びロキソニン錠60mgを、クロスオーバー法によりそれぞれ1錠（ロキソプロフェンナトリウム無水物として60mg）健康成人男子に絶食単回経口投与して血漿中ロキソプロフェン濃度を測定し、得られた薬物動態パラメータ（AUC、Cmax）について90%信頼区間法にて統計解析を行った結果、log（0.8）～log（1.25）の範囲内であり、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="266.07px" />
+              <Col width="87.43px" />
+              <Col width="87.57px" />
+              <Col width="70.00px" />
+              <Col width="71.12px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0→6</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ロキソプロフェンナトリウム錠60mg「日医工」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.15±1.90</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.49±1.74</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.49±0.15</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.23±0.16</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ロキソニン錠60mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.14±1.82</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.84±1.28</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.45±0.10</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.24±0.15</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（1錠投与, Mean±S.D., n=20）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="530169_1149019F1595_1_15_fig06.gif" scale="44" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">血漿中薬物濃度推移</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血漿蛋白結合率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェン、trans-OH体の結合率はそれぞれ97%、93%であった<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性6例にロキソプロフェンナトリウム錠60mgを単回経口投与したとき、尿中への排泄は速やかで、尿中に排泄された大部分がロキソプロフェン又はtrans-OH体のグルクロン酸抱合体であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">ロキソプロフェンナトリウム錠60mg単回経口投与後の尿中排泄<?enter?>　<?enter?>遊離型</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="530169_1149019F1595_1_15_fig07.gif" scale="46" />
+      </Graphic>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">グルクロン酸抱合型</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="530169_1149019F1595_1_15_fig08.gif" scale="46" />
+      </Graphic>
+      <TblBlock>
+        <WidthDefinition totalWidth="553.56px">
+          <Col width="164.99px" />
+          <Col width="139.65px" />
+          <Col width="248.92px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle" rspan="2" />
+            <SimpTblCell align="center" valign="middle" cspan="2">
+              <Detail>
+                <Lang xml:lang="ja">投与8時間後までの尿中排泄（% of dose）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">遊離型</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">グルクロン酸抱合型</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">ロキソプロフェン</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2.07±0.29</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">21.0±0.4</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">trans-OH体</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2.21±0.47</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.0±0.6</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">n=6、mean±SE</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja">注）本剤の承認最大用量は180mgである。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">二重盲検比較試験</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈関節リウマチの消炎・鎮痛〉</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_2" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">慢性関節リウマチ患者を対象とした二重盲検試験において、インドメタシン75mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を6週間投与した結果、ロキソプロフェンナトリウムでの最終全般改善度の改善以上は23.2%（22/95例）、やや改善以上は55.8%（53/95例）であった。副作用は、ロキソプロフェンナトリウム群で15.5%（17/110例）に認められ、主なものは胃痛3.6%（4/110例）、発疹・皮疹2.7%（3/110例）であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈変形性関節症の消炎・鎮痛〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_3" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">変形性関節症患者を対象とした二重盲検試験において、ジクロフェナク75mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を4週間投与した結果、ロキソプロフェンナトリウムでの最終全般改善度の改善以上は61.8%（68/110例）、軽度改善以上は87.3%（96/110例）であった。副作用は、ロキソプロフェンナトリウム群で17.9%（22/123例）に認められ、主なものは胃・腹部不快感6.5%（8/123例）、胃痛4.1%（5/123例）であった<ReferenceBookRef ref="DOC_07" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈腰痛症の消炎・鎮痛〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_4" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">腰痛症患者を対象とした二重盲検試験において、イブプロフェン900mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を2週間投与した結果、ロキソプロフェンナトリウムでの最終全般改善度の改善以上は62.7%（52/83例）、やや改善以上の割合は77.1%（64/83例）であった。副作用は、ロキソプロフェンナトリウム群で16.5%（16/97例）に認められ、主なものは胃・腹部不快感5.2%（5/97例）、胃痛3.1%（3/97例）であった<ReferenceBookRef ref="DOC_08" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈肩関節周囲炎・頸肩腕症候群の消炎・鎮痛〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_5" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">肩関節周囲炎・頸肩腕症候群患者を対象とした二重盲検試験において、イブプロフェン900mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を2週間投与した結果、ロキソプロフェンナトリウムでの肩関節周囲炎患者の最終全般改善度の改善以上は57.4%（35/61例）、やや改善以上は85.2%（52/61例）、また頸肩腕症候群患者の最終全般改善度の改善以上は61.9%（39/63例）、やや改善以上は88.9%（56/63例）であった。副作用は、ロキソプロフェンナトリウム群で12.6%（18/143例）に認められ、主なものは胃痛、浮腫・むくみ3.5%（5/143例）、胃・腹部不快感2.8%（4/143例）であった<ReferenceBookRef ref="DOC_09" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈手術後・外傷後の鎮痛・消炎〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_6" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">手術後および外傷後の疼痛を発現した患者を対象とした二重盲検試験において、メフェナム酸1000mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を3日間投与した結果、手術後の疼痛を発現した患者におけるロキソプロフェンナトリウムでの最終全般改善度の改善以上は79.1%（53/67例）、やや改善以上は94.0%（63/67例）、外傷後の疼痛を発現した患者におけるロキソプロフェンナトリウムでの最終全般改善度の改善以上は71.4%（30/42例）、やや改善以上は97.6%（41/42例）であった。副作用は、ロキソプロフェンナトリウム群で4.2%（5/119例）に認められ、発疹、薬疹、血便、めまい及び眠気が各1例であった<ReferenceBookRef ref="DOC_10" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈抜歯後の鎮痛・消炎〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_7" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">抜歯術後、疼痛の発現した患者を対象とした二重盲検試験において、メフェナム酸500mg/日を対照薬としてロキソプロフェンナトリウム60mgもしくは120mg/日を投与した結果、ロキソプロフェンナトリウム60mg/日群での有効性の有効以上は88.2%（75/85例）、やや有効以上は98.8%（84/85例）、ロキソプロフェンナトリウム120mg/日群での有効性の有効以上は91.4%（85/93例）、やや有効以上は95.7%（89/93例）であった。副作用は、ロキソプロフェンナトリウム群で3.9%（7/179例）に認められ、主なものは眠気1.7%（3/179例）であった<ReferenceBookRef ref="DOC_11" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）の解熱・鎮痛〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_8" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">急性上気道炎患者を対象とした二重盲検試験において、イブプロフェン600mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を5日間投与した結果、ロキソプロフェンナトリウムでの最終全般改善度の改善以上は76.5%（62/81例）、軽度改善以上は90.1%（73/81例）であった。副作用は、ロキソプロフェンナトリウム群でしびれが1例認められた<ReferenceBookRef ref="DOC_12" />。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_9" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">急性上気道炎患者を対象とした二重盲検試験において、イブプロフェン600mg/日を対照薬としてロキソプロフェンナトリウム180mg/日を3日間投与した結果、ロキソプロフェンナトリウムでの最終全般改善度の改善以上は61.6%（69/112例）、やや改善以上は85.7%（96/112例）であった。副作用は、ロキソプロフェンナトリウム群で6.2%（8/130例）に認められ、主なものは心窩部痛2.3%（3/130例）、腹部膨満感、眠気1.5%（2/130例）であった<ReferenceBookRef ref="DOC_13" />。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_10" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">急性上気道炎患者を対象とした二重盲検試験において、ロキソプロフェンナトリウム60mg/日、もしくはロキソプロフェンナトリウム120mg/日を単回投与した結果、ロキソプロフェンナトリウム60mg/日群での解熱効果の改善以上は75.8%（25/33例）、軽度改善以上は100%（33/33例）、ロキソプロフェンナトリウム120mg/日群での解熱効果の改善以上は75.9%（22/29例）、軽度改善以上は89.7%（26/29例）であった。副作用は認められなかった<ReferenceBookRef ref="DOC_14" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_11" heading="free">
+          <Header>
+            <Lang xml:lang="ja">一般臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">一般臨床試験830例の臨床成績の概要は次のとおりである<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /><Sup>,</Sup><ReferenceBookRef ref="DOC_21" /><Sup>,</Sup><ReferenceBookRef ref="DOC_22" /><Sup>,</Sup><ReferenceBookRef ref="DOC_23" /><Sup>,</Sup><ReferenceBookRef ref="DOC_24" /><Sup>,</Sup><ReferenceBookRef ref="DOC_25" /><Sup>,</Sup><ReferenceBookRef ref="DOC_26" /><Sup>,</Sup><ReferenceBookRef ref="DOC_27" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="457.80px">
+              <Col width="145.18px" />
+              <Col width="156.31px" />
+              <Col width="156.31px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="right" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">有効率（%）</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">疾患名</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">有効以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">やや有効以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">関節リウマチ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">65/233（27.9）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">132/233（56.7）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">変形性関節症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">95/154（61.7）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">129/154（83.8）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">腰痛症</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">96/127（75.6）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">112/127（88.2）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">肩関節周囲炎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7/14（50.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9/14（64.3）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">頸肩腕症候群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15/24（62.5）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20/24（83.3）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">手術後・外傷後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4/4（100.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4/4（100.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">抜歯後</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">124/177（70.1）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">170/177（96.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">急性上気道炎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">64/97（66.0）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">93/97（95.9）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物は経口投与されたとき、胃粘膜刺激作用の弱い未変化体のまま消化管より吸収され、その後速やかにプロスタグランジン生合成抑制作用の強い活性代謝物trans-OH体（SRS配位）に変換されて作用する。シクロオキシゲナーゼを作用点としたプロスタグランジン生合成抑制作用により、すぐれた鎮痛・抗炎症・解熱作用を有し、特に鎮痛作用が強力である<ReferenceBookRef ref="DOC_28" /><Sup>,</Sup><ReferenceBookRef ref="DOC_29" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">鎮痛作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物をラットに経口投与したとき、Randall-Selitto法（炎症足加圧法）においてED<Sub>50</Sub>値は0.13mg/kgであり、ケトプロフェン、ナプロキセン、インドメタシンに比べ、10～20倍の強い鎮痛作用を示した<ReferenceBookRef ref="DOC_30" /><Sup>,</Sup><ReferenceBookRef ref="DOC_31" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物をラットに経口投与したとき、熱炎症性疼痛法においてID<Sub>50</Sub>値は0.76mg/kgであり、ナプロキセンと同等、ケトプロフェン、インドメタシンの3～5倍の鎮痛作用を示した<ReferenceBookRef ref="DOC_30" /><Sup>,</Sup><ReferenceBookRef ref="DOC_31" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物をラットに経口投与したとき、慢性関節炎疼痛法においてED<Sub>50</Sub>値は0.53mg/kgと強い鎮痛作用を示し、インドメタシン、ケトプロフェン、ナプロキセンの4～6倍の鎮痛作用を示した<ReferenceBookRef ref="DOC_31" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物の鎮痛作用は末梢性である<ReferenceBookRef ref="DOC_30" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗炎症作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物をラットに経口投与したとき、カラゲニン浮腫（急性炎症モデル）、アジュバント関節炎（慢性炎症モデル）等に対して、ケトプロフェン、ナプロキセンとほぼ同等の抗炎症作用を示した<ReferenceBookRef ref="DOC_30" /><Sup>,</Sup><ReferenceBookRef ref="DOC_31" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">解熱作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物をラットに経口投与したとき、イーストによる発熱に対し、ケトプロフェン、ナプロキセンとほぼ同等、インドメタシンの約3倍の解熱作用を示した<ReferenceBookRef ref="DOC_31" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ロキソプロフェンナトリウム水和物（Loxoprofen Sodium Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosodium 2-{4-[(2-oxocyclopentyl)methyl]phenyl}propanoate dihydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>15</Sub>H<Sub>17</Sub>NaO<Sub>3</Sub>・2H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">304.31</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯黄白色の結晶又は結晶性の粉末である。<?enter?>水又はメタノールに極めて溶けやすく、エタノール（99.5）に溶けやすく、ジエチルエーテルにほとんど溶けない。<?enter?>水溶液（1→20）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530169_1149019F1595_1_15_fig09.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">錠剤表面に使用色素による赤い斑点がみられることがある。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100錠［10錠×10；PTP］</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">1000錠［10錠×100；PTP］</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">1000錠［アルミ袋；バラ］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">データベース調査結果の概要（NDBを用いた非ステロイド性抗炎症薬による心血管系イベント発現のリスク評価）：https://www.pmda.go.jp/files/000270714.pdf</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">長沼英夫　他：臨床医薬. 1986；2（9）：1219-1237</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">阿部重人　他：炎症. 1985；5（1）：67-79</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書 廣川書店 2021；C6311-C6316</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">五十嵐三都男　他：リウマチ. 1985；25（1）：61-72</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">青木虎吉　他：医学のあゆみ. 1986；136（12）：983-1001 </Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">広畑和志　他：Prog. Med. 1985；5（5）：1487-1505 </Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">天児民和　他：臨牀と研究. 1985；62（9）：2938-2953 </Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">長屋郁郎　他：臨床医薬. 1985；1（1）：69-89</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">内田安信　他：歯科薬物療法. 1984；3（1）：32-48</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">藤森一平　他：Prog. Med. 1985；5（5）：1469-1485</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">勝正孝　他：臨床医薬. 1993；9（10）：2299-2320</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">勝正孝　他：臨床医薬. 1993；9（10）：2321-2331</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">塩川優一　他：Prog. Med. 1984；4（12）：2561-2577</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">菅原幸子　他：臨牀と研究. 1985；62（10）：3395-3412</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">青木虎吉　他：臨牀と研究. 1985；62（3）：1015-1024</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">内藤正俊　他：診療と新薬. 1984；21（12）：2546-2552</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">今井望：臨牀と研究. 1985；62（7）：2257-2267</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">小田裕胤　他：新薬と臨牀. 1985；34（2）：188-194</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">川上和夫：薬理と治療. 1985；13（1）：287-299</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">比嘉康宏　他：薬理と治療. 1983；11（8）：3235-3248</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">吉岡利孝：薬理と治療. 1984；12（2）：807-819</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">太田信夫　他：新薬と臨牀. 1984；33（11）：1535-1546</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">斉藤敏二：臨牀と研究. 1984；61（8）：2734-2743</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">原田容治　他：臨床医薬. 1992；8（5）：1205-1218</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">荻原俊男　他：臨床医薬. 1992；8（5）：1219-1225</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">松田啓一　他：炎症. 1982；2（3）：263-266</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">山口武　他：炎症. 1983；3（1）：63-67</Lang>
+    </Reference>
+    <Reference id="DOC_30">
+      <Lang xml:lang="ja">三坂英一　他：応用薬理. 1981；21（5）：753-771</Lang>
+    </Reference>
+    <Reference id="DOC_31">
+      <Lang xml:lang="ja">飯塚義夫　他：薬理と治療. 1986；14（8）：5191-5209</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

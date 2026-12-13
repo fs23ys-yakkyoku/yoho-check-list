@@ -1,0 +1,556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3339950-S0001" referenceOfPrecautionsForHandling="3339950-T0010" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3339950Q1147_1_02</PackageInsertNo>
+  <CompanyIdentifier>100461</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回" created="1">
+      <YearMonth>2024-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873339</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">血行促進・皮膚保湿剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ヘパリン類似物質ローション0.3%「NIT」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3339950Q1147</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Heparinoid Lotion 0.3%「NIT」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>へぱりんるいじぶっしつろーしょん0.3%「えぬあいてぃー」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30600AMX00046000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2024-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ヘパリン類似物質製剤</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">出血性血液疾患（血友病、血小板減少症、紫斑病等）の患者［血液凝固抑制作用を有し、出血を助長するおそれがある］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">僅少な出血でも重大な結果を来すことが予想される患者［血液凝固抑制作用を有し、出血を助長するおそれがある］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中　ヘパリン類似物質　3.0mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">濃グリセリン、白色ワセリン、スクワラン、セタノール、ミリスチン酸イソプロピル、セトマクロゴール1000、モノステアリン酸グリセリン、パラオキシ安息香酸エチル、パラオキシ安息香酸プロピル、カルボキシビニルポリマー、ジイソプロパノールアミン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色のローション剤で、わずかに特異なにおいがある。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">基剤の種類</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail modified="今回">
+                  <Lang xml:lang="ja">水中油型の乳剤性</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">血栓性静脈炎（痔核を含む）、血行障害に基づく疼痛と炎症性疾患（注射後の硬結並びに疼痛）、凍瘡、肥厚性瘢痕・ケロイドの治療と予防、進行性指掌角皮症、皮脂欠乏症、外傷（打撲、捻挫、挫傷）後の腫脹・血腫・腱鞘炎・筋肉痛・関節炎、筋性斜頸（乳児期）</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">通常、1日1～数回適量を患部に塗布する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には使用を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="126.07px" />
+            <Col width="297.43px" />
+            <Col width="158.69px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（投与部位）</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚炎、そう痒、発赤、発疹、潮紅等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚刺激感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">紫斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">潰瘍、びらん面への直接塗擦又は塗布を避けること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <SimpleList>
+        <Item>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_Distribution_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">生物学的同等性試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ヘパリン類似物質ローション0.3％「NIT」、ヒルドイドローション0.3％を健康成人男性の背部にそれぞれ8μL適用し、適用4時間後における角層中薬物量の平均値の差について90％信頼区間法にて統計解析を行った結果、判定基準（log（0.70）～log（1.43））の範囲内であったことから、両製剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="580.30px">
+                  <Col width="400.05px" />
+                  <Col width="180.25px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">角層中薬物量</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（μg/2.83cm<Sup>2</Sup>）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ヘパリン類似物質ローション0.3％「NIT」</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7.73581 ± 2.20679</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ヒルドイドローション0.3％</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.50465 ± 2.52997</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（平均値±標準偏差，n=16）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </Distribution>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">皮脂欠乏症患者54例、進行性指掌角皮症患者27例を対象に0.3%ヘパリン類似物質ローションの適量を1日2～3回、皮脂欠乏症は2週間、進行性指掌角皮症は4週間単純塗擦した一般臨床試験<ReferenceBookRef ref="DOC_02" />における改善率は、次のとおりであった。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">副作用は認められなかった。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">表　対象疾患別の改善率</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="395.85px">
+                  <Col width="164.99px" />
+                  <Col width="230.86px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">対象疾患名</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">改善率（%）（改善以上）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">皮脂欠乏症</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">98.1（53/54）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">進行性指掌角皮症</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja">85.2（23/27）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">肥厚性瘢痕・ケロイド患者20例を対象に0.3%ヘパリン類似物質ローションの適量を1日1～数回、8週間単純塗擦又はガーゼ等にのばして貼付した一般臨床試験<ReferenceBookRef ref="DOC_03" />における改善率（改善以上）は、66.7%（10/15例）であった。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">副作用は認められなかった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">外傷（捻挫、挫傷）患者20例を対象に0.3%ヘパリン類似物質ローションの適量を1日数回、10日間塗擦した一般臨床試験<ReferenceBookRef ref="DOC_04" />における改善率（改善以上）は、100%（18/18例）であった。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">副作用は認められなかった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">作用機序は明確ではない。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血液凝固抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">血液凝固時間を延長し、血液凝固抑制作用を示す（ヒト<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" />、イヌ<ReferenceBookRef ref="DOC_05" />、ウサギ<ReferenceBookRef ref="DOC_06" />）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血流量増加作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">水素クリアランス法による実験で、皮膚組織血流量の増加を認めた<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />（ウサギ）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血腫消退促進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">実験的血腫の消退促進を認めた<ReferenceBookRef ref="DOC_07" />（ウサギ）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">角質水分保持増強作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">皮膚に対する保湿効果を有し（ヒト）<ReferenceBookRef ref="DOC_09" />、実験的乾燥性皮膚において角質水分保持増強作用を認めた<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />（モルモット）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_5" heading="free">
+      <Header>
+        <Lang xml:lang="ja">線維芽細胞増殖抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">組織癒着防止に関する実験で、線維芽細胞増殖の抑制を認めた<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />（ウサギ）。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_6" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗炎症作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">紫外線紅斑抑制作用を有する<ReferenceBookRef ref="DOC_12" />（モルモット）。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ヘパリン類似物質（Heparinoid）</Lang>
+        </Detail>
+      </GeneralName>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">帯黄白色の無晶性の粉末である。</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">水に溶けやすく、メタノール、エタノール(95)、アセトン又は1-ブタノールにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：50g×10、100g×10</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：ヘパリン類似物質ローション0.3％「NIT」の生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">原田昭太郎ほか：臨床医薬．2001；17（7）：1051-1062</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">大島良夫ほか：臨床医薬．2001； 17（7）：1079-1087</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">山崎誠ほか：臨床医薬．2001；17（7）：1071-1078</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">中安国裕：東京慈恵会医科大学雑誌．1961；76（2）: 494-514</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">石川浩一ほか：外科．1955；17（12）：849-854</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">木戸裕子ほか：基礎と臨床．1996；30（3）：463-469</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">土肥孝彰ほか：薬理と治療．2001；29（2）：127-134</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">安藤隆夫ほか：日本香粧品科学会誌．1984；8（3）：246-250</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">難波和彦：久留米医学会雑誌．1988；51（6）：407-415</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">間狩孝：日本外科宝函．1959；28（9）：3757-3776</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Raake W.：Arzneim.-Forsch./Drug Res. 1984；34（4）：449-451 </Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <Address>
+        <Lang xml:lang="ja">日東メディック株式会社　おくすり相談窓口</Lang>
+      </Address>
+    </AddresseeInfo>
+    <AddresseeInfo>
+      <Address>
+        <Lang xml:lang="ja">〒104-0031 東京都中央区京橋1-10-7</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話：03-3523-0345</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX：03-6264-4086</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日東メディック株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市八尾町保内1-14-1</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,1597 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" referenceOfPrecautionsForUse="1319820-S0001" referenceOfPrecautionsForHandling="1319820-T0001" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1319820Q1030_1_03</PackageInsertNo>
+  <CompanyIdentifier>480018</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871319</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">プロスタグランジンF<Sub>2α</Sub>誘導体/β遮断薬配合<?enter?>緑内障・高眼圧症治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">トラチモ配合点眼液「ニットー」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1319820Q1030</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>TraTimo Combination Ophthalmic Solution 「NITTO」</TrademarkName>
+      </TrademarkInEnglish>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">トラボプロスト・チモロールマレイン酸塩配合点眼液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210520162545_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210520162545_2">
+        <Detail>
+          <Lang xml:lang="ja">気管支喘息又はその既往歴のある患者、気管支痙攣又は重篤な慢性閉塞性肺疾患のある患者［喘息発作の誘発・増悪がみられるおそれがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210520162545_18" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210520162545_3">
+        <Detail>
+          <Lang xml:lang="ja">コントロール不十分な心不全、洞性徐脈、房室ブロック（Ⅱ、Ⅲ度）又は心原性ショックのある患者［これらの症状を増悪させるおそれがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210520162545_19" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中　トラボプロスト　40μg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中　日局 チモロールマレイン酸塩 6.8mg<?enter?>（チモロールとして5mg）</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ポリオキシエチレン硬化ヒマシ油40、プロピレングリコール、ホウ酸、D-マンニトール、塩化ナトリウム、20％塩酸ポリヘキサニド液、pH調節剤2成分</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.5～7.0</Lang>
+            </pH>
+            <OsmoticRatio>
+              <Lang xml:lang="ja">0.9～1.1（0.9%生理食塩液に対する比）</Lang>
+            </OsmoticRatio>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～淡黄色澄明の無菌水性点眼液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">緑内障、高眼圧症</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <Detail>
+      <Lang xml:lang="ja">原則として、単剤での治療を優先すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1回1滴、1日1回点眼する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">頻回投与により眼圧下降作用が減弱する可能性があるので、1日1回を超えて投与しないこと<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ImportantPrecautions_20210520162545_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は全身的に吸収される可能性があり、β-遮断剤全身投与時と同様の副作用があらわれることがあるので、留意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20210520162545_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与により、虹彩や眼瞼への色素沈着（メラニンの増加）による色調変化、あるいは眼周囲の多毛化があらわれることがある。これらは投与の継続によって徐々に進行し、投与中止により停止する。眼瞼色調変化及び眼周囲の多毛化については、投与中止後徐々に消失、あるいは軽減する可能性があるが、虹彩色調変化については投与中止後も消失しないことが報告されている<ReferenceBookRef ref="DOC_03" /> 。混合色虹彩の患者では虹彩の色調変化は明確に認められるが、暗褐色の単色虹彩の患者（日本人に多い）においても変化が認められている。特に片眼投与の場合、左右眼で虹彩の色調に差が生じる可能性がある。これらの症状については、長期的な情報が十分に得られていないので、患者を定期的に診察し、十分観察すること。投与に際しては、これらの症状について患者に十分説明し、また、眼瞼色調変化、眼周囲の多毛化の予防あるいは軽減のため<ReferenceBookRef ref="DOC_04" /> 、投与の際に液が眼瞼皮膚等についた場合には、よくふき取るか、洗顔するよう患者を指導すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210520162545_16" />,<HeaderRef ref="HDR_PMDA_PrecautionsForApplication_20210520162545_22" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20210520162545_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与中に角膜上皮障害（点状角膜炎、角膜炎、角膜びらん）があらわれることがあるので、しみる、そう痒感、眼痛等の自覚症状が持続する場合には、直ちに受診するよう患者に十分指導すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20210520162545_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">縮瞳薬からチモロールマレイン酸塩製剤に切り替えた場合、縮瞳作用の消失に伴い、屈折調整を必要とすることがあることから、本剤投与の際も注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20210520162545_8" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の点眼後、一時的に霧視があらわれることがあるため、症状が回復するまで機械類の操作や自動車等の運転には従事させないよう注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_9" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肺高血圧による右心不全のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肺高血圧症による右心不全の症状を増悪させるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210520162545_19" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_10" heading="free">
+          <Header>
+            <Lang xml:lang="ja">うっ血性心不全のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">うっ血性心不全の症状を増悪させるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210520162545_19" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_11" heading="free">
+          <Header>
+            <Lang xml:lang="ja">糖尿病性ケトアシドーシス及び代謝性アシドーシスのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アシドーシスによる心筋収縮力の抑制を増強するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_12" heading="free">
+          <Header>
+            <Lang xml:lang="ja">コントロール不十分な糖尿病のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血糖値に注意すること。低血糖症状をマスクすることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_13" heading="free">
+          <Header>
+            <Lang xml:lang="ja">無水晶体眼又は眼内レンズ挿入眼の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">囊胞様黄斑浮腫を含む黄斑浮腫、及びそれに伴う視力低下を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_14" heading="free">
+          <Header>
+            <Lang xml:lang="ja">眼内炎（虹彩炎、ぶどう膜炎）のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">眼圧上昇を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_15" heading="free">
+          <Header>
+            <Lang xml:lang="ja">閉塞隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">使用経験がない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。トラボプロストの動物実験において、妊娠ラットに10μg/kg/日（臨床用量<Sup>※</Sup>の250倍）を静脈内投与した場合に催奇形性が認められ、妊娠マウスに1μg/kg/日（臨床用量<Sup>※</Sup>の25倍）を皮下投与又は妊娠ラットに10μg/kg/日（臨床用量<Sup>※</Sup>の250倍）を静脈内投与した場合に着床後胚死亡率の増加及び胎児数の減少、妊娠ウサギに0.1μg/kg/日（臨床用量<Sup>※</Sup>の2.5倍）を静脈内投与又は0.003%点眼液（体重当りの投与量として臨床用量<Sup>※</Sup>の約10倍に相当）を投与した場合に全胚・胎児死亡、妊娠・授乳ラットに0.12μg/kg/日（臨床用量<Sup>※</Sup>の3倍）以上の用量を妊娠7日目から授乳21日目に皮下投与した場合に発育及び分化に対する影響（早期新生児の死亡率の増加、新生児の体重増加の抑制又は眼瞼開裂の遅延等）が認められ、トラボプロストの摘出ラット子宮を用いた実験では、日本人健康成人で認められた本剤の最高血漿中濃度（0.025ng/mL=0.05nmol/L）の約6倍以上の濃度（0.3nmol/L）で、用量依存的な子宮収縮作用が認められた。また、チモロールマレイン酸塩の動物実験において、器官形成期のラットに500mg/kg/日を経口投与した場合に化骨遅延、マウスに1,000mg/kg/日又はウサギに200mg/kg/日を経口投与した場合に死亡胎児数の増加が認められている。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">※）トラボプロスト0.004%を体重50kgの患者に1回1滴（25μL）を両眼に投与したと仮定して算出された投与量（0.04μg/kg/日）との比較</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。<?enter?>トラボプロストでは授乳ラットに皮下投与した場合に乳汁中へ移行することが報告されている<ReferenceBookRef ref="DOC_05" /> 。チモロールマレイン酸塩はヒト母乳中へ移行することがある。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <Instructions>
+          <Detail>
+            <Lang xml:lang="ja">以下の薬剤との併用に注意すること。</Lang>
+          </Detail>
+        </Instructions>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="36%" />
+            <Col width="36%" />
+            <Col width="28%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アドレナリン<?enter?>ジピベフリン塩酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">散瞳作用が助長されたとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序不明</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カテコールアミン枯渇剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レセルピン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">交感神経系に対し、過剰の抑制を来すことがあり、低血圧、徐脈を生じ、眩暈、失神、起立性低血圧を起こすことがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">β-遮断作用が相加的に増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">β-遮断剤（全身投与）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アテノロール</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">プロプラノロール塩酸塩</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">メトプロロール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">眼圧下降あるいはβ-遮断剤の全身的な作用が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">作用が相加的にあらわれることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カルシウム拮抗剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ベラパミル塩酸塩</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">ジルチアゼム塩酸塩</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">房室伝導障害、左室不全、低血圧を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相互に作用を増強させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギタリス製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジゴキシン</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">ジギトキシン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">心刺激伝導障害（徐脈、房室ブロック等）があらわれるおそれがあるので、心機能に注意する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加的に作用（心刺激伝導抑制作用）を増強させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">CYP2D6阻害作用を有する薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">キニジン</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">選択的セロトニン再取り込み阻害剤</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">β-遮断作用（例えば心拍数減少、徐脈）の増強が報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">チモロールの代謝酵素であるP450（CYP2D6）を阻害し、チモロールの血中濃度が上昇する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">オミデネパグ　イソプロピル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">チモロールマレイン酸塩との併用例で結膜充血等の眼炎症性副作用の発現頻度の上昇が認められた。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序不明</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_16" heading="free">
+            <Header>
+              <Lang xml:lang="ja">虹彩色素沈着（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20210520162545_5" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_17" heading="free">
+            <Header>
+              <Lang xml:lang="ja">眼類天疱瘡（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">結膜充血、角膜上皮障害、乾性角結膜炎、結膜萎縮、睫毛内反、眼瞼眼球癒着等があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_18" heading="free">
+            <Header>
+              <Lang xml:lang="ja">気管支痙攣、呼吸困難、呼吸不全（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">β-受容体遮断による気管支平滑筋収縮作用により、気管支痙攣、呼吸困難、呼吸不全があらわれることがある。<HeaderRef ref="HDR_PMDA_ContraIndications_20210520162545_2" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_19" heading="free">
+            <Header>
+              <Lang xml:lang="ja">心ブロック、うっ血性心不全、心停止（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">β-受容体遮断による陰性変時・変力作用により、心ブロック、うっ血性心不全、心停止があらわれることがある。<HeaderRef ref="HDR_PMDA_ContraIndications_20210520162545_3" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_9" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210520162545_10" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_20" heading="free">
+            <Header>
+              <Lang xml:lang="ja">脳虚血、脳血管障害（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20210520162545_21" heading="free">
+            <Header>
+              <Lang xml:lang="ja">全身性エリテマトーデス（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col width="17%" />
+            <Col width="14%" />
+            <Col width="16%" />
+            <Col width="16%" />
+            <Col width="37%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">充血（眼充血、結膜充血）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">眼そう痒症、眼刺激、眼痛、眼の異物感、点状角膜炎、眼乾燥、羞明</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">眼瞼そう痒症、眼部不快感、虹彩炎、霧視、瞼板腺炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">眼周囲の多毛化、睫毛の成長、睫毛剛毛化、睫毛乱生、睫毛変色、睫毛重生、睫毛色素過剰、眼の異常感、結膜炎（アレルギー性結膜炎を含む）、結膜浮腫、結膜濾胞、結膜出血、角膜障害（角膜上皮障害）、角膜炎、角膜びらん、角膜知覚低下、角膜着色、乾性角結膜炎、ぶどう膜炎、虹彩毛様体炎、眼底黄斑部の浮腫・混濁<CommentRef ref="TBLFN_PMDA_01" />、眼脂、眼瞼色素沈着、眼瞼浮腫、眼瞼炎（アレルギー性眼瞼炎を含む）、眼瞼紅斑、眼瞼下垂、眼瞼溝深化<CommentRef ref="TBLFN_PMDA_02" />（上眼瞼がくぼむ、二重瞼になる等）、眼瞼縁痂皮、複視、視力障害、黄斑浮腫、視力低下、眼精疲労、前房のフレア、前房内細胞、眼部腫脹、流涙増加、白内障、眼部単純ヘルペス</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">感覚異常、頭痛、めまい、重症筋無力症の増悪、抑うつ、悪夢、不眠症、不安</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">徐脈</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">レイノー現象、四肢冷感、低血圧、失神、浮腫、動悸、高血圧、不整脈</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">咳嗽、喘息、鼻炎（アレルギー性鼻炎を含む）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">下痢、消化不良、悪心、口渇、腹痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">発疹、アレルギー性皮膚炎、接触性皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">脱力感、けん怠感、不快、胸部不快感、耳鳴、筋肉痛、過敏症、胸痛、味覚異常、筋骨格痛、前立腺特異性抗原増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_01">
+              <Lang xml:lang="ja">無水晶体眼又は眼底に病変のある患者等に長期連用した場合。</Lang>
+            </Comment>
+            <Comment id="TBLFN_PMDA_02">
+              <Lang xml:lang="ja">文献等において高い頻度で眼瞼溝深化が発現することが報告されている<ReferenceBookRef ref="DOC_06" /> 。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PMDA_PrecautionsForApplication_20210520162545_22" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">患者に対し以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">薬液汚染防止のため、点眼のとき、容器の先端が直接目に触れないように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患眼を開瞼して結膜囊内に点眼し、1～5分間閉瞼して涙囊部を圧迫させた後、開瞼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">他の点眼剤を併用する場合には、少なくとも5分以上間隔をあけてから点眼すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">点眼のとき、液が眼瞼皮膚等についた場合には、よくふき取るか、洗顔すること。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20210520162545_5" /></Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">日本人健康被験者を対象とした薬物動態試験<?enter?>日本人健康成人（10例）にトラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤）を両眼に反復点眼し、血漿中のトラボプロスト遊離酸及びチモロール濃度を測定した<ReferenceBookRef ref="DOC_07" /><Sup>, </Sup><ReferenceBookRef ref="DOC_08" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">トラボプロスト</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">1例1サンプルを除いて定量限界（10pg/mL）未満であり、定量できた1サンプルは点眼30分後のもので、血漿中濃度は12pg/mLであった。<?enter?>［参考：日本人健康成人（23例）にトラボプロスト0.004%点眼液を両眼に反復投与し、血漿中のトラボプロスト遊離酸濃度を測定したとき、多くは定量限界（10pg/mL）未満であったが、定量限界以上であったものは、いずれも点眼後30分以内にCmaxに達し（平均Cmax：15±6pg/mL）、点眼1時間後には定量限界未満となった。］</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">チモロール</Lang>
+          </Header>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">チモロールの血漿中濃度は、点眼後2時間以内にCmaxに達し（平均Cmax：0.7±0.4ng/mL）、半減期は4.7時間であった。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">原発開放隅角緑内障（広義）又は高眼圧症患者において、導入期にデュオトラバ配合点眼液を2～5週間点眼後、トラチモ配合点眼液「ニットー」またはデュオトラバ配合点眼液を、部分遮蔽、クロスオーバー法により、両眼に1日1回、1回1滴、1期あたり5週間反復点眼し、眼圧値を測定した試験にて、第Ⅰ期治療期5週の血漿中チモロール濃度を測定した結果、両剤に差はみられなかった<ReferenceBookRef ref="DOC_09" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">16.3.1 生物学的同等性試験</Lang>
+          </Header>
+        </Item>
+      </SimpleList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">ウサギを用いた眼組織内濃度測定</Lang>
+          </Header>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">トラチモ配合点眼液「ニットー」及びデュオトラバ配合点眼液をウサギに単回点眼投与し、投与後15、30、60、120及び240分の虹彩-毛様体中薬物濃度を測定した結果、両剤の各有効成分の虹彩-毛様体への移行性に大きな差はなかった<ReferenceBookRef ref="DOC_10" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">トラボプロストはイソプロピルエステル型のプロドラッグであり、角膜通過の際にエステラーゼにより活性代謝物であるトラボプロスト遊離酸に加水分解される。</Lang>
+      </Detail>
+    </Metabolism>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験（ベンザルコニウム塩化物含有製剤） </Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <?enter?>原発開放隅角緑内障又は高眼圧症患者256例を対象としたトラボプロスト0.004%点眼液の第Ⅲ相二重盲検比較試験（投与期間：12週間）において、トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤）群の平均眼圧下降値は-7.1mmHgであり、トラボプロスト0.004%点眼液群に対する優越性が示された（p＜0.001、対応のないt検定）。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">眼圧下降値（mmHg）の比較（最小二乗平均値と95%信頼区間）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="103.15%">
+              <Col width="27.74%" />
+              <Col width="30.88%" />
+              <Col width="1.68%" />
+              <Col width="9.52%" />
+              <Col width="1.6%" />
+              <Col width="1.6%" />
+              <Col width="5.78%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" rspan="2" cspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ベースライン眼圧値<?enter?>（mmHg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">眼圧下降値<?enter?>（mmHg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">配合<?enter?>点眼液群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">対照薬群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">配合<?enter?>点眼液群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">対照薬群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">群間差<?enter?>（配合剤群-<?enter?>対照薬群）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">評価例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">129</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">127</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">129</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">127</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">―</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="4">
+                  <Detail>
+                    <Lang xml:lang="ja">測定<?enter?>時刻</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10時<Sup>†</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.8<?enter?>［24.3,25.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.8<?enter?>［24.3,25.3］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-7.3<?enter?>［-7.7,-6.8］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-6.1［-6.5,-5.7］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-1.1<?enter?>［-1.7,-0.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12時<Sup>†</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.6<?enter?>［24.1,25.0］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.5<?enter?>［24.1,25.0］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-7.1<?enter?>［-7.5,-6.7］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-6.0<?enter?>［-6.4,-5.5］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-1.1<?enter?>［-1.7,-0.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16時<Sup>†</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.0<?enter?>［23.5,24.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.1<?enter?>［23.6,24.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-7.0<?enter?>［-7.4,-6.6］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-6.3<?enter?>［-6.7,-5.9］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.7<?enter?>［-1.3,-0.1］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">併合<Sup>††</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">―</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">―</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-7.1<?enter?>［-7.5,-6.7］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-6.1<?enter?>［-6.5,-5.7］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-1.0<?enter?>［-1.6,-0.4］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle" cspan="7">
+                  <Detail>
+                    <Lang xml:lang="ja">配合点眼液：トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤）、対照薬：トラボプロスト0.004%点眼液†：測定時刻ごとに全観察日を併合、††：全観察日と測定時刻を併合</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度はトラボプロスト0.004%/チモロール0.5%配合点眼液群で24.8%（32/129例）であった。主な副作用は、眼充血10.9%（14/129例）、多毛症3.9%（5/129例）、眼刺激3.1%（4/129例）、眼そう痒症、点状角膜炎、眼瞼色素沈着及び霧視が各2.3%（3/129例）であった<ReferenceBookRef ref="DOC_19" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内で実施された長期投与試験（ベンザルコニウム塩化物含有製剤） </Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <?enter?>正常眼圧緑内障を含む原発開放隅角緑内障又は高眼圧症患者140例を対象とした第Ⅲ相長期投与試験（投与期間：12ヵ月）において、トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤）群の平均眼圧下降値は-5.6～-4.5mmHgであり、12ヵ月間を通して安定した眼圧下降効果が認められた。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480018_1319820Q1030_1_03_fig01.gif" scale="100" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">
+              <?enter?>
+              <?enter?>副作用発現頻度はトラボプロスト0.004%/チモロール0.5%配合点眼液群で36.4%（51/140例）であった。主な副作用は、眼充血11.4%（16/140例）、眼刺激5.7%及び眼瞼色素沈着が各5.7%（8/140例）、眼そう痒症5.0%（7/140例）、点状角膜炎4.3%（6/140例）であった<ReferenceBookRef ref="DOC_20" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国際共同第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤）とトラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物非含有製剤）との生物学的同等性の検証を目的に実施された原発開放隅角緑内障又は高眼圧症患者372例（日本人患者87例、外国人患者285例）を対象とした二重盲検比較試験（投与期間：6週間）において、平均眼圧値はベンザルコニウム塩化物非含有製剤群で17.1mmHg、ベンザルコニウム塩化物含有製剤群で16.7mmHgであり、両製剤の同等性が示された。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">眼圧値（mmHg）の比較（最小二乗平均値と95%信頼区間）</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="100%">
+          <Col width="25%" />
+          <Col width="25%" />
+          <Col width="25%" />
+          <Col width="25%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja" />
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">BAC非含有製剤群</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">BAC含有<?enter?>製剤群</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">群間差<?enter?>（BAC非含有製剤群-BAC含有製剤群）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">全集団</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">17.1［16.8,17.4］<?enter?>（188）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.7［16.4,17.1］<?enter?>（183）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.4［-0.1,0.8］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">日本人</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.9［16.2,17.5］<?enter?>（44）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.5［15.9,17.2］<?enter?>（43）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.3［-0.6,1.3］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">外国人</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">17.2［16.8,17.5］<?enter?>（144）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.8［16.4,17.2］<?enter?>（140）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">0.4［-0.1,0.9］</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">BAC含有製剤：トラボプロスト0.004%/チモロール0.5%配合点眼液<?enter?>（ベンザルコニウム塩化物含有製剤）<?enter?>（　）内は評価例数、同等性マージン：±1.5mmHg</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">日本人患者では、副作用発現頻度はベンザルコニウム塩化物非含有製剤群で11.4%（5/44例）であった。主な副作用は、眼充血9.1%（4/44例）、眼刺激及び虹彩炎が各2.3%（1/44例）であった。外国人患者では、副作用発現頻度はベンザルコニウム塩化物非含有製剤で23.8%（36/151例）であった。主な副作用は、眼充血8.6%（13/151例）、眼刺激5.3%（8/151例）、結膜充血及び眼そう痒症が各4.0%（6/151例）、眼痛及び眼の異物感が各2.6%（4/151例）であった<ReferenceBookRef ref="DOC_21" /><Sup>, </Sup><ReferenceBookRef ref="DOC_22" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">17.3.1 生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> 原発開放隅角緑内障（広義）又は高眼圧症患者において、導入期にデュオトラバ配合点眼液を2～5週間点眼後、トラチモ配合点眼液「ニットー」またはデュオトラバ配合点眼液を、部分遮蔽、クロスオーバー法により、両眼に1日1回、1回1滴、1期あたり5週間反復点眼し、眼圧値を測定した。得られたパラメータ（治療期10時（点眼直前）におけるベースライン（デュオトラバ配合点眼液を2～5週間点眼後の眼圧値）からの眼圧変化量）について95%信頼区間法にて統計解析を行った結果、同等の許容域±1.0mmHgの範囲内であり、両剤の生物学的同等性が確認された。<?enter?>副作用は140例中16例（11.4%）に認められた。副作用は結膜充血（8.6%）、点状角膜炎（1.4%）、視神経乳頭出血（0.7%）、眼瞼色素沈着（0.7%）、虹彩炎（0.7%）、視野欠損（0.7%）であった<ReferenceBookRef ref="DOC_09" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <TblBlock>
+            <WidthDefinition totalWidth="107.26%">
+              <Col width="31.65%" />
+              <Col width="39.01%" />
+              <Col width="55.32%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">トラチモ配合点眼液「ニットー」<Sup>#</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">デュオトラバ配合点眼液<Sup>##</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ベースライン<?enter?>10 時<Sup>###</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">14.128 ± 2.549</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">治療期10 時<?enter?>（治療期4 週及び5</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">週の平均）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.133 ± 2.674</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.160 ± 2.704</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">眼圧変化量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.004 ± 1.360</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.011 ± 1.306</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群間差<?enter?>［95％信頼区間］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.0230<?enter?>［-0.215 ～ 0.169］</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja"> (平均値±標準偏差、<Sup>#</Sup>n=137、<Sup>##</Sup>n=136、<Sup>###</Sup>n=139)</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </SimpleList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈トラボプロスト〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">FP受容体に対して選択的に作用するフルアゴニストであり、房水の流出経路のうち、ぶどう膜強膜流出経路からの房水の流出を促進することにより眼圧下降効果がもたらされると考えられている<ReferenceBookRef ref="DOC_11" /><Sup>, </Sup><ReferenceBookRef ref="DOC_12" /><Sup> ,</Sup><ReferenceBookRef ref="DOC_13" /><Sup> ,</Sup><ReferenceBookRef ref="DOC_14" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈チモロールマレイン酸塩〉</Lang>
+          </Header>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">サルにおけるチモロールマレイン酸塩の眼圧下降作用は主に房水産生の抑制によることが示唆されている<ReferenceBookRef ref="DOC_15" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">眼圧下降作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈トラボプロスト〉 </Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レーザー照射により眼圧を上昇させたカニクイザルに対し、トラボプロスト0.001%及び0.0033%点眼液を1日1回、9日ないし10日間点眼したところ、いずれの用量群とも測定したほとんどの時点で、ベースラインから有意な眼圧下降が認められた<ReferenceBookRef ref="DOC_16" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈チモロールマレイン酸塩〉 </Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ウサギにおけるα-キモトリプシン惹起高眼圧及び水負荷による眼圧上昇試験において、チモロールマレイン酸塩の点眼は有意に眼圧上昇を抑制することが認められている<ReferenceBookRef ref="DOC_17" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">β-受容体遮断作用</Lang>
+      </Header>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈チモロールマレイン酸塩〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラット、イヌ、ネコにおいてイソプロテレノール（イソプレナリン）による心拍数、心筋収縮力及び心拍出量の増加はチモロールマレイン酸塩の静注、経口投与により著明に抑制され、その効果はプロプラノロールより3倍及び10倍強い<ReferenceBookRef ref="DOC_18" /> 。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.1 トラボプロスト</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">トラボプロスト（Travoprost）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Isopropyl(5<Italic>Z</Italic>)-7-((1<Italic>R</Italic>,2<Italic>R</Italic>,3<Italic>R</Italic>,5<Italic>S</Italic>)-3,5-dihydroxy-2-{(1<Italic>E</Italic>,3<Italic>R</Italic>)-3-hydroxy-4-[3-(trifluoromethyl)phenoxy]but-1-enyl}cyclopentyl)hept-5-enoate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>26</Sub>H<Sub>35</Sub>F<Sub>3</Sub>O<Sub>6</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">500.55</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">トラボプロストは無色～淡黄色澄明の粘性のある液である。<?enter?>アセトニトリル及びエタノール（99.5）に極めて溶けやすく、水にほとんど溶けない。<?enter?>旋光度〔α〕<Sup>25</Sup><Sub>365</Sub> ：+52～+58°（0.2g、エタノール（99.5）、10mL、100mm）</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="480018_1319820Q1030_1_03_fig02.png" scale="70" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.2 チモロールマレイン酸塩</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">チモロールマレイン酸塩（Timolol Maleate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>S</Italic>)-1-[(1,1-<Italic>D</Italic>imethylethyl)amino]-3-(4-morpholin-4-yl-1,2,5-thiadiazol-3-yloxy)propan-2-ol monomaleate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>13</Sub>H<Sub>24</Sub>N<Sub>4</Sub>O<Sub>3</Sub>S・C<Sub>4</Sub>H<Sub>4</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">432.49</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">チモロールマレイン酸塩は白色～微黄白色の結晶性の粉末である。<?enter?>酢酸（100）に溶けやすく、水又はエタノール（99.5）にやや溶けやすい。<?enter?>0.1mol/L塩酸試液に溶ける。<?enter?>融点：約197℃（分解）</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="480018_1319820Q1030_1_03_fig03.png" scale="70" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">2.5mL×5本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Nagasubramanian S, et al．：Ophthalmol．1993；100（9）：1305-1311</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Stjernschantz JW, et al．：Surv．Ophthalmol．2002；47（Suppl.1）：S162-S175</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">出光俊郎ほか：臨床皮膚科．2002；56（5増刊）：158-160</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">授乳ラットにおける乳汁への移行（デュオトラバ配合点眼液：2010 年4月16日承認、申請資料概要2.4.3.1.3）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Maruyama K, et al．：J．Glaucoma．2014；23（3）：160-163</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">日本人健康被験者を対象とした薬物動態試験（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">日本人健康被験者を対象とした薬物動態試験（トラバタンズ点眼液：2007年7月31日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">社内資料：トラチモ配合点眼液「ニットー」の生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">社内資料：トラチモ配合点眼液「ニットー」の非臨床薬物動態試験</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">日本人患者を対象とした第Ⅲ相実薬対照（トラボプロスト単剤）比較試験（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.7.6.3）</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">日本人患者を対象とした第Ⅲ相長期投与試験（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.7.6.4）</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">外国人患者及び日本人患者を対象とした第Ⅲ相実薬対照（トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤））比較試験（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.5.4.2(総合評価)）</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">外国人患者及び日本人患者を対象とした第Ⅲ相実薬対照（トラボプロスト0.004%/チモロール0.5%配合点眼液（ベンザルコニウム塩化物含有製剤））比較試験（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.7.4.2）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Griffin BW, et al．：J. Pharmacol．Exp．Ther．1997；281（2）：845-854</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Hellberg MR, et al．：J．Ocul．Pharmacol．Ther．2001；17（5）：421-432</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Sharif NA, et al．：Eur．J．Pharmacol．2001；432（2-3）：211-213</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Toris CB, et al．：J．Glaucoma．2005；14（1）：70-73</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Miichi H, et al．：Invest．Ophthalmol．Vis．Sci．1983；24（9）：1269-1275</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">高眼圧サルにおける眼圧下降作用（デュオトラバ配合点眼液：2010年4月16日承認、申請資料概要2.4.2.1.1）</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Vareilles P, et al．：Invest．Ophthalmol．Vis．Sci．1977；16（11）：987-996</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Hall RA, et al．：Arch．Int．Pharmacodyn．1975；213（2）：251-263</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日東メディック株式会社　おくすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒104-0031　東京都中央区京橋1-10-7</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話：03-3523-0345<?enter?>FAX：03-6264-4086</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東亜薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市水橋開発277番10</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日東メディック株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山県富山市八尾町保内1-14-1</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

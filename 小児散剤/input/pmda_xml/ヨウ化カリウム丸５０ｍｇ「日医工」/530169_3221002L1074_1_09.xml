@@ -1,0 +1,913 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3221002-S0001" referenceOfPrecautionsForHandling="3221002-T0001" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3221002L1074_1_09</PackageInsertNo>
+  <CompanyIdentifier>530169</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-08</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873221</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ヨウ素剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ヨウ化カリウム丸50mg「日医工」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3221002L1074</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Potassium Iodide Pills</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ようかかりうむがん50mg「にちいこう」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX01576000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1977-10</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">5年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ヨウ化カリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_ContraIndications_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤の成分又はヨウ素に対し、過敏症の既往歴のある者</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈放射性ヨウ素による甲状腺の内部被曝の予防・低減以外〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_ContraIndications_2" heading="free">
+            <Detail modified="前回 今回">
+              <Lang xml:lang="ja">エプレレノン（高血圧症）、エサキセレノンを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_ContraIndications_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">肺結核の患者［結核病巣組織に集まりやすく再燃させるおそれがある。］</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1丸中<?enter?>ヨウ化カリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">カンゾウ末、センブリ末、トウモロコシデンプン、グリセリン、精製セラック</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">丸剤</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">黒かっ色</Lang>
+            </ColorTone>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">約5.5mm</Lang>
+              </SizeDiameter>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">約120mg</Lang>
+            </Weight>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">甲状腺腫（甲状腺機能亢進症を伴うもの）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患に伴う喀痰喀出困難</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">慢性気管支炎、喘息</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">第三期梅毒</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">放射性ヨウ素による甲状腺の内部被曝の予防・低減</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈甲状腺機能亢進症を伴う甲状腺腫〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヨウ化カリウムとして1日5～50mgを1～3回に分割経口投与する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">この場合は適応を慎重に考慮すること。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈慢性気管支炎及び喘息に伴う喀痰喀出困難、第三期梅毒〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヨウ化カリウムとして通常成人1回0.1～0.5gを1日3～4回経口投与する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈放射性ヨウ素による甲状腺の内部被曝の予防・低減〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヨウ化カリウムとして通常13歳以上には1回100mg、3歳以上13歳未満には1回50mg、生後1ヵ月以上3歳未満には1回32.5mg、新生児には1回16.3mgを経口投与する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">食直後の経口投与により、胃内容物に吸着されることがあるので、注意すること。また、制酸剤、牛乳等との併用は胃障害を軽減させることができる。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">放射性ヨウ素による甲状腺の内部被曝の予防・低減の場合、国等の指示に従い投与すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja"><Sup>131</Sup>I療法を行う場合には、その1週間前に本剤の投与を中止すること。<HeaderRef ref="HDR_InfluenceOnLaboratoryValues" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤を長期連用する場合には定期的に血清カリウム濃度を測定することが望ましい。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">甲状腺機能亢進症の患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">ヨウ素誘発甲状腺腫が生じるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">甲状腺機能低下症の患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">先天性筋強直症の患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">カリウムにより、症状が悪化するおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">高カリウム血症のある患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">低補体血症性蕁麻疹様血管炎の患者又は既往歴のある者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">過敏症状が生じるおそれがある<ReferenceBookRef ref="DOC_01" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" heading="free">
+              <Header>
+                <Lang xml:lang="ja">ヨード造影剤過敏症の既往歴のある者</Lang>
+              </Header>
+            </Item>
+          </OrderedList>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_7" heading="free">
+              <Header>
+                <Lang xml:lang="ja">ジューリング疱疹状皮膚炎の患者又は既往歴のある者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">過敏症状が生じるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈放射性ヨウ素による甲状腺の内部被曝の予防・低減〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_8" heading="free">
+              <Header>
+                <Lang xml:lang="ja">肺結核の患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">結核病巣組織に集まりやすく再燃させるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">血清カリウム濃度が過剰になり、症状が悪化するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPregnant_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。原則として反復投与を避けること。本剤は胎盤関門を通過し、胎児の甲状腺腫及び甲状腺機能異常を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPregnant_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">妊娠後期に本剤を投与した妊婦より産まれた新生児には、甲状腺機能検査を実施し、甲状腺機能の低下を認めた場合には、甲状腺ホルモン補充療法等の適切な処置を行うこと。妊娠後期に投与した場合、新生児において、甲状腺機能の低下により知的発達に影響を及ぼすおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤投与中及び投与終了後一定期間は授乳を避けさせること。母乳中への移行が認められ、乳児に皮疹や甲状腺機能抑制を起こすことがある。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PediatricUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">皮疹や甲状腺機能抑制を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PediatricUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">新生児には原則として反復投与を避けること。また、新生児への投与後には、甲状腺機能を検査し、甲状腺機能の低下を認めた場合には、甲状腺ホルモン補充療法等の適切な処置を行うこと。新生児において、甲状腺機能の低下により知的発達に影響を及ぼすおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <Instructions>
+          <SimpleList>
+            <Item>
+              <Header modified="今回">
+                <Lang xml:lang="ja">〈放射性ヨウ素による甲状腺の内部被曝の予防・低減以外〉</Lang>
+              </Header>
+            </Item>
+          </SimpleList>
+        </Instructions>
+        <ContraIndication>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="194.25px" />
+            <Col width="193.97px" />
+            <Col width="193.97px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail modified="前回">
+                    <Lang xml:lang="ja">エプレレノン（高血圧症）</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail modified="前回">
+                        <Lang xml:lang="ja">セララ</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+              <SimpleList>
+                <Item>
+                  <Detail modified="前回">
+                    <Lang xml:lang="ja">エサキセレノン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail modified="前回">
+                        <Lang xml:lang="ja">ミネブロ</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail modified="前回">
+                    <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">血清カリウム値が上昇するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">併用によりカリウム貯留作用が増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <Instructions>
+          <SimpleList>
+            <Item>
+              <Header modified="今回">
+                <Lang xml:lang="ja">〈効能共通〉</Lang>
+              </Header>
+            </Item>
+          </SimpleList>
+        </Instructions>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="193.62px" />
+            <Col width="193.62px" />
+            <Col width="194.95px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">エプレレノン（慢性心不全）</Lang>
+              </Detail>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">フィネレノン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">血清カリウム値が上昇する可能性があるので、血清カリウム値を定期的に観察するなど十分に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">カリウム貯留作用が増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カリウム含有製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">塩化カリウム</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">グルコン酸カリウム</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アスパラギン酸カリウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">カリウム保持性利尿剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">スピロノラクトン</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トリアムテレン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">高カリウム血症を起こすことがあるので、血清カリウム濃度を測定するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加的に作用し、高カリウム血症をきたす可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リチウム製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">炭酸リチウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">甲状腺機能低下作用、甲状腺腫発症作用を増大させることがあるので、脳下垂体−甲状腺反応の変化、甲状腺機能を測定するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">両剤とも甲状腺機能低下作用があるため併用により相加的な甲状腺機能低下作用があらわれることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">抗甲状腺薬</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">チアマゾール</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">プロピルチオウラシル</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">甲状腺機能低下と甲状腺腫生成作用を増強させることがある。このため定期的に甲状腺−脳下垂体反応の変化を調べ基準になる甲状腺機能を測定すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">両剤とも甲状腺機能低下作用があるため併用により相加的な甲状腺機能低下作用があらわれることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ACE阻害剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">カプトプリル</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エナラプリルマレイン酸塩</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リシノプリル水和物</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アンジオテンシンⅡ受容体拮抗剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ロサルタンカリウム</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">カンデサルタン　シレキセチル</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">バルサルタン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アリスキレンフマル酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">結果的に高カリウム血症を生じることがある。このため血清カリウム濃度をモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤はレニン・アンジオテンシン系に作用し、アルドステロンの分泌を低下させるため、カリウム排泄を減少させる。このため併用により高カリウム血症を生じることがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+      <PrecautionsForCombination>
+        <Instructions>
+          <SimpleList>
+            <Item>
+              <Header modified="今回">
+                <Lang xml:lang="ja">〈放射性ヨウ素による甲状腺の内部被曝の予防・低減〉</Lang>
+              </Header>
+            </Item>
+          </SimpleList>
+        </Instructions>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="193.62px" />
+            <Col width="194.46px" />
+            <Col width="194.11px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail modified="今回">
+                <Lang xml:lang="ja"> エプレレノン（高血圧症）</Lang>
+              </Detail>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">エサキセレノン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail modified="今回">
+                <Lang xml:lang="ja"> 血清カリウム値が上昇するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail modified="今回">
+                <Lang xml:lang="ja"> カリウム貯留作用が増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ヨウ素中毒（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">長期連用により、結膜炎、眼瞼浮腫、鼻炎、喉頭炎、気管支炎、声門浮腫、喘息発作、前額痛、流涎、唾液腺腫脹、耳下腺炎、胃炎等の症状があらわれることがある。さらに中毒症状が進行すると発疹、面疱、せつ、蕁麻疹、水疱、微熱、甲状腺腫、粘液水腫等の症状があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ヨウ素悪液質（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">長期連用により、皮膚の粗荒、体重減少、全身衰弱、心悸亢進、抑うつ、不眠、神経過敏、性欲減退、乳房の腫大と疼痛、骨盤痛があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="595.00px">
+            <Col width="126.07px" />
+            <Col width="468.93px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐、胃痛、下痢、口腔・咽喉の灼熱感、金属味覚、歯痛、歯肉痛、血便（消化管出血）等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">甲状腺機能低下症、頭痛、息切れ、かぜ症状、不規則性心拍、皮疹、原因不明の発熱、首・咽喉の腫脹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">放射性ヨウ素摂取率検査を行う場合には、その1週間前に本剤の投与を中止すること。ヨウ化カリウム中のヨウ素は放射性ヨウ素の摂取率を低下させ、また、検査結果に影響を及ぼすことがある。<HeaderRef ref="HDR_InfoPrecautionsDosage_3" /></Lang>
+    </Detail>
+  </InfluenceOnLaboratoryValues>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">摂取したヨウ素の大部分は腎を経て尿中に、少量が糞便中に排泄される。また、唾液、胃液、腸液中に少量が、乳汁中にごく少量が分泌される。腎からの排泄はCl<Sup>-</Sup>と同じだが、Cl<Sup>-</Sup>の20倍も速い<ReferenceBookRef ref="DOC_02" />。投与後24時間以内に65%～80%が尿中にあらわれる<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヨウ化カリウムは体内でヨウ化アルカリとして分布し、病的組織においてヨウ素を遊離する。<?enter?>甲状腺機能亢進症では、ヨウ素は3',5'-cyclic AMPを介する甲状腺刺激ホルモンの作用を減弱させ、亢進症状を抑制する。また、ヨウ素は気管支粘膜分泌を促進し去痰作用を現す。更に、梅毒患者の肉芽組織に対する選択的な作用により、第三期梅毒患者のゴム腫の吸収促進に用いる<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">放射性ヨウ素の甲状腺濾胞細胞への取込みを低減させる効果は、高濃度の安定ヨウ素との共存により、血中の放射性ヨウ素の甲状腺濾胞細胞への取込みと競合することや細胞内へのヨウ素の取込み抑制効果による<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ヨウ化カリウム（Potassium Iodide）</Lang>
+        </Detail>
+      </GeneralName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">KI</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">166.00</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">無色もしくは白色の結晶又は白色の結晶性の粉末である。<?enter?>水に極めて溶けやすく、エタノール（95）にやや溶けやすく、ジエチルエーテルにほとんど溶けない。<?enter?>湿った空気中で僅かに潮解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PrecautionsForHandling_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">フィルム包装開封後は湿気を避け、遮光して保存すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1,000丸［ポリエチレンフィルム：乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Curd J. G., et al.：Ann. Intern. Med. 1979；91（6）：853-857</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">熊谷洋　他：臨床薬理学大系. 中山書店. 1974；14：63-64</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">伊藤宏　他：薬理学（第6版）. 栄光堂. 1988；343</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">第十五改正日本薬局方解説書 廣川書店 2006；C4497-C4502</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">原子力安全委員会　原子力施設等防災専門部会：原子力災害時における安定ヨウ素剤予防服用の考え方について. 2002</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２５.保険給付上の注意-->
+  <AttentionOfInsurance id="HDR_AttentionOfInsurance" heading="fixing">
+    <ContentOfAttentionOfInsurance>
+      <Detail>
+        <Lang xml:lang="ja">本剤を「放射性ヨウ素による甲状腺の内部被曝の予防・低減」に使用した場合、保険給付されません。</Lang>
+      </Detail>
+    </ContentOfAttentionOfInsurance>
+  </AttentionOfInsurance>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,707 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" referenceOfPrecautionsForUse="1329712-S0002" referenceOfPrecautionsForHandling="1329712-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1329712R1021_1_05</PackageInsertNo>
+  <CompanyIdentifier>530263</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2020-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871329</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">粉末噴霧式アレルギー性鼻炎治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">エリザス点鼻粉末200μg28噴霧用</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1329712R1021</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Erizas Nasal Powder</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22400AMX00048000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2012-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">デキサメタゾンシペシル酸エステル点鼻粉末</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200615174017_1">
+        <Detail>
+          <Lang xml:lang="ja">有効な抗菌剤の存在しない感染症、全身の真菌症の患者［症状を増悪するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200615174017_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対して過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1噴霧中<?enter?>デキサメタゾンシペシル酸エステル</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">200μg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">1容器中<?enter?>デキサメタゾンシペシル酸エステル</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">5.6mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物</Lang>
+              </ListOfAdditives>
+            </Additives>
+            <OtherComposition>
+              <CategoryName>
+                <Lang xml:lang="ja">1容器の噴霧回数</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">28回</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherComposition>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">定量噴霧式の点鼻粉末剤で、内容物は白色の粉末である。</Lang>
+            </Formulation>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アレルギー性鼻炎</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には1日1回、各鼻腔に1噴霧ずつ（1噴霧あたりデキサメタゾンシペシル酸エステルとして200μg）投与する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200615174017_3">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与期間中に鼻症状の悪化がみられた場合には、抗ヒスタミン剤等の抗アレルギー剤あるいは、全身性ステロイド剤を短期間併用し、症状の軽減にあわせて併用薬剤を徐々に減量すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200615174017_4">
+        <Detail>
+          <Lang xml:lang="ja">通年性の患者において長期に使用する場合は、症状の改善状態が持続するようであれば、本剤の減量又は休薬につとめること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200615174017_5">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与後、全身性ステロイド剤を減量する場合は、本剤の噴霧開始後、症状の安定をみて徐々に行う。減量にあたっては一般のステロイド剤の減量法に準ずる。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200615174017_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与後、全身性ステロイド剤を減量あるいは離脱する場合、気管支喘息、ときに湿疹、蕁麻疹、眩暈、動悸、倦怠感、顔のほてり、結膜炎等の症状が発現・増悪することがある。このような症状があらわれた場合には適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200615174017_7">
+        <Detail>
+          <Lang xml:lang="ja">本剤の十分な臨床効果を得るためには継続的に使用すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200615174017_8">
+          <Header>
+            <Lang xml:lang="ja">鼻咽喉感染症（有効な抗菌剤の存在しない感染症、全身の真菌症を除く）の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を増悪するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200615174017_9">
+          <Header>
+            <Lang xml:lang="ja">反復性鼻出血の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">出血を増悪するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200615174017_10">
+          <Header>
+            <Lang xml:lang="ja">重症な肥厚性鼻炎や鼻茸の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤の鼻腔内での作用を確実にするため、これらの症状がある程度減少するよう他の療法を併用するとよい。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200615174017_11">
+          <Header>
+            <Lang xml:lang="ja">長期又は大量の全身性ステロイド療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">副腎皮質機能不全が考えられるので、本剤投与後、全身性ステロイド剤を減量あるいは離脱する場合、減量中並びに離脱後も副腎皮質機能検査を行い、外傷、手術、重症感染症等の侵襲には十分に注意を払うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤は動物実験で胚・胎児死亡率の増加（ウサギ）、生存胎児数減少（ウサギ）、生存胎児体重の低下（ラット、ウサギ）、骨化進行度への影響（ラット、ウサギ）及び流産（ウサギ）が報告されている。なお、本剤の動物実験では催奇形性は認められていないが、一般に、グルココルチコイドは動物に対して催奇形性を有するとされている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。本剤は動物実験で乳汁中に移行することが報告されている（ラット）。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20200615174017_12">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシー（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">アナフィラキシー（呼吸困難、全身潮紅、血管浮腫、蕁麻疹等）があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="578px">
+            <Col width="116.21px" />
+            <Col width="239.43px" />
+            <Col width="200.36px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">鼻腔</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">口腔並びに呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">鼻部不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">咽頭不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ALT上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、総ビリルビン上昇、直接ビリルビン上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">白血球数増加、白血球数減少、好中球数減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">トリグリセリド上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20200615174017_13">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">以下の点を患者に指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">定められた用法及び用量を厳重に守るよう、患者に指示すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">本剤は鼻腔粘膜への噴霧のみに使用させること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">患者には添付の使用説明書を渡し、使用方法を指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">使用説明書に従って、充填操作を行い、息を止めた状態でポンプ部を押して鼻腔内に噴霧させること。これら一連の操作を各鼻腔について行わせること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">鼻汁の多い場合は、十分鼻をかんだ後、噴霧させること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">アルミ袋開封後は、なるべく速やかに使用するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions heading="fixing" id="HDR_OtherPrecautions">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">レセルピン系製剤、α-メチルドパ製剤等の降圧剤には、副作用として鼻閉がみられることがある。このような降圧剤服用中のアレルギー性鼻炎の患者に、本剤を投与すると、鼻閉症状に対する本剤の効果が隠蔽されるおそれがあるので、臨床的観察を十分に行いながら投与すること。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics heading="fixing" id="HDR_Pharmacokinetics">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人に本剤400μgを単回又は1日1回14日間反復鼻腔内噴霧した場合、血漿中の未変化体及び主要活性代謝物である脱シクロヘキサンカルボン酸体濃度は、ともに定量下限（16pg/mL）未満であった。<?enter?>健康成人に本剤800μg<CommentRef ref="TBLFN_01" />を1日1回14日間反復鼻腔内噴霧した場合、6例中3例で血漿中に未変化体及び脱シクロヘキサンカルボン酸体が検出され、最高血漿中濃度（C<Sub>max</Sub>）は平均でそれぞれ35.9pg/mL及び28.0pg/mLであった<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">組織内移行（参考）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラットに<Sup>3</Sup>H標識したデキサメタゾンシペシル酸エステルを0.1mg/kg鼻腔内投与した場合、投与後30分では、投与部位を含む頭部に投与放射能の27.3%が存在したが、血液を含むその他の組織/器官では0.1%以下であった。大腸及び大脳を除くすべての組織の放射能濃度が投与後2時間にC<Sub>max</Sub>を示し、最も多く存在した肝臓で0.7%であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ヒト肝ミクロソーム及びヒト肝S9画分を用いた<Italic>in vitro</Italic>代謝試験において、デキサメタゾンシペシル酸エステルはカルボキシルエステラーゼ（CES）により主要活性代謝物である脱シクロヘキサンカルボン酸体に加水分解され、更にCYP3A4、CYP1A2及びCESにより代謝されることが確認された<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人に本剤800μgを1日1回14日間反復鼻腔内噴霧した場合、尿中には未変化体（6例中1例）及び主要活性代謝物である脱シクロヘキサンカルボン酸体（6例中5例）が検出されており、最終投与後72時間までの尿中累積排泄率はそれぞれ0.023%及び0.020%であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認された1日用量は400μgである。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials heading="fixing" id="HDR_ResultsOfClinicalTrials">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通年性アレルギー性鼻炎患者406例を対象として、本剤400μg/日（分1）、フルチカゾンプロピオン酸エステル（FP）200μg/日（分2）又はプラセボ（分1）を2週間投与するランダム化二重盲検比較試験を実施した。主要評価項目である3鼻症状（くしゃみ発作、鼻汁及び鼻閉）合計スコアの変化量（最終投与時－投与前）を下表に記載した。その結果、本剤のFPに対する非劣性が検証された（非劣性限界値Δ=0.6）。また、本剤はプラセボ群に比し有意に優れていることが確認された（対応のないt検定、P&lt;0.001）<ReferenceBookRef ref="DOC_05" />。副作用発現頻度は、本剤群で8.0%（13/162例）であった。主な副作用は、ALT上昇1.2%（2/162例）であった。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">第Ⅲ相試験における3鼻症状合計スコア</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="95.64%">
+              <Col width="17.91%" />
+              <Col width="10.79%" />
+              <Col width="17.9%" />
+              <Col width="18.6%" />
+              <Col width="30.4%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与前<?enter?>（標準偏差）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">変化量<?enter?>（標準偏差）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">群間差<?enter?>（95%信頼区間）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤400μg/日<?enter?>（分1）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">162</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.45<?enter?>（1.41）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-2.03<?enter?>（1.95）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤 vs FP<?enter?>0.07（-0.32～0.46）<?enter?><?enter?>本剤 vs 本剤プラセボ<?enter?>-1.11（-1.58～-0.64）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">FP200μg/日<?enter?>（分2）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">161</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.40<?enter?>（1.51）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-2.10<?enter?>（1.77）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">本剤プラセボ<?enter?>（分1）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">83</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.41<?enter?>（1.67）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.93<?enter?>（1.39）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">下垂体・副腎機能への影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人に1日1回400μg及び1日1回800μg<CommentRef ref="TBLFN_02" />を14日間、鼻腔内に反復噴霧した場合、下垂体・副腎皮質系機能の抑制は認められなかった<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Comment id="TBLFN_02">
+                <Lang xml:lang="ja">本剤の承認された1日用量は400μgである。</Lang>
+              </Comment>
+            </Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">主として鼻粘膜局所における、粘膜型肥満細胞・好酸球・リンパ球浸潤の抑制、サイトカインの産生抑制、血管透過性及び腺分泌の抑制、アラキドン酸代謝阻害によるロイコトリエン・プロスタグランジン産生の抑制等の抗炎症作用・抗アレルギー作用が寄与すると考えられる。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗アレルギー作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">感作モルモットのアレルギー性鼻炎モデルにおいて、点鼻投与により鼻炎誘発後30分間のくしゃみ発現回数を軽減し、誘発後3～7時間の鼻閉（鼻腔抵抗値）を軽減した。その効果は、フルチカゾンプロピオン酸エステルと同程度であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">デキサメタゾンシペシル酸エステル（Dexamethasone cipecilate）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">9-Fluoro-11β,17,21-trihydroxy-16α-methylpregna-1,4-diene-3,20-dione 21-cyclohexanecarboxylate 17-cyclopropanecarboxylate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>33</Sub>H<Sub>43</Sub>FO<Sub>7</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">570.69</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミド、テトラヒドロフランにやや溶けやすく、アセトニトリル、 メタノール又はエタノール（99.5）に溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530263_1329712R1021_fig01.gif" scale="70" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約269℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">使用期間中は、アルミ袋に入れてチャックを閉じ、高温、多湿を避けて保管させること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">2本、10本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">奥田　稔：耳鼻臨床. 2010;103（1）:85-98</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">奥田　稔：耳鼻臨床. 2010;103（3）:277-86</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：デキサメタゾンシペシル酸エステルの薬物動態試験（1）ラットにおける吸収、分布及び代謝</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：デキサメタゾンシペシル酸エステルの薬物動態試験（2）<Italic>in vitro</Italic>及び<Italic>in vivo</Italic>の代謝</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">奥田　稔ほか：耳鼻臨床. 2010;補127:1-16</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Inoue N, <Italic>et al</Italic>.：J Pharmacol Sci. 2010;112（1）:73-82</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日本新薬株式会社　製品情報担当</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒601-8550　京都市南区吉祥院西ノ庄門口町14</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-321-372<?enter?>TEL　075-321-9064<?enter?>FAX　075-321-9061</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日本新薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">京都市南区吉祥院西ノ庄門口町14</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,507 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" containedLang="ja" referenceOfPrecautionsForUse="6250700-S0001" referenceOfPrecautionsForHandling="6250700-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6250700M1243_1_03</PackageInsertNo>
+  <CompanyIdentifier>300119</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-08</YearMonth>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87625</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗ウイルス剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ビダラビン軟膏3％「SW」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6250700M1243</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>VIDARABINE Ointment [SW]</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>びだらびんなんこう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX01846000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1999-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ビダラビン</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1g中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">ビダラビン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">30mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives modified="今回">
+                <Lang xml:lang="ja">白色ワセリン、ミリスチン酸イソプロピル、ゲル化炭化水素、ジブチルヒドロキシトルエン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">軟膏剤</Lang>
+            </Formulation>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">帯状疱疹、単純疱疹</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤は局所治療を目的とした薬剤であるため、発熱、汎発疹等の全身症状がみられる場合又は使用中にあらわれた場合には重症化することがあるので、他の全身的治療を考慮すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">患部に適量を1日1～4回、塗布又は貼布する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用は、発病初期に近い程効果が期待できるので、原則として発症から5日以内に使用開始すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤を7日間使用し、改善の兆しがみられないか、あるいは悪化する場合には他の治療に切り替えること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。静脈投与による動物実験（ラット、ウサギ）で催奇形作用が報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="682.71px">
+            <Col width="175.07px" />
+            <Col width="244.37px" />
+            <Col width="263.27px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ペントスタチン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ビダラビン（注射剤）との併用により腎不全、肝不全、神経毒性等の重篤な副作用が発現したとの報告がある<ReferenceBookRef ref="DOC_01" />。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ペントスタチンが、ビダラビンの代謝に関与するADA（アデノシンデアミナーゼ）酵素の阻害作用を有するため、ビダラビンの血中濃度が高まることによると考えられる<ReferenceBookRef ref="DOC_02" />。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="588.00px">
+            <Col width="117.67px" />
+            <Col width="470.33px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">接触皮膚炎様症状、刺激感、そう痒感等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤の基剤として使用されている油脂性成分は、コンドーム等の避妊用ラテックスゴム製品の品質を劣化・破損する可能性があるため、これらとの接触を避けさせること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">眼科用として、角膜、結膜には使用しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性（10例）にビダラビン軟膏3%10g（ビダラビンとして300mg）を24時間、密封塗布したところ、ビダラビンの血漿中濃度は検出限界以下であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性（10例）にビダラビン軟膏3%10g（ビダラビンとして300mg）を24時間、密封塗布したところ、塗布開始後48時間までのビダラビン及び主代謝物であるAra-Hx（9-β-D-Arabinofuranosyl Hypoxanthine）の尿中濃度は検出限界以下であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ相臨床試験、第Ⅲ相臨床試験及び一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">帯状疱疹に対して実施した二重盲検比較試験及び一般臨床試験において、ビダラビン軟膏3%を1日1回10日間又は14日間<CommentRef ref="TBLFN_01" />貼布したところ、有用性評価がなされた210例中、極めて有用37例、有用98例で有用以上の有用率は64.3%であった。<?enter?>副作用発現頻度は、1.7%（4/232例）であった。副作用は、刺激感0.9%（2/232例）、びらん・潰瘍部の二次感染0.4%（1/232例）、そう痒感0.4%（1/232例）であった<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相臨床試験及び一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">単純疱疹に対して実施した二重盲検比較試験及び一般臨床試験において、ビダラビン軟膏3%を1日1～数回10日間又は14日間<CommentRef ref="TBLFN_01" />塗布又は貼布したところ、有用性評価がなされた233例中、極めて有用75例、有用94例で有用以上の有用率は72.5%であった。<?enter?>副作用発現頻度は、1.6%（4/252例）であった。副作用は、いずれも接触皮膚炎様症状であった<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">性器ヘルペス症に対してビダラビン軟膏3%又はプラセボを1日3～4回10日間<CommentRef ref="TBLFN_01" />塗布又は貼布した二重盲検比較試験においてウイルス学的効果の検討がなされ、ウイルスの陰性化率はプラセボ投与群に比し有意に優れていた。<?enter?>副作用は認められなかった<ReferenceBookRef ref="DOC_08" />。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <Comment id="TBLFN_01">
+                    <Lang xml:lang="ja">投与期間中に治癒した場合はその時点で試験を終了し、有用性評価等の最終判定を実施した。</Lang>
+                  </Comment>
+                </Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ウイルスのDNA依存DNAポリメラーゼを強力に阻害することにより抗ウイルス作用が発現するものと推察されている<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗ウイルス作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ビダラビンは単純ヘルペスウイルス、サイトメガロウイルス、ワクチニアウイルス、水痘・帯状疱疹ウイルス等のDNAウイルスに対しては強い増殖抑制作用を有するが、インフルエンザウイルス等のRNAウイルスに対する増殖抑制作用は認められていない（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">単純ヘルペスウイルス1型を側腹部皮内に接種したマウスにウイルス接種3時間後よりビダラビン3%含有軟膏を12時間ごとに塗布した実験において、ビダラビン投与群ではプラセボ投与群に比し死亡率が有意に低下した。また、ウイルス接種24時間後より塗布を開始した実験でもビダラビン非塗布の対照群に比し有意な生存期間の延長が認められた<ReferenceBookRef ref="DOC_16" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">単純ヘルペスウイルス1型又はアシクロビル耐性の単純ヘルペスウイルス2型を側腹部皮内に接種したマウスにウイルス接種3時間後よりビダラビン3%含有クリームを12時間ごとに塗布した実験において、ビダラビン投与群ではプラセボ投与群に比しいずれのウイルス接種においても死亡率の有意な低下と生存期間の有意な延長が認められた<ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">マウス単純ヘルペスウイルスⅠ型（HSV-Ⅰ）感染症（皮膚感染症、会陰部感染症）モデルにおける生存率を指標として、ビダラビン軟膏3%「SW」とアラセナ－A軟膏3%の抗ウイルス作用を比較検討した。その結果、両剤とも基剤塗布群に比して有意に生存率を上昇させ、両剤間に有意な差は認められず、両剤は生物学的に同等であると判断された<ReferenceBookRef ref="DOC_19" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ビダラビン（Vidarabine）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">9-β-D-Arabinofuranosyladenine</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>10</Sub>H<Sub>13</Sub>N<Sub>5</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">267.24</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末で、におい及び味はない。ジメチルスルホキシドに溶けやすく、酢酸（100）に溶けにくく、水又はエタノール（95）に極めて溶けにくく、ジエチルエーテルにほとんど溶けない。吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="300119_6250700M1243_1_fig01.jpg" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約250℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">チューブ：2g×10、5g×5、5g×10</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Miser, J. S. et al.：Am. J. Clin. Oncol., 1992；15（6）：490-493</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Agarwal, R. P.：Cancer Treat. Symp., 1984；2：17-22</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">伊藤裕喜他：臨床医薬, 1990；6（2）：277-284</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">新村眞人他：臨床医薬, 1989；5（3）：491-499</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">新村眞人他：臨床医薬, 1989；5（8）：1685-1702</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">永島敬士他：臨床医薬, 1990；6（2）：285-294</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">熊本悦明他：臨床医薬, 1990；6（4）：727-744</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">池田重雄他：臨床医薬, 1990；6（1）：175-184</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">安藤正明他：西日本皮膚科, 1990；52（2）：365-370</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">上田宏他：皮膚, 1990；32（2）：285-292</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">上田宏他：皮膚, 1990；32（2）：293-301</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Müller, W. E. G. et al.：Ann. N. Y. Acad. Sci., 1977；284：34-48</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Miller, F. A. et al.：Antimicrob. Agents Chemother., 1968；8：136-147</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">山西弘一他：皮膚, 1984；26（4）：772-775</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">作間俊治他：西日本皮膚科, 1989；51（2）：281-287</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">皆川洋子：西日本皮膚科, 1998；60（2）：184-187</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">皆川洋子：西日本皮膚科, 1999；61（6）：770-774</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">沢井製薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒532-0003　大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail modified="前回">
+          <Lang xml:lang="ja">TEL：0120-381-999　FAX：06-7708-8966</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">沢井製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

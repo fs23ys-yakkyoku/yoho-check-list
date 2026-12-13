@@ -1,0 +1,730 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2633705-S0001" referenceOfPrecautionsForHandling="2633705-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2633705N1031_1_06</PackageInsertNo>
+  <CompanyIdentifier>400315</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872633</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">外用感染治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ゲーベンクリーム1%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2633705N1031</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>GEBEN cream</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>げーべんくりーむ</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX02237</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1982-01</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">4年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">スルファジアジン銀クリーム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230327141144_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分又はサルファ剤に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">低出生体重児、新生児<HeaderRef ref="HDR_PediatricUse" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230327141144_3">
+        <Detail>
+          <Lang xml:lang="ja">軽症熱傷［疼痛がみられることがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1g中）日局　スルファジアジン銀</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">セタノール、ミリスチン酸イソプロピル、プロピレングリコール、メチルパラベン、ブチルパラベン、その他4成分</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色・僅かに特異なにおい・クリーム状軟膏</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤に感性のブドウ球菌属、レンサ球菌属、クレブシエラ属、エンテロバクター属、緑膿菌、カンジダ属</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">外傷・熱傷及び手術創等の二次感染、びらん・潰瘍の二次感染</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">1日1回、滅菌手袋などを用いて、創面を覆うに必要かつ十分な厚さ（約2～3mm）に直接塗布する。<?enter?>又は、ガーゼ等に同様の厚さにのばし、貼付し、包帯を行う。なお、第2日目以後の塗布に際しては、前日に塗布した本剤を清拭又は温水浴等で洗い落としたのち、新たに本剤を塗布すること。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230327141144_4">
+        <Detail>
+          <Lang xml:lang="ja">サルファ剤の全身投与の場合と同様の副作用があらわれるおそれがあるので、長期使用は避けること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230327141144_5">
+        <Detail>
+          <Lang xml:lang="ja">感作されるおそれがあるので、観察を十分に行い、感作された兆候（そう痒、発赤、腫脹、丘疹、小水疱等）があらわれた場合には使用を中止すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230327141144_6">
+        <Detail>
+          <Lang xml:lang="ja">広範囲熱傷に使用した場合、本剤中のプロピレングリコールにより、高浸透圧状態を来すことがあるので、定期的に血清浸透圧を測定し異常が認められた場合には、休薬等の適切な処置を行うこと。特に乳児、幼児、小児の場合注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230327141144_7">
+          <Header>
+            <Lang xml:lang="ja">薬物過敏症の既往歴のある患者（ただし、本剤の成分又はサルファ剤に対し過敏症の既往歴のある患者には投与しないこと。）</Lang>
+          </Header>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230327141144_8">
+          <Header>
+            <Lang xml:lang="ja">光線過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230327141144_9">
+          <Header>
+            <Lang xml:lang="ja">エリテマトーデスの患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">エリテマトーデスにみられる白血球減少が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230327141144_10">
+          <Header>
+            <Lang xml:lang="ja">グルコース-6-リン酸脱水素酵素（G-6-PD）欠損症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">溶血を惹起するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">本剤の代謝が抑制され、副作用が強くあらわれるおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <Detail>
+        <Lang xml:lang="ja">本剤の代謝が抑制され、副作用が強くあらわれるおそれがある。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ使用すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">授乳しないことが望ましい。動物実験（ラット）で乳汁への移行が認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児、新生児には使用しないこと。高ビリルビン血症を起こすおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="17.37%" />
+            <Col width="36.29%" />
+            <Col width="46.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">外皮用酵素製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ブロメライン</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">外皮用酵素製剤の作用を減弱させるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">銀が酵素のSH基と結合し、酵素活性を減弱させる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には使用を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230327141144_11">
+            <Header>
+              <Lang xml:lang="ja">汎血球減少（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230327141144_12">
+            <Header>
+              <Lang xml:lang="ja">皮膚壊死（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230327141144_13">
+            <Header>
+              <Lang xml:lang="ja">間質性腎炎（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20.32%" />
+            <Col width="33.88%" />
+            <Col width="45.79%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">菌交代現象</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、接触皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発赤、光線過敏症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">耐性菌・非感性菌による化膿性感染症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">白血球減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">貧血、血小板減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">疼痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230327141144_14">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230327141144_15">
+          <Detail>
+            <Lang xml:lang="ja">他剤と混合して使用しないこと。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230327141144_16">
+          <Detail>
+            <Lang xml:lang="ja">塩化物を含む消毒液（塩化ベンザルコニウム等）が本剤に混入し、その後曝光すると変色するおそれがあるので、軟膏ベラはよく清拭して用いること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230327141144_17">
+      <Header>
+        <Lang xml:lang="ja">薬剤使用時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230327141144_18">
+          <Detail>
+            <Lang xml:lang="ja">本剤を使用する場合はできる限り温水浴、シャワー等の併用により、創面の清浄化、壊死組織の除去を行うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies heading="fixing" id="HDR_InformationBasedOnNonclinicalStudies">
+      <Detail>
+        <Lang xml:lang="ja">ラットに本剤を経皮投与した実験で、諸臓器（肝、膵、腸間膜リンパ節等）への銀沈着と可逆性の軽度なアルカリフォスファターゼ上昇を認めたとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">熱傷患者に本剤を14日間反復塗布（平均400g/日）したとき、銀の血中濃度は、使用開始後徐々に上昇し、90.8ng/mLに達した。一方、中止により次第に減少し、中止後14日目には、54.8ng/mLとなった。<?enter?>また、スルファジアジン及びその代謝物（N<Sup>4</Sup>-アセチルスルファジアジン）の血中濃度は使用開始後速やかに上昇して14日目には4.7μg/mLに達し、中止後は迅速に血中から消失した<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">〈銀〉</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="400315_2633705N1031_fig01.gif" />
+      </Graphic>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">〈スルファジアジン及びその代謝物〉</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="400315_2633705N1031_fig02.gif" />
+      </Graphic>
+    </BloodLevel>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに<Sup>35</Sup>S-スルファジアジン銀を皮下投与し放射性代謝物を検討したところ、スルファジアジン部分のみ知見が得られ、解離したスルファジアジンはN<Sup>4</Sup>-アセチルスルファジアジン、スルファジアジン-N<Sup>4</Sup>-グルクロニド及びスルファジアジン-N<Sup>4</Sup>-スルフォン酸であった。<?enter?>なお、銀部分の代謝については、明らかにできなかったが、吸収部位での体液中の蛋白、塩素イオンと結合し、AgCl、Ag-蛋白複合体を形成し、最終的にAg<Sub>2</Sub>Sとして存在すると推定されている<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">熱傷患者に本剤を14日間反復塗布（平均400g/日）したとき、銀の尿中排泄量は使用開始後徐々に上昇し、14日目に108.2μg/日に達した。一方、中止と同時に減少しはじめ、3日後には46.3μg/日となった。<?enter?>また、スルファジアジン及びその代謝物（N<Sup>4</Sup>-アセチルスルファジアジン）の尿中排泄量は使用開始と同時に速やかに上昇し、110.5mg/日に達し、中止後速やかに減少した<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">〈銀〉</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="400315_2633705N1031_fig03.gif" />
+      </Graphic>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">〈スルファジアジン及びその代謝物〉</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="400315_2633705N1031_fig04.gif" />
+      </Graphic>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈熱傷〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">中等度・重症熱傷患者を対象とした臨床試験の評価対象257例における有効以上の有効率は次のとおりであった<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="25%" />
+                  <Col width="25%" />
+                  <Col width="50%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">疾患名＼有効率（%）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">有効以上</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">熱傷</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">中等度</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">75.6（ 59例/ 78例）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">重症</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">69.8（125例/179例）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">計</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">71.6（184例/257例）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈皮膚潰瘍〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（プラセボとの比較試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">褥瘡等各種皮膚潰瘍患者を対象として本剤又は基剤を1日1回2週間創面に塗布した二重盲検比較試験における有効以上の有効率は本剤群70.6%（24/34例）、基剤群32.4%（12/37例）であった<ReferenceBookRef ref="DOC_09" />。<?enter?>副作用は接触皮膚炎2.3%（1/43例）のみであった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（ゲンタマイシンとの比較試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">褥瘡等各種皮膚潰瘍患者を対象として本剤又はゲンタマイシンクリームを1日1回2週間創面に塗布した二重盲検比較試験における有効以上の有効率は本剤群71.1%（32/45例）、ゲンタマイシンクリーム群61.0%（25/41例）であった<ReferenceBookRef ref="DOC_10" />。<?enter?>副作用の発現は認められなかった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">スルファジアジン銀はSulfonamideの誘導体であるが、<Italic>p</Italic>-aminobenzoic acidによって競合的阻害を受けず、いわゆるサルファ剤とは異なる作用機序を有する。銀が細胞膜、細胞壁に作用して抗菌作用を発現すると考えられている<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗菌作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">スルファジアジン銀は黄色ブドウ球菌、レンサ球菌属などのグラム陽性菌、緑膿菌、エンテロバクタークロアカ、クレブシエラ属などのグラム陰性菌、カンジダ属などの真菌に対し抗菌力を示す。MICはいずれも100μg/mL以下であった（in vitro）<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">スルファジアジン銀（Sulfadiazine Silver）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosilver 4-amino-<Italic>N</Italic>-(pyrimidin-2-yl)benzenesulfonamidate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>10</Sub>H<Sub>9</Sub>AgN<Sub>4</Sub>O<Sub>2</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">357.14</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄色の結晶性の粉末で、においはない。水、エタノール（95）又はジエチルエーテルにほとんど溶けない。アンモニア試液に溶ける。光によって徐々に着色する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400315_2633705N1031_fig05.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約275℃（分解）.</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">容器開封後は遮光保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">50g（チューブ）×10、100g（ボトル）、500g（ボトル）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">田辺ファーマ（株）: ゲーベンクリーム1%の薬物動態に関わる資料（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Buckley WR, et al.: Arch Dermatol. 1965；92（6）：697-705</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">小野一郎, 他: 熱傷. 1980; 5（2）: 166-176</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">T-107東部研究班: 熱傷. 1980; 5（2）: 177-187</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">井沢洋平, 他: 外科診療. 1981; 23（2）: 254-260</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">吉岡敏治, 他: 救急医学. 1980; 4（4）: 421-427</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">難波雄哉, 他: 臨床と研究. 1981; 58（1）: 306-312</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">塚田貞夫, 他: 日本災害医学会会誌. 1980; 28（5）: 325-330</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">由良二郎, 他: CHEMOTHERAPY. 1984; 32（4）: 208-222</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">T-107中国地区研究班: 西日本皮膚科. 1984; 46（2）: 582-591</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Rosenkranz HS, et al.: Antimicrob Agents Chemother. 1972; 2（5）: 367-372</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Coward JE, et al.: Antimicrob Agents Chemother. 1973; 3（5）: 621-624</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">由良二郎, 他: CHEMOTHERAPY. 1980; 28（9）: 1163-1170</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Carr HS, et al.: Antimicrob Agents Chemother. 1973; 4（5）: 585-587</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Wlodkowski TJ, et al.: Lancet. 1973; 2（7831）: 739-740</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社　くすり相談センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-8505 大阪市中央区道修町3-2-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話 0120-753-280</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町3-2-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

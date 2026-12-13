@@ -1,0 +1,1889 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2139009-S0001" referenceOfPrecautionsForHandling="2139009-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2139009F3029_1_08</PackageInsertNo>
+  <CompanyIdentifier>480008</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872139</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ループ利尿剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">トラセミドOD錠4mg「TE」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2139009F3029</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Torasemide OD Tablets 4mg「TE」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>とらせみどODじょう4mg</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>23000AMX00221000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2018-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+    <DetailBrandName id="BRD_Drug2">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">トラセミドOD錠8mg「TE」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2139009F4025</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Torasemide OD Tablets 8mg「TE」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>とらせみどODじょう8mg</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>23000AMX00222000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2018-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">トラセミド口腔内崩壊錠</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">無尿の患者<?enter?>［本剤の効果が期待できない。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">肝性昏睡の患者<?enter?><HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">体液中のナトリウム、カリウムが明らかに減少している患者<?enter?>［電解質失調を起こすおそれがある。］<HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">デスモプレシン酢酸塩水和物（男性における夜間多尿による夜間頻尿）を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分又はスルフォンアミド誘導体に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1錠中）<?enter?>トラセミド4mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <IndividualAdditives>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">D-マンニトール</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">結晶セルロース</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">クロスポビドン</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">フマル酸ステアリルナトリウム</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+              </IndividualAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+      <CompositionForBrand ref="BRD_Drug2">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1錠中）<?enter?>トラセミド8mg</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <IndividualAdditives>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">D-マンニトール</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">結晶セルロース</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">クロスポビドン</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+                <InfoIndividualAdditive>
+                  <IndividualAdditive>
+                    <Lang xml:lang="ja">フマル酸ステアリルナトリウム</Lang>
+                  </IndividualAdditive>
+                </InfoIndividualAdditive>
+              </IndividualAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig01.jpg" scale="100" /></Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig02.jpg" scale="100" /></Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig03.jpg" scale="100" /></Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">7.0mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">2.7mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">120mg</Lang>
+            </Weight>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の片面割線入りの円形の素錠<?enter?>(口腔内崩壊錠)</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+      <PropertyForBrand ref="BRD_Drug2">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Shape>
+              <ShapeFront>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig04.jpg" scale="100" /></Lang>
+              </ShapeFront>
+              <ShapeBack>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig05.jpg" scale="100" /></Lang>
+              </ShapeBack>
+              <ShapeSide>
+                <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig06.jpg" scale="100" /></Lang>
+              </ShapeSide>
+            </Shape>
+            <Size>
+              <SizeDiameter>
+                <Lang xml:lang="ja">7.5mm</Lang>
+              </SizeDiameter>
+              <SizeThickness>
+                <Lang xml:lang="ja">3.2mm</Lang>
+              </SizeThickness>
+            </Size>
+            <Weight>
+              <Lang xml:lang="ja">150mg</Lang>
+            </Weight>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の両面割線入りの円形の素錠<?enter?>(口腔内崩壊錠)</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">心性浮腫</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">腎性浮腫</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">肝性浮腫</Lang>
+        </Header>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には、トラセミドとして、1日1回4～8mgを経口投与する。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の利尿効果は急激にあらわれることがあるので、電解質失調、脱水に十分注意し、少量から投与を開始して、徐々に増量すること。<HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">連用する場合、電解質失調があらわれることがあるので定期的に検査を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">降圧作用に基づくめまい、ふらつきがあらわれることがあるので、高所作業、自動車の運転等危険を伴う機械を操作する際には注意させること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">夜間の休息が必要な患者には、夜間の排尿を避けるため、午前中に投与することが望ましい。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な冠動脈硬化症又は脳動脈硬化症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">急激な利尿があらわれた場合、急速な血漿量減少、血液濃縮を来し、血栓塞栓症を誘発するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">本人又は両親、兄弟に痛風、糖尿病のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">痛風発作を起こすおそれがある。糖尿病を悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">下痢、嘔吐のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">電解質失調を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">手術前の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">減塩療法時の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">低ナトリウム血症を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎機能障害が増悪することがある。また、排泄遅延により血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝性昏睡の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。低カリウム血症によるアルカローシスの増悪により肝性昏睡が悪化するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">進行した肝硬変症のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝性昏睡を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝疾患・肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝性昏睡を起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊娠初期又は妊娠している可能性のある女性には治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験（ラット）で、生後には消失する一過性の骨格異常、胎児の化骨遅延及び出生児の体重増加抑制が、また、ウサギで母体毒性が認められている<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">授乳しないことが望ましい。動物実験（ラット）で本剤の乳汁移行が認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。乳児では電解質バランスがくずれやすい。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">次の点に注意し、少量（4mg）から投与を開始するなど患者の状態を観察しながら慎重に投与すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">急激な利尿は血漿量の減少を来し、脱水、低血圧等による立ちくらみ、めまい、失神等を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">特に心疾患等で浮腫のある患者では急激な利尿は急速な血漿量の減少と血液濃縮を来し、脳梗塞等の血栓塞栓症を誘発するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">低ナトリウム血症、低カリウム血症があらわれやすい。<HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="581.07px">
+            <Col width="178.57px" />
+            <Col width="227.57px" />
+            <Col width="174.93px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">デスモプレシン酢酸塩水和物<?enter?>（ミニリンメルト）（男性における夜間多尿による夜間頻尿）<?enter?><HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">低ナトリウム血症が発現するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">いずれも低ナトリウム血症が発現するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="581.07px">
+            <Col width="178.57px" />
+            <Col width="227.57px" />
+            <Col width="174.93px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">昇圧アミン<?enter?>（ノルアドレナリン等）<?enter?><HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">昇圧アミンの作用を減弱するおそれがあるので、手術前の患者に使用する場合には、一時休薬等の処置を講ずること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤が昇圧アミンに対する血管壁の反応性を低下させるためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ツボクラリン及びその類似物質<?enter?>（ツボクラリン塩化物塩酸塩水和物）<?enter?><HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">麻痺作用を増強することがあるので、手術前の患者に使用する場合には、一時休薬等の処置を講ずること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">血清カリウム値の低下により、これらの薬剤の神経・筋遮断作用が増強されると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">降圧剤<?enter?>（ACE阻害剤、β遮断剤等）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">併用する降圧剤の用量調節に注意する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">併用により降圧作用を増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アミノグリコシド系抗生物質<?enter?>（ゲンタマイシン硫酸塩、アミカシン硫酸塩等）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">併用を避けることが望ましい。やむを得ず投与する場合には、アミノグリコシド系抗生物質の血中濃度をモニターし、投与量、投与間隔を調節する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アミノグリコシド系抗生物質の腎障害及び第8脳神経障害（聴力障害）を増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">セファロスポリン系抗生物質</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">併用する場合には、慎重に投与する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">尿細管でのナトリウムの再吸収の増加に伴い、セファロスポリン系抗生物質の再吸収も増加し、腎毒性を増強するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギタリス剤<?enter?>（ジギトキシン、ジゴキシン等）<?enter?><HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">不整脈を起こすおそれがある。血清カリウム値をモニターし、カリウム剤の補充を行う。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">低カリウム血症を起こし、ジギタリスの心臓毒性を増強する可能性が考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">糖質副腎皮質ホルモン剤<?enter?>ACTH<?enter?>グリチルリチン製剤<?enter?><HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">過剰のカリウム放出を起こすおそれがあるので、併用する場合には、慎重に投与する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ともにカリウム排泄作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">糖尿病用剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">糖尿病用剤の作用を著しく減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">細胞内外のカリウム喪失がインスリン分泌の抑制、末梢でのインスリン感受性の低下をもたらすと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リチウム<?enter?>（炭酸リチウム）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">リチウム中毒を起こすおそれがあるので、血中リチウム濃度に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">リチウムの腎における再吸収を促進し、リチウムの血中濃度が上昇するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">サリチル酸誘導体<?enter?>（サリチル酸ナトリウム、アスピリン等）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">サリチル酸中毒が発現するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">腎の排泄部位において両剤の競合が起こり、サリチル酸誘導体の排泄が遅れるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤<?enter?>（インドメタシン等）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の利尿作用が減弱されるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤のプロスタグランジン合成抑制による水、ナトリウム体内貯留傾向が、本剤の水、ナトリウム排泄作用に拮抗するためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">尿酸排泄促進剤<?enter?>（プロベネシド等）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">尿酸排泄促進剤の尿酸排泄作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">尿酸再吸収の間接的増大により、尿酸排泄促進剤の作用が抑制される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カルバマゼピン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">症候性低ナトリウム血症があらわれることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ナトリウム排泄作用が増強され、低ナトリウム血症が起こる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害（0.03%）、黄疸（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、ALPの上昇等を伴う肝機能障害、黄疸があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">血小板減少（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">低カリウム血症、高カリウム血症（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">血清カリウム値の異常変動に伴い、不整脈、全身倦怠感、脱力等が発現するおそれがある。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="581.00px">
+            <Col width="108.50px" />
+            <Col width="210.00px" />
+            <Col width="157.57px" />
+            <Col width="104.93px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">代謝異常</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血液障害（血小板数減少、白血球数減少、赤血球数減少、ヘマトクリット値減少等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">電解質失調（低ナトリウム血症、低カリウム血症、低クロール性アルカローシス）、血清尿酸値上昇、高カリウム血症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血清脂質増加、高血糖症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、下痢、腹痛、嘔気・嘔吐、胸やけ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">AST、ALTの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">γ-GTP、ALPの上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">BUN、クレアチニンの上昇、頻尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">手足のしびれ、聴覚障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">動悸、痛風様発作、関節痛、筋痙攣、CK上昇、LDH上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">女性化乳房</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は、製造販売後調査の結果を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">電解質及び体液喪失により血圧低下、心電図異常、血栓塞栓症、急性腎障害、譫妄状態等を起こす可能性がある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤は血液透析によって除去できない。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">PTP包装の薬剤はPTPシートから取り出して服用するよう指導すること。PTPシートの誤飲により、硬い鋭角部が食道粘膜へ刺入し、更には穿孔をおこして縦隔洞炎等の重篤な合併症を併発することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤は舌の上にのせて唾液を浸潤させると崩壊するため、水なしで服用可能である。また、水で服用することもできる。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤は寝たままの状態では、水なしで服用させないこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">特殊毒性:変異原性及び抗原性は認められていない。がん原性試験において、ラット18mg～9mg/kg群<Sup>※</Sup>（浮腫の臨床最高用量の約68倍）の雌にのみ腎臓腫瘍の発生率の上昇が認められた。その他の器官・組織では特異的な腫瘍発生は認められていなかった<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。<?enter?>（<Sup>※</Sup>52週まで18mg/kgを、それ以降は9mg/kgを投与した。）</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男子にトラセミド2、5、10mg<CommentRef ref="TBLFN_01" />を空腹時に単回経口投与したとき、投与後約1時間で最高血漿中濃度に達し、消失半減期は約2時間であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">用量別血漿中未変化体濃度推移</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="563.64px">
+              <Col width="100.03px" />
+              <Col width="72.87px" />
+              <Col width="109.41px" />
+              <Col width="72.87px" />
+              <Col width="72.87px" />
+              <Col width="135.59px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">条件</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2β</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">×2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.23</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.04</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.6</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 2.0</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.45</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.05</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">×1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.48</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.14</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.8</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.4</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1.28</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.32</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">×2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1.40</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 0.9</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 2.2</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 3.55</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.52</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均±標準偏差、n＝5）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">トラセミドOD錠8㎎「TE」とルプラック錠8mgを、クロスオーバー法によりそれぞれ1錠（トラセミドとして8㎎）、健康成人男子に絶食単回経口投与（水で服用及び水なしで服用）して血漿中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）について90%信頼区間法にて統計解析を行った結果、log（0.80）～log（1.25）の範囲内であり、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">（1）水で服用</Lang>
+          </Header>
+          <TblBlock>
+            <WidthDefinition totalWidth="563.57px">
+              <Col width="140.00px" />
+              <Col width="143.50px" />
+              <Col width="105.07px" />
+              <Col width="87.57px" />
+              <Col width="87.43px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top" />
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">トラセミド</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">OD錠8㎎</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">「TE」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3327</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±765.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1427</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±323.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">　0.65</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.22</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">　2.98</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.51</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">ルプラック</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">錠8㎎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3281</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±684.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1443</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±371.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">　0.88</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">　3.08</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.42</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n＝20）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig07.jpg" scale="60" /></Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">（2）水なしで服用（ルプラック錠8㎎は水で服用）</Lang>
+          </Header>
+          <TblBlock>
+            <WidthDefinition totalWidth="564.06px">
+              <Col width="140.00px" />
+              <Col width="143.50px" />
+              <Col width="105.42px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <SimpleList />
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">トラセミド</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">OD錠</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">8㎎「TE」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 3158</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±683.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1373</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±322.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">　0.87</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.37</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">　2.92</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.53</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">ルプラック</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">錠8㎎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"> 3145</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±650.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja"> 1430</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±377.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">　0.87</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.39</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">　2.96</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">±0.46</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n＝19）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig08.jpg" scale="60" /></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度並びにAUC、C<Sub>max</Sub>等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男子6例にトラセミド8㎎をクロスオーバー法で単回経口投与したとき、食後投与時には未変化体のT<Sub>max</Sub>の遅延が認められたが、その他の薬物動態パラメータは変化せず、食事の影響は少なかった<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">血漿蛋白結合率は97～99%<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人にトラセミド2、5、10mg<CommentRef ref="TBLFN_01" />を単回経口投与したとき、24時間後の代謝物及び未変化体尿中排泄率は50～80%であった。このうち20～30%が未変化体（トラセミド）であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎疾患患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">トラセミド8mgを食後に単回経口投与したとき、24時間後の未変化体尿中排泄率は約15%であり<ReferenceBookRef ref="DOC_10" />、健康成人<ReferenceBookRef ref="DOC_08" />と比較し低下した。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝・心疾患患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">トラセミド8mgを食後に単回経口投与したとき、健康成人<ReferenceBookRef ref="DOC_08" />と比較し、血漿中未変化体濃度の半減期が長くなりAUCが増加した<ReferenceBookRef ref="DOC_10" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高齢者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">若年者（19～28歳）及び高齢者（65～83歳）の健康成人男子にトラセミド5㎎を1日1回、8日間反復経口投与し、初日及び8日目の血漿中濃度推移及び尿中排泄率を比較した。その結果、血漿中未変化体の薬物動態パラメータには高齢者と若年者で差がなかった。一方、未変化体の腎クリアランスは高齢者で低下傾向があった。未変化体の腎クリアランスはクレアチニンクリアランスと良好な相関関係が認められ、高齢者においては腎機能の低下により、尿中への排泄が減少したものと推定された。しかし、トラセミドの腎クリアランスは全身クリアランスの約1/4であるため血中薬物動態パラメータに差がなかったと考えられた<ReferenceBookRef ref="DOC_11" />（外国人のデータ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">トラセミドOD錠4㎎「TE」は、トラセミドOD錠8㎎「TE」を標準製剤としたとき、溶出挙動が同等と判断され、生物学的に同等とみなされた<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">本剤の承認用量は1日1回4～8mgである。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">浮腫患者を対象にトラセミド8mgを1日1回6日間経口投与した二重盲検比較試験の結果は次のとおりであった。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は3.5%（4/115例）であった。副作用の内訳は、頭重感、耳鳴、血清尿酸値上昇及び血清カリウム値低下いずれも0.9%（1/115例）であった<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="581.07px">
+              <Col width="190.40px" />
+              <Col width="390.67px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">疾患</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">全般改善率（中等度改善以上）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">心性浮腫</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">21/28（75.0%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">腎性浮腫</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">35/46（76.1%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">肝性浮腫</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">26/37（70.3%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">その他</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3/4（75.0%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">計</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">85/115（73.9%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">麻酔イヌの腎クリアランス試験<ReferenceBookRef ref="DOC_13" />、ストップフロー試験<ReferenceBookRef ref="DOC_13" />、ラットマイクロパンクチャー試験<ReferenceBookRef ref="DOC_14" />及びウサギマイクロパーフュージョン試験<ReferenceBookRef ref="DOC_15" />の結果から、他のループ利尿剤と同様にヘンレ係蹄の上行脚における電解質の再吸収抑制による利尿作用を示す。また、ラット腎細胞質画分における、受容体結合の阻害による抗アルドステロン作用が認められた<ReferenceBookRef ref="DOC_16" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">利尿作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">正常血圧ラット、高血圧自然発症ラット、腎性高血圧ラット、病態モデル動物（一側腎摘出後デオキシコルチコステロン酢酸塩皮下投与－食塩負荷高血圧ラット及び肝硬変ラット）において、トラセミド0.3、1、3mg/kgの単回経口投与により用量依存的な利尿作用を示した。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">また、正常ラットにおけるトラセミドの尿中Na/K比改善効果は、既存のループ利尿剤と抗アルドステロン剤を併用した場合とほぼ同等の作用を示した<ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗浮腫作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットにトラセミド0.3～10mg/kgの単回経口投与したとき、カラゲニン足蹠浮腫、カラゲニン胸膜炎及びヒスタミン誘発毛細血管透過性の亢進を用量依存的に抑制した<ReferenceBookRef ref="DOC_20" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">また、麻酔イヌのうっ血性急性心不全モデルにおいて、トラセミド0.3mg/kgの静脈内投与により、病態の進行を抑制した<ReferenceBookRef ref="DOC_21" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">トラセミド（Torasemide）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja"><Italic>N</Italic>-(1-methylethylaminocarbonyl)-4-(3-methylphenylamino)-3-pyridinesulfonamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>16</Sub>H<Sub>20</Sub>N<Sub>4</Sub>O<Sub>3</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">348.42</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。メタノール又はエタノール（95）に溶けにくく、アセトニトリルに極めて溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480008_2139009F3029_1_08_fig09.jpg" scale="60" /></Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">159～164℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アルミピロー包装又は容器の開封後は湿気を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈トラセミドOD錠4mg「TE」〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">100錠［PTP（10錠×10）］</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">500錠［PTP（10錠×50）］</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">500錠［バラ］</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈トラセミドOD錠8mg「TE」〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">100錠［PTP（10錠×10）］</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">500錠［PTP（10錠×50）］</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">500錠［バラ］</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">太田隆雄ほか:薬理と治療.1994;22(Suppl.5):1113-1132</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">太田隆雄ほか:薬理と治療.1994;22(Suppl.5):1133-1142</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">安藤信明ほか:薬理と治療.1994;22(Suppl.5):1171-1174</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">永澤佳子ほか:薬理と治療.1994;22(Suppl.5):1175-1178</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">梅村昭男ほか:薬理と治療.1994;22(Suppl.5):1159-1170</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">東純一ほか:臨床医薬.1994;10(Suppl.4):3-18</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">信岡史将ほか:診療と新薬.2018;55(2):100-114</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">東純一ほか:臨床医薬.1994;10(Suppl.4):31-40</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">田中千賀子ほか:NEW薬理学 改訂第7版.南江堂.2017:434-436</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">阿部裕ほか:臨床医薬.1994;10(Suppl.5):29-61</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Barr WH,et al.:Prog Pharmacol Clin Pharmacol. 1990;8(1): 15-28</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">阿部裕ほか:臨床医薬.1997;13(10):2701-2739</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">内田武ほか:基礎と臨床.1994;28(8):2257-2266</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Hermes H,et al.:Arzneimittelforschung.1985;35(10): 1532-1535</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Wittner M,et al.:Pflugers Arch.1986;407(6):611-614</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">内田武ほか:基礎と臨床.1994;28(8):2267-2276</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">内田武ほか:基礎と臨床.1994;28(8):2233-2238</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">内田武ほか:基礎と臨床.1994;28(8):2239-2247</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">内田武ほか:基礎と臨床.1996;30(3):471-477</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">井上理ほか:基礎と臨床.1996;30(3):489-496</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">木戸秀明ほか:基礎と臨床.1996;30(3):479-487</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">トーアエイヨー株式会社　くすり相談窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="前回">
+        <Lang xml:lang="ja">〒104-0032　東京都中央区八丁堀3-10-6</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話　0120-387-999</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">トーアエイヨー株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">福島県福島市飯坂町湯野字田中1番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>
