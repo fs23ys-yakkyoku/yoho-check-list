@@ -42,9 +42,9 @@
       },
       "age_weight_conditions": [
         {
-          "kind": "other",
-          "min": null,
-          "min_inclusive": null,
+          "kind": "bsa",
+          "min": 1.0,
+          "min_inclusive": true,
           "max": null,
           "max_inclusive": null,
           "label": "体表面積が1.0m2以上の場合",
@@ -93,11 +93,11 @@
       },
       "age_weight_conditions": [
         {
-          "kind": "other",
-          "min": null,
-          "min_inclusive": null,
-          "max": null,
-          "max_inclusive": null,
+          "kind": "bsa",
+          "min": 0.6,
+          "min_inclusive": true,
+          "max": 1.0,
+          "max_inclusive": false,
           "label": "体表面積が0.6m2以上1.0m2未満の場合",
           "text": "0.6m2以上1.0m2未満の場合は1mg"
         }
@@ -153,11 +153,11 @@
           "text": "3ヵ月未満｜0.02mg/kg｜0.08mg/kg（用法及び用量の表）"
         },
         {
-          "kind": "other",
+          "kind": "bsa",
           "min": null,
           "min_inclusive": null,
-          "max": null,
-          "max_inclusive": null,
+          "max": 0.6,
+          "max_inclusive": false,
           "label": "体表面積が0.6m2未満の場合",
           "text": "体表面積が0.6m2未満の場合は、月齢に応じて開始用量を下記のとおりとし"
         }
@@ -213,11 +213,11 @@
           "text": "3ヵ月以上6ヵ月未満｜0.04mg/kg｜0.16mg/kg（用法及び用量の表）"
         },
         {
-          "kind": "other",
+          "kind": "bsa",
           "min": null,
           "min_inclusive": null,
-          "max": null,
-          "max_inclusive": null,
+          "max": 0.6,
+          "max_inclusive": false,
           "label": "体表面積が0.6m2未満の場合",
           "text": "体表面積が0.6m2未満の場合は、月齢に応じて開始用量を下記のとおりとし"
         }
@@ -273,11 +273,11 @@
           "text": "6ヵ月以上12ヵ月未満｜0.06mg/kg｜0.24mg/kg（用法及び用量の表）"
         },
         {
-          "kind": "other",
+          "kind": "bsa",
           "min": null,
           "min_inclusive": null,
-          "max": null,
-          "max_inclusive": null,
+          "max": 0.6,
+          "max_inclusive": false,
           "label": "体表面積が0.6m2未満の場合",
           "text": "体表面積が0.6m2未満の場合は、月齢に応じて開始用量を下記のとおりとし"
         }
@@ -333,11 +333,11 @@
           "text": "12ヵ月以上｜0.08mg/kg｜0.32mg/kg（用法及び用量の表）"
         },
         {
-          "kind": "other",
+          "kind": "bsa",
           "min": null,
           "min_inclusive": null,
-          "max": null,
-          "max_inclusive": null,
+          "max": 0.6,
+          "max_inclusive": false,
           "label": "体表面積が0.6m2未満の場合",
           "text": "体表面積が0.6m2未満の場合は、月齢に応じて開始用量を下記のとおりとし"
         }
@@ -358,8 +358,8 @@
   },
   "unclear": [
     "1つのXMLに錠1mgと顆粒0.2%が入っている。含量は CompositionForBrand（ref=BRD_Drug2＝4291035D1022）の記載を使い、用法及び用量は「ラパリムス顆粒0.2%」の記載を使った。顆粒の効能は難治性脈管腫瘍及び難治性脈管奇形のみ（リンパ脈管筋腫症は錠剤）。",
-    "量の区分は体表面積（1.0m2以上／0.6m2以上1.0m2未満／0.6m2未満）で書かれている。体表面積は年齢・体重の範囲で表せないため、kind を \"other\" にして label に原文を書いた（min/max は null）。体表面積の判定はアプリではできない。",
-    "体表面積1.0m2以上・0.6m2以上1.0m2未満の量（2mg・1mg）は成人・小児の区別なく書かれているが、同じ効能の小児（月齢）の量と並んで体表面積で分けられているため entry にした。扱いの確認が必要。",
+    "量の区分は体表面積（1.0m2以上／0.6m2以上1.0m2未満／0.6m2未満）で書かれているため、抽出仕様（2026-12-13 追記）どおり age_weight_conditions の kind を \"bsa\" にして min/max（単位 m2）を原文の以上・未満どおりに書いた。体表面積の計算式は添付文書に書かれていない。量そのものは mg と mg/kg（体表面積あたりの量ではない）のため dose_type は fixed と mg_per_kg_day のまま。",
+    "要判断：体表面積1.0m2以上・0.6m2以上1.0m2未満の量（2mg・1mg）は成人・小児の区別なく書かれている（ユーザー指示では成人・小児の区別が書かれていない量は「小児用量の記載なし」）。同じ効能の顆粒の記載の中で、小児（月齢）の量と並んで体表面積で分けられているため entry にしたが、扱いの確認が必要。",
     "量はすべて「開始用量」のため dose_stage は「初回量」。維持量の数値の記載はなく、以後は血中トラフ濃度等により調節する。",
     "体表面積0.6m2未満の entry の per_day_mg 1 は開始用量の「（最大1mgまで）」。調節後の1日最大用量（体重あたりの量、最大4mgまで）は max_dose.text だけに書き、数値欄には入れていない（この entry は開始用量のため）。体表面積0.6m2以上の entry の per_day_mg 4 は調節後を含む「1日1回4mgを超えないこと」。",
     "月齢はそのまま月で書いた（12ヵ月以上に上限はない）。"
