@@ -11,7 +11,7 @@
 - 漢方エキス製剤（YJコードが 52 で始まる）は対象外（CLAUDE.md 第2章の決定9）。
 - 片方だけ合うもの・迷うものは 判定保留.csv に理由付きで出す。
 """
-import collections, csv, glob, os, re, xml.etree.ElementTree as ET
+import collections, csv, glob, os, re, unicodedata, xml.etree.ElementTree as ET
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -29,12 +29,12 @@ LETTER = {
     'C': ('細粒', r'細粒'),
     'D': ('顆粒', r'顆粒'),
     'E': ('顆粒', r'顆粒'),
-    'R': ('ドライシロップ', r'ドライシロップ|ＤＳ|シロップ用'),
+    'R': ('ドライシロップ', r'ドライシロップ|ＤＳ|DS|シロップ用'),  # DS（半角）はXMLの販売名の書き方
     'Q': ('シロップ・内用液', r'シロップ|内用液|液'),
     'S': ('内用液', r'内用液|内服液|経口液|シロップ|液'),
 }
 OUT_OF_SCOPE_WORDS = r'ゼリー'  # 対象の剤形ではない（Q・Sの中にある）
-POWDER_WORDS = r'散|細粒|顆粒|ドライシロップ|ＤＳ|シロップ|内用液|内服液|経口液|原末|微粒|内用剤'
+POWDER_WORDS = r'散|細粒|顆粒|ドライシロップ|ＤＳ|DS|シロップ|内用液|内服液|経口液|原末|微粒|内用剤'
 
 # 判定保留のうち、ユーザーが対象に含めると決めたもの（2026-12-13。採用薬）
 USER_INCLUDE = {
@@ -115,17 +115,51 @@ def xml_index():
             cur = t.find(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]')
             m = re.search(r'第\s*(\d+)\s*版', ''.join(cur.itertext()) if cur is not None else '')
             ed = int(m.group(1)) if m else None  # 今回の版（第N版）。書いていなければ None
+            mk = t.find(f'{NS}NameAddressManufact/{NS}Manufacturer/{NS}Name/{NS}Lang')
+            maker = (mk.text or '').strip() if mk is not None else ''
+            body = unicodedata.normalize('NFKC', ''.join(t.itertext())).replace(' ', '').replace('\u3000', '')
             h = hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest()  # 改行コード（CRLF/LF）だけの違いは同じ中身とみなす
-            for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
-                idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'ed': ed, 'hash': h})
+            for d in t.iter(f'{NS}DetailBrandName'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
+                y = d.findtext(f'{NS}BrandCode/{NS}YJCode')
+                if not y:
+                    continue
+                brand = (d.findtext(f'{NS}ApprovalBrandName/{NS}Lang') or '').strip()
+                idx.setdefault(y.strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'ed': ed, 'hash': h,
+                                                      'brand': brand, 'maker': maker, 'body': body})
     return idx, other, bad
 
 # 改訂年月が同じで中身の違うXMLがあり、YJコードで区別できなかった品目のうち、ユーザーが「_1_（添付文書番号の2つ目が1）を使う」と
 # 決めたもの（2026-12-13）。どれも用量に関わる節（組成・効能・用法用量・注意・禁忌・小児等）は同じだった。
 USE_FIRST_DOC = {'1139010R1080', '2242001B2327', '2359110B1037', '2359110B2025', '1139006C1030'}
 # 2回目のダウンロードで区別できなかった12品目（2026-12-13 ユーザー決定）：_1_ を使う。ただし版（第N版）が違うものは新しい版を使う。
+# マグミット細粒83%は _4_、クラリチンドライシロップ1%は _3_（_1_ の文書がないため。2026-12-13 ユーザー決定）
+USE_DOC = {'2344009C1055': '2344009C1055_4_04', '4490027R1029': '4490027R1029_3_04'}
 USE_FIRST_OR_NEWER_ED = {'1139015R1066', '1180107D1115', '1180107D1158', '2190029D1041', '2190029D2048', '2221003B2199',
                          '2242001B2343', '2242002B2305', '2344009C1055', '4490003Q1176', '4490027R1029', '6132002R2032'}
+
+UNIFIED = '統一名収載（メーカー名なし）'
+
+def norm(x):
+    return unicodedata.normalize('NFKC', x or '').replace(' ', '').replace('\u3000', '')
+
+def spec_check(spec, brand, body):
+    """薬価基準の規格（例：１０％１ｇ、１００ｍｇ１ｇ、０．０００５％１ｍＬ）と、商品名・XML本文の含量が合うか。
+    戻り値：一致 / 不一致 / 規格の数値なし（例：１ｇ だけ）"""
+    sp = norm(spec)
+    m = re.match(r'([\d.]+)(%|mg|μg)(\d*)(g|mL|包)$', sp)
+    if not m:
+        return '規格の数値なし'
+    v, u, n, per = float(m.group(1)), m.group(2), float(m.group(3) or 1), m.group(4)
+    if per == '包':
+        return '一致' if re.search(rf'(?<![\d.]){m.group(1)}{u}', norm(brand)) else '不一致'
+    mg = v * 10 if u == '%' else v / n if u == 'mg' else v / 1000 / n  # 1gまたは1mLあたりのmg
+    b = norm(brand)
+    vals = [float(x) * 10 for x in re.findall(r'([\d.]+)%', b)]
+    vals += [float(x) for x in re.findall(r'([\d.]+)mg(?!/)', b)]  # 「100mg」は1gあたり（小児用細粒100mgなど）
+    vals += [float(x) / 1000 for x in re.findall(r'([\d.]+)μg/mL', b)] + [float(x) for x in re.findall(r'([\d.]+)mg/mL', b)]
+    if not vals:  # 商品名に含量がない（例：アヘン散「タケダ」）→ 本文に「1g中 ○mg」などがあるか
+        return '一致（本文で確認）' if any(abs(float(x) - mg) < 1e-9 for x in re.findall(r'(?:1g|1mL)中[^\d]{0,30}?([\d.]+)mg', body)) else '確認できない'
+    return '一致' if any(abs(x - mg) < 1e-9 for x in vals) else '不一致'
 
 def pick_xml(hits, yj=None):
     """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
@@ -145,6 +179,11 @@ def pick_xml(hits, yj=None):
     newest = [h for h in u if h['rev'] == top]
     if len(newest) == 1:
         return newest[0], f'中身の違うXMLが{len(u)}つ。改訂年月の新しいもの（{top}）を使う'
+    if yj in USE_DOC:
+        pick = [h for h in newest if h['no'] == USE_DOC[yj]]
+        if len(pick) == 1:
+            return pick[0], (f'区別できない（改訂年月が同じ{top}で中身の違うXMLが{len(newest)}つ、_1_ の文書なし）→ '
+                             f'ユーザー決定（2026-12-13）で {pick[0]["no"]} を使う')
     if yj in USE_FIRST_OR_NEWER_ED:
         eds = [h['ed'] for h in newest]
         if None not in eds and len(set(eds)) > 1:
@@ -211,6 +250,30 @@ def main():
         if code not in codes and len(code) == 12 and code[:7].isdigit() and code[:8] in oral8:
             add(code, name, '', '', '', NOT_IN_YAKKA)
 
+    # 統一名収載（メーカー名なし）の品目は、各メーカーの商品に別々のYJコードが付いている（2026-12-13 ユーザー指示）。
+    # XMLに「薬価基準収載医薬品コード」の欄はない（全XMLで確認）ので、YJコードの先頭9文字（成分・剤形・規格）が同じで、
+    # 一般名と規格も合う商品のXMLを探し、メーカーごとの商品を別々の品目として対象に加える。
+    tyj0 = {t['YJコード'] for t in targets}
+    unified, unified_rows = [t for t in targets if t['収載'] == UNIFIED], []
+    targets[:] = [t for t in targets if t['収載'] != UNIFIED]
+    for u in unified:
+        cands = sorted(y for y in idx if y[:9] == u['YJコード'][:9] and y != u['YJコード'] and y not in codes and y not in tyj0)
+        found, ng = [], []
+        for y in cands:
+            h0 = idx[y][0]
+            ok_name = norm(u['成分名']) in h0['body']
+            ok_spec = spec_check(u['規格'], h0['brand'], h0['body'])
+            (found if ok_name and ok_spec != '不一致' else ng).append((y, h0, ok_name, ok_spec))
+        for y, h0, _, ok_spec in found:
+            add(y, h0['brand'], u['成分名'], u['規格'], h0['maker'], f"統一名収載の銘柄（薬価基準 {u['YJコード']}）")
+        already = [t for t in targets if t['YJコード'][:9] == u['YJコード'][:9] and t['収載'] != f"統一名収載の銘柄（薬価基準 {u['YJコード']}）"]
+        unified_rows.append({'薬価基準コード': u['YJコード'], '品名': u['品名'], '成分名': u['成分名'], '規格': u['規格'],
+                             '見つかった銘柄数': len(found),
+                             '同じ規格ですでに対象の品目': ' / '.join(f"{t['YJコード']} {t['品名']}（{t['収載']}）" for t in already),
+                             '銘柄': ' / '.join(f"{y} {h0['brand']}（{h0['maker']}・規格{s_}）" for y, h0, _, s_ in found),
+                             '合わなかった候補': ' / '.join(f"{y} {h0['brand']}（一般名{'○' if a else '×'}・規格{s_}）" for y, h0, a, s_ in ng),
+                             '結果': f'{len(found)}銘柄を対象に加えた' if found else 'XMLに銘柄が見つからない → 要確認（統一名収載）'})
+
     match = [{'YJコード': t['YJコード'], '品名': t['品名'], '採用薬': t['採用薬'], '結果': t['XML'], '理由': t['XMLの選び方']} for t in targets if t['XML'] != 'あり']
 
     os.makedirs(OUT, exist_ok=True)
@@ -229,6 +292,9 @@ def main():
         for t in sorted(targets, key=key):
             if t['XML'] == 'なし' and t['収載'] == '銘柄別':  # 統一名収載は対象から外した（2026-12-13 ユーザー決定）
                 fp.write(t['YJコード'] + '\r\n')
+    match += [{'YJコード': u['薬価基準コード'], '品名': u['品名'], '採用薬': '', '結果': 'なし', '理由': u['結果']}
+              for u in unified_rows if not u['見つかった銘柄数']]
+    w('統一名収載_照合.csv', unified_rows, ['薬価基準コード', '品名', '成分名', '規格', '見つかった銘柄数', '銘柄', '同じ規格ですでに対象の品目', '合わなかった候補', '結果'])
     w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果', '理由'])
     w('xml重複.csv', sorted(dup, key=key), ['YJコード', '品名', '採用薬', 'XMLの数', '候補', '使うXML', '理由'])
     with open(os.path.join(OUT, 'xmlその他.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
