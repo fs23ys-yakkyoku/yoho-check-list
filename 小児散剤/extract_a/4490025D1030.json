@@ -1,0 +1,96 @@
+{
+  "yj_code": "4490025D1030",
+  "product_name": "オロパタジン塩酸塩顆粒0.5%「トーワ」",
+  "ingredient": "オロパタジン塩酸塩",
+  "strength": {
+    "value": 5,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 オロパタジン塩酸塩… 5mg"
+  },
+  "strength_basis": "オロパタジン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒",
+        "original_text": "小児：アレルギー性鼻炎 ／ 蕁麻疹 ／ 皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 2.5,
+            "max": 2.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null
+            },
+            "per": "dose",
+            "min": 5,
+            "max": 5,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝及び就寝前の1日2回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "7歳以上の小児／2歳以上7歳未満の小児",
+          "text": "通常、7歳以上の小児には…通常、2歳以上7歳未満の小児には"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：低出生体重児、新生児、乳児又は2歳未満の幼児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "小児：通常、7歳以上の小児には1回オロパタジン塩酸塩として5mg（顆粒剤として1g）を朝及び就寝前の1日2回経口投与する。 ／ 通常、2歳以上7歳未満の小児には1回オロパタジン塩酸塩として2.5mg（顆粒剤として0.5g）を朝及び就寝前の1日2回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オロパタジン塩酸塩顆粒０．５％「トーワ」/480235_4490025D1030_1_04.xml",
+    "revision": "2023-08"
+  },
+  "unclear": [
+    "小児の用法及び用量に「適宜増減」の記載はない（成人にのみある）ため adjust は null。",
+    "2歳未満の量は書かれていない。「7歳以上の小児」の上限の年齢は書かれていない。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "yj_code": "3929003C1075",
+  "product_name": "球形吸着炭細粒分包2g「日医工」（旧製品）",
+  "ingredient": "球形吸着炭",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1包（2g）中 球形吸着炭（石油系炭化水素由来の球形微粒多孔質炭素を高温にて酸化及び還元処理して得た球形吸着炭） 2g"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/球形吸着炭細粒分包２ｇ「日医工」/530169_3929003C1075_1_05.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "含量の value は、組成「1包（2g）中 球形吸着炭 2g」から 2g÷2g で計算した値（1gあたり1000mg）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。用量（1日6g）には「○○として」の記載がない。",
+    "商品名はXMLの記載どおり（「（旧製品）」を含む）。"
+  ]
+}

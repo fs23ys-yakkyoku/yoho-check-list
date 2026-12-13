@@ -1,0 +1,70 @@
+{
+  "yj_code": "6173001Q1055",
+  "product_name": "ハリゾンシロップ100mg/mL",
+  "ingredient": "アムホテリシンB",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日局 アムホテリシンB 100mg（力価）"
+  },
+  "strength_basis": "アムホテリシンBとして（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "消化管におけるカンジダ異常増殖",
+        "original_text": "消化管におけるカンジダ異常増殖"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 50,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 4,
+        "text": "1日2～4回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常小児に対し"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：本剤は、消化管からほとんど吸収されないため全身性の真菌感染症に対しては無効である。",
+      "source_quotes": [
+        "通常小児に対し1回0.5～1mL〔アムホテリシンBとして50～100mg（力価）〕を1日2～4回食後経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ハリゾンシロップ１００ｍｇ／ｍＬ/670109_6173001Q1055_1_06.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用量は製剤量（1回0.5～1mL）と成分量（アムホテリシンBとして50～100mg（力価））の併記のため、成分量を書いた。",
+    "「適宜増減」の記載はないため adjust は null。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

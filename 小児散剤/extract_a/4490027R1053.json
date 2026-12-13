@@ -1,0 +1,97 @@
+{
+  "yj_code": "4490027R1053",
+  "product_name": "ロラタジンDS1%「トーワ」",
+  "ingredient": "ロラタジン",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ロラタジン…10mg"
+  },
+  "strength_basis": "ロラタジンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒",
+        "original_text": "アレルギー性鼻炎 ／ 蕁麻疹 ／ 皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 5,
+            "max": 5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null
+            },
+            "per": "dose",
+            "min": 10,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回、食後に用時懸濁して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 36,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児（3歳以上7歳未満／7歳以上）",
+          "text": "小児：通常、3歳以上7歳未満の小児にはロラタジンとして1回5mg（ドライシロップとして0.5g）、7歳以上の小児にはロラタジンとして1回10mg（ドライシロップとして1g）を1日1回"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：低出生体重児、新生児、乳児又は3歳未満の幼児を対象とした臨床試験は実施していない。用法及び用量に関連する注意の項はXMLにない。",
+      "source_quotes": [
+        "成人：通常、ロラタジンとして1回10mg（ドライシロップとして1g）を1日1回、食後に用時懸濁して経口投与する。なお、年齢・症状により適宜増減する。小児：通常、3歳以上7歳未満の小児にはロラタジンとして1回5mg（ドライシロップとして0.5g）、7歳以上の小児にはロラタジンとして1回10mg（ドライシロップとして1g）を1日1回、食後に用時懸濁して経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロラタジンＤＳ１％「トーワ」/480235_4490027R1053_1_08.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "3歳未満の小児の用量は書かれていない。「7歳以上の小児」の上の年齢の区切りは書かれていない。",
+    "用法及び用量の「なお、年齢・症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "用法及び用量はロラタジンの量とドライシロップの量を併記しているので、ロラタジンの量（成分量）を書いた。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

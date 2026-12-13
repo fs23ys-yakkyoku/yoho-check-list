@@ -1,0 +1,40 @@
+{
+  "yj_code": "7990004S1020",
+  "product_name": "ミンクリア内用散布液0.8%",
+  "ingredient": "l-メントール",
+  "strength": {
+    "value": 8.0,
+    "unit": "mg_per_mL",
+    "source_text": "1シリンジ（20mL）中 日局 l-メントール 160mg"
+  },
+  "strength_basis": "l-メントールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "上部消化管内視鏡時の胃蠕動運動の抑制"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。グルコース-6-リン酸脱水素酵素（G-6-PD）欠乏のある新生児等にl-メントール外用剤等を使用したところ、溶血、黄疸を起こしたとの報告がある。",
+      "source_quotes": [
+        "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ミンクリア内用散布液０．８％/670109_7990004S1020_3_03.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "含量の value は、組成「1シリンジ（20mL）中 l-メントール 160mg」から 160÷20 で計算した値（1mLあたり8mg）。原文に1mLあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
+    "小児の量の記載がない（成人・小児の区別のない記載）ため dose_type は none にした。",
+    "経口投与ではなく内視鏡の鉗子口から胃内に散布する薬。"
+  ]
+}

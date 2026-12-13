@@ -1,0 +1,68 @@
+{
+  "yj_code": "6132013C1171",
+  "product_name": "セフジニル細粒小児用10％「SW」",
+  "ingredient": "セフジニル",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局セフジニル 100mg（力価）"
+  },
+  "strength_basis": "セフジニルとして（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "感染症（効能又は効果のとおり）",
+        "original_text": "〈適応菌種〉 本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、モラクセラ（ブランハメラ）・カタラーリス、大腸菌、クレブシエラ属、プロテウス・ミラビリス、インフルエンザ菌 〈適応症〉 表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、膀胱炎、腎盂腎炎、中耳炎、副鼻腔炎、猩紅熱"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 9,
+        "max": 18,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児に対してセフジニルとして1日量9～18mg（力価）/kgを"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢及び症状に応じて適宜増減する",
+      "peds_notes": "小児等：低出生体重児、新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。重要な基本的注意：耐性菌の発現等を防ぐため、原則として感受性を確認し、必要最小限の期間の投与にとどめる。ショックのおそれがあるので十分な問診を行う。",
+      "source_quotes": [
+        "通常、小児に対してセフジニルとして1日量9～18mg（力価）/kgを3回に分割して経口投与する。なお、年齢及び症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セフジニル細粒小児用１０％「ＳＷ」/300119_6132013C1171_1_04.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null（一般的な区切りは当てはめていない）。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。"
+  ]
+}

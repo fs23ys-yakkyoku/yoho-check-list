@@ -1,0 +1,41 @@
+{
+  "yj_code": "3922001B2041",
+  "product_name": "タチオン散20%",
+  "ingredient": "グルタチオン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局　グルタチオン 200mg"
+  },
+  "strength_basis": "還元型グルタチオンとして（用法及び用量の記載）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "薬物中毒 ／ アセトン血性嘔吐症（自家中毒、周期性嘔吐症） ／ 金属中毒 ／ 妊娠悪阻 ／ 妊娠高血圧症候群"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "還元型グルタチオンとして、通常成人1回50～100mgを1日1～3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/タチオン散２０％/450064_3922001B2041_3_07.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "用量は「還元型グルタチオンとして」だが、組成は「日局　グルタチオン 200mg」で「還元型グルタチオンとして」の含量は書かれていないため、value は null にした（自分で同じものとみなしていない）。",
+    "1つのXMLに錠50mg・錠100mg・散20%が入っている。組成は散20%（ref BRD_Drug3）の記載を使った。"
+  ]
+}

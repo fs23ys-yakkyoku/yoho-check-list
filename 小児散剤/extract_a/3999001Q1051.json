@@ -1,0 +1,41 @@
+{
+  "yj_code": "3999001Q1051",
+  "product_name": "ラクツロース・シロップ60％「コーワ」",
+  "ingredient": "ラクツロース",
+  "strength": {
+    "value": 600.0,
+    "unit": "mg_per_mL",
+    "source_text": "100mL中 ラクツロース 60g"
+  },
+  "strength_basis": "ラクツロースとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "高アンモニア血症に伴う下記症候の改善 精神神経障害、脳波異常、手指振戦"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日量30～60mLを2～3回に分けて経口投与する。症状により適宜増減する。なお、本剤の投与により、下痢が惹起されることがあるので少量より投与を開始して漸増し、1日2～3回の軟便がみられる量を投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ラクツロース・シロップ６０％「コーワ」/270072_3999001Q1051_1_09.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
+    "「症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "含量の value は、組成「100mL中 ラクツロース 60g」から 60,000mg÷100mL で計算した値（1mLあたり600mg）。原文に1mLあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
+    "1つのXMLに60％（BRD_Drug1、100mL中）、分包10mL（BRD_Drug2）、分包15mL（BRD_Drug3）が入っている。対象の3999001Q1051 は BRD_Drug1 の組成を使った。"
+  ]
+}

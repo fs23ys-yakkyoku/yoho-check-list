@@ -1,0 +1,42 @@
+{
+  "yj_code": "8119002B5022",
+  "product_name": "オキノーム散20mg",
+  "ingredient": "オキシコドン塩酸塩水和物",
+  "strength": {
+    "value": 20.0,
+    "unit": "mg_per_g",
+    "source_text": "1包（1g）中 オキシコドン塩酸塩水和物 23.07mg（無水物として 20mgに相当） 濃度 2%"
+  },
+  "strength_basis": "オキシコドン塩酸塩（無水物）として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "中等度から高度の疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはオキシコドン塩酸塩（無水物）として1日10～80mgを4回に分割経口投与する。なお、症状に応じて適宜増減する。",
+        "オピオイド鎮痛薬を使用していない患者には、疼痛の程度に応じてオキシコドン塩酸塩として10～20mgを1日投与量とすることが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/オキノーム散２．５ｍｇ/343018_8119002B2023_2_07.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "1つのXMLにオキノーム散2.5mg・5mg・10mg・20mgが入っている。組成は CompositionForBrand ref=BRD_Drug4（オキノーム散20mg 8119002B5022）の記載を使った。",
+    "含量の value は、組成「1包（1g）中 無水物として20mgに相当」から 20÷1 で計算した値（1gあたり20mg）。用量と同じ基準（オキシコドン塩酸塩（無水物）として）の量を使った（ユーザー指示 2026-12-13 により計算）。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ。用法及び用量に関連する注意の初回投与量・レスキュー量にも小児の記載はない）ため dose_type は none にした。",
+    "用法及び用量の「症状に応じて適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "yj_code": "3323001C1061",
+  "product_name": "経口用トロンビン細粒1万単位",
+  "ingredient": "トロンビン（ウシ血液由来）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "トロンビン原液（ウシ血液由来） 1包中　トロンビンとして 10,000単位"
+  },
+  "strength_basis": "トロンビンとして（単位）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "上部消化管出血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。警告：本剤は血液を凝固させるので、血管内には注入しないこと。",
+      "source_quotes": [
+        "適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/経口用トロンビン細粒５千単位/790005_3323001C1061_1_07.xml",
+    "revision": "2023-01"
+  },
+  "unclear": [
+    "用法及び用量は溶液の濃度（トロンビンとして200～400単位/mL）だけで、成人・小児の区別も投与量の記載もなく、小児の量の記載がないため dose_type は none にした。",
+    "含量は単位（トロンビンとして○単位）で mg ではないため value は null。",
+    "「なお、出血の部位及び程度により適宜増減する」は小児の量の記載がない用法及び用量に続くもののため adjust は null にした。",
+    "1包の重さも書かれていない。",
+    "1つのXMLに2つの商品が入っている。組成は ref BRD_Drug2 の記載を使った。"
+  ]
+}

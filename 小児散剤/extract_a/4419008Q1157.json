@@ -1,0 +1,139 @@
+{
+  "yj_code": "4419008Q1157",
+  "product_name": "タベジールシロップ0.01%",
+  "ingredient": "クレマスチンフマル酸塩",
+  "strength": {
+    "value": 0.1,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日本薬局方クレマスチンフマル酸塩 0.134mg（クレマスチンとして 0.1mg）"
+  },
+  "strength_basis": "クレマスチンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎 ／ 感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽",
+        "original_text": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎 ／ 感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 4,
+            "max": 4,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 5,
+            "max": 5,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 60,
+              "min_inclusive": true,
+              "max": 96,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 7,
+            "max": 7,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 132,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 10,
+            "max": 10,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 132,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 13,
+            "max": 13,
+            "basis": "製剤量",
+            "unit": "mL"
+          }
+        ]
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": null
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 12,
+          "min_inclusive": true,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "幼小児",
+          "text": "幼小児に対する標準的な用量として、下記の1日用量がすすめられる。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "用量は患者の症状、年令、体重などにより適宜増減することができる",
+      "peds_notes": "幼小児に対する標準的な用量（目安）。1歳未満の乳児に使用する場合には、体重、症状などを考慮して適宜投与量を決める（数値の記載なし）。小児等：乳児、幼児に投与する場合には、観察を十分に行い慎重に投与すること。痙攣、興奮等の中枢神経症状があらわれることがある。",
+      "source_quotes": [
+        "通常1日20mL（クレマスチンとして2mg）を2回に分けて経口投与する。 ／ 用量は患者の症状、年令、体重などにより適宜増減することができる。 ／ 幼小児に対する標準的な用量として、下記の1日用量がすすめられる。（表）年令｜タベジールシロップ0.01%の1日用量：1歳以上3歳未満｜4mL、3歳以上5歳未満｜5mL、5歳以上8歳未満｜7mL、8歳以上11歳未満｜10mL、11歳以上15歳未満｜13mL ／ 1歳未満の乳児に使用する場合には、体重、症状などを考慮して適宜投与量を決める。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/タベジールシロップ０．０１％/530113_4419008Q1157_3_04.xml",
+    "revision": "2024-06"
+  },
+  "unclear": [
+    "表の用量は製剤量（mL）だけで書かれ、成分量の併記はないため basis を「製剤量」にして原文の数値を書いた。",
+    "1歳未満の乳児は「体重、症状などを考慮して適宜投与量を決める」とあるだけで数値の記載はない。15歳以上の幼小児の量の記載はない。",
+    "対象「幼小児」は表の年齢（1歳以上15歳未満）を age_weight_conditions の範囲にした。",
+    "1回量・1日量の上限の記載はない。",
+    "表の前の「通常1日20mL（クレマスチンとして2mg）を2回に分けて経口投与する」は成人・小児の区別が書かれていない量のため entry にしていない。",
+    "幼小児の表には分割回数が書かれていない（表の前の通常量は「2回に分けて」）ため divisions は null にした。",
+    "「用量は患者の症状、年令、体重などにより適宜増減することができる」は成人と書かれていない通常量に続く記載で、年令・体重にも触れているため adjust に入れた。幼小児の表にかかるかは原文から明確でない。"
+  ]
+}

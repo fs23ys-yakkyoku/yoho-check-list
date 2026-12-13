@@ -1,0 +1,41 @@
+{
+  "yj_code": "8114005S2020",
+  "product_name": "オプソ内服液10mg",
+  "ingredient": "モルヒネ塩酸塩水和物",
+  "strength": {
+    "value": 2.0,
+    "unit": "mg_per_mL",
+    "source_text": "1包5mL中 日局モルヒネ塩酸塩水和物 10mg"
+  },
+  "strength_basis": "モルヒネ塩酸塩水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "中等度から高度の疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では、呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "通常、成人にはモルヒネ塩酸塩水和物として1日30～120mgを1日6回に分割し経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/オプソ内服液５ｍｇ/400093_8114005S1024_1_17.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "1つのXMLにオプソ内服液5mgと10mgが入っている。組成は CompositionForBrand ref=BRD_Drug2（オプソ内服液10mg 8114005S2020）の「1包5mL中 モルヒネ塩酸塩水和物 10mg」を使った。",
+    "含量の value は、組成「1包5mL中 10mg」から 10÷5 で計算した値（1mLあたり2mg）。原文に1mLあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ。用法及び用量に関連する注意の「1回5～10mgから開始」などにも小児の記載はない）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "yj_code": "3999048S1020",
+  "product_name": "リンヴォック内用液0.1%（1mg/mL）",
+  "ingredient": "ウパダシチニブ水和物",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 ウパダシチニブ水和物 1.02mg（ウパダシチニブとして 1mg）"
+  },
+  "strength_basis": "ウパダシチニブとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "多関節に活動性を有する若年性特発性関節炎",
+        "original_text": "既存治療で効果不十分な下記疾患：多関節に活動性を有する若年性特発性関節炎（〈錠剤、内用液〉）"
+      },
+      "dose_type": "weight_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "weight": {
+              "min": 10,
+              "min_inclusive": true,
+              "max": 20,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 3,
+            "max": 3,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 20,
+              "min_inclusive": true,
+              "max": 30,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 4,
+            "max": 4,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 30,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null
+            },
+            "per": "dose",
+            "min": 6,
+            "max": 6,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "2歳以上の患者",
+          "text": "通常、2歳以上の患者には、ウパダシチニブとして、下表のとおり体重に応じ、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：2歳未満又は体重10kg未満の幼児を対象とした臨床試験は実施していない。効能又は効果に関連する注意：全身型若年性特発性関節炎については、全身症状に対する有効性及び安全性は確立していないため、全身症状が安定し、多関節炎が主症状である場合のみに投与する。用法及び用量に関連する注意：錠剤と内用液の生物学的同等性は示されていないため、錠剤と内用液のmg換算に基づく互換使用は行わない。重要な基本的注意：感染症・結核・ウイルス再活性化等について患者又はその保護者等に指導する。警告：重篤な感染症等。",
+      "source_quotes": [
+        "〈多関節に活動性を有する若年性特発性関節炎〉通常、2歳以上の患者には、ウパダシチニブとして、下表のとおり体重に応じ、経口投与する。（表）体重｜錠剤｜内用液：10kg以上20kg未満｜―｜3mL（3mg）を1日2回、20kg以上30kg未満｜―｜4mL（4mg）を1日2回、30kg以上｜15mgを1日1回｜6mL（6mg）を1日2回",
+        "〈多関節に活動性を有する若年性特発性関節炎〉錠剤と内用液の生物学的同等性は示されていないため、錠剤と内用液のmg換算に基づく互換使用は行わないこと。",
+        "〈多関節に活動性を有する若年性特発性関節炎〉全身型若年性特発性関節炎については、全身症状に対する有効性及び安全性は確立していないため、全身症状が安定し、多関節炎が主症状である場合のみに本剤を投与すること。",
+        "〈多関節に活動性を有する若年性特発性関節炎〉2歳未満又は体重10kg未満の幼児を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/リンヴォック内用液０．１％（１ｍｇ／ｍＬ）/112130_3999048G2024_1_22.xml",
+    "revision": "2026-11"
+  },
+  "unclear": [
+    "1つのXMLに錠45mg・30mg・15mg・7.5mgと内用液0.1%が入っている。含量は CompositionForBrand（ref=BRD_Drug5＝3999048S1020）の記載を使った。量は表の「内用液」の列を使った（錠剤の列は使っていない）。",
+    "内用液の効能は〈錠剤、内用液〉の「多関節に活動性を有する若年性特発性関節炎」のみ。アトピー性皮膚炎・円形脱毛症（成人及び12歳以上かつ体重30kg以上の小児）などは〈錠剤〉の効能のため entry にしていない。",
+    "内用液はすべて1日2回のため、体重別の量を1回量（per: dose）で書いた。原文は「3mL（3mg）」のように製剤量と成分量の併記のため成分量を書いた。",
+    "体重10kg未満の量の記載はない（表は10kg以上から）。",
+    "「適宜増減」などの記載はないため adjust は null。1回量・1日量の上限の記載はない。"
+  ]
+}

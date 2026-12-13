@@ -1,0 +1,43 @@
+{
+  "yj_code": "6241018C1020",
+  "product_name": "グレースビット細粒10%",
+  "ingredient": "シタフロキサシン水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "細粒1g中 シタフロキサシン水和物 106.6mg（シタフロキサシンとして 100mg）"
+  },
+  "strength_basis": "シタフロキサシンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "〈適応症〉咽頭・喉頭炎、扁桃炎（扁桃周囲炎、扁桃周囲膿瘍を含む）、急性気管支炎、肺炎、慢性呼吸器病変の二次感染 ／ 膀胱炎、腎盂腎炎、尿道炎 ／ 子宮頸管炎 ／ 中耳炎、副鼻腔炎 ／ 歯周組織炎、歯冠周囲炎、顎炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "禁忌：小児等",
+        "小児等：投与しないこと。小児等を対象とした臨床試験は実施していない。動物実験（幼若犬）で関節部の軟骨障害が認められている。"
+      ],
+      "adjust": null,
+      "peds_notes": "小児等：投与しないこと（禁忌）。",
+      "source_quotes": [
+        "通常、成人に対してシタフロキサシンとして1回50mgを1日2回又は1回100mgを1日1回経口投与する。なお、効果不十分と思われる症例には、シタフロキサシンとして1回100mgを1日2回経口投与することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/グレースビット細粒１０％/430574_6241018C1020_1_23.xml",
+    "revision": "2025-03"
+  },
+  "unclear": [
+    "1つのXMLに錠50mg（BRD_Drug1）と細粒10%（BRD_Drug2）が入っている。組成は ref=BRD_Drug2（細粒）の記載を使った。",
+    "小児の量の記載がない。用法及び用量は成人のみのため dose_type は none にした。",
+    "「適宜増減」の記載はない。"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "yj_code": "6152005D1094",
+  "product_name": "ミノマイシン顆粒2％",
+  "ingredient": "ミノサイクリン塩酸塩",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ミノサイクリン塩酸塩 20mg（力価）"
+  },
+  "strength_basis": "ミノサイクリン塩酸塩として（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "適応症（全体）",
+        "original_text": "表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症、骨髄炎、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病変の二次感染、涙嚢炎、麦粒腫、中耳炎、副鼻腔炎、化膿性唾液腺炎、歯周組織炎、感染性口内炎、猩紅熱、炭疽、つつが虫病、オウム病"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 4,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "12あるいは24時間ごとに粉末のまま経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には体重1kgあたり"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の年齢、症状などに応じて適宜増減する",
+      "peds_notes": "小児等：他の薬剤が使用できないか、無効の場合にのみ適用を考慮すること。小児（特に歯牙形成期にある8歳未満の小児）に投与した場合、歯牙の着色・エナメル質形成不全、また、一過性の骨発育不全を起こすことがある。用法及び用量：本剤は、用時水を加えてシロップ状にして用いることもできる。用法及び用量に関連する注意：〈炭疽〉類薬ドキシサイクリンについてCDCが60日間の投与を推奨している。",
+      "source_quotes": [
+        "通常、小児には体重1kgあたり、本剤0.1～0.2g（ミノサイクリン塩酸塩として2～4mg（力価））を1日量として、12あるいは24時間ごとに粉末のまま経口投与する。なお、患者の年齢、症状などに応じて適宜増減する。本剤は、用時水を加えてシロップ状にして用いることもできる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ミノマイシン顆粒２％/672212_6152005D1094_3_07.xml",
+    "revision": "2026-06"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用量は製剤量（本剤0.1～0.2g/kg）と成分量（ミノサイクリン塩酸塩として2～4mg（力価）/kg）の併記のため、成分量を書いた。",
+    "投与回数は「12あるいは24時間ごとに」とだけ書かれており、1日の分割回数の数値は入れていない（divisions の min/max は null）。",
+    "1回量・1日量の上限の記載はない。",
+    "「他の薬剤が使用できないか、無効の場合にのみ適用を考慮すること」は投与しない条件ではないため contraindications_peds には入れず peds_notes に書いた。"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "yj_code": "3999001Q2090",
+  "product_name": "ラクツロースシロップ65％「タカタ」",
+  "ingredient": "ラクツロース",
+  "strength": {
+    "value": 650,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 純ラクツロース 650mg"
+  },
+  "strength_basis": "ラクツロースとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児における便秘の改善",
+        "original_text": "小児における便秘の改善"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 0.5,
+        "max": 2,
+        "unit": "mL/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児（小児便秘症の場合）",
+          "text": "小児便秘症の場合、通常1日0.5～2mL/kgを3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "投与量は便性状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。禁忌：ガラクトース血症の患者［本剤はガラクトース（1.0%以下）及び乳糖（1.1%以下）を含有する。］（小児に限った条件ではない）。",
+      "source_quotes": [
+        "〈小児における便秘の改善〉小児便秘症の場合、通常1日0.5～2mL/kgを3回に分けて経口投与する。投与量は便性状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ラクツロースシロップ６５％「タカタ」/400186_3999001Q2090_1_02.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "用量は本剤の液量（mL/kg）で書かれているため、dose の basis を「製剤量」、unit を「mL/kg」にして原文の数値を書いた（仕様の unit「mg/kg」とは違う）。",
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "〈高アンモニア血症に伴う症候の改善及び産婦人科術後の排ガス・排便の促進〉は成人の量のみのため entry にしていない（「年齢、症状により適宜増減する」も成人の用量に続く記載）。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

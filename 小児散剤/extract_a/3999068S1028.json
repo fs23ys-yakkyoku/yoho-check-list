@@ -1,0 +1,40 @@
+{
+  "yj_code": "3999068S1028",
+  "product_name": "ラヴィクティ内用液1.1g/mL",
+  "ingredient": "フェニル酪酸グリセロール",
+  "strength": {
+    "value": 1100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 フェニル酪酸グリセロール 1.1g"
+  },
+  "strength_basis": "フェニル酪酸グリセロールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "尿素サイクル異常症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：活性代謝物フェニル酢酸の血中濃度の上昇により神経学的事象（嘔吐、悪心、頭痛、傾眠、錯乱等）が生じるおそれがあり、特に乳幼児や小児では血中フェニル酢酸濃度が上昇するおそれがあるため注意する。",
+      "source_quotes": [
+        "通常、フェニル酪酸グリセロールとして1日4.5mL/m2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m2（体表面積）を超えないこと。",
+        "本剤の1回あたりの投与量が2mL未満の場合は0.1mL単位で切り上げ、2mL以上の場合は0.5mL単位で切り上げること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ラヴィクティ内用液１．１ｇ／ｍＬ/181251_3999068S1028_1_01.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "小児の量の記載がない。用法及び用量は成人・小児の区別なく体表面積あたり（mL/m2）で書かれているため、指示どおり dose_type は none にした（source_quotes に原文を残した）。",
+    "含量は組成「1mL中 フェニル酪酸グリセロール 1.1g」を1mLあたり1100mgとして書いた。"
+  ]
+}

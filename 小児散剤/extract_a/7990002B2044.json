@@ -1,0 +1,40 @@
+{
+  "yj_code": "7990002B2044",
+  "product_name": "ガスチーム散4万単位／g",
+  "ingredient": "プロナーゼ",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "0.5g中 プロナーゼ 20,000単位"
+  },
+  "strength_basis": "プロナーゼとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "胃内視鏡検査における胃内粘液の溶解除去"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "検査15～30分前に、プロナーゼとして20,000単位を炭酸水素ナトリウム1gとともに約50～80mLの水に溶かし、経口投与する。",
+        "本剤は酸性条件下では不安定であるため、炭酸水素ナトリウム1gを同時に投与すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ガスチーム散４万単位／ｇ/530169_7990002B2044_1_04.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "含量・用量が「単位」で書かれ mg ではないため、含量の value は null にした。",
+    "小児の量の記載がない（成人・小児の区別のない記載）ため dose_type は none にした。"
+  ]
+}
