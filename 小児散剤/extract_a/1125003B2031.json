@@ -1,0 +1,41 @@
+{
+  "yj_code": "1125003B2031",
+  "product_name": "フェノバール散10%",
+  "ingredient": "フェノバルビタール",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "散1g中 フェノバルビタール（日局） 100mg"
+  },
+  "strength_basis": "フェノバルビタールとして（組成は「フェノバルビタール（日局）」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "不眠症 ／ 不安緊張状態の鎮静 ／ てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作）、焦点発作（ジャクソン型発作を含む） ／ 自律神経発作、精神運動発作"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈不眠症〉フェノバルビタールとして、通常成人1回30～200mgを就寝前に経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "〈不安緊張状態の鎮静／てんかんのけいれん発作／自律神経発作、精神運動発作〉フェノバルビタールとして、通常成人1日30～200mgを1～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/フェノバール散１０％/670126_1125003B2031_1_36.xml",
+    "revision": "2026-12"
+  },
+  "unclear": [
+    "1つのXMLに原末・散10%・錠30mg・エリキシル0.4%が入っている。含量はフェノバール散10%（CompositionForBrand ref=BRD_Drug2）の「散1g中 フェノバルビタール（日局） 100mg」を使った。",
+    "用法及び用量はすべての効能で成人の量のみで、小児用量の記載はないため dose_type は none にした。",
+    "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

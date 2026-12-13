@@ -1,0 +1,40 @@
+{
+  "yj_code": "1149116D1033",
+  "product_name": "SG配合顆粒",
+  "ingredient": "イソプロピルアンチピリン、アセトアミノフェン、アリルイソプロピルアセチル尿素、無水カフェイン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 イソプロピルアンチピリン 150mg、アセトアミノフェン 250mg、アリルイソプロピルアセチル尿素 60mg、無水カフェイン 50mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "感冒の解熱、耳痛、咽喉痛、月経痛、頭痛、歯痛、症候性神経痛、外傷痛"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。警告：本剤中のアセトアミノフェンにより重篤な肝障害が発現するおそれ。アセトアミノフェンを含む他の薬剤（一般用医薬品を含む）との併用を避けること。",
+      "source_quotes": [
+        "通常、成人1回1gを1日3～4回経口投与する。 ／ 頓用の場合には、1～2gを服用させるが、追加するときは少なくとも4時間以上経過後とする。 ／ なお、年齢、症状により適宜増減する。 ／ ただし、1日最高4gまでとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ＳＧ配合顆粒/343018_1149116D1033_2_07.xml",
+    "revision": "2026-08"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
+    "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

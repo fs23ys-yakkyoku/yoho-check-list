@@ -1,0 +1,133 @@
+{
+  "yj_code": "1132002B1060",
+  "product_name": "アレビアチン散10％",
+  "ingredient": "フェニトイン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中日局フェニトイン 100mg"
+  },
+  "strength_basis": "フェニトインとして（組成は「日局フェニトイン」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作、自律神経発作、精神運動発作",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作）／焦点発作（ジャクソン型発作を含む） ／ 自律神経発作 ／ 精神運動発作"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "学童"
+            },
+            "per": "day",
+            "min": 100,
+            "max": 300,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "幼児"
+            },
+            "per": "day",
+            "min": 50,
+            "max": 200,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "乳児"
+            },
+            "per": "day",
+            "min": 20,
+            "max": 100,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "毎食後3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "学童",
+          "text": "学童　100～300mg"
+        },
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼児",
+          "text": "幼児　 50～200mg"
+        },
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "乳児",
+          "text": "乳児　 20～100mg"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状、耐薬性に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。用法及び用量に関連する注意：眼振、構音障害、運動失調、眼筋麻痺等は過量投与の徴候であることが多く、あらわれた場合は至適有効量まで徐々に減量。用量調整には血中濃度測定が望ましい。",
+      "source_quotes": [
+        "フェニトインとして、通常成人1日200～300mg、小児には下記用量を毎食後3回に分割経口投与する。 ／ 症状、耐薬性に応じて適宜増減する。",
+        "学童　100～300mg ／ 幼児　 50～200mg ／ 乳児　 20～100mg",
+        "眼振、構音障害、運動失調、眼筋麻痺等の症状は過量投与の徴候であることが多いので、このような症状があらわれた場合には、至適有効量まで徐々に減量すること。用量調整をより適切に行うためには、本剤の血中濃度測定を行うことが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アレビアチン散１０％/400093_1132002B1060_1_24.xml",
+    "revision": "2026-12"
+  },
+  "unclear": [
+    "年齢区分「学童」「幼児」「乳児」に数値の境界がない。band の age と age_weight_conditions の min/max は null にし、原文の区分名を label に書いた（band の age に label を足したのは、仕様に band の区分名を書く場所の決めがないため）。",
+    "小児の「下記用量」は「1日」と明記されていない。「毎食後3回に分割経口投与する」とあり、同じ文の成人量が「1日200～300mg」のため per を day にしたが、確認が必要。",
+    "1回量・1日量の上限の記載はない。",
+    "「小児等」の項はXMLにない。"
+  ]
+}

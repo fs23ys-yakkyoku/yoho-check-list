@@ -1,0 +1,39 @@
+{
+  "yj_code": "1231004B1067",
+  "product_name": "ベサコリン散5%",
+  "ingredient": "ベタネコール塩化物",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ベタネコール塩化物 50mg"
+  },
+  "strength_basis": "ベタネコール塩化物として（組成は「ベタネコール塩化物」）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "消化管機能低下のみられる下記疾患 慢性胃炎／迷走神経切断後／手術後及び分娩後の腸管麻痺／麻痺性イレウス ／ 手術後、分娩後及び神経因性膀胱などの低緊張性膀胱による排尿困難（尿閉）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ベタネコール塩化物として、通常成人1日30～50mgを3～4回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ベサコリン散５％/530258_1231004B1067_3_01.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
+    "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
