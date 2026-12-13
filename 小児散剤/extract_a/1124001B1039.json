@@ -34,6 +34,161 @@
   },
   "unclear": [
     "用法及び用量は「一般に成人には次のように投与する」とある成人の用量のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の冒頭「本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが」は成人の用量についての記載のため adjust は null にした。"
+    "用法及び用量の冒頭「本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが」は成人の用量についての記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。冒頭の「一般に成人には次のように投与する」から対象は「成人」とし、冒頭の「年齢、症状、疾患などを考慮して適宜増減する」を各 entry の adjust に入れた。",
+    "adult_reference：〈麻酔前投薬〉は「麻酔前」と「手術前夜」で1回量が違うため、entry を2つに分け、indication.name に（麻酔前）（手術前夜）を足した（original_text は「麻酔前投薬」）。dose_stage は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "不眠症",
+        "original_text": "不眠症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。〈不眠症〉1回エスタゾラムとして1～4mgを就寝前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、疾患などを考慮して適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。小児等では作用が強くあらわれる。",
+      "source_quotes": [
+        "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。",
+        "〈不眠症〉1回エスタゾラムとして1～4mgを就寝前に経口投与する。",
+        "〈不眠症〉就寝の直前に服用させること。また、服用して就寝した後、睡眠途中において一時的に起床して仕事等をする可能性があるときは服用させないこと。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "麻酔前投薬（麻酔前）",
+        "original_text": "麻酔前投薬"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "麻酔前：経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。〈麻酔前投薬〉麻酔前：1回エスタゾラムとして2～4mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、疾患などを考慮して適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。小児等では作用が強くあらわれる。",
+      "source_quotes": [
+        "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。",
+        "〈麻酔前投薬〉麻酔前：1回エスタゾラムとして2～4mgを経口投与する。 ／ 手術前夜：1回エスタゾラムとして1～2mgを就寝前に経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "麻酔前投薬（手術前夜）",
+        "original_text": "麻酔前投薬"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "手術前夜：就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。〈麻酔前投薬〉手術前夜：1回エスタゾラムとして1～2mgを就寝前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、疾患などを考慮して適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。小児等では作用が強くあらわれる。",
+      "source_quotes": [
+        "本剤の用量は年齢、症状、疾患などを考慮して適宜増減するが、一般に成人には次のように投与する。",
+        "〈麻酔前投薬〉麻酔前：1回エスタゾラムとして2～4mgを経口投与する。 ／ 手術前夜：1回エスタゾラムとして1～2mgを就寝前に経口投与する。"
+      ]
+    }
   ]
 }

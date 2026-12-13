@@ -1,0 +1,165 @@
+{
+  "yj_code": "1131001A1038",
+  "product_name": "クランポール末",
+  "ingredient": "アセチルフェネトライド",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中アセチルフェネトライド 1g"
+  },
+  "strength_basis": "アセチルフェネトライドとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作、焦点発作）、精神運動発作、自律神経発作",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作） ／ 焦点発作（ジャクソン型発作を含む） 精神運動発作 自律神経発作"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 100,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回毎食後に分割投与よりはじめ"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "アセチルフェネトライドとして、通常成人1日0.3～0.4g、小児0.1～0.2gを、1日3回毎食後に分割投与よりはじめ"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。初回は1日3回毎食後に分割投与よりはじめ、十分な効果が得られるまで1日量0.1g（100mg）ずつ漸増し、有効投与量を決めて維持量とする。",
+      "source_quotes": [
+        "アセチルフェネトライドとして、通常成人1日0.3～0.4g、小児0.1～0.2gを、1日3回毎食後に分割投与よりはじめ、十分な効果が得られるまで1日量0.1gずつ漸増し、有効投与量を決め、これを維持量とする。 ／ 維持量は通常次の通りである。 成人　0.6～1.2g ／ 学童　0.4～0.6g ／ 幼児　0.3～0.4g ／ 乳児　0.2g なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作、焦点発作）、精神運動発作、自律神経発作",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作） ／ 焦点発作（ジャクソン型発作を含む） 精神運動発作 自律神経発作"
+      },
+      "dose_type": "age_table",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "学童"
+            },
+            "per": "day",
+            "min": 400,
+            "max": 600,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "幼児"
+            },
+            "per": "day",
+            "min": 300,
+            "max": 400,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": null,
+              "max_inclusive": null,
+              "label": "乳児"
+            },
+            "per": "day",
+            "min": 200,
+            "max": 200,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "維持量の分割回数は書かれていない（開始時は1日3回毎食後に分割投与）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "学童、幼児、乳児",
+          "text": "維持量は通常次の通りである。 成人　0.6～1.2g ／ 学童　0.4～0.6g ／ 幼児　0.3～0.4g ／ 乳児　0.2g"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。初回は1日3回毎食後に分割投与よりはじめ、十分な効果が得られるまで1日量0.1g（100mg）ずつ漸増し、有効投与量を決めて維持量とする。",
+      "source_quotes": [
+        "アセチルフェネトライドとして、通常成人1日0.3～0.4g、小児0.1～0.2gを、1日3回毎食後に分割投与よりはじめ、十分な効果が得られるまで1日量0.1gずつ漸増し、有効投与量を決め、これを維持量とする。 ／ 維持量は通常次の通りである。 成人　0.6～1.2g ／ 学童　0.4～0.6g ／ 幼児　0.3～0.4g ／ 乳児　0.2g なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クランポール末/400093_1131001A1038_1_10.xml",
+    "revision": "2022-04"
+  },
+  "unclear": [
+    "用量は「アセチルフェネトライドとして」g で書かれている（成分量）。単位を g から mg に直して書いた（0.1g＝100mg など）。製剤は1g中1gなので製剤量も同じ値。",
+    "初回量の対象は「小児」、維持量の表は「学童」「幼児」「乳児」で、年齢の数値の区切りは書かれていない（label に原文のみ。min/max は null）。小児の初回量の分け方（学童・幼児・乳児）は書かれていない。",
+    "維持量の表の1日量か1回量かは明記されていないが、初回量・漸増が1日量で書かれているため1日量（per:day）とした。",
+    "維持量の分割回数は書かれていない（divisions の min/max は null）。",
+    "XMLにはクランポール錠200mgも含まれる。対象の末の記載（1g中1g）のみ使用。"
+  ]
+}

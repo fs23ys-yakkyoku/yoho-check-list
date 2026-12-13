@@ -35,6 +35,107 @@
   "unclear": [
     "用法及び用量は成人（1日量250～750mgから開始、標準維持量1日1.5～3.5g）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにドパストンカプセル250mgと散98.5%が入っている。組成は CompositionForBrand の ref（BRD_Drug2）で対象商品と照らした。用法及び用量は〈ドパストン散98.5%〉の記載を使った。",
-    "用法及び用量の「なお、年齢、症状に応じて適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状に応じて適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量は〈ドパストン散98.5%〉の記載を使った。開始の「1日量250～750mg」を dose_stage「初回量」、「標準維持量1日1.5～3.5g」を「維持量」の entry にし、維持量は g を mg に書き換えた（1500～3500mg。単位の書き換えのみ）。維持量は「症例毎に最適投与量を定め」る標準の量で、分割回数の記載はないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "パーキンソン病、パーキンソン症候群",
+        "original_text": "パーキンソン病 ／ パーキンソン症候群"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 250,
+        "max": 750,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分けて食後直ちに経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人レボドパとして1日量250～750mgを1～3回に分けて食後直ちに経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈ドパストン散98.5%〉 通常成人レボドパとして1日量250～750mgを1～3回に分けて食後直ちに経口投与する。 ／ その後2～3日毎に1日量として250mg宛増量し、症例毎に最適投与量を定め維持量とする。（標準維持量1日1.5～3.5g）。 ／ なお、年齢、症状に応じて適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "パーキンソン病、パーキンソン症候群",
+        "original_text": "パーキンソン病 ／ パーキンソン症候群"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1500,
+        "max": 3500,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "その後2～3日毎に1日量として250mg宛増量し、症例毎に最適投与量を定め維持量とする"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "その後2～3日毎に1日量として250mg宛増量し、症例毎に最適投与量を定め維持量とする。（標準維持量1日1.5～3.5g）。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈ドパストン散98.5%〉 通常成人レボドパとして1日量250～750mgを1～3回に分けて食後直ちに経口投与する。 ／ その後2～3日毎に1日量として250mg宛増量し、症例毎に最適投与量を定め維持量とする。（標準維持量1日1.5～3.5g）。 ／ なお、年齢、症状に応じて適宜増減する。"
+      ]
+    }
   ]
 }

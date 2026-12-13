@@ -1,0 +1,117 @@
+{
+  "yj_code": "1149001D1187",
+  "product_name": "イブプロフェン顆粒20%「ツルハラ」",
+  "ingredient": "イブプロフェン",
+  "strength": {
+    "value": 200,
+    "unit": "mg_per_g",
+    "source_text": "1g 中イブプロフェン 200mg"
+  },
+  "strength_basis": "イブプロフェンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患並びに症状の消炎・鎮痛、手術並びに外傷後の消炎・鎮痛",
+        "original_text": "下記疾患並びに症状の消炎・鎮痛 ／ 関節リウマチ、関節痛及び関節炎、神経痛及び神経炎、背腰痛、頸腕症候群、子宮付属器炎、月経困難症、紅斑（結節性紅斑、多形滲出性紅斑、遠心性環状紅斑） ／ 手術並びに外傷後の消炎・鎮痛"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 60,
+              "min_inclusive": true,
+              "max": 96,
+              "max_inclusive": false,
+              "label": "5～7歳"
+            },
+            "per": "day",
+            "min": 200,
+            "max": 300,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 132,
+              "max_inclusive": false,
+              "label": "8～10歳"
+            },
+            "per": "day",
+            "min": 300,
+            "max": 400,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 132,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "11～15歳"
+            },
+            "per": "day",
+            "min": 400,
+            "max": 600,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "を3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児は、5～7歳　1日量 200～300mg ／ 8～10歳　1日量 300～400mg ／ 11～15歳　1日量 400～600mg ／ を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "低出生体重児、新生児、乳児又は4歳以下の幼児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。副作用の発現に特に注意し、必要最小限の使用にとどめるなど慎重に投与すること。空腹時の投与は避けさせることが望ましい。",
+      "source_quotes": [
+        "イブプロフェンとして、通常、成人は1日量600mgを3回に分けて経口投与する。 ／ 小児は、5～7歳　1日量 200～300mg ／ 8～10歳　1日量 300～400mg ／ 11～15歳　1日量 400～600mg ／ を3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。また、空腹時の投与は避けさせることが望ましい。",
+        "低出生体重児、新生児、乳児又は4歳以下の幼児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+        "他の消炎鎮痛剤との併用は避けることが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/イブプロフェン顆粒２０％「ツルハラ」/460028_1149001D1187_1_06.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "年齢の「～」はCLAUDE.md 第12章の決まりで、「5～7歳」は60か月以上96か月未満、「8～10歳」は96か月以上132か月未満、「11～15歳」は132か月以上192か月未満とした（label は原文のまま）。5歳未満・16歳以上の小児の量は書かれていない。",
+    "「下記疾患並びに症状の消炎・鎮痛」と「手術並びに外傷後の消炎・鎮痛」は表で同じ用法及び用量（rspan=2）のため、1つの entry にまとめた。",
+    "「急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）の解熱・鎮痛」は成人の用量のみ（1回200mg頓用）のため entry にしない。",
+    "1日量・1回量の上限（数値）は小児の用量には書かれていない。"
+  ]
+}

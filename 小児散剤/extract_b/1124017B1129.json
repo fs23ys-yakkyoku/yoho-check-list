@@ -1,0 +1,104 @@
+{
+  "yj_code": "1124017B1129",
+  "product_name": "セルシン散1％",
+  "ingredient": "ジアゼパム",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中：ジアゼパム 10mg"
+  },
+  "strength_basis": "ジアゼパムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児に用いる場合（効能の区別の記載なし）",
+        "original_text": "神経症における不安・緊張・抑うつ うつ病における不安・緊張 心身症（消化器疾患、循環器疾患、自律神経失調症、更年期障害、腰痛症、頸肩腕症候群）における身体症候並びに不安・緊張・抑うつ 下記疾患における筋緊張の軽減 ／ 脳脊髄疾患に伴う筋痙攣・疼痛 麻酔前投薬"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "3歳以下"
+            },
+            "per": "day",
+            "min": 1,
+            "max": 5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 156,
+              "max_inclusive": false,
+              "label": "4～12歳"
+            },
+            "per": "day",
+            "min": 2,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "それぞれ1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "また、小児に用いる場合には、3歳以下は1日量ジアゼパムとして1～5mgを、4～12歳は1日量ジアゼパムとして2～10mgを、それぞれ1～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "乳児、幼児では作用が強くあらわれる。",
+      "source_quotes": [
+        "通常、成人には1回ジアゼパムとして2～5mgを1日2～4回経口投与する。ただし、外来患者は原則として1日量ジアゼパムとして15mg以内とする。 ／ また、小児に用いる場合には、3歳以下は1日量ジアゼパムとして1～5mgを、4～12歳は1日量ジアゼパムとして2～10mgを、それぞれ1～3回に分割経口投与する。 ／ 筋痙攣患者に用いる場合は、通常成人には1回ジアゼパムとして2～10mgを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。 ／ 麻酔前投薬の場合は、通常成人には1回ジアゼパムとして5～10mgを就寝前または手術前に経口投与する。なお、年齢、症状、疾患により適宜増減する。",
+        "乳児、幼児では作用が強くあらわれる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/２ｍｇセルシン錠/400061_1124017B1129_2_10.xml",
+    "revision": "2025-11"
+  },
+  "unclear": [
+    "用法及び用量は効能ごとに分けて書かれておらず、小児の量は「小児に用いる場合には」とだけあり、どの効能の量かは書かれていない（筋痙攣患者・麻酔前投薬は成人の量だけ別に書かれている）。indication は効能の区別なしとし、original_text に効能又は効果の全部を書いた。要確認。",
+    "「3歳以下」は満3歳の終わりまで（max 48か月を含まない）、「4～12歳」は第12章の「〜」の決まりどおり 48か月以上156か月未満とした（3歳以下と4歳以上が続くようにした）。「以下」をことばどおり36か月以下とする読み方もあるため要確認。",
+    "13歳以上の小児の量は書かれていない。",
+    "成人の「外来患者は原則として1日量ジアゼパムとして15mg以内」は成人の記載のため小児の上限に入れていない。",
+    "XMLには2mg・5mg・10mgセルシン錠も含まれる。対象の散1％の記載のみ使用。",
+    "xml_text の出典XMLのパスは「特殊条件/input/pmda_xml/２ｍｇセルシン錠/…」。その記載どおり source に書いた。"
+  ]
+}

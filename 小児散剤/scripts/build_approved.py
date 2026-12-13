@@ -46,6 +46,24 @@ def day(v):
     return str(v).strip()[:10] if v else ''
 
 
+def order_stages(entries):
+    """段階（dose_stage）に「2日目」のような初回量・維持量以外の値がある効能だけ、初回量 → その段階 → 維持量 の順に並べ直す。
+    承認表の行は keyed() のキーを文字の順に並べるので、「2日目」が「初回量」より前に来てしまうため（ガバペン、2026-12-14）。
+    ほかの商品の並びは変えない。"""
+    odd = {(e.get('indication') or {}).get('name') for e in entries if e.get('dose_stage') not in (None, '初回量', '維持量')}
+    if not odd:
+        return entries
+    rank = lambda e: 0 if e.get('dose_stage') in (None, '初回量') else 2 if e.get('dose_stage') == '維持量' else 1
+    first = {}
+    for i, e in enumerate(entries):
+        first.setdefault((e.get('indication') or {}).get('name'), i)
+    idx = {id(e): i for i, e in enumerate(entries)}
+    def key(e):
+        n = (e.get('indication') or {}).get('name')
+        return (first[n], rank(e) if n in odd else 0, idx[id(e)])
+    return sorted(entries, key=key)
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit('記入済みの承認表（xlsx）を指定してください（2つ以上なら古い順）。')
@@ -89,6 +107,7 @@ def main():
             entries.append(approve(e, r, col, side))
         if not entries:
             skipped.append((yj, '○の行がない')); continue
+        entries = order_stages(entries)
         # 成人量（参考）
         adult = None
         if rad:

@@ -1,0 +1,103 @@
+{
+  "yj_code": "1172005S1034",
+  "product_name": "ニューレプチル内服液1%",
+  "ingredient": "プロペリシアジン",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 ／ プロペリシアジン 10mg"
+  },
+  "strength_basis": "プロペリシアジンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "幼児、小児では、錐体外路症状、特にジスキネジアが起こりやすい。",
+      "source_quotes": [
+        "プロペリシアジンとして、通常成人1日10～60mgを分割経口投与する。 ／ なお、年令、症状により適宜増減する。",
+        "幼児、小児では、錐体外路症状、特にジスキネジアが起こりやすい。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 60,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "プロペリシアジンとして、通常成人1日10～60mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年令、症状により適宜増減",
+      "peds_notes": "幼児、小児では、錐体外路症状、特にジスキネジアが起こりやすい。",
+      "source_quotes": [
+        "プロペリシアジンとして、通常成人1日10～60mgを分割経口投与する。 ／ なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニューレプチル内服液１％/400186_1172005C1064_2_09.xml",
+    "revision": "2026-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量だけで、小児の量の記載がない）。小児等の項は「幼児、小児では、錐体外路症状、特にジスキネジアが起こりやすい」のみ。",
+    "分割回数は書かれていない。",
+    "XMLにはニューレプチル錠5mg・10mg・25mg、細粒10%、内服液1%が含まれる。対象の内服液1%の組成を使った。用法及び用量は剤形共通。",
+    "出典XMLのファイル名は細粒（1172005C1064）のものだが、XMLに内服液1%（1172005S1034）も含まれている。"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "yj_code": "1124003C1114",
+  "product_name": "ニトラゼパム細粒1％「TCK」",
+  "ingredient": "ニトラゼパム",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中　ニトラゼパム 10mg"
+  },
+  "strength_basis": "ニトラゼパムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "異型小発作群、焦点性発作",
+        "original_text": "異型小発作群（点頭てんかん、ミオクロヌス発作、失立発作等） ／ 焦点性発作（焦点性痙攣発作、精神運動発作、自律神経発作等）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 15,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "適宜分割投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人・小児とも",
+          "text": "通常、成人・小児ともニトラゼパムとして1日5～15mgを適宜分割投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "乳児、幼児又は小児では、気道分泌過多、嚥下障害（0.1％未満）を起こすことがあるので、観察を十分に行い、症状があらわれた場合には投与を中止するなど適切な処置を行う。",
+      "source_quotes": [
+        "〈異型小発作群、焦点性発作〉 通常、成人・小児ともニトラゼパムとして1日5～15mgを適宜分割投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "〈異型小発作群、焦点性発作〉 乳児、幼児又は小児では、気道分泌過多、嚥下障害（0.1％未満）を起こすことがあるので、観察を十分に行い、このような症状があらわれた場合には投与を中止するなど適切な処置を行うこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニトラゼパム細粒１％「ＴＣＫ」/400278_1124003C1114_1_07.xml",
+    "revision": "2025-10"
+  },
+  "unclear": [
+    "対象は「成人・小児とも」で、小児の年齢の数値の区切りは書かれていない（min/max は null）。小児と成人で同じ量。",
+    "分割回数は「適宜分割投与」とだけ書かれ、回数は書かれていない（divisions の min/max は null）。",
+    "不眠症（成人1回5～10mgを就寝前）・麻酔前投薬（成人1回5～10mgを就寝前又は手術前）は成人の用量のみで、小児等の項に「小児等を対象とした臨床試験は実施していない」とあるため entry にしない。",
+    "XMLにはニトラゼパム錠5mg・錠10mg「TCK」も含まれる。対象の細粒1％の記載のみ使用。"
+  ]
+}

@@ -37,6 +37,109 @@
   "unclear": [
     "用法及び用量はどの効能も成人のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにアーテン錠（2mg）と散1%が入っている。組成は CompositionForBrand の ref（BRD_Drug2）で対象商品と照らした。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：パーキンソニズムは「1日量6～10mgを維持量として」を dose_stage「維持量」の entry にした。開始の「第1日目1mg、第2日目2mg、以後1日につき2mgずつ増量」は日ごとに変わる量で、1日量か1回量かも書かれていないため entry にせず、divisions の text と source_quotes に原文を残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "特発性パーキンソニズム、その他のパーキンソニズム（脳炎後、動脈硬化性）",
+        "original_text": "特発性パーキンソニズム ／ その他のパーキンソニズム（脳炎後、動脈硬化性）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 6,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "第1日目1mg、第2日目2mg、以後1日につき2mgずつ増量し、維持量として3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはトリヘキシフェニジル塩酸塩として、第1日目1mg、第2日目2mg、以後1日につき2mgずつ増量し、1日量6～10mgを維持量として3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人にはトリヘキシフェニジル塩酸塩として、第1日目1mg、第2日目2mg、以後1日につき2mgずつ増量し、1日量6～10mgを維持量として3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "本剤の投与は、少量から開始し、観察を十分に行い慎重に維持量まで増量すること。また、他剤から本剤に切り替える場合には、他剤を徐々に減量しながら本剤を増量するのが原則である。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア",
+        "original_text": "向精神薬投与によるパーキンソニズム・ジスキネジア（遅発性を除く）・アカシジア"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはトリヘキシフェニジル塩酸塩として、1日量2～10mgを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人にはトリヘキシフェニジル塩酸塩として、1日量2～10mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "本剤の投与は、少量から開始し、観察を十分に行い慎重に維持量まで増量すること。また、他剤から本剤に切り替える場合には、他剤を徐々に減量しながら本剤を増量するのが原則である。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,166 @@
+{
+  "yj_code": "1135002C1059",
+  "product_name": "プリミドン細粒99.5%「日医工」",
+  "ingredient": "プリミドン",
+  "strength": {
+    "value": 995,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ プリミドン 995mg"
+  },
+  "strength_basis": "プリミドンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作、焦点発作）、精神運動発作、小型（運動）発作",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作） 焦点発作（ジャクソン型発作を含む） 精神運動発作 小型（運動）発作〔ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）〕"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 125,
+        "max": 125,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "治療初期3日間は就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児に対しては、治療初期3日間は1日0.125gを就寝前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。治療初期3日間は1日0.125gを就寝前、以後3～4日間毎に0.125gずつ増量して標準投与量まで漸増する。",
+      "source_quotes": [
+        "プリミドンとして、通常成人は治療初期3日間は1日0.25gを就寝前に経口投与する。以後3日間毎に0.25gずつ増量して、症状によっては発作の消長を考慮して、1日量1.5gまで漸増し、2～3回に分割経口投与する。 ／ なお、必要によっては1日量2.0gまで増量することができる。 ／ 小児に対しては、治療初期3日間は1日0.125gを就寝前に経口投与する。以後3～4日間毎に0.125gずつ増量して、次の標準投与量まで漸増し2～3回に分割経口投与する。 2歳まで　　　0.25～0.50g 3～5歳まで　 0.50～0.75g 6～15歳まで　0.75～1.00g 症状によっては発作の消長を考慮して、さらに増量してもよい。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作、焦点発作）、精神運動発作、小型（運動）発作",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作） 焦点発作（ジャクソン型発作を含む） 精神運動発作 小型（運動）発作〔ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）〕"
+      },
+      "dose_type": "age_table",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 36,
+              "max_inclusive": false,
+              "label": "2歳まで"
+            },
+            "per": "day",
+            "min": 250,
+            "max": 500,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 72,
+              "max_inclusive": false,
+              "label": "3～5歳まで"
+            },
+            "per": "day",
+            "min": 500,
+            "max": 750,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 72,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "6～15歳まで"
+            },
+            "per": "day",
+            "min": 750,
+            "max": 1000,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "以後3～4日間毎に0.125gずつ増量して、次の標準投与量まで漸増し2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状によっては発作の消長を考慮して、さらに増量してもよい",
+      "peds_notes": "小児等の項はXMLにない。治療初期3日間は1日0.125gを就寝前、以後3～4日間毎に0.125gずつ増量して標準投与量まで漸増する。",
+      "source_quotes": [
+        "プリミドンとして、通常成人は治療初期3日間は1日0.25gを就寝前に経口投与する。以後3日間毎に0.25gずつ増量して、症状によっては発作の消長を考慮して、1日量1.5gまで漸増し、2～3回に分割経口投与する。 ／ なお、必要によっては1日量2.0gまで増量することができる。 ／ 小児に対しては、治療初期3日間は1日0.125gを就寝前に経口投与する。以後3～4日間毎に0.125gずつ増量して、次の標準投与量まで漸増し2～3回に分割経口投与する。 2歳まで　　　0.25～0.50g 3～5歳まで　 0.50～0.75g 6～15歳まで　0.75～1.00g 症状によっては発作の消長を考慮して、さらに増量してもよい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/プリミドン細粒９９．５％「日医工」/530169_1135002C1059_1_13.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "用量は「プリミドンとして」g で書かれている（成分量）。単位を g から mg に直して書いた（0.125g＝125mg など）。",
+    "原文は「標準投与量」で、「維持量」という語はない。治療初期の量と分けるため dose_stage を「維持量」とした。要確認。",
+    "年齢の区切り：「2歳まで」は満2歳の終わりまで（max 36か月を含まない）、「3～5歳まで」は36か月以上72か月未満、「6～15歳まで」は72か月以上192か月未満とした（第12章の「〜」の決まりに合わせた）。",
+    "16歳以上の小児の量は書かれていない。",
+    "「さらに増量してもよい」とあり、小児の上限は書かれていない（max_dose は null）。",
+    "XMLにはプリミドン錠250mg「日医工」も含まれる。対象の細粒99.5%の記載のみ使用。"
+  ]
+}

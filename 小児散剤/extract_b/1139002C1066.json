@@ -1,0 +1,74 @@
+{
+  "yj_code": "1139002C1066",
+  "product_name": "カルバマゼピン細粒50％「アメル」",
+  "ingredient": "カルバマゼピン",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中、日局カルバマゼピン500mgを含有する。"
+  },
+  "strength_basis": "カルバマゼピンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作：強直間代発作（全般痙攣発作、大発作）",
+        "original_text": "精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作：強直間代発作（全般痙攣発作、 大発作）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 100,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児に対しては、年齢、症状に応じて、通常1日100～600mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状に応じて",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈精神運動発作、てんかん性格及びてんかんに伴う精神障害、てんかんの痙攣発作：強直間代発作（全般痙攣発作、大発作）の場合〉 カルバマゼピンとして通常、成人には最初1日量200～400mgを1～2回に分割経口投与し、至適効果が得られるまで（通常1日600mg）徐々に増量する。症状により1日1,200mgまで増量することができる。 ／ 小児に対しては、年齢、症状に応じて、通常1日100～600mgを分割経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/カルバマゼピン錠１００ｍｇ「アメル」/672173_1139002C1066_2_04.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "対象は「小児」で、年齢の数値の区切りは書かれていない（min/max は null）。",
+    "小児の分割回数は「分割経口投与」とだけ書かれ、回数は書かれていない（divisions の min/max は null）。",
+    "上限量の記載は成人（1日1,200mgまで増量可）のみで、小児の上限の記載はない。",
+    "三叉神経痛の小児は「年齢、症状に応じて適宜減量する」とだけ書かれ、量が書かれていないため entry にしなかった（原文：カルバマゼピンとして通常、成人には最初1日量200～400mgからはじめ、通常1日600mgまでを分割経口投与するが、症状により1日800mgまで増量することができる。小児に対しては、年齢、症状に応じて適宜減量する。）。",
+    "躁病、躁うつ病の躁状態、統合失調症の興奮状態は成人の用量のみのため entry にしない。",
+    "XMLには錠100mg・錠200mgも含まれる。対象の細粒50%の記載のみ使用。"
+  ]
+}

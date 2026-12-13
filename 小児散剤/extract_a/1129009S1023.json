@@ -36,6 +36,112 @@
     "1つのXMLに内用液5mg（1mL）と10mg（2mL）が入っている。含量は対象商品の組成（CompositionForBrand ref=BRD_Drug1）「1包（1mL）中日局　ゾルピデム酒石酸塩 5mg」を使った。",
     "含量の value は、組成「1包（1mL）中日局　ゾルピデム酒石酸塩 5mg」から 5mg÷1mL で計算した値（1mLあたり5mg）。原文に1mLあたりの記載はない（2026-12-13 ユーザー指示により計算）。",
     "用法及び用量は「通常、成人には」の用量のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする」は成人の用量に続く記載のため adjust・max_dose には入れていない。"
+    "用法及び用量の「年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする」は成人の用量に続く記載のため adjust・max_dose には入れていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。成分量（mg）で書いた（製剤量 mL の記載はない）。",
+    "adult_reference：「1日10mgを超えないこととする」を成人の entry の max_dose.per_day_mg に入れた。用法及び用量に関連する注意の「ただし、10mgを超えないこととし」は1回量か1日量か書かれていないため数値にしていない（source_quotes に原文）。同じ注意に「本剤を投与する場合には少量（1回5mg）から投与を開始すること」とあるが、用法及び用量では成人の量を1回5～10mgと1つで書いているため、成人の entry は分けず dose_stage を null にした。",
+    "adult_reference：用法及び用量の「高齢者には1回5mgから投与を開始する」を別の entry（label「高齢者」、dose_stage「初回量」）にした。用法及び用量に関連する注意の「1回10mgを超えないこと」を per_dose_mg 10、用法及び用量の「1日10mgを超えないこととする」（高齢者の記載のあとの文）を per_day_mg 10 として入れた。高齢者の維持の量は書かれていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）",
+        "original_text": "不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 5,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "就寝直前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 10,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはゾルピデム酒石酸塩として1回5～10mgを就寝直前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、疾患により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはゾルピデム酒石酸塩として1回5～10mgを就寝直前に経口投与する。なお、高齢者には1回5mgから投与を開始する。年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする。",
+        "本剤に対する反応には個人差があり、また、もうろう状態、睡眠随伴症状（夢遊症状等）は用量依存的にあらわれるので、本剤を投与する場合には少量（1回5mg）から投与を開始すること。やむを得ず増量する場合は観察を十分に行いながら慎重に投与すること。ただし、10mgを超えないこととし、症状の改善に伴って減量に努めること。",
+        "本剤を投与する場合、就寝の直前に服用させること。また、服用して就寝した後、患者が起床して活動を開始するまでに十分な睡眠時間がとれなかった場合、又は睡眠途中において一時的に起床して仕事等を行った場合などにおいて健忘があらわれたとの報告があるので、薬効が消失する前に活動を開始する可能性があるときは服用させないこと。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）",
+        "original_text": "不眠症（統合失調症及び躁うつ病に伴う不眠症は除く）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 5,
+        "max": 5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "就寝直前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": 10,
+        "per_day_mg": 10,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "高齢者に投与する場合、少量（1回5mg）から投与を開始し、1回10mgを超えないこと。 ／ 年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "高齢者",
+          "text": "なお、高齢者には1回5mgから投与を開始する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、疾患により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはゾルピデム酒石酸塩として1回5～10mgを就寝直前に経口投与する。なお、高齢者には1回5mgから投与を開始する。年齢、症状、疾患により適宜増減するが、1日10mgを超えないこととする。",
+        "高齢者に投与する場合、少量（1回5mg）から投与を開始し、1回10mgを超えないこと。"
+      ]
+    }
   ]
 }

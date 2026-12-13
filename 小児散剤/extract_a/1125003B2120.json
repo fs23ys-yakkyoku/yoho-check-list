@@ -35,6 +35,108 @@
   "unclear": [
     "含量の value は、組成「100g中日局　フェノバルビタール 10g」から 10,000mg÷100g で計算した値（1gあたり100mg）。原文に1gあたりの記載はない（2026-12-13 ユーザー指示により計算）。",
     "用法及び用量はすべての効能で「通常成人」の用量のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。不眠症は1回量、ほかの4つの効能は同じ量のため1つの entry にまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "不眠症",
+        "original_text": "不眠症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 30,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "フェノバルビタールとして、通常成人1回30～200mgを就寝前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈不眠症〉フェノバルビタールとして、通常成人1回30～200mgを就寝前に経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "就寝の直前に服用させること。また、服用して就寝した後、睡眠途中において一時的に起床して仕事等をする可能性があるときは服用させないこと。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "不安緊張状態の鎮静、てんかんのけいれん発作、自律神経発作、精神運動発作",
+        "original_text": "不安緊張状態の鎮静 ／ てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作）、焦点発作（ジャクソン型発作を含む） ／ 自律神経発作、精神運動発作"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 4,
+        "text": "1～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "フェノバルビタールとして、通常成人1日30～200mgを1～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈不安緊張状態の鎮静、てんかんのけいれん発作、自律神経発作、精神運動発作〉フェノバルビタールとして、通常成人1日30～200mgを1～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

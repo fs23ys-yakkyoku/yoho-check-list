@@ -1,0 +1,71 @@
+{
+  "yj_code": "1132001A1035",
+  "product_name": "アクセノン末",
+  "ingredient": "エトトイン",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中エトトイン 1g"
+  },
+  "strength_basis": "エトトインとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作（全般けいれん発作、大発作））",
+        "original_text": "てんかんのけいれん発作 強直間代発作（全般けいれん発作、大発作）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 500,
+        "max": 1000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 4,
+        "max": 4,
+        "text": "4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には1日0.5～1gを4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。一般に初回より大量投与することは避け、少量より始め、十分な効果が得られるまで漸次増加する。",
+      "source_quotes": [
+        "エトトインとして、通常成人1日1～3gを毎食後および就寝前の4回に分割経口投与する。 ／ 小児には1日0.5～1gを4回に分割経口投与する。 ／ 一般に初回より大量投与することは避け、少量より始め、十分な効果が得られるまで漸次増加する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アクセノン末/400093_1132001A1035_1_12.xml",
+    "revision": "2022-04"
+  },
+  "unclear": [
+    "対象は「小児」で、年齢の数値の区切りは書かれていない（min/max は null）。",
+    "小児の量「1日0.5～1g」には「エトトインとして」が直接ついていないが、同じ文の冒頭の「エトトインとして」が続くものとして成分量とし、g を mg に直した（500～1000mg）。製剤は1g中1gなので製剤量も同じ値。",
+    "「少量より始め」とあるが初回量の数値は書かれていないため、初回量・維持量に分けていない。"
+  ]
+}
