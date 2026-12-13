@@ -1,0 +1,41 @@
+{
+  "yj_code": "2333005B1104",
+  "product_name": "ホミカエキス散「ホエイ」",
+  "ingredient": "ホミカエキス",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ホミカエキス 100mg（ストリキニーネ（C21H22N2O2：334.41）0.61～0.68％を含む）"
+  },
+  "strength_basis": "ホミカエキスとして（組成の表示どおり。用法及び用量は製剤量のみ）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "苦味による唾液及び胃液の分泌促進"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はPDFにない（9.特定の背景を有する患者に関する注意は 9.5 妊婦・9.6 授乳婦のみ）。劇薬。副作用：長期・大量投与でのストリキニーネの蓄積による痙れん。",
+      "source_quotes": [
+        "通常、成人1回0.2g、1日0.5gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/730869_2333005B1104_3_05.pdf",
+    "revision": "2025-07"
+  },
+  "unclear": [
+    "この商品にはXMLがないため、ユーザーが送った添付文書PDF（730869_2333005B1104_3_05.pdf）だけを根拠にした。XMLではない。PDFの文字は pdftotext で読み、組成・用法及び用量はページの画像でも確かめた。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。原文の量は source_quotes に残した。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "用法及び用量は製剤量（g）だけで書かれていて成分量の記載がないため、含量は組成の「ホミカエキス」の量をそのまま書いた。"
+  ]
+}
