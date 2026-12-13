@@ -74,14 +74,17 @@
     const res = { status: 'ok', warnings: [], errors: [], notes: [], perDay: null, perDose: null, band: null };
     res.errors = validateInput(weightKg, ageMonths);
     if (res.errors.length) { res.status = 'error'; return res; }
-    if (!entry || entry.dose_type === 'none' || !entry.dose) { res.status = 'not_applicable'; return res; }
+    if (!entry) { res.status = 'not_applicable'; return res; }
 
-    // 投与しない条件は、計算より先に必ず出す
+    // 投与しない条件は、計算より先に必ず出す（小児用量の記載がなく計算しない薬でも出す）
     for (const c of entry.contraindications_peds || []) res.warnings.push({ kind: 'contra', text: c });
+    if (entry.dose_type === 'none' || !entry.dose) { res.status = 'not_applicable'; return res; }
 
     // 年齢・体重の条件
     for (const c of entry.age_weight_conditions || []) {
       const v = c.kind === 'age' ? ageMonths : c.kind === 'weight' ? weightKg : null;
+      // 年齢の区切りが書かれていない区分（乳児・幼児・学童など）は自動判定しない。一般的な区切りを当てはめない（第12章）。
+      if (v != null && !hasBounds(c) && c.label) { res.warnings.push({ kind: 'age_label_only', text: `対象：${c.label}（添付文書に${c.kind === 'age' ? '年齢' : '体重'}の区切りの記載なし。判断は薬剤師が行う）`, source: c.text || '' }); continue; }
       if (v == null || !hasBounds(c)) continue;
       const ok = inRange(v, c);
       if (ok === false) { res.warnings.push({ kind: 'condition', text: `添付文書の対象（${c.text || c.label || ''}）に当たりません。` }); res.status = 'out_of_scope'; }
