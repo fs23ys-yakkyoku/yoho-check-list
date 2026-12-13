@@ -1,0 +1,41 @@
+{
+  "yj_code": "2115003X1170",
+  "product_name": "安息香酸ナトリウムカフェイン原末「マルイシ」",
+  "ingredient": "安息香酸ナトリウムカフェイン",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中　日局安息香酸ナトリウムカフェイン 1g"
+  },
+  "strength_basis": "安息香酸ナトリウムカフェインとして（組成は「日局安息香酸ナトリウムカフェイン 1g」。value は原文の1gを1000mgと書いた）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "ねむけ、倦怠感、血管拡張性及び脳圧亢進性頭痛（片頭痛、高血圧性頭痛、カフェイン禁断性頭痛など）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "安息香酸ナトリウムカフェインとして、通常成人1回0.1～0.6gを1日2～3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/安息香酸ナトリウムカフェイン原末「マルイシ」/730119_2115003X1170_1_02.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
+    "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "「小児等」の項はXMLにない。",
+    "含量は組成が「1g中…1g」（原末）のため、単位を mg にそろえて 1000 とした（g→mg の単位の書き換えのみ）。"
+  ]
+}

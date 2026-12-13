@@ -1,0 +1,77 @@
+{
+  "yj_code": "1141005Q1081",
+  "product_name": "ポンタールシロップ3.25％",
+  "ingredient": "メフェナム酸",
+  "strength": {
+    "value": 32.5,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日局　メフェナム酸 32.5mg"
+  },
+  "strength_basis": "メフェナム酸として（組成は「日局 メフェナム酸」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の解熱・鎮痛（急性上気道炎（急性気管支炎を伴う急性上気道炎を含む））",
+        "original_text": "下記疾患の解熱・鎮痛 ／ 急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 6.5,
+        "max": 6.5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": 2,
+        "text": "ただし、原則として1日2回までとする"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常小児1回0.2mL/kg（メフェナム酸として6.5mg/kg）"
+        }
+      ],
+      "contraindications_peds": [
+        "小児等：インフルエンザに伴う発熱に対しては、原則として本剤を投与しないこと。"
+      ],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "標準用量（製剤量1回0.2mL/kg）。原則として1日2回まで。空腹時の投与は避けさせることが望ましい。小児等：副作用の発現に特に注意し、必要最小限の使用にとどめること。代謝・排泄機能が未熟である。新生児には極度の体温上昇などやむを得ない場合にのみ投与すること（過度の体温低下を起こすおそれ）。重要な基本的注意：特に高熱を伴う幼小児では過度の体温下降、虚脱、四肢冷却等に注意。他の消炎鎮痛剤との併用は避けることが望ましい。",
+      "source_quotes": [
+        "通常小児1回0.2mL/kg（メフェナム酸として6.5mg/kg）を標準用量として頓用する。なお、年齢、症状により適宜増減する。ただし、原則として1日2回までとする。また、空腹時の投与は避けさせることが望ましい。",
+        "他の消炎鎮痛剤との併用は避けることが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ポンタールシロップ３．２５％/672212_1141005Q1081_2_05.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用量は製剤量（1回0.2mL/kg）と成分量（メフェナム酸として6.5mg/kg）の併記のため成分量を書いた。6.5mg/kg は「標準用量」の記載（範囲の記載はない）。",
+    "「原則として1日2回までとする」から divisions の max を2にした（「原則」の記載）。",
+    "1回量・1日量の上限の記載はない。",
+    "「インフルエンザに伴う発熱に対しては、原則として本剤を投与しないこと」は原則の記載で、投与しない条件として contraindications_peds に入れた。",
+    "「新生児には極度の体温上昇などやむを得ない場合にのみ投与すること」は投与しない条件とは書かれていないため peds_notes に書いた。"
+  ]
+}

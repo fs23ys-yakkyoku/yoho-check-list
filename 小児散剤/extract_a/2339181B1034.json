@@ -1,0 +1,39 @@
+{
+  "yj_code": "2339181B1034",
+  "product_name": "M・M配合散",
+  "ingredient": "サナルミン、ビオヂアスターゼ、炭酸水素ナトリウム、沈降炭酸カルシウム、チョウジ末、ケイヒ末、ショウキョウ末、オウレン末、ウイキョウ末、サンショウ末、カンゾウ末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.3g中 サナルミン 400mg ／ ビオヂアスターゼ 100mg ／ 日本薬局方炭酸水素ナトリウム 300mg ／ 日本薬局方沈降炭酸カルシウム 200mg ／ 日本薬局方チョウジ末 10mg ／ 日本薬局方ケイヒ末 74.5mg ／ 日本薬局方ショウキョウ末 24.5mg ／ 日本薬局方オウレン末 50mg ／ 日本薬局方ウイキョウ末 20mg ／ 日本薬局方サンショウ末 1mg ／ 日本薬局方カンゾウ末 119.5mg ／ l-メントール"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記消化器症状の改善 ○食欲不振 ○胃部不快感 ○胃もたれ ○嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回1.3gあて、1日3回服用する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/Ｍ・Ｍ配合散/530113_2339181B1034_1_05.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は「1回1.3gあて、1日3回服用する。」のみで、成人・小児の区別が書かれておらず、小児の量の記載がないため dose_type は none にした（2026-12-13 ユーザー指示）。"
+  ]
+}

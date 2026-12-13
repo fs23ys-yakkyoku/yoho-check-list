@@ -1,0 +1,73 @@
+{
+  "yj_code": "1124003C1092",
+  "product_name": "ベンザリン細粒1％",
+  "ingredient": "ニトラゼパム",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中、ニトラゼパム 10mgを含有する。"
+  },
+  "strength_basis": "ニトラゼパムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "異型小発作群、焦点性発作",
+        "original_text": "異型小発作群（点頭てんかん、ミオクロヌス発作、失立発作等） ／ 焦点性発作（焦点性痙攣発作、精神運動発作、自律神経発作等）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 15,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "適宜分割投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人・小児とも",
+          "text": "通常、成人・小児ともニトラゼパムとして1日5～15mgを適宜分割投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等〈異型小発作群、焦点性発作〉：乳児、幼児又は小児では、気道分泌過多、嚥下障害（0.1％未満）を起こすことがあるので、観察を十分に行い、このような症状があらわれた場合には投与を中止するなど適切な処置を行うこと。（〈不眠症、麻酔前投薬〉は小児等を対象とした臨床試験は実施していない。）",
+      "source_quotes": [
+        "〈異型小発作群、焦点性発作〉通常、成人・小児ともニトラゼパムとして1日5～15mgを適宜分割投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ベンザリン錠５/672173_1124003C1092_3_05.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "1つのXMLに錠と細粒1％が入っている。含量は細粒1％（CompositionForBrand ref=BRD_Drug4）の組成を使った。",
+    "対象「成人・小児とも」に年齢の数値の境界がないため min/max は null。成人と小児で同じ量の記載。",
+    "分割回数は「適宜分割投与」で回数の記載はない。",
+    "〈不眠症〉〈麻酔前投薬〉は「通常、成人には」の用量のみで小児用量の記載はないため entry にしていない。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

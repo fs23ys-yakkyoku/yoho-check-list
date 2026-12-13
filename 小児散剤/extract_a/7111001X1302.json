@@ -1,0 +1,39 @@
+{
+  "yj_code": "7111001X1302",
+  "product_name": "乳糖水和物原末「マルイシ」",
+  "ingredient": "乳糖水和物",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中　日局乳糖水和物 1g"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "賦形剤として調剤に用いる。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "賦形剤として調剤に用いる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/乳糖水和物原末「マルイシ」/730119_7111001X1302_1_06.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "strength の value は、組成「1g中 日局乳糖水和物 1g」を mg に書き換えた 1000mg/g。（ユーザー指示「製剤量で考えて」「他のこういったのにおいても」、2026-12-13）",
+    "賦形剤で、用法及び用量は「賦形剤として調剤に用いる。」のみ。用量の記載はないため dose_type は none にした。"
+  ]
+}

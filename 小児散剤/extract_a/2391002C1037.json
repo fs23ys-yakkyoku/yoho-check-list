@@ -1,0 +1,41 @@
+{
+  "yj_code": "2391002C1037",
+  "product_name": "カイトリル細粒0.4％",
+  "ingredient": "グラニセトロン塩酸塩",
+  "strength": {
+    "value": 4,
+    "unit": "mg_per_g",
+    "source_text": "0.5g分包中 グラニセトロン塩酸塩 2.23mg（グラニセトロンとして 2mg）"
+  },
+  "strength_basis": "グラニセトロンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはグラニセトロンとして1回2mgを1日1回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カイトリル細粒０．４％/431010_2391002C1037_2_04.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "1つのXMLに錠1mg・錠2mg・細粒0.4％が入っている。含量は細粒0.4％（CompositionForBrand ref=BRD_Drug3、DetailBrandName BRD_Drug3 がカイトリル細粒0.4％ 2391002C1037）の組成を使った。",
+    "含量の value は、組成「0.5g分包中 グラニセトロン塩酸塩 2.23mg（グラニセトロンとして 2mg）」から、用量と同じ基準（グラニセトロンとして）の 2mg÷0.5g で計算した値（1gあたり4mg）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
+    "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

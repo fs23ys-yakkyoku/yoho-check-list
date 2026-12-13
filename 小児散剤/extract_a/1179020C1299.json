@@ -1,0 +1,39 @@
+{
+  "yj_code": "1179020C1299",
+  "product_name": "ハロペリドール細粒1%「ヨシトミ」",
+  "ingredient": "ハロペリドール",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "（1g中） ／ 日局 ハロペリドール 10mg"
+  },
+  "strength_basis": "ハロペリドールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症、そう病"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。過量投与：小児では血圧上昇があらわれたとの報告もある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mgからはじめ、徐々に増量する。 ／ 維持量として1日3～6mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ハロペリドール細粒１％「ヨシトミ」/400315_1179020C1299_2_11.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "用法及び用量は成人（1日0.75～2.25mgから始め、維持量1日3～6mg）のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

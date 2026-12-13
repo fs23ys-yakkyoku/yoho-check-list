@@ -1,0 +1,40 @@
+{
+  "yj_code": "2189010C2020",
+  "product_name": "メバロチン細粒1%",
+  "ingredient": "プラバスタチンナトリウム",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 プラバスタチンナトリウム（日局） 10mg"
+  },
+  "strength_basis": "プラバスタチンナトリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "高脂血症 家族性高コレステロール血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプラバスタチンナトリウムとして、1日10mgを1回または2回に分け経口投与する。 ／ なお、年齢・症状により適宜増減するが、重症の場合は1日20mgまで増量できる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/メバロチン細粒１％/430574_2189010C1032_2_15.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに錠5・錠10・細粒0.5%・細粒1%が入っている。含量は CompositionForBrand（BRD_Drug4＝メバロチン細粒1%／2189010C2020）の「1g中 プラバスタチンナトリウム（日局）10mg」を使った。"
+  ]
+}

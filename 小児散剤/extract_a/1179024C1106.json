@@ -1,0 +1,40 @@
+{
+  "yj_code": "1179024C1106",
+  "product_name": "ゾテピン細粒10％「タカタ」",
+  "ingredient": "ゾテピン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ゾテピン 100mg"
+  },
+  "strength_basis": "ゾテピンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ゾテピン細粒１０％「タカタ」/400186_1179024C1106_1_03.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "1つのXMLにゾテピン細粒10％「タカタ」・細粒50％「タカタ」・錠25mg・50mg・100mg「タカタ」が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug1）の記載を使った。",
+    "用法及び用量は成人1日75～150mgのみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

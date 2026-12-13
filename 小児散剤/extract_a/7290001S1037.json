@@ -1,0 +1,75 @@
+{
+  "yj_code": "7290001S1037",
+  "product_name": "トレーランG液50g",
+  "ingredient": "デンプン部分加水分解物（ブドウ糖として）",
+  "strength": {
+    "value": 333.3333333333333,
+    "unit": "mg_per_mL",
+    "source_text": "1瓶（150mL）中 デンプン部分加水分解物 66.7g ブドウ糖として 50.0g"
+  },
+  "strength_basis": "ブドウ糖として",
+  "entries": [
+    {
+      "indication": {
+        "name": "糖尿病診断時の糖負荷試験",
+        "original_text": "糖尿病診断時の糖負荷試験に用いる。"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1750,
+        "max": 1750,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "経口投与する（1回）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には体重kg当り1.75g（5.25mL）を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "1回投与（糖負荷試験）。製剤量は原文で体重kg当り5.25mL。試験前日の午後9時以降は絶食、試験は早朝空腹時に行う。小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ブドウ糖として、通常成人1回50g、75g又は100gを経口投与する。小児には体重kg当り1.75g（5.25mL）を経口投与する。",
+        "薬剤投与（試験）前の注意：医薬品の投与は中止すること。過激な運動は禁止すること。前日の午後9時以降試験直前までは絶食すること。前日の暴飲暴食及び飲酒は禁止すること。 ／ 薬剤投与（試験）時の注意：試験は早朝空腹時に行い、終了まで水以外の摂取を禁止すること。試験中は安静にし、安楽な姿勢を保ち、過激な運動を避けること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/トレーランＧ液５０ｇ/830001_7290001S1037_4_01.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "1つのXMLに50g・75gの2商品が入っている。組成は CompositionForBrand ref=BRD_Drug1 を使った。",
+    "含量の value は、組成「1瓶（150mL）中 デンプン部分加水分解物 66.7g ブドウ糖として 50.0g」のブドウ糖としての量から 50000mg÷150mL で計算した値（丸めていない）。原文に1mLあたりの記載はない。",
+    "小児の用量は原文では「体重kg当り1.75g（5.25mL）」と g で書かれている。仕様に合わせて 1.75g＝1750mg（ブドウ糖として）にした。",
+    "対象「小児」に年齢の数値の境界がない。",
+    "小児の上限（成人量の1回50g・75g又は100gを超えないなど）の記載はない。成人量は1回50g、75g又は100gで、どれを上限とするか原文から決められないため max_dose は入れていない。",
+    "「適宜増減」の記載はないため adjust は null。"
+  ]
+}

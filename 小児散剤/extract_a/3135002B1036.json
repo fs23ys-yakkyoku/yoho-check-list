@@ -1,0 +1,73 @@
+{
+  "yj_code": "3135002B1036",
+  "product_name": "フォリアミン散100mg/g",
+  "ingredient": "葉酸",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 葉酸 100mg"
+  },
+  "strength_basis": "葉酸として",
+  "entries": [
+    {
+      "indication": {
+        "name": "葉酸欠乏症の予防および治療ほか（効能共通）",
+        "original_text": "（1）葉酸欠乏症の予防および治療（2）葉酸の需要が増大し、食事からの摂取が不十分な際の補給　（消耗性疾患、妊産婦、授乳婦など）（3）悪性貧血の補助療法（4）吸収不全症候群（スプルーなど）（5）下記疾患のうち、葉酸の欠乏または代謝障害が関与すると推定される場合・栄養性貧血・妊娠性貧血・小児貧血・抗けいれん剤、抗マラリア剤投与に起因する貧血（6）アルコール中毒および、肝疾患に関連する大赤血球性貧血（7）再生不良性貧血（8）顆粒球減少症（5）の適応に対して、効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児1日5～10mgを"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。用法及び用量：一般に消化管に吸収障害のある場合、あるいは症状が重篤な場合は注射をおこなう方がよい。重要な基本的注意：悪性貧血の患者に投与する場合はビタミンB12製剤と併用すること（神経症状に効果がない）。診断の確立していない悪性貧血の患者では悪性貧血を隠蔽するので注意。",
+      "source_quotes": [
+        "葉酸として、通常成人1日5～20mg、小児1日5～10mgを、2～3回に分割経口投与する。なお、年齢、症状により適宜増減する。一般に消化管に吸収障害のある場合、あるいは症状が重篤な場合は注射をおこなう方がよい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/フォリアミン錠/670109_3135001F1025_2_03.xml",
+    "revision": "2024-08"
+  },
+  "unclear": [
+    "1つのXMLにフォリアミン錠（1錠中葉酸5mg）とフォリアミン散100mg/gが入っている。用法及び用量は剤形の区別なく共通。含量は CompositionForBrand の ref（BRD_Drug2＝フォリアミン散100mg/g）の「1g中 日局 葉酸 100mg」を使った。",
+    "xml_text の出典XMLは錠のファイル（特殊条件/input/pmda_xml/フォリアミン錠/）で、散もこのXMLに含まれている。",
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用量は効能ごとに分かれておらず、全効能に共通の記載として1つの entry にした。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

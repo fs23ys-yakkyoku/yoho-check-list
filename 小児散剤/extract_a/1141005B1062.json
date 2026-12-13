@@ -1,0 +1,78 @@
+{
+  "yj_code": "1141005B1062",
+  "product_name": "ポンタール散50%",
+  "ingredient": "メフェナム酸",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局　メフェナム酸 500mg"
+  },
+  "strength_basis": "メフェナム酸として（組成は「日局 メフェナム酸」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の解熱・鎮痛（急性上気道炎（急性気管支炎を伴う急性上気道炎を含む））",
+        "original_text": "下記疾患の解熱・鎮痛 ／ 急性上気道炎（急性気管支炎を伴う急性上気道炎を含む）"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 6.5,
+        "max": 6.5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": 2,
+        "text": "ただし、原則1日2回までとし"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼小児",
+          "text": "幼小児に投与する場合には、1回6.5mg/kgを標準用量として頓用する。"
+        }
+      ],
+      "contraindications_peds": [
+        "小児等：インフルエンザに伴う発熱に対しては、原則として本剤を投与しないこと。"
+      ],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "標準用量。原則1日2回まで。空腹時の投与は避けさせることが望ましい。小児等：副作用の発現に特に注意し、必要最小限の使用にとどめるなど慎重に投与すること。代謝・排泄機能が未熟である。重要な基本的注意：過度の体温下降、虚脱、四肢冷却等があらわれることがあるので、特に高熱を伴う幼小児では投与後の患者の状態に十分注意。他の消炎鎮痛剤との併用は避けることが望ましい。",
+      "source_quotes": [
+        "通常、成人にはメフェナム酸として、1回500mgを頓用する。幼小児に投与する場合には、1回6.5mg/kgを標準用量として頓用する。なお、年齢、症状により適宜増減する。ただし、原則1日2回までとし、成人に投与する場合は1日最大1500mgを限度とすること。また、空腹時の投与は避けさせることが望ましい。",
+        "他の消炎鎮痛剤との併用は避けることが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ポンタール散５０％/672212_1141005B1062_2_05.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "1つのXMLにポンタール散50%と細粒98.5%が入っている。含量は散50%（CompositionForBrand ref=BRD_Drug1）の「1g中 日局　メフェナム酸 500mg」を使った。",
+    "対象「幼小児」に年齢の数値の境界がないため min/max は null。",
+    "1回6.5mg/kg は「標準用量」の記載（範囲の記載はない）。",
+    "「原則1日2回までとし」から divisions の max を2にした（「原則」の記載）。",
+    "「1日最大1500mgを限度」は「成人に投与する場合は」の記載のため小児の上限には入れていない。小児の1回量・1日量の上限の記載はない。",
+    "「インフルエンザに伴う発熱に対しては、原則として本剤を投与しないこと」は原則の記載で、投与しない条件として contraindications_peds に入れた。",
+    "手術後及び外傷後の炎症及び腫脹の緩解、下記疾患の消炎、鎮痛、解熱（変形性関節症など）は成人の用量のみの記載のため entry にしていない。"
+  ]
+}

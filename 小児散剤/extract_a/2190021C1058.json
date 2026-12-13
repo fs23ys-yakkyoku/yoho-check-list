@@ -1,0 +1,40 @@
+{
+  "yj_code": "2190021C1058",
+  "product_name": "ニセルゴリン細粒1％「サワイ」",
+  "ingredient": "ニセルゴリン",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局ニセルゴリン 10mg"
+  },
+  "strength_basis": "ニセルゴリンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "脳梗塞後遺症に伴う慢性脳循環障害による意欲低下の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ニセルゴリンとして、通常成人1日量15mgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニセルゴリン細粒１％「サワイ」/300119_2190021C1058_1_05.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに錠5mgと細粒（散）1%が入っている。含量は CompositionForBrand（BRD_Drug2＝ニセルゴリン細粒1％「サワイ」／2190021C1058）の記載を使った。"
+  ]
+}

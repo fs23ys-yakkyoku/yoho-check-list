@@ -1,0 +1,40 @@
+{
+  "yj_code": "8114004C4024",
+  "product_name": "モルヒネ硫酸塩水和物徐放細粒分包30mg「フジモト」",
+  "ingredient": "モルヒネ硫酸塩水和物",
+  "strength": {
+    "value": 60,
+    "unit": "mg_per_g",
+    "source_text": "1g中 モルヒネ硫酸塩水和物 60mg ／ 1包（0.5g）中 モルヒネ硫酸塩水和物 30mg"
+  },
+  "strength_basis": "モルヒネ硫酸塩水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "激しい疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "モルヒネ硫酸塩水和物として、通常、成人1日20～120mgを2回に分割経口投与する。なお、初回量は10mgとすることが望ましい。症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/モルヒネ硫酸塩水和物徐放細粒分包１０ｍｇ「フジモト」/670142_8114004C3028_1_05.xml",
+    "revision": "2026-08"
+  },
+  "unclear": [
+    "1つのXMLに分包10mgと分包30mgが入っている。組成は CompositionForBrand ref=BRD_Drug2（モルヒネ硫酸塩水和物徐放細粒分包30mg「フジモト」）の記載を使った（1gあたりの量が組成に書かれているので計算はしていない）。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ。「初回量は10mgとすることが望ましい」も成人の用量に続く記載）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

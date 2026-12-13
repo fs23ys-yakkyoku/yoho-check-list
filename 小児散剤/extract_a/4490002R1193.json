@@ -1,0 +1,74 @@
+{
+  "yj_code": "4490002R1193",
+  "product_name": "トラニラストDS5%「CH」",
+  "ingredient": "トラニラスト",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 トラニラスト 50mg"
+  },
+  "strength_basis": "トラニラストとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕",
+        "original_text": "気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分け、用時懸濁して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1日量0.1g/kg（トラニラストとして5mg/kg）"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はPDFにない（9.特定の背景を有する患者に関する注意は 9.1・9.2・9.3・9.5・9.6・9.8 のみ）。",
+      "source_quotes": [
+        "〈トラニラストDS5%「CH」〉通常、小児には1日量0.1g/kg（トラニラストとして5mg/kg）を3回に分け、用時懸濁して経口投与する。ただし、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/450064_4490002M1439_2_07.pdf",
+    "revision": "2024-09"
+  },
+  "unclear": [
+    "この商品にはXMLがないため、ユーザーが送った添付文書PDF（450064_4490002M1439_2_07.pdf、2026-12-13、ユーザー指示「なかったXMLはPDFでもいいの？」）だけを根拠にした。XMLではない。PDFの文字は pdftotext で読み、組成・用法及び用量・小児等の数字はページの画像でも確かめた。",
+    "このPDFはトラニラストカプセル100mg「CH」と本剤の共通の添付文書（ファイル名はカプセルのYJコード 4490002M1439）。用法及び用量は〈トラニラストDS5%「CH」〉の記載、組成はDS5%の列を使った。",
+    "対象「小児」に年齢の数値の境界がない。",
+    "用量は製剤量（0.1g/kg）と成分量（5mg/kg）の併記のため成分量を書いた。",
+    "効能ごとの用量の区別はなく、4つの効能に共通の用量として1つの entry にした。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "yj_code": "2190046B1028",
+  "product_name": "ビルタサ懸濁用散分包8.4g",
+  "ingredient": "パチロマーソルビテクスカルシウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中、パチロマーソルビテクスカルシウムをパチロマーとして 8.4g含有する"
+  },
+  "strength_basis": "パチロマーとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、パチロマーとして8.4gを開始用量とし、水で懸濁して、1日1回経口投与する。以後、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回25.2gとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビルタサ懸濁用散分包８．４ｇ/380077_2190046B1028_1_03.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "組成は1包中の量（パチロマーとして8.4g）のみで、1包の重さが書かれていないため、1gあたりの含量を計算できず strength.value は null にした。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「以後、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回25.2gとする」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌（過敏症の既往歴、腸閉塞の患者）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

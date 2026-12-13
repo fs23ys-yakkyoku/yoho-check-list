@@ -1,0 +1,74 @@
+{
+  "yj_code": "2344009C1055",
+  "product_name": "マグミット細粒83%",
+  "ingredient": "酸化マグネシウム",
+  "strength": {
+    "value": 833,
+    "unit": "mg_per_g",
+    "source_text": "本剤1g中 日局酸化マグネシウム 833mg"
+  },
+  "strength_basis": "酸化マグネシウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "便秘症（緩下剤として使用する場合）",
+        "original_text": "便秘症"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 80,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "食後の2回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 12,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "1歳以上の小児",
+          "text": "通常、1歳以上の小児には酸化マグネシウムとして、1日20～80mg/kgを食後の2回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態に応じて適宜増減すること",
+      "peds_notes": "開始用量の目安：小児は1日40mg/kgを開始用量の目安とし、患者の状態に応じて適宜増減する（用法及び用量に関連する注意）。小児等：低出生体重児、新生児、乳児を対象とした臨床試験は実施していない。重要な基本的注意：高マグネシウム血症があらわれることがある（特に便秘症の患者では、腎機能が正常な場合や通常用量以下の投与であっても重篤な転帰の報告がある）。必要最小限の使用にとどめる。",
+      "source_quotes": [
+        "小児 〈緩下剤として使用する場合〉通常、1歳以上の小児には酸化マグネシウムとして、1日20～80mg/kgを食後の2回に分割経口投与する。",
+        "〈緩下剤として使用する場合〉小児は1日40mg/kgを開始用量の目安とし、患者の状態に応じて適宜増減すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/マグミット細粒８３％/731040_2344009C1055_4_04.xml",
+    "revision": "2025-08"
+  },
+  "unclear": [
+    "小児の用量は緩下剤（便秘症）だけに書かれている。制酸剤・尿路蓚酸カルシウム結石の発生予防は成人の量のみのため entry にしていない。",
+    "adjust：用法及び用量の「なお、いずれの場合も年齢、症状により適宜増減する。」は「成人」の欄の最後にあり、小児の欄にはない。小児については用法及び用量に関連する注意の「患者の状態に応じて適宜増減すること」を adjust に入れた。",
+    "開始用量の目安（1日40mg/kg）は用法及び用量に関連する注意の記載で、初回量・維持量として分けて書かれてはいないため、entry を分けず dose_stage は null にし、peds_notes に書いた。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。",
+    "1歳未満について「投与しない」との記載はない（小児の用量の対象が「1歳以上の小児」）。低出生体重児、新生児、乳児は臨床試験を実施していないとの記載のみ。"
+  ]
+}

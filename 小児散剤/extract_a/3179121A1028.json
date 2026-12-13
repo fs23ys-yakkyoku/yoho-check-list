@@ -1,0 +1,40 @@
+{
+  "yj_code": "3179121A1028",
+  "product_name": "調剤用パンビタン末",
+  "ingredient": "レチノールパルミチン酸エステル、エルゴカルシフェロール、トコフェロール酢酸エステル、チアミン硝化物、リボフラビン、ピリドキシン塩酸塩、シアノコバラミン、アスコルビン酸、ニコチン酸アミド、葉酸、パントテン酸カルシウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中：レチノールパルミチン酸エステル　2,500IU、エルゴカルシフェロール　200IU、トコフェロール酢酸エステル　1.1mg、チアミン硝化物　1mg、リボフラビン　1.5mg、ピリドキシン塩酸塩　1mg、シアノコバラミン　1μg、アスコルビン酸　37.5mg、ニコチン酸アミド　10mg、葉酸　0.5mg、パントテン酸カルシウム　5mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給 ／ （消耗性疾患、妊産婦、授乳婦など） ／ 効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。ビタミンA、D過剰症を起こしやすい。",
+      "source_quotes": [
+        "通常成人1日1～2gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/調剤用パンビタン末/400061_3179121A1028_2_05.xml",
+    "revision": "2025-09"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人（1日1～2g、製剤量）のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "yj_code": "4419008R1136",
+  "product_name": "クレマスチンDS0.1%「タカタ」",
+  "ingredient": "クレマスチンフマル酸塩",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 クレマスチンフマル酸塩 1.34mg（クレマスチンとして 1mg）"
+  },
+  "strength_basis": "クレマスチンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎 ／ 感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽",
+        "original_text": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎 ／ 感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 0.4,
+            "max": 0.4,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 0.5,
+            "max": 0.5,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 60,
+              "min_inclusive": true,
+              "max": 96,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 0.7,
+            "max": 0.7,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 132,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 1.0,
+            "max": 1.0,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 132,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 1.3,
+            "max": 1.3,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日量を2回に分け、用時溶解して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 12,
+          "min_inclusive": true,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "幼小児",
+          "text": "幼小児に対しては、標準的な用量として下記の1日量を2回に分け、用時溶解して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "幼小児に対する標準的な用量（目安）。1歳未満の乳児に使用する場合には、体重、症状などを考慮して適宜投与量を決める（数値の記載なし）。小児等：乳児、幼児に投与する場合には、観察を十分に行い慎重に投与すること。痙攣、興奮等の中枢神経症状があらわれることがある。",
+      "source_quotes": [
+        "通常、成人は1日量2g（クレマスチンとして2mg）を2回に分け、用時溶解して経口投与する。 ／ 用量は患者の症状、年齢、体重などにより適宜増減することができる。 ／ 幼小児に対しては、標準的な用量として下記の1日量を2回に分け、用時溶解して経口投与する。（表）年齢｜幼小児の1日用量：1歳以上3歳未満｜0.4g、3歳以上5歳未満｜0.5g、5歳以上8歳未満｜0.7g、8歳以上11歳未満｜1.0g、11歳以上15歳未満｜1.3g ／ なお、1歳未満の乳児に使用する場合には、体重、症状などを考慮して適宜投与量を決める。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クレマスチンＤＳ０．１％「タカタ」/400186_4419008R1136_1_02.xml",
+    "revision": "2024-01"
+  },
+  "unclear": [
+    "表の用量は製剤量（g）だけで書かれ、成分量の併記はないため basis を「製剤量」にして原文の数値を書いた。",
+    "1歳未満の乳児は「体重、症状などを考慮して適宜投与量を決める」とあるだけで数値の記載はない。15歳以上の幼小児の量の記載はない。",
+    "対象「幼小児」は表の年齢（1歳以上15歳未満）を age_weight_conditions の範囲にした。",
+    "1回量・1日量の上限の記載はない。",
+    "「用量は患者の症状、年齢、体重などにより適宜増減することができる」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

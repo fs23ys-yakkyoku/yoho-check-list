@@ -1,0 +1,39 @@
+{
+  "yj_code": "1179045C1027",
+  "product_name": "アリピプラゾール細粒1％「タカタ」",
+  "ingredient": "アリピプラゾール",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1 g中アリピプラゾール 10mg"
+  },
+  "strength_basis": "アリピプラゾールとして（用量の記載。組成は「1 g中アリピプラゾール 10mg」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはアリピプラゾールとして1日6～12mgを開始用量、1日6～24mgを維持用量とし、1回又は2回に分けて経口投与する。なお、年齢、症状により適宜増減するが、1日量は30mgを超えないこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アリピプラゾール細粒１％「タカタ」/400186_1179045C1027_1_10.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "用法及び用量はすべての効能で「通常、成人には」の記載のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「年齢、症状により適宜増減」等は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

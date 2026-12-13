@@ -1,0 +1,41 @@
+{
+  "yj_code": "2316017B1041",
+  "product_name": "ビオスリー配合散",
+  "ingredient": "ラクトミン、酪酸菌、糖化菌",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中＊ラクトミン 10mg、1g中＊酪酸菌 50mg、1g中＊糖化菌 50mg ＊ビオスリー配合散1gとビオスリー配合錠2錠及びビオスリー配合OD錠2錠がほぼ等しい生菌数となるように調製している。"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈散〉通常成人1日1.5～3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ビオスリー配合散/480019_2316017B1041_1_08.xml",
+    "revision": "2022-04"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人（散1日1.5～3g）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLに散・錠・OD錠が入っている。〈散〉の記載を使った。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

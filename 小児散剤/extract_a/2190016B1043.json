@@ -1,0 +1,42 @@
+{
+  "yj_code": "2190016B1043",
+  "product_name": "ポリスチレンスルホン酸Ca散96.7％分包5.17g〈ハチ〉",
+  "ingredient": "ポリスチレンスルホン酸カルシウム",
+  "strength": {
+    "value": 967.1179883945841,
+    "unit": "mg_per_g",
+    "source_text": "1包（5.17g）中 日局 ポリスチレンスルホン酸カルシウム 5g"
+  },
+  "strength_basis": "ポリスチレンスルホン酸カルシウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日15.51～31.02g（ポリスチレンスルホン酸カルシウムとして15～30g）を2～3回にわけ、その1回量を水30～50mLを用いて経口投与する。",
+        "なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ポリスチレンスルホン酸Ｃａ散９６．７％分包５．１７ｇ〈ハチ〉/480199_2190016B1043_1_02.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "含量の value は、組成「1包（5.17g）中 ポリスチレンスルホン酸カルシウム 5g」から 5000mg÷5.17 で計算した値（1gあたり約967.1mg。丸めていない）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。製品名の「96.7％」は使っていない。",
+    "「小児等」の項はXMLにない。"
+  ]
+}

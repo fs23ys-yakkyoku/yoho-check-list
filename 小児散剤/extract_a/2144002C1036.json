@@ -1,0 +1,73 @@
+{
+  "yj_code": "2144002C1036",
+  "product_name": "エナラプリルマレイン酸塩細粒1％「アメル」",
+  "ingredient": "エナラプリルマレイン酸塩",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中、日局エナラプリルマレイン酸塩10mgを含有する。"
+  },
+  "strength_basis": "エナラプリルマレイン酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "高血圧症",
+        "original_text": "本態性高血圧症、腎性高血圧症、腎血管性高血圧症、悪性高血圧"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.08,
+        "max": 0.08,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 10,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "小児等に投与する場合には、1日10mgを超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 1,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "生後1ヵ月以上の小児",
+          "text": "通常、生後1ヵ月以上の小児には、エナラプリルマレイン酸塩として0.08mg/kgを1日1回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：低出生体重児、新生児及びeGFRが30mL/min/1.73m2未満の小児等を対象とした臨床試験は実施していない。用法及び用量に関連する注意：小児等に投与する場合には、1日10mgを超えないこと。",
+      "source_quotes": [
+        "〈高血圧症〉通常、成人に対しエナラプリルマレイン酸塩として5～10mgを1日1回経口投与する。なお、年齢、症状により適宜増減する。但し、腎性・腎血管性高血圧症又は悪性高血圧の患者では2.5mgから投与を開始することが望ましい。通常、生後1ヵ月以上の小児には、エナラプリルマレイン酸塩として0.08mg/kgを1日1回経口投与する。なお、年齢、症状により適宜増減する。",
+        "小児等に投与する場合には、1日10mgを超えないこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/エナラプリルマレイン酸塩細粒１％「アメル」/672173_2144002C1036_2_05.xml",
+    "revision": "2025-09"
+  },
+  "unclear": [
+    "小児の量は「0.08mg/kgを1日1回」で、「1回」か「1日」かの言葉はない。1日1回の投与のため1日量として mg_per_kg_day にした（1回量と同じ値）。",
+    "1日の上限10mgは用法及び用量に関連する注意の「小児等に投与する場合には、1日10mgを超えないこと」から入れた。",
+    "対象は「生後1ヵ月以上の小児」で、年齢の上限（成人との境界）の記載はない。生後1ヵ月未満の量の記載はない。",
+    "〈慢性心不全（軽症～中等症）〉は成人の量のみで小児の量の記載がないため entry にしていない。"
+  ]
+}

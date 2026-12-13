@@ -1,0 +1,71 @@
+{
+  "yj_code": "1139001Q1042",
+  "product_name": "ザロンチンシロップ5％",
+  "ingredient": "エトスクシミド",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中エトスクシミド（日局） 50mg"
+  },
+  "strength_basis": "エトスクシミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "定型欠神発作（小発作）、小型（運動）発作",
+        "original_text": "定型欠神発作（小発作） ／ 小型（運動）発作［ミオクロニー発作、失立（無動）発作、点頭てんかん（幼児けい縮発作、BNSけいれん等）］"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 150,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児は1日0.15～0.6gを1～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：混合発作型では、単独投与により大発作の誘発又は増悪を招くことがある。連用中は定期的に肝・腎機能、血液検査を行うことが望ましい。羞明が起こることがあるので、定期的に視力検査を行うことが望ましい。",
+      "source_quotes": [
+        "エトスクシミドとして、通常成人1日0.45～1.0gを2～3回に分割経口投与する。小児は1日0.15～0.6gを1～3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ザロンチンシロップ５％/672212_1139001Q1042_2_02.xml",
+    "revision": "2022-08"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "原文の小児の量「1日0.15～0.6g」は文頭の「エトスクシミドとして」を受ける成分量のg表示と読み、mgに書き直した（150～600mg）。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

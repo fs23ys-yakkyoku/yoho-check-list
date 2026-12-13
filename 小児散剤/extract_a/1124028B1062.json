@@ -1,0 +1,72 @@
+{
+  "yj_code": "1124028B1062",
+  "product_name": "クロルジアゼポキシド散1%「ツルハラ」",
+  "ingredient": "クロルジアゼポキシド",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中クロルジアゼポキシド10mg"
+  },
+  "strength_basis": "クロルジアゼポキシドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "神経症・うつ病・心身症（効能共通）",
+        "original_text": "神経症における不安・緊張・抑うつ ／ うつ病における不安・緊張 ／ 心身症（胃・十二指腸潰瘍、高血圧症）における身体症候並びに不安・緊張・抑うつ"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 4,
+        "text": "2～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "クロルジアゼポキシドとして通常成人1日20～60mgを2～3回に、小児1日10～20mgを2～4回にそれぞれ分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：乳児、幼児において作用が強くあらわれる。重要な基本的注意：連用により薬物依存を生じることがあるので、漫然とした継続投与による長期使用を避けること。",
+      "source_quotes": [
+        "クロルジアゼポキシドとして通常成人1日20～60mgを2～3回に、小児1日10～20mgを2～4回にそれぞれ分割経口投与する。なお、年齢・症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クロルジアゼポキシド散１％「ツルハラ」/460028_1124028B1062_1_08.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "1つのXMLにクロルジアゼポキシド錠5mg「ツルハラ」・クロルジアゼポキシド錠10mg「ツルハラ」・クロルジアゼポキシド散1%「ツルハラ」が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug3）の組成を使った。",
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "用法及び用量は効能の区別なく1つの記載。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

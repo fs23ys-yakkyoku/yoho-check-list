@@ -1,0 +1,40 @@
+{
+  "yj_code": "7990001S3054",
+  "product_name": "D−ソルビトール経口液75%「コーワ」",
+  "ingredient": "D-ソルビトール",
+  "strength": {
+    "value": 750.0,
+    "unit": "mg_per_mL",
+    "source_text": "100mL中 D-ソルビトール 75g"
+  },
+  "strength_basis": "D-ソルビトールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "消化管のX線造影の迅速化 ／ 消化管のX線造影時の便秘の防止 ／ 経口的栄養補給"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈消化管のX線造影の迅速化、消化管のX線造影時の便秘の防止〉X線造影剤に添加して経口投与する。添加量はX線造影剤中の硫酸バリウム100gに対してD-ソルビトールとして10～20g（13～27mL）とする。",
+        "〈経口的栄養補給〉必要量を経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/Ｄ-ソルビトール経口液７５％「コーワ」/270072_7990001S3054_1_04.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "含量の value は、組成「100mL中 D-ソルビトール 75g」から 75,000mg÷100mL で計算した値（1mLあたり750mg）。原文に1mLあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
+    "小児の量の記載がない（成人・小児の区別のない記載：経口的栄養補給は「必要量」、X線造影は硫酸バリウム100gあたりの添加量）ため dose_type は none にした。"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "yj_code": "1132001A1035",
+  "product_name": "アクセノン末",
+  "ingredient": "エトトイン",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中エトトイン 1g"
+  },
+  "strength_basis": "エトトインとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "てんかんのけいれん発作（強直間代発作）",
+        "original_text": "てんかんのけいれん発作 ／ 強直間代発作（全般けいれん発作、大発作）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 500,
+        "max": 1000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 4,
+        "max": 4,
+        "text": "4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には1日0.5～1gを4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "一般に初回より大量投与することは避け、少量より始め、十分な効果が得られるまで漸次増加する。「小児等」の項はXMLにない。重要な基本的注意：連用により、くる病、骨軟化症、歯牙の形成不全の症状があらわれることがあるので、観察を十分に行い、異常があらわれた場合には減量又はビタミンDの投与など適切な処置を行うこと。眼振、構音障害、運動失調、眼筋麻痺等は過量投与の徴候であることが多い。連用中は定期的に肝・腎機能、血液検査、視力検査を行うことが望ましい。",
+      "source_quotes": [
+        "エトトインとして、通常成人1日1～3gを毎食後および就寝前の4回に分割経口投与する。小児には1日0.5～1gを4回に分割経口投与する。一般に初回より大量投与することは避け、少量より始め、十分な効果が得られるまで漸次増加する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アクセノン末/400093_1132001A1035_1_12.xml",
+    "revision": "2022-04"
+  },
+  "unclear": [
+    "原文の小児の量「1日0.5～1g」はエトトインとしてのg表示（文頭の「エトトインとして」を受ける）と読み、mgに書き直した（500～1000mg）。",
+    "含量の value は組成「1g中エトトイン 1g」をmgに書き直した値（1gあたり1,000mg）。",
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

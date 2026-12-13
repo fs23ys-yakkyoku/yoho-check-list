@@ -1,0 +1,73 @@
+{
+  "yj_code": "4490002C1123",
+  "product_name": "リザベン細粒10%",
+  "ingredient": "トラニラスト",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局トラニラスト 100mg"
+  },
+  "strength_basis": "トラニラストとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕",
+        "original_text": "気管支喘息 ／ アレルギー性鼻炎 ／ アトピー性皮膚炎 ／ ケロイド・肥厚性瘢痕"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1日量0.05g/kg（トラニラストとして5mg/kg）"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。臨床成績に小児気管支喘息患者を対象とした国内二重盲検比較試験の記載がある。",
+      "source_quotes": [
+        "〈リザベン細粒10%〉通常、成人には1回1g（トラニラストとして100mg）を1日3回経口投与する。ただし、年齢、症状により適宜増減する。 ／ 通常、小児には1日量0.05g/kg（トラニラストとして5mg/kg）を3回に分けて経口投与する。ただし、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/リザベンドライシロップ５％/230034_4490002C1123_1_09.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がない。",
+    "用量は製剤量（0.05g/kg）と成分量（5mg/kg）の併記のため成分量を書いた。",
+    "効能ごとの用量の区別はなく、4つの効能に共通の用量として1つの entry にした。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。",
+    "1つのXMLにカプセル100mg・細粒10%・ドライシロップ5%が入っている。用法及び用量は〈商品名〉ごとに分かれており、対象商品の記載と、CompositionForBrand の ref で対象商品の組成を使った。"
+  ]
+}

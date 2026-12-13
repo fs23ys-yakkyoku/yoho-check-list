@@ -1,0 +1,40 @@
+{
+  "yj_code": "6221002D1049",
+  "product_name": "ニッパスカルシウム顆粒100%",
+  "ingredient": "パラアミノサリチル酸カルシウム水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "（1g中）日局 パラアミノサリチル酸カルシウム水和物 1g"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "〈適応菌種〉パラアミノサリチル酸に感性の結核菌 〈適応症〉肺結核及びその他の結核症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人には、パラアミノサリチル酸カルシウムとして1日量10～15gを2～3回に分けて経口投与する。年齢、症状により適宜増減する。なお、他の抗結核薬と併用することが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニッパスカルシウム顆粒１００％/400315_6221002D1049_1_07.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児の量の記載がない。用法及び用量は成人（1日量10～15gを2～3回に分けて）のみのため dose_type は none にした。",
+    "用法及び用量の「年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "含量：組成は「パラアミノサリチル酸カルシウム水和物 1g」で、用量の基準「パラアミノサリチル酸カルシウムとして」（水和物の記載なし）と同じ基準の量が組成に書かれていないため、value は null にした（換算していない）。"
+  ]
+}

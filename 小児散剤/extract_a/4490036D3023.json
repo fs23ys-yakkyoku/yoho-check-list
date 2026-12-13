@@ -1,0 +1,126 @@
+{
+  "yj_code": "4490036D3023",
+  "product_name": "オラデオ顆粒分包108mg",
+  "ingredient": "ベロトラルスタット塩酸塩",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中ベロトラルスタット塩酸塩 122.00mg ベロトラルスタットとして 108mg"
+  },
+  "strength_basis": "ベロトラルスタットとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "遺伝性血管性浮腫の急性発作の発症抑制",
+        "original_text": "遺伝性血管性浮腫の急性発作の発症抑制"
+      },
+      "dose_type": "weight_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "weight": {
+              "min": 15,
+              "min_inclusive": true,
+              "max": 24,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 72,
+            "max": 72,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 32,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 96,
+            "max": 96,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 32,
+              "min_inclusive": true,
+              "max": 40,
+              "max_inclusive": false
+            },
+            "per": "dose",
+            "min": 108,
+            "max": 108,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 40,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null
+            },
+            "per": "dose",
+            "min": 132,
+            "max": 132,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回、食後又は食事とともに経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": 144,
+          "max_inclusive": false,
+          "label": "2歳以上12歳未満の小児",
+          "text": "通常、2歳以上12歳未満の小児には"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：臨床試験において3歳未満及び体重15kg未満の幼児に対する使用経験はない。本剤の承認された用法用量は「体重に応じベロトラルスタットとして72mg、96mg、108mg又は132mgを1日1回投与する」である。用法及び用量に関連する注意：本剤とオラデオカプセルの生物学的同等性は示されていないため、互換使用を行わないこと。重要な基本的注意：急性発作の治療を目的に服用しないこと、QT延長を含めた安全性の懸念があることを患者又はその家族に十分に説明する。QT延長のおそれがあるので投与前及び投与中は心電図検査を行うなど患者の状態を十分に確認すること。適用上の注意：顆粒を噛んだり砕いたり溶かしたりせず、本剤1包を服用するよう指導すること。",
+      "source_quotes": [
+        "通常、2歳以上12歳未満の小児には、ベロトラルスタットとして下記の体重別の用量を、1日1回、食後又は食事とともに経口投与する。15kg以上24kg未満：ベロトラルスタットとして72mg 24kg以上32kg未満：ベロトラルスタットとして96mg 32kg以上40kg未満：ベロトラルスタットとして108mg 40kg以上：ベロトラルスタットとして132mg",
+        "本剤とオラデオカプセルの生物学的同等性は示されていないため、互換使用を行わないこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オラデオ顆粒分包１０８ｍｇ/181251_4490036D1020_1_01.xml",
+    "revision": "2026-11"
+  },
+  "unclear": [
+    "1つのXMLに分包72mg・96mg・108mg・132mgの4商品が入っている。用法及び用量は4商品共通の体重別の表で、表は全体を書いた。対象商品（分包108mg）は体重32kg以上40kg未満の1回量に当たる（組成は CompositionForBrand の ref と商品の YJコードで対応させた）。",
+    "組成は「1包中」で1包の重さが書かれていないため、1gあたりの含量を計算できず value は null。",
+    "体重15kg未満の用量は書かれていない。小児等の項に「3歳未満及び体重15kg未満の幼児に対する使用経験はない」とある。",
+    "体重の区分は1回量＝1日量（1日1回）。「適宜増減」の記載はないため adjust は null。上限の記載はない。"
+  ]
+}

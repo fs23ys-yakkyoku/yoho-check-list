@@ -1,0 +1,50 @@
+{
+  "yj_code": "1225003D1031",
+  "product_name": "ロバキシン顆粒90％",
+  "ingredient": "メトカルバモール",
+  "strength": {
+    "value": 900,
+    "unit": "mg_per_g",
+    "source_text": "1g中メトカルバモール900mg"
+  },
+  "strength_basis": "メトカルバモールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "運動器疾患に伴う有痛性痙縮（腰背痛症、頸肩腕症候群、肩関節周囲炎、変形性脊椎症など）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": 60,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、小児は1日体重1kg当たり60mgをこえてはならない。"
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等に対しては治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。用法及び用量：小児は1日体重1kg当たり60mgをこえてはならない（上限のみの記載）。",
+      "source_quotes": [
+        "メトカルバモールとして、通常成人1日1.5～2.25gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。 ／ ただし、小児は1日体重1kg当たり60mgをこえてはならない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロバキシン顆粒９０％/470007_1225003D1031_2_03.xml",
+    "revision": "2020-11"
+  },
+  "unclear": [
+    "小児の量の記載がない。用法及び用量は成人の量（1日1.5～2.25g）のみで、小児については「1日体重1kg当たり60mgをこえてはならない」という上限だけが書かれているため dose_type は none にした。",
+    "要判断：小児の上限（1日60mg/kg）は none の entry の max_dose.per_day_mg_per_kg に入れた。上限だけで用量がない薬をどう扱うか（none のままか、上限の確認だけに使うか）はユーザーの判断が必要。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "yj_code": "2362001D1060",
+  "product_name": "ウルソ顆粒5%",
+  "ingredient": "ウルソデオキシコール酸",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "（1g中）日局 ウルソデオキシコール酸 50mg"
+  },
+  "strength_basis": "ウルソデオキシコール酸として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患における利胆 胆道（胆管・胆のう）系疾患及び胆汁うっ滞を伴う肝疾患 ／ 慢性肝疾患における肝機能の改善 ／ 下記疾患における消化不良 小腸切除後遺症、炎症性小腸疾患 ／ 外殻石灰化を認めないコレステロール系胆石の溶解"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "（利胆・肝機能の改善・消化不良）ウルソデオキシコール酸として、通常、成人1回50mgを1日3回経口投与する。なお、年齢、症状により適宜増減する。",
+        "（外殻石灰化を認めないコレステロール系胆石の溶解）外殻石灰化を認めないコレステロール系胆石の溶解には、ウルソデオキシコール酸として、通常、成人1日600mgを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ウルソ顆粒５％/400315_2362001D1060_2_11.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌（完全胆道閉塞、劇症肝炎）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

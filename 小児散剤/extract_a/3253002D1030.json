@@ -1,0 +1,40 @@
+{
+  "yj_code": "3253002D1030",
+  "product_name": "ESポリタミン配合顆粒",
+  "ingredient": "L-イソロイシン、L-ロイシン、L-リシン塩酸塩、L-メチオニン、L-フェニルアラニン、L-トレオニン、L-トリプトファン、L-バリン、L-アルギニン塩酸塩、L-ヒスチジン塩酸塩水和物、グリシン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "L-イソロイシン 134mg L-ロイシン 152mg L-リシン塩酸塩 168mg L-メチオニン 134mg L-フェニルアラニン 90mg L-トレオニン 90mg L-トリプトファン 46mg L-バリン 134mg L-アルギニン塩酸塩 140mg L-ヒスチジン塩酸塩水和物 70mg グリシン 242mg アミノ酸合計 1400mg 結晶セルロース、トウモロコシデンプン、マクロゴール6000、ヒドロキシプロピルセルロース、亜硫酸水素ナトリウム、タルク、香料 総窒素量 206mg 1包（2g）中"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記状態時のアミノ酸補給 ／ 低蛋白血症、低栄養状態、手術前後"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人1日2～8gを1～3回に分割経口投与する。なお、年齢、症状、体重により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ＥＳポリタミン配合顆粒/111890_3253002D1030_2_04.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量の「年齢、症状、体重により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "yj_code": "2144001C1074",
+  "product_name": "カプトリル細粒5%",
+  "ingredient": "カプトプリル",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "細粒1g中 カプトプリル（日局） 50.0mg"
+  },
+  "strength_basis": "記載どおり（組成は「カプトプリル（日局）50.0mg」。用法及び用量に「○○として」の記載なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "本態性高血圧症 腎性高血圧症 腎血管性高血圧症 悪性高血圧"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日37.5～75mgを3回に分割経口投与する。年齢、症状により適宜増減する。 ／ なお、重症例においても1日最大投与量は150mgまでとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/カプトリル錠１２．５ｍｇ/530258_2144001C1074_3_07.xml",
+    "revision": "2025-09"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに錠12.5mg・錠25mg・細粒5%が入っている。含量は CompositionForBrand（BRD_Drug3＝カプトリル細粒5%／2144001C1074）の「細粒1g中 カプトプリル（日局）50.0mg」を使った。"
+  ]
+}

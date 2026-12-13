@@ -1,0 +1,40 @@
+{
+  "yj_code": "1233001B1025",
+  "product_name": "ワゴスチグミン散（0.5％）",
+  "ingredient": "ネオスチグミン臭化物",
+  "strength": {
+    "value": 5,
+    "unit": "mg_per_g",
+    "source_text": "1g中、ネオスチグミン臭化物 5mgを含有する。"
+  },
+  "strength_basis": "ネオスチグミン臭化物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "重症筋無力症 ／ 消化管機能低下のみられる下記疾患 慢性胃炎、手術後及び分娩後の腸管麻痺、弛緩性便秘症 ／ 手術後及び分娩後における排尿困難"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈重症筋無力症〉通常、成人にはネオスチグミン臭化物として1回15～30mgを1日1～3回経口投与する。 ／ なお、症状により適宜増減する。",
+        "〈消化管機能低下のみられる3疾患並びに手術後及び分娩後における排尿困難〉通常、成人にはネオスチグミン臭化物として1回5～15mgを1日1～3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ワゴスチグミン散（０．５％）/672173_1233001B1025_3_02.xml",
+    "revision": "2022-12"
+  },
+  "unclear": [
+    "小児の量の記載がない（どちらの効能も用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

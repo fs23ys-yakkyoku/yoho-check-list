@@ -1,0 +1,40 @@
+{
+  "yj_code": "2223001B1210",
+  "product_name": "メジコン散10%",
+  "ingredient": "デキストロメトルファン臭化水素酸塩水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 デキストロメトルファン臭化水素酸塩水和物 100mg"
+  },
+  "strength_basis": "デキストロメトルファン臭化水素酸塩水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患に伴う咳嗽 感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル） ／ 気管支造影術および気管支鏡検査時の咳嗽"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはデキストロメトルファン臭化水素酸塩水和物として1回15～30mgを1日1～4回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/メジコン錠１５ｍｇ/343018_2223001B1210_2_04.xml",
+    "revision": "2022-06"
+  },
+  "unclear": [
+    "1つのXMLにメジコン錠15mgとメジコン散10%が入っている。含量は散10%（CompositionForBrand ref=BRD_Drug2）の組成を使った。用法及び用量は剤形の区別なく共通。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

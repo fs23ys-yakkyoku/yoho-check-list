@@ -1,0 +1,39 @@
+{
+  "yj_code": "3999015A1039",
+  "product_name": "ポルトラック原末",
+  "ingredient": "ラクチトール水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中 ラクチトール水和物 6g"
+  },
+  "strength_basis": "ラクチトール水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "非代償性肝硬変に伴う高アンモニア血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはラクチトール水和物として1日量18～36gを3回に分けて用時、水に溶解後経口投与する。なお、本剤の投与により下痢が惹起されることがあるので、初回投与量は1日量18gとして漸増し、便通状態として1日2～3回程度の軟便がみられる量を投与する。ただし、1日量36gを超えないこととする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ポルトラック原末/530263_3999015A1039_1_06.xml",
+    "revision": "2021-05"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
+    "組成は「1包中 ラクチトール水和物 6g」で、1包の重さが書かれていないため1gあたりの量を計算できず、含量の value は null にした。"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "yj_code": "3949101A1149",
+  "product_name": "ウラリット−U配合散",
+  "ingredient": "クエン酸カリウム、クエン酸ナトリウム水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中（乾燥重量として）クエン酸カリウム 463mg、（日局）クエン酸ナトリウム水和物 390mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "痛風並びに高尿酸血症における酸性尿の改善 ／ アシドーシスの改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "痛風並びに高尿酸血症における酸性尿の改善｜ウラリット−U配合散：通常成人1回1gを1日3回経口投与するが、尿検査でpH6.2から6.8の範囲に入るよう投与量を調整する。",
+        "アシドーシスの改善｜ウラリット−U配合散：原則として成人1日量6gを3～4回に分けて経口投与するが、年齢、体重、血液ガス分析結果などから患者の状況に応じ適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ウラリット-Ｕ配合散/530213_3949101A1149_1_05.xml",
+    "revision": "2024-12"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人の量（製剤量 g）のみで、小児用量の記載はないため dose_type は none にした（小児の量の記載がない）。",
+    "「年齢、体重、血液ガス分析結果などから患者の状況に応じ適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに配合散（BRD_Drug1）と配合錠（BRD_Drug2）が入っている。組成は対象商品の CompositionForBrand（BRD_Drug1）を使った。"
+  ]
+}

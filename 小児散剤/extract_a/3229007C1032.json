@@ -1,0 +1,42 @@
+{
+  "yj_code": "3229007C1032",
+  "product_name": "グルコンサンK細粒4mEq/g",
+  "ingredient": "グルコン酸カリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 カリウム 4mEq相当量 グルコン酸カリウム 937mg"
+  },
+  "strength_basis": "カリウム（mEq相当量）として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "低カリウム状態時のカリウム補給。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回カリウム10mEq相当量　1日3～4回経口投与。 ／ 症状により適宜増減する。",
+        "血漿カリウム濃度が3.0～3.5mEq/Lの軽症例：低用量から投与開始することが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/グルコンサンＫ細粒４ｍＥｑ／ｇ/480866_3229007C1032_3_04.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "1つのXMLに錠5mEq・錠2.5mEq・細粒4mEq/gが入っている。含量は細粒4mEq/g（3229007C1032）の組成を使った。",
+    "用量は「カリウム10mEq相当量」とmEqで書かれている。同じ基準の含量は「1g中 カリウム 4mEq相当量」でmgではないため、strength の value は null にした（mEqとmgの換算はしていない）。",
+    "用法及び用量「1回カリウム10mEq相当量　1日3～4回」には成人・小児の区別が書かれていない。小児に使えるとの記載も小児用量の記載もなく、小児等の項は「臨床試験は実施していない」のみのため dose_type は none にした。この用量を小児に当てはめるかはユーザーの判断が必要。",
+    "「症状により適宜増減する」は上記の対象の書かれていない用量に続く記載で、小児用量の entry がないため adjust は null にした。"
+  ]
+}

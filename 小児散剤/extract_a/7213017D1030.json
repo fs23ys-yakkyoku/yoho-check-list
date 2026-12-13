@@ -1,0 +1,39 @@
+{
+  "yj_code": "7213017D1030",
+  "product_name": "バックス発泡顆粒",
+  "ingredient": "炭酸水素ナトリウム、酒石酸",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "本品2.7g中、日局 炭酸水素ナトリウム 1,150mg ／ 本品2.7g中、日局 酒石酸 1,050mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "胃および十二指腸の透視・撮影の造影補助"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：診断上の有益性が危険性を上回ると判断された場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "透視開始に際して、造影剤投与開始直前あるいは投与開始後、年齢、胃内容積の個人差、造影の体位に応じて、約100～400mLの炭酸ガスの発生量に相当する量を、少量の水または、造影剤と共に経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/バックス発泡顆粒/200343_7213017D1030_2_03.xml",
+    "revision": "2023-03"
+  },
+  "unclear": [
+    "小児の量の記載がない（用量は「約100～400mLの炭酸ガスの発生量に相当する量」で、成人・小児の区別も小児の量も書かれていない）ため dose_type は none にした。",
+    "配合剤（炭酸水素ナトリウム・酒石酸）のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。"
+  ]
+}

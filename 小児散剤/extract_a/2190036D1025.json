@@ -1,0 +1,41 @@
+{
+  "yj_code": "2190036D1025",
+  "product_name": "ピートル顆粒分包250mg",
+  "ingredient": "スクロオキシ水酸化鉄",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中鉄として250mgのスクロオキシ水酸化鉄"
+  },
+  "strength_basis": "鉄として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "透析中の慢性腎臓病患者における高リン血症の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、鉄として1回250mgを開始用量とし、1日3回食直前に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日3000mgとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ピートル顆粒分包５００ｍｇ/230034_2190036D1025_1_06.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "1つのXMLに250mg分包と500mg分包の2商品が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug1）の組成を使った。",
+    "組成は1包中の量のみで、1包の重さ（g）が書かれていないため、1gあたりの含量を計算できず strength.value は null にした。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日3000mgとする」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

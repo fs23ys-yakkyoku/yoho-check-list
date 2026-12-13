@@ -1,0 +1,143 @@
+{
+  "yj_code": "3327002Q1062",
+  "product_name": "トランサミンシロップ5%",
+  "ingredient": "トラネキサム酸",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日本薬局方　トラネキサム酸 50mg"
+  },
+  "strength_basis": "トラネキサム酸として",
+  "entries": [
+    {
+      "indication": {
+        "name": "線溶亢進が関与する出血傾向・異常出血、湿疹等・咽頭痛等の症状、口内炎（全効能共通）",
+        "original_text": "全身性線溶亢進が関与すると考えられる出血傾向（白血病、再生不良性貧血、紫斑病等、及び手術中・術後の異常出血） ／ 局所線溶亢進が関与すると考えられる異常出血（肺出血、鼻出血、性器出血、腎出血、前立腺手術中・術後の異常出血） ／ 下記疾患における紅斑・腫脹・そう痒等の症状 湿疹及びその類症、蕁麻疹、薬疹・中毒疹 ／ 下記疾患における咽頭痛・発赤・充血・腫脹等の症状 扁桃炎、咽喉頭炎 ／ 口内炎における口内痛及び口内粘膜アフター"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 24,
+              "max_inclusive": false,
+              "label": "～1歳"
+            },
+            "per": "day",
+            "min": 75,
+            "max": 200,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "2～3歳"
+            },
+            "per": "day",
+            "min": 150,
+            "max": 350,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4～6歳"
+            },
+            "per": "day",
+            "min": 250,
+            "max": 650,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "7～14歳"
+            },
+            "per": "day",
+            "min": 400,
+            "max": 1000,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 180,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "15歳～"
+            },
+            "per": "day",
+            "min": 750,
+            "max": 2000,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "～1歳／2～3歳／4～6歳／7～14歳／15歳～（表の年齢区分）",
+          "text": "トラネキサム酸として通常下記1日量を3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "用法及び用量の表に本剤としての1日量（mL）も併記（～1歳 1.5～4mL、2～3歳 3～7mL、4～6歳 5～13mL、7～14歳 8～20mL、15歳～ 15～40mL）。「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "トラネキサム酸として通常下記1日量を3～4回に分割経口投与する。なお、症状により適宜増減する。（表）年齢｜1日量（mg）｜1日量（mL）：～1歳｜75～200｜1.5～4、2～3歳｜150～350｜3～7、4～6歳｜250～650｜5～13、7～14歳｜400～1,000｜8～20、15歳～｜750～2,000｜15～40"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/トランサミンシロップ５％/650037_3327002Q1062_3_03.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "年齢の表は「～1歳」「2～3歳」「4～6歳」「7～14歳」「15歳～」で、以上・未満の書き方がない。区分が続くように満年齢の整数で読み、「～1歳」＝24か月未満、「2～3歳」＝24か月以上48か月未満、「4～6歳」＝48か月以上84か月未満、「7～14歳」＝84か月以上180か月未満、「15歳～」＝180か月以上とした（band の age の label に原文を書いた）。この読み方の確認が必要。",
+    "「15歳～」の区分は成人量と同じ値（750～2,000mg）で、上の年齢の記載はない。",
+    "1回量・1日量の上限の記載はない。「成人の用量を超えない」の記載もない。",
+    "「小児等」の項はXMLにない。"
+  ]
+}

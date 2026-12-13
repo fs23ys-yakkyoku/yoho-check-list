@@ -1,0 +1,39 @@
+{
+  "yj_code": "3929003C1059",
+  "product_name": "球形吸着炭細粒「マイラン」",
+  "ingredient": "球形吸着炭",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中　球形吸着炭（石油系芳香族由来の球形微粒多孔質炭素を高温にて酸化及び熱処理して得た球形吸着炭） 2.0g"
+  },
+  "strength_basis": "記載どおり（用量・組成とも「○○として」の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/球形吸着炭細粒「マイラン」/730869_3929003C1059_3_02.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "組成は「1包中…2.0g」で、1包の製剤重量と1g中の量の記載がないため strength の value は null にした。",
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。"
+  ]
+}

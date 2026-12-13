@@ -1,0 +1,70 @@
+{
+  "yj_code": "6132006R1093",
+  "product_name": "オラスポア小児用ドライシロップ10％",
+  "ingredient": "セフロキサジン水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中セフロキサジン水和物（日局） 100mg（力価）"
+  },
+  "strength_basis": "セフロキサジン水和物として（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "感染症（効能又は効果のとおり）",
+        "original_text": "〈適応菌種〉 本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、大腸菌、クレブシエラ属、プロテウス・ミラビリス、インフルエンザ菌 〈適応症〉 表在性皮膚感染症、深在性皮膚感染症、咽頭・喉頭炎、扁桃炎、急性気管支炎、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、麦粒腫、中耳炎、猩紅熱"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 30,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割し、用時懸濁して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼小児",
+          "text": "通常、幼小児には体重kg当りセフロキサジン水和物として1日30mg（力価）を"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。用時懸濁。重要な基本的注意：ショックのおそれがあるので十分な問診を行う。耐性菌の発現等を防ぐため、原則として感受性を確認し、必要最小限の期間の投与にとどめる。",
+      "source_quotes": [
+        "通常、幼小児には体重kg当りセフロキサジン水和物として1日30mg（力価）を3回に分割し、用時懸濁して経口投与する。なお、症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オラスポア小児用ドライシロップ１０％/530258_6132006R1093_1_09.xml",
+    "revision": "2021-09"
+  },
+  "unclear": [
+    "対象「幼小児」に年齢の数値の境界がないため min/max は null（一般的な区切りは当てはめていない）。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "yj_code": "7212031B1031",
+  "product_name": "バリテスターA240散",
+  "ingredient": "硫酸バリウム",
+  "strength": {
+    "value": 985,
+    "unit": "mg_per_g",
+    "source_text": "100g中 日局硫酸バリウム98.5g"
+  },
+  "strength_basis": "硫酸バリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "食道・胃・十二指腸二重造影撮影"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "本剤100gに対し水18～26mLを加えて200w/v%～240w/v%の濃度の懸濁液とし、その適量を経口投与する。 ／ 通常成人は下記量を標準とする。（表）検査部位｜検査方法｜硫酸バリウム濃度（w/v%）｜用量（mL）：食道｜二重造影｜200～240｜30～50、胃・十二指腸｜二重造影｜200～240｜200～230"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/バリテスターＡ２４０散/670137_7212031B1031_1_12.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は「通常成人」の標準量のみ）ため dose_type は none にした。",
+    "含量の value は、組成「100g中 日局硫酸バリウム98.5g」から 100gあたりの量を1gあたりに直して計算した値（1gあたり985mg）。原文に1gあたりの記載はない。"
+  ]
+}

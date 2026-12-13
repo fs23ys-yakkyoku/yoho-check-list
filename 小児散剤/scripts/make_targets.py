@@ -11,7 +11,7 @@
 - 漢方エキス製剤（YJコードが 52 で始まる）は対象外（CLAUDE.md 第2章の決定9）。
 - 片方だけ合うもの・迷うものは 判定保留.csv に理由付きで出す。
 """
-import collections, csv, glob, os, re, unicodedata, xml.etree.ElementTree as ET
+import collections, csv, datetime, glob, os, re, sys, unicodedata, xml.etree.ElementTree as ET
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -57,7 +57,7 @@ DECISIONS = decided()
 def form_by_name(code, name):
     """判定保留から「入れる」になった品目の剤形の表示名（品名から）。"""
     b = body(name)
-    for pat, f in [(r'エリキシル|ビスカス|滴|チンキ|リキッド|エンシュア', '内用液'), (r'ＤＳ', 'ドライシロップ'),
+    for pat, f in [(r'エリキシル|ビスカス|滴|チンキ|リキッド|エンシュア', '内用液'), (r'ＤＳ|DS', 'ドライシロップ'), (r'細粒', '細粒'),
                    (r'顆粒|粉末|ミニ', '顆粒'), (r'原末', '原末'), (r'散|末|内用剤|ノスカピン', '散剤')]:
         if re.search(pat, b): return f
     return LETTER.get(code[7], ('その他',))[0]
@@ -134,6 +134,34 @@ USE_FIRST_DOC = {'1139010R1080', '2242001B2327', '2359110B1037', '2359110B2025',
 # 2回目のダウンロードで区別できなかった12品目（2026-12-13 ユーザー決定）：_1_ を使う。ただし版（第N版）が違うものは新しい版を使う。
 # マグミット細粒83%は _4_、クラリチンドライシロップ1%は _3_（_1_ の文書がないため。2026-12-13 ユーザー決定）
 USE_DOC = {'2344009C1055': '2344009C1055_4_04', '4490027R1029': '4490027R1029_3_04'}
+# ユーザーが添付文書PDFを送った7品目（2026-12-13 ユーザー決定。CLAUDE.md 第12章）。
+# XMLが複数あって選べなかった4品目は、送られたPDFと同じ名前のXMLを使う。
+PDF_SAME_NAME = {'1249351B1192': '530090_1249351B1192_1_07.pdf', '2242002B2291': '480199_2242002B2291_1_01.pdf',
+                 '2339106B1097': '270108_2339106B1097_1_10.pdf', '4490026C1080': '530213_4490026C1080_1_04.pdf'}
+# XMLがない3品目は、PDFだけを根拠にする（XMLではない）。値は（PDFのパス、PDFの改訂年月）。
+PDF_ONLY = {'3229003S1039': ('小児散剤/input/pdf/340053_3229003S1039_1_01.pdf', '2009-05'),
+            '4490002R1193': ('小児散剤/input/pdf/450064_4490002M1439_2_07.pdf', '2024-09'),
+            '6132015C1049': ('小児散剤/input/pdf/450064_6132015C1049_2_11.pdf', '2024-09'),
+            '2142004B2163': ('小児散剤/input/pdf/480866_2142004B2163_1_10.pdf', '2024-07'),
+            '2333005B1104': ('小児散剤/input/pdf/730869_2333005B1104_3_05.pdf', '2025-07'),
+            '2222001A1020': ('小児散剤/input/pdf/270108_2222001A1020_8_01.pdf', '2012-04'),
+            '2143006B2046': ('小児散剤/input/pdf/430574_2143006B2046_2_05.pdf', '2009-06'),
+            # PDFは文字を取り出せない。本文はユーザーが貼った同じ名前の .txt。改訂年月は貼られた本文になく、不明。
+            '3140001B3026': ('小児散剤/input/pdf/730119_3140001B3026_1_07.pdf', '不明（本文は同名の.txt。改訂年月の記載なし）')}
+# 統一名収載で、手元のXMLに銘柄がなく、ユーザーがPDFを送った銘柄（2026-12-13）。
+# 薬価基準コード → [(YJコード, 販売名, 製造販売元, PDFの組成で確かめた含量)]。YJコードはPDFのファイル名、販売名・含量はPDFの本文で確認。
+# 統一名収載で銘柄が見つからず、ユーザーが外すと決めたもの（2026-12-13）。
+UNIFIED_EXCLUDE = {'2333004Q1013': '外す：トウヒチンキと同じ矯味剤の扱い（2026-12-13 ユーザー指示）',
+                   '3121001B5015': '外す：1%の製品はない。0.1%「日新」はすでに対象（2026-12-13 ユーザー指示）'}
+UNIFIED_PDF = {'2142004B2015': [('2142004B2163', '10%アプレゾリン散「SUN」', 'サンファーマ株式会社', '1g中ヒドララジン塩酸塩100mg')],
+               '2333005B1015': [('2333005B1104', 'ホミカエキス散「ホエイ」', 'ヴィアトリス製薬合同会社', '1g中ホミカエキス100mg')],
+               '2222001A1012': [('2222001A1020', '「純生」ノスカピン', '小堺製薬株式会社', '1g中ノスカピン1g')],
+               '2143006B2011': [('2143006B2046', 'アポプロン散0.1%', '第一三共株式会社', '散1g中レセルピン1.0mg')],
+               '3140001B3018': [('3140001B3026', 'アスコルビン酸散「マルイシ」20%', '丸石製薬株式会社', '100g中アスコルビン酸20g')]}
+# 統一名収載の銘柄で、薬価基準では判定できないが、ユーザーが確かめたメーカーの販売中止の情報で消すもの（第9章の4。2026-12-13）。
+USER_DISCONTINUED = {'2142004B2163': 'メーカー（サンファーマ）の販売中止の通知。経過措置は2025年3月末まで（2026-12-13 ユーザー確認）',
+                     '2222001A1020': 'メーカー（小堺製薬）の販売中止の通知。経過措置は2020年3月31日まで（2026-12-13 ユーザー確認）',
+                     '3140001B3026': '販売中止。経過措置は2018年3月31日まで（2026-12-13 ユーザー確認）'}
 USE_FIRST_OR_NEWER_ED = {'1139015R1066', '1180107D1115', '1180107D1158', '2190029D1041', '2190029D2048', '2221003B2199',
                          '2242001B2343', '2242002B2305', '2344009C1055', '4490003Q1176', '4490027R1029', '6132002R2032'}
 
@@ -160,6 +188,15 @@ def spec_check(spec, brand, body):
     if not vals:  # 商品名に含量がない（例：アヘン散「タケダ」）→ 本文に「1g中 ○mg」などがあるか
         return '一致（本文で確認）' if any(abs(float(x) - mg) < 1e-9 for x in re.findall(r'(?:1g|1mL)中[^\d]{0,30}?([\d.]+)mg', body)) else '確認できない'
     return '一致' if any(abs(x - mg) < 1e-9 for x in vals) else '不一致'
+
+def parse_limit(x):
+    """「経過措置による使用期限」（例：R9.3.31まで）→ date。空なら None、読めなければ False。"""
+    if x in (None, ''):
+        return None
+    m = re.fullmatch(r'\s*R(\d+)\.(\d+)\.(\d+)まで\s*', str(x))
+    if not m:
+        return False
+    return datetime.date(2018 + int(m.group(1)), int(m.group(2)), int(m.group(3)))
 
 def pick_xml(hits, yj=None):
     """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
@@ -209,6 +246,8 @@ def main():
     assert hdr[1] == '薬価基準収載医薬品コード' and hdr[7] == '品名', hdr
     yakka = [r for r in rows if r[1]]
     codes = {str(r[1]).strip() for r in yakka}
+    assert hdr[13] == '経過措置による使用期限', hdr
+    yrow = {str(r[1]).strip(): r for r in yakka}
 
     aw = openpyxl.load_workbook(ADOPT, read_only=True, data_only=True).worksheets[0]
     ah, *arows = list(aw.iter_rows(values_only=True))
@@ -229,11 +268,20 @@ def main():
             hold.append({**rec, '理由': v}); return
         hits = idx.get(code, [])
         ch, why = pick_xml(hits, code)
-        if not hits:
+        status = None
+        if code in PDF_SAME_NAME:
+            pdf = PDF_SAME_NAME[code]
+            same = [h for h in hits if os.path.basename(h['path']) == pdf[:-4] + '.xml']
+            if len(same) == 1:
+                ch, why, status = same[0], f'ユーザーが送った添付文書PDF（{pdf}、2026-12-13）と同じ名前のXMLを使う', 'PDFで決定'
+        if code in PDF_ONLY and not hits:
+            path, rev = PDF_ONLY[code]
+            ch, why, status = {'path': path, 'rev': rev}, 'XMLなし。ユーザーが送った添付文書PDF（2026-12-13）を根拠にする（XMLではない）', 'PDF'
+        if not hits and not status:
             why = ('XMLなし → 要確認（統一名収載）。アプリの対象から外す（2026-12-13 ユーザー決定）' if src == '統一名収載（メーカー名なし）'
                    else 'XMLなし → ユーザーがPMDAで探して追加する。見つからなければ外す（2026-12-13 ユーザー決定）')
         rec.update({'剤形': v, '添付文書XML': ch['path'] if ch else '', '改訂年月': ch['rev'] if ch else '',
-                    'XML': 'あり' if ch else ('なし' if not hits else '区別できない'), 'XMLの選び方': why})
+                    'XML': status or ('あり' if ch else ('なし' if not hits else '区別できない')), 'XMLの選び方': why})
         if len(hits) > 1:
             dup.append({'YJコード': code, '品名': name, '採用薬': rec['採用薬'], 'XMLの数': len(hits),
                         '候補': ' / '.join(f"{h['path']}（{h['rev']}・{h['no']}）" for h in hits),
@@ -266,13 +314,16 @@ def main():
             (found if ok_name and ok_spec != '不一致' else ng).append((y, h0, ok_name, ok_spec))
         for y, h0, _, ok_spec in found:
             add(y, h0['brand'], u['成分名'], u['規格'], h0['maker'], f"統一名収載の銘柄（薬価基準 {u['YJコード']}）")
+        for y, brand, maker, comp in UNIFIED_PDF.get(u['YJコード'], []):
+            add(y, brand, u['成分名'], u['規格'], maker, f"統一名収載の銘柄（薬価基準 {u['YJコード']}）")
+            found.append((y, {'brand': brand, 'maker': maker}, True, f'一致（PDFの組成「{comp}」で確認）'))
         already = [t for t in targets if t['YJコード'][:9] == u['YJコード'][:9] and t['収載'] != f"統一名収載の銘柄（薬価基準 {u['YJコード']}）"]
         unified_rows.append({'薬価基準コード': u['YJコード'], '品名': u['品名'], '成分名': u['成分名'], '規格': u['規格'],
                              '見つかった銘柄数': len(found),
                              '同じ規格ですでに対象の品目': ' / '.join(f"{t['YJコード']} {t['品名']}（{t['収載']}）" for t in already),
                              '銘柄': ' / '.join(f"{y} {h0['brand']}（{h0['maker']}・規格{s_}）" for y, h0, _, s_ in found),
                              '合わなかった候補': ' / '.join(f"{y} {h0['brand']}（一般名{'○' if a else '×'}・規格{s_}）" for y, h0, a, s_ in ng),
-                             '結果': f'{len(found)}銘柄を対象に加えた' if found else 'XMLに銘柄が見つからない → 要確認（統一名収載）'})
+                             '結果': f'{len(found)}銘柄を対象に加えた' if found else UNIFIED_EXCLUDE.get(u['YJコード'], 'XMLに銘柄が見つからない → 要確認（統一名収載）')})
 
     match = [{'YJコード': t['YJコード'], '品名': t['品名'], '採用薬': t['採用薬'], '結果': t['XML'], '理由': t['XMLの選び方']} for t in targets if t['XML'] != 'あり']
 
@@ -283,7 +334,38 @@ def main():
             if header: wr.writeheader()
             wr.writerows(data)
     key = lambda x: (x['採用薬'] != '○', x['YJコード'])
-    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方'])
+    # 販売中止の薬を消す（第9章の4。2026-12-13 ユーザー指示）。判定は薬価基準のエクセルだけで行う。
+    # 統一名収載の銘柄と採用薬リストだけのコードは、自分のコードが薬価基準にないので、統一名収載のコード（先頭9文字が同じでメーカー名なし）で見る。
+    uni9 = {c[:9]: c for c, r in yrow.items() if not r[8]}
+    today = datetime.date.today()
+    kept, deleted = [], []
+    for t in targets:
+        c = t['YJコード']
+        m = re.search(r'薬価基準 (\w{12})', t['収載'])
+        lc = c if c in yrow else (m.group(1) if m else uni9.get(c[:9]))
+        if c in USER_DISCONTINUED:
+            deleted.append({**t, '削除の理由': '削除（販売中止）：' + USER_DISCONTINUED[c]}); continue
+        if lc not in yrow:
+            deleted.append({**t, '削除の理由': '削除（販売中止）：薬価基準に載っていない'}); continue
+        lim = parse_limit(yrow[lc][13])
+        if lim is False:
+            sys.exit(f'経過措置の書き方が読めない：{c} {yrow[lc][13]!r}')
+        if lim and lim < today:
+            deleted.append({**t, '削除の理由': f'削除（販売中止）：経過措置の期限（{lim}）が過ぎた'}); continue
+        t['経過措置'] = f'{lim.year}年{lim.month}月{lim.day}日まで（{yrow[lc][13]}{"、統一名収載 " + lc if lc != c else ""}）' if lim else ''
+        kept.append(t)
+    targets[:] = kept
+    w('販売中止_削除.csv', sorted(deleted, key=key), ['YJコード', '品名', '採用薬', '収載', '削除の理由'])
+    if deleted:  # 更新履歴（第9章の5）。すでに記録した削除は書かない（回し直しても重複しない）
+        hist = os.path.join(ROOT, '小児散剤', 'review', f'更新履歴_{today:%Y%m%d}.csv')
+        os.makedirs(os.path.dirname(hist), exist_ok=True)
+        old = list(csv.reader(open(hist, encoding='utf-8-sig'))) if os.path.exists(hist) else [['日付', 'YJコード', '品名', '変更']]
+        done = {(r[1], r[3]) for r in old[1:]}
+        new = [[today.isoformat(), d['YJコード'], d['品名'], d['削除の理由']] for d in deleted if (d['YJコード'], d['削除の理由']) not in done]
+        with open(hist, 'w', newline='', encoding='utf-8-sig') as fp:
+            csv.writer(fp).writerows(old + new)
+    print(f'販売中止で消した {len(deleted)} / 経過措置で残した {sum(1 for t in targets if t["経過措置"])}（期限 {sorted({t["経過措置"][:11] for t in targets if t["経過措置"]})}）')
+    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方', '経過措置'])
     w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
     with open(os.path.join(OUT, '対象外_件数.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
         wr = csv.writer(fp); wr.writerow(['区分', '件数']); wr.writerows(out.most_common())
@@ -293,7 +375,7 @@ def main():
             if t['XML'] == 'なし' and t['収載'] == '銘柄別':  # 統一名収載は対象から外した（2026-12-13 ユーザー決定）
                 fp.write(t['YJコード'] + '\r\n')
     match += [{'YJコード': u['薬価基準コード'], '品名': u['品名'], '採用薬': '', '結果': 'なし', '理由': u['結果']}
-              for u in unified_rows if not u['見つかった銘柄数']]
+              for u in unified_rows if not u['見つかった銘柄数'] and u['薬価基準コード'] not in UNIFIED_EXCLUDE]
     w('統一名収載_照合.csv', unified_rows, ['薬価基準コード', '品名', '成分名', '規格', '見つかった銘柄数', '銘柄', '同じ規格ですでに対象の品目', '合わなかった候補', '結果'])
     w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果', '理由'])
     w('xml重複.csv', sorted(dup, key=key), ['YJコード', '品名', '採用薬', 'XMLの数', '候補', '使うXML', '理由'])

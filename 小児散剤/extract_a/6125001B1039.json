@@ -1,0 +1,72 @@
+{
+  "yj_code": "6125001B1039",
+  "product_name": "コリマイシン散200万単位/g",
+  "ingredient": "コリスチンメタンスルホン酸ナトリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 コリスチンメタンスルホン酸ナトリウム 200万単位［66.8mg（力価）］"
+  },
+  "strength_basis": "コリスチンメタンスルホン酸ナトリウムとして（単位）",
+  "entries": [
+    {
+      "indication": {
+        "name": "感染性腸炎",
+        "original_text": "〈適応菌種〉コリスチンに感性の大腸菌、赤痢菌 〈適応症〉感染性腸炎"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300000,
+        "max": 400000,
+        "unit": "単位/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": true,
+        "adult_dose_text": "小児用量は成人量を上限とする",
+        "text": "ただし、小児用量は成人量を上限とする。（成人量：コリスチンメタンスルホン酸ナトリウムとして1回300万～600万単位を1日3～4回）"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には1日30万～40万単位/kgを"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめる。効能に関連する注意：「抗微生物薬適正使用の手引き」を参照し抗菌薬投与の必要性を判断する。",
+      "source_quotes": [
+        "通常、成人にはコリスチンメタンスルホン酸ナトリウムとして1回300万～600万単位を1日3～4回経口投与する。小児には1日30万～40万単位/kgを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。ただし、小児用量は成人量を上限とする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コリマイシン散２００万単位／ｇ/480866_6125001B1039_2_03.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "用量の単位が「単位」（mg でない）。小児量「1日30万～40万単位/kg」を単位のまま min 300000・max 400000、unit「単位/kg」で書いた。dose_type は体重あたり1日量のため mg_per_kg_day にしたが、mg ではないので画面・計算での扱いの確認が必要。",
+    "含量は「200万単位［66.8mg（力価）］」で、用量と同じ基準（単位）の1gあたりの量は200万単位だが、仕様（mg でない含量は null）に従い value は null。mg（力価）への換算はしていない。",
+    "対象「小児」に年齢の数値の境界がないため min/max は null（一般的な区切りは当てはめていない）。",
+    "「小児用量は成人量を上限とする」の成人量は1回300万～600万単位・1日3～4回（1日量の上限の数値は原文に書かれていない）。単位のため per_dose_mg・per_day_mg には入れていない。"
+  ]
+}

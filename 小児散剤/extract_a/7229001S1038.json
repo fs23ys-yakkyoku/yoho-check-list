@@ -1,0 +1,39 @@
+{
+  "yj_code": "7229001S1038",
+  "product_name": "膵外分泌機能検査用PFD内服液500mg",
+  "ingredient": "ベンチロミド",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_mL",
+    "source_text": "1瓶（10mL）中 ベンチロミド 500mg"
+  },
+  "strength_basis": "ベンチロミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "膵外分泌機能検査"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "一般に早朝空腹時に採尿後1回1瓶を200mL以上の水とともに服用する。利尿をはかる目的で服用から約1時間後に最低約200mLの水を飲用させるが、それ以後については水分を自由にとらせてかまわない。 ／ 検査開始より、3時間以上経過した場合の食事は自由にとらせて良い。 ／ 尿は、服用から6時間までの全尿を採尿する。 ／ （成績は服用後6時間までの総尿中のPABA排泄率（%）で表示する。）"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/膵外分泌機能検査用ＰＦＤ内服液５００ｍｇ/530258_7229001S1038_3_02.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "小児の量の記載がない（「1回1瓶」で、成人・小児の区別も小児の量も書かれていない）ため dose_type は none にした。",
+    "含量の value は、組成「1瓶（10mL）中 ベンチロミド 500mg」から 500mg÷10mL で計算した値（1mLあたり50mg）。原文に1mLあたりの記載はない。"
+  ]
+}

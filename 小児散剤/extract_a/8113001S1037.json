@@ -1,0 +1,41 @@
+{
+  "yj_code": "8113001S1037",
+  "product_name": "アヘンチンキ「タケダ」",
+  "ingredient": "アヘンチンキ",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 アヘン末 0.1g（モルヒネ 0.93～1.07w/v%含有）、35vol%エタノール"
+  },
+  "strength_basis": "アヘン末として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制 ／ 激しい疼痛時における鎮痛・鎮静・鎮痙 ／ 激しい咳嗽発作における鎮咳"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。本剤はエタノールを含有している（ジスルフィラム、シアナミド、プロカルバジン塩酸塩は併用禁忌）。",
+      "source_quotes": [
+        "通常、成人には、1回0.5mL、1日1.5mLを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アヘンチンキ「タケダ」/400256_8113001S1037_1_12.xml",
+    "revision": "2024-11"
+  },
+  "unclear": [
+    "含量の value は、組成「1mL中 アヘン末 0.1g」を1mLあたりの mg に直した値（100mg/mL）。用法及び用量は製剤量（mL）だけで書かれている。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。原文の量は source_quotes に残した。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "小児等の「新生児、乳児では低用量から投与を開始するなど…慎重に投与」は量の記載ではないため peds_notes に書いた。"
+  ]
+}

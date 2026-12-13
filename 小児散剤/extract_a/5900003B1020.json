@@ -1,0 +1,42 @@
+{
+  "yj_code": "5900003B1020",
+  "product_name": "ヨクイニンエキス散「コタロー」",
+  "ingredient": "ヨクイニンエキス",
+  "strength": {
+    "value": 333.3333333333333,
+    "unit": "mg_per_g",
+    "source_text": "本剤6.0g中に日局ヨクイニンより抽出した水製乾燥エキス2.0gを含有する。"
+  },
+  "strength_basis": "ヨクイニンエキスとして（日局ヨクイニンより抽出した水製乾燥エキス）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "青年性扁平疣贅、尋常性疣贅。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨクイニンエキスとして、通常成人1日1.0～2.0gを3回に分割経口投与する。（ヨクイニンエキス散「コタロー」は、通常成人1日3.0～6.0gを3回に分割経口投与する）なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ヨクイニンエキス散「コタロー」/270127_5900003B1020_1_16.xml",
+    "revision": null
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "含量の value は、組成「本剤6.0g中に…水製乾燥エキス2.0gを含有する」から 2,000mg÷6.0g で計算した値（1gあたり約333.3mg。丸めていない）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）で組成の記載から計算した。",
+    "XMLの改訂年月は id「前回」の 2023-09（第1版）だけで、「今回」の改訂年月がないため revision は null にした。",
+    "禁忌の項はXMLにない。"
+  ]
+}

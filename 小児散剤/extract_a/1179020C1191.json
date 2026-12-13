@@ -1,0 +1,40 @@
+{
+  "yj_code": "1179020C1191",
+  "product_name": "セレネース細粒1％",
+  "ingredient": "ハロペリドール",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中日局ハロペリドール 10mg"
+  },
+  "strength_basis": "ハロペリドールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症、躁病"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。過量投与：小児では血圧上昇があらわれたとの報告もある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mgから始め、徐々に増量する。 ／ 維持量として1日3～6mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セレネース細粒１％/400093_1179020C1191_1_23.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "用法及び用量は成人（1日0.75～2.25mgから始め、維持量1日3～6mg）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLにセレネース錠0.75mg・1mg・1.5mg・3mgと細粒1％が入っている。組成は CompositionForBrand の ref（BRD_Drug5）で対象商品と照らした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

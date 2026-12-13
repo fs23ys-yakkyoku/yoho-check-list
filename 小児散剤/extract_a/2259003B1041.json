@@ -1,0 +1,39 @@
+{
+  "yj_code": "2259003B1041",
+  "product_name": "イノリン散1%",
+  "ingredient": "トリメトキノール塩酸塩水和物",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日本薬局方 トリメトキノール塩酸塩水和物 10mg"
+  },
+  "strength_basis": "トリメトキノール塩酸塩水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患の気道閉塞性障害に基づく諸症状の緩解 気管支喘息、慢性気管支炎、塵肺症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は1回0.2～0.4g（トリメトキノール塩酸塩水和物として2～4mg）を1日2～3回経口投与する。 ／ 年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/イノリン散１％/530100_2259003B1041_3_01.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "小児の量の記載がない。用法及び用量は成人（1回0.2～0.4g、1日2～3回）のみのため dose_type は none にした。",
+    "用法及び用量の「年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

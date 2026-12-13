@@ -1,0 +1,42 @@
+{
+  "yj_code": "1179038S5027",
+  "product_name": "リスペリドン内用液分包3mg「アメル」",
+  "ingredient": "リスペリドン",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中、日局リスペリドン 1mgを含有する。 1分包（3mL）あたり 3mg"
+  },
+  "strength_basis": "リスペリドンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：〈統合失調症〉13歳未満の小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "統合失調症 ／ 通常、成人にはリスペリドンとして1回1mg（1mL）1日2回より開始し、徐々に増量する。維持量は通常1日2～6mg（2～6mL）を原則として1日2回に分けて経口投与する。なお、年齢、症状により適宜増減する。但し、1日量は12mg（12mL）を超えないこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/リスペリドン内用液分包０．５ｍｇ「アメル」/672173_1179038S1030_2_06.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "1つのXMLにリスペリドン内用液1mg/mL「アメル」、内用液分包0.5mg・1mg・2mg・3mg「アメル」が入っている。対象は分包3mg（CompositionForBrand ref=BRD_Drug5）。",
+    "効能又は効果で分包3mgは「〈分包3mg〉統合失調症」だけで、「小児期の自閉スペクトラム症に伴う易刺激性」の効能は1mg/mL・分包0.5mg・分包1mg・分包2mgだけにある。統合失調症の用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "分包製剤（1分包3mL中リスペリドン3mg）。含量は組成の「1mL中、日局リスペリドン 1mgを含有する。」をそのまま使った。",
+    "XMLのファイル名（672173_1179038S1030_2_06.xml）のYJコードは同じXMLに入っている別の商品（内用液1mg/mL）のもの。"
+  ]
+}

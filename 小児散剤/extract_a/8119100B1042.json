@@ -1,0 +1,40 @@
+{
+  "yj_code": "8119100B1042",
+  "product_name": "ドーフル散「タケダ」",
+  "ingredient": "アヘン末、トコン末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 アヘン末 0.1g、トコン末 0.1g（モルヒネ 0.90～1.10%含有） バレイショデンプン"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "各種呼吸器疾患における鎮咳・去痰 ／ 激しい疼痛時における鎮痛・鎮静 ／ 激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "通常、成人には、1回0.3g、1日1gを経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ドーフル散「タケダ」/400256_8119100B1042_1_13.xml",
+    "revision": "2024-11"
+  },
+  "unclear": [
+    "配合剤（アヘン末・トコン末）のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。用法及び用量は製剤量（g）で書かれている。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

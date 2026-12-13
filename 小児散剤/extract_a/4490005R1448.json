@@ -1,0 +1,70 @@
+{
+  "yj_code": "4490005R1448",
+  "product_name": "オキサトミドDS小児用2％「サワイ」",
+  "ingredient": "オキサトミド",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中 オキサトミド 20mg"
+  },
+  "strength_basis": "オキサトミドとして（組成は「オキサトミド」、塩・水和物・力価の表示なし）",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アトピー性皮膚炎、蕁麻疹、痒疹",
+        "original_text": "気管支喘息 ／ アトピー性皮膚炎 ／ 蕁麻疹 ／ 痒疹"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 0.5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝及び就寝前の1日2回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": 0.75,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、1回最高用量はオキサトミドとして0.75mg/kg（ドライシロップとして37.5mg/kg）を限度とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：過量投与を避けること。幼児（特に2歳以下）において錐体外路症状が発現するおそれがある。",
+      "source_quotes": [
+        "通常、小児には1回オキサトミドとして0.5mg/kg（ドライシロップとして25mg/kg）を用時水で懸濁して、朝及び就寝前の1日2回経口投与する。 ／ なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（ドライシロップとして37.5mg/kg）を限度とする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オキサトミドＤＳ小児用２％「サワイ」/300119_4490005R1448_1_04.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "対象「小児」に年齢の数値の境界がないため min/max は null。",
+    "1回最高用量は体重あたり（0.75mg/kg）の記載のみで、mg の上限や「成人の用量を超えない」の記載はない。"
+  ]
+}

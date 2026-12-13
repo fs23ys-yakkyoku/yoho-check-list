@@ -1,0 +1,119 @@
+{
+  "yj_code": "1180101D1037",
+  "product_name": "小児用ペレックス配合顆粒",
+  "ingredient": "サリチルアミド、アセトアミノフェン、無水カフェイン、クロルフェニラミンマレイン酸塩",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 サリチルアミド 45mg、アセトアミノフェン 25mg、無水カフェイン 5mg、クロルフェニラミンマレイン酸塩 0.5mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "感冒もしくは上気道炎に伴う下記症状の改善及び緩和",
+        "original_text": "感冒もしくは上気道炎に伴う下記症状の改善及び緩和 ／ 鼻汁、鼻閉、咽・喉頭痛、咳、痰、頭痛、関節痛、筋肉痛、発熱"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false,
+              "label": "2～4歳"
+            },
+            "per": "dose",
+            "min": 1,
+            "max": 1,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 60,
+              "min_inclusive": true,
+              "max": 108,
+              "max_inclusive": false,
+              "label": "5～8歳"
+            },
+            "per": "dose",
+            "min": 2,
+            "max": 2,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 108,
+              "min_inclusive": true,
+              "max": 156,
+              "max_inclusive": false,
+              "label": "9～12歳"
+            },
+            "per": "dose",
+            "min": 3,
+            "max": 3,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": 156,
+          "max_inclusive": false,
+          "label": "2～4歳、5～8歳、9～12歳",
+          "text": "通常、1回2～4歳は1g、5～8歳は2g、9～12歳は3gを1日3～4回服用する。"
+        }
+      ],
+      "contraindications_peds": [
+        "小児等（15歳未満の水痘、インフルエンザ患者）：投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。"
+      ],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "小児等：15歳未満の水痘、インフルエンザ患者は投与しないことを原則とする（米国においてサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある）。警告：本剤中のアセトアミノフェンにより重篤な肝障害が発現するおそれがある。アセトアミノフェンを含む他の薬剤（一般用医薬品を含む）との併用を避けること。",
+      "source_quotes": [
+        "通常、1回2～4歳は1g、5～8歳は2g、9～12歳は3gを1日3～4回服用する。 ／ なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/小児用ペレックス配合顆粒/400107_1180101D1037_1_15.xml",
+    "revision": "2026-08"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用量は製剤量（g）の記載のため basis を「製剤量」、unit を「g」にした（1回量）。",
+    "年齢区分「2～4歳」「5～8歳」「9～12歳」を、満年齢として2歳以上5歳未満（24～60か月未満）、5歳以上9歳未満、9歳以上13歳未満と月に直した。原文は「2～4歳」の書き方で、以上・未満の書き分けはない。この読み方でよいかの確認が必要。",
+    "2歳未満と13歳以上の用量は書かれていない（2歳未満は禁忌の記載もない）。",
+    "1回量・1日量の上限の記載はない。",
+    "「15歳未満の水痘、インフルエンザ患者」は「投与しないことを原則とする」の記載で、絶対に投与しない条件ではない。第12章の確認に従い contraindications_peds に入れた。"
+  ]
+}

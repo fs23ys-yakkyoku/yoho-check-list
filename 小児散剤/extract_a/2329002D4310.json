@@ -1,0 +1,40 @@
+{
+  "yj_code": "2329002D4310",
+  "product_name": "アルジオキサ顆粒50%「ツルハラ」",
+  "ingredient": "アルジオキサ",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中 アルジオキサ 500mg"
+  },
+  "strength_basis": "アルジオキサとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "アルジオキサとして、通常成人1日300～400mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アルジオキサ顆粒２５％「ツルハラ」/460028_2329002D3055_1_07.xml",
+    "revision": "2022-07"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに顆粒50%・顆粒25％・錠100mgが入っている。含量は CompositionForBrand ref=BRD_Drug2（アルジオキサ顆粒50%「ツルハラ」）の記載を使った。"
+  ]
+}

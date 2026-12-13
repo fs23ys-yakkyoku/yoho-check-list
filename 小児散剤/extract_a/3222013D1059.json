@@ -1,0 +1,41 @@
+{
+  "yj_code": "3222013D1059",
+  "product_name": "フェロミア顆粒8.3%",
+  "ingredient": "クエン酸第一鉄ナトリウム",
+  "strength": {
+    "value": 83.33333333333334,
+    "unit": "mg_per_g",
+    "source_text": "1.2g中 クエン酸第一鉄ナトリウム 941.8mg（鉄として 100mg）"
+  },
+  "strength_basis": "鉄として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "鉄欠乏性貧血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。重要な基本的注意：本剤投与中は、適宜血液検査を実施し、過量投与にならないよう注意する。",
+      "source_quotes": [
+        "〈フェロミア顆粒8.3%〉通常成人は、鉄として1日100～200mg（1.2～2.4g）を1～2回に分けて食後経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/フェロミア顆粒８．３％/530258_3222013D1059_3_03.xml",
+    "revision": "2025-02"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "含量の value は、組成「1.2g中 クエン酸第一鉄ナトリウム 941.8mg 鉄として 100mg」から 100÷1.2 で計算した値（1gあたり約83.33mg。丸めていない）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。製品名の「8.3%」は使っていない。",
+    "1つのXMLに錠50mgと顆粒8.3%が入っている。含量は CompositionForBrand の ref（BRD_Drug2＝顆粒8.3%）の記載を使った。"
+  ]
+}

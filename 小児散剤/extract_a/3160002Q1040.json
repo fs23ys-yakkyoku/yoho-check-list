@@ -1,0 +1,124 @@
+{
+  "yj_code": "3160002Q1040",
+  "product_name": "ケイツーシロップ0.2%",
+  "ingredient": "メナテトレノン",
+  "strength": {
+    "value": 2,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　メナテトレノン 2mg"
+  },
+  "strength_basis": "メナテトレノンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "新生児出血症及び新生児低プロトロンビン血症の治療",
+        "original_text": "新生児出血症及び新生児低プロトロンビン血症の治療"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "通常1日1回"
+      },
+      "max_dose": {
+        "per_dose_mg": 6,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、症状に応じて3mL（メナテトレノンとして6mg）まで増量する。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "新生児",
+          "text": "新生児出血症及び新生児低プロトロンビン血症の治療（効能又は効果）"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "効能又は効果に関連する注意：治療の適用対象は、例えばトロンボテスト値20%以下又はヘパプラスチンテスト値30%以下の症例をいう。小児等（低出生体重児）：低出生体重児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈新生児出血症及び新生児低プロトロンビン血症の治療〉通常1日1回、1mL（メナテトレノンとして2mg）を経口投与する。なお、症状に応じて3mL（メナテトレノンとして6mg）まで増量する。",
+        "治療の適用対象は、例えばトロンボテスト値20%以下又はヘパプラスチンテスト値30%以下の症例をいう。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "新生児・乳児ビタミンK欠乏性出血症の予防",
+        "original_text": "新生児・乳児ビタミンK欠乏性出血症の予防"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "出生後、哺乳が確立したことを確かめてから1回、2回目として生後1週間又は産科退院時のいずれか早い時期、3回目として生後1ヵ月時にそれぞれ1回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "新生児・乳児",
+          "text": "新生児・乳児ビタミンK欠乏性出血症の予防（効能又は効果）"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "用法及び用量に関連する注意：1ヵ月健診時にビタミンK欠乏が想定される症例では、生後1ヵ月を超えて投与を継続すること等を考慮する。保険給付上の注意：「新生児・乳児ビタミンK欠乏性出血症の予防」の目的で使用した場合には、保険給付の対象とはならない。小児等（低出生体重児）：低出生体重児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈新生児・乳児ビタミンK欠乏性出血症の予防〉通常、出生後、哺乳が確立したことを確かめてから、1回1mL（メナテトレノンとして2mg）を経口投与する。その後、2回目として生後1週間又は産科退院時のいずれか早い時期、3回目として生後1ヵ月時にそれぞれ1回1mLを経口投与する。",
+        "〈新生児・乳児ビタミンK欠乏性出血症の予防〉1ヵ月健診時にビタミンK欠乏が想定される症例では、生後1ヵ月を超えて投与を継続すること等を考慮する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ケイツーシロップ０．２％/530258_3160002Q1040_3_02.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "用法及び用量の文に対象年齢の語はなく、効能又は効果の名称の「新生児」「新生児・乳児」を age_weight_conditions の label にした。数値の境界はないため min/max は null。",
+    "用量は製剤量（1mL・3mL）と成分量（メナテトレノンとして2mg・6mg）の併記のため成分量を書いた。",
+    "治療の「3mL（メナテトレノンとして6mg）まで増量する」は、用法及び用量の文だけでは1回量か1日量か書かれていない（1日1回投与）。薬物動態の項の注記「本剤の承認された用量は、新生児出血症及び新生児低プロトロンビン血症の治療においては1回2～6mg」から per_dose_mg に6を入れた。per_day_mg は null。",
+    "予防は1日あたりの回数ではなく、出生後・生後1週間又は産科退院時・生後1ヵ月時の計3回の投与のため divisions の min/max は null にして text に書いた。",
+    "「適宜増減」の記載はないため adjust は null。"
+  ]
+}

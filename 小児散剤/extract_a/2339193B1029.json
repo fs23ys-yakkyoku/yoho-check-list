@@ -1,0 +1,131 @@
+{
+  "yj_code": "2339193B1029",
+  "product_name": "YM散「イセイ」",
+  "ingredient": "ジアスターゼ、サナルミン、ビオヂアスターゼ、ウイキョウ末、合成ケイ酸アルミニウム、炭酸水素ナトリウム、沈降炭酸カルシウム、カンゾウ末、ケイヒ末、ショウキョウ末、オウレン末、チョウジ末、サンショウ末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.3g中 日局 ジアスターゼ 0.07g、サナルミン 0.24g、ビオヂアスターゼ 0.03g、日局 ウイキョウ末 0.02g、日局 合成ケイ酸アルミニウム 0.16g、日局 炭酸水素ナトリウム 0.3g、日局 沈降炭酸カルシウム 0.2g、日局 カンゾウ末 0.118g、日局 ケイヒ末 0.0745g、日局 ショウキョウ末 0.0245g、日局 オウレン末 0.05g、日局 チョウジ末 0.01g、日局 サンショウ末 0.001g、l－メントール"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善",
+        "original_text": "下記消化器症状の改善 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "7歳以上～15歳未満"
+            },
+            "per": "dose",
+            "min": 0.65,
+            "max": 0.65,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4歳以上～7歳未満"
+            },
+            "per": "dose",
+            "min": 0.43333333333333335,
+            "max": 0.43333333333333335,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "2歳以上～4歳未満"
+            },
+            "per": "dose",
+            "min": 0.21666666666666667,
+            "max": 0.21666666666666667,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 24,
+              "max_inclusive": false,
+              "label": "2歳未満"
+            },
+            "per": "dose",
+            "min": 0.13,
+            "max": 0.13,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "小児の投与回数は書かれていない（成人は「1日3回、1回約1.3gずつ食後に経口投与する」）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "7歳以上～15歳未満／4歳以上～7歳未満／2歳以上～4歳未満／2歳未満",
+          "text": "通常成人は1日3回、1回約1.3gずつ食後に経口投与する。7歳以上～15歳未満は成人の1／2量 4歳以上～7歳未満は成人の1／3量 2歳以上～4歳未満は成人の1／6量 2歳未満は成人の1／10量"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人は1日3回、1回約1.3gずつ食後に経口投与する。7歳以上～15歳未満は成人の1／2量 4歳以上～7歳未満は成人の1／3量 2歳以上～4歳未満は成人の1／6量 2歳未満は成人の1／10量"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ＹＭ散「イセイ」/130107_2339193B1029_1_09.xml",
+    "revision": "2024-01"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。用量は製剤量（g）で書かれているので basis を「製剤量」にした。",
+    "小児の量は「成人の1／2量」「1／3量」「1／6量」「1／10量」と成人量との比で書かれている。成人の1回量「約1.3g」に比を掛けた値を1回量として入れた（1.3×1/2=0.65g、1.3×1/3=0.4333…g、1.3×1/6=0.2166…g、1.3×1/10=0.13g。丸めていない）。",
+    "成人量は「約1.3g」と「約」がついている。決まった量として扱って比を掛けた（ユーザーの確認が必要）。",
+    "小児の記載は比だけで、1回量の比か1日量の比か、1日の投与回数（成人は1日3回）が小児にも当てはまるかは書かれていない。divisions の回数は null にした。",
+    "年齢は原文の「以上」「未満」どおりにした（「2歳未満」は下限なし）。",
+    "「適宜増減」の記載はないため adjust は null。1回量・1日量の上限の記載はない。"
+  ]
+}

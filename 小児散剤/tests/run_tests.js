@@ -52,7 +52,13 @@ for (const c of exp.cases) {
   const name = `${c.yj} ${c.ind || ''} ${c.grp || ''} ${c.dt || ''} ${c.type} 体重${c.w}kg ${c.age}か月`.replace(/\s+/g, ' ');
   if (!d) { rec(c.yj, false, `${name}：データがない`); continue; }
   let ents = (d.entries || []).filter((e) => (c.type === 'none' ? e.dose_type === 'none' || !e.dose : e.dose_type === c.type));
-  if (c.ind) ents = ents.filter((e) => ((e.indication && e.indication.name) || '').includes(c.ind));
+  if (c.ind) {
+    const nm = (e) => (e.indication && e.indication.name) || '';
+    // 効能名がちょうど同じ entry があればそれを使う（「単純疱疹」と「…（単純疱疹）の発症抑制」を区別する）
+    ents = ents.some((e) => nm(e) === c.ind) ? ents.filter((e) => nm(e) === c.ind) : ents.filter((e) => nm(e).includes(c.ind));
+  }
+  // 同じ効能・同じ型で量だけが違う entry（例：通常量と「重症の場合」）は、dose の min で選ぶ
+  if (c.doseMin != null) ents = ents.filter((e) => e.dose && e.dose.min === c.doseMin);
   if (c.grp) ents = ents.filter((e) => label(e).includes(c.grp));
   if (c.dt) ents = ents.filter((e) => e.dose_stage === c.dt);
   if (!ents.length) { rec(c.yj, false, `${name}：当てはまる entry がない`); continue; }
@@ -73,6 +79,18 @@ for (const c of exp.cases) {
     const j = C.judge(r, { value: v, unit, per }, d.strength);
     rec(c.yj, j && j.status === want, `${name}：処方 ${v}${unit || '(単位なし)'}/${per === 'day' ? '日' : '回'} 判定 期待 ${want}／結果 ${j && j.status}`);
   }
+  // 1日の回数・日数つき（judgeRx）
+  const e0 = ents[rs.indexOf(r)];
+  for (const [v, unit, per, times, days, wMain, wOther, wNote, wTotal, wErr, wCap] of c.rx2 || []) {
+    const x = C.judgeRx(r, { value: v, unit, per, times, days }, d.strength, e0);
+    const nm2 = `${name}：処方 ${v}${unit}/${per === 'day' ? '日' : '回'} 1日${times}回 ${days}日分`;
+    rec(c.yj, x.main && x.main.status === wMain, `${nm2} 判定 期待 ${wMain}／結果 ${x.main && x.main.status}`);
+    rec(c.yj, (x.other ? x.other.status : null) === wOther, `${nm2} もう一方 期待 ${wOther}／結果 ${x.other && x.other.status}`);
+    rec(c.yj, !!x.timesNote === wNote, `${nm2} 分割回数の警告 期待 ${wNote}／結果 ${!!x.timesNote}`);
+    rec(c.yj, wTotal === null ? x.total == null : x.total != null && near(x.total.mg, wTotal), `${nm2} 総量 期待 ${wTotal}／結果 ${x.total && x.total.mg}`);
+    rec(c.yj, x.errors.length === wErr, `${nm2} 入力エラー 期待 ${wErr}／結果 ${x.errors.length}`);
+    if (wCap != null) { const n = ((x.other && x.other.capOver) || []).length; rec(c.yj, n === wCap, `${nm2} もう一方の上限超え 期待 ${wCap}／結果 ${n}`); }
+  }
 }
 
 // ありえない入力（どの薬でも計算しない）
@@ -80,6 +98,39 @@ const anyEntry = { dose_type: 'mg_per_kg_day', dose: { basis: '成分量', per: 
 for (const [w, a] of exp.invalid_inputs) {
   const r = C.calcEntry(anyEntry, { value: 100, unit: 'mg_per_g' }, w, a);
   rec('（入力）', r.status === 'error', `体重${w} 年齢${a}か月：エラーにならない`);
+}
+
+// 判定の言い方（2026-12-14 ユーザーの指示）：「上限超え」は添付文書の上限だけ。用量範囲とのずれは割合で出す。
+{
+  const one = { perDay: { min: 70, max: 70 }, perDose: null, caps: [{ per: 'day', mg: 100, label: '1日 10mg/kg' }] };
+  const a = C.judgeMg(one, 72.1, 'day');
+  rec('（判定の言い方）', a.status === 'above' && a.text === '添付文書の通常量の 103%' && a.capOver.length === 0, `1つの値 70mg に 72.1mg：${a.status} ${a.text}`);
+  const b = C.judgeMg(one, 70, 'day');
+  rec('（判定の言い方）', b.status === 'in' && b.text === '添付文書の通常量どおり', `1つの値 70mg に 70mg：${b.text}`);
+  const c = C.judgeMg(one, 70.2, 'day');
+  rec('（判定の言い方）', c.text === '添付文書の通常量の 100.3%', `100% 近くは小数第1位：${c.text}`);
+  const d = C.judgeMg(one, 120, 'day');
+  rec('（判定の言い方）', d.capOver.length === 1 && !/上限/.test(d.text), `上限超えは capOver だけ：${d.text}`);
+  const rg = { perDay: { min: 300, max: 600 }, caps: [] };
+  rec('（判定の言い方）', C.judgeMg(rg, 450, 'day').text === '用量範囲内', '範囲の中');
+  rec('（判定の言い方）', C.judgeMg(rg, 240, 'day').text === '用量範囲より少ない（範囲の最小量の 80%）', '範囲より少ない');
+  rec('（判定の言い方）', C.judgeMg(rg, 720, 'day').text === '用量範囲より多い（範囲の最大量の 120%）', '範囲より多い');
+}
+
+// 生年月日から年齢（2026-12-14 ユーザーの指示）
+{
+  const T = '（生年月日）';
+  const P = (x) => C.parseDate(x);
+  const eq = (a, y, m, d) => a && a.y === y && a.m === m && a.d === d;
+  rec(T, eq(P('2020/4/15'), 2020, 4, 15) && eq(P('２０２０－０４－１５'), 2020, 4, 15) && eq(P('20200415'), 2020, 4, 15) && eq(P('2020年4月15日'), 2020, 4, 15), '西暦の書き方');
+  rec(T, eq(P('R2.4.15'), 2020, 4, 15) && eq(P('令和2年4月15日'), 2020, 4, 15) && eq(P('r2/4/15'), 2020, 4, 15) && eq(P('H31.4.30'), 2019, 4, 30) && eq(P('R元.5.1'), 2019, 5, 1), '和暦の書き方');
+  rec(T, !!P('R1.4.30').error && !!P('H31.5.1').error && !!P('2021/2/29').error && !!P('2020/13/1').error && !!P('あいう').error, 'ない日・元号の外は誤り');
+  const A = (b, base) => C.ageFromBirth(P(b), P(base));
+  rec(T, A('2019/12/14', '2026/12/14').months === 84, '誕生日の当日に7歳（84か月）');
+  rec(T, A('2019/12/15', '2026/12/14').months === 83 && A('2019/12/15', '2026/12/14').nextBirthdayDays === 1, '誕生日の前日は6歳11か月、あと1日');
+  rec(T, A('2026/1/31', '2026/2/28').months === 0 && A('2026/1/31', '2026/3/1').months === 1, '1/31生まれは3/1に1か月');
+  rec(T, A('2020/2/29', '2025/2/28').years === 4 && A('2020/2/29', '2025/3/1').years === 5, '2/29生まれは平年の3/1に年をとる');
+  rec(T, !!A('2027/1/1', '2026/12/14').error, '基準日より後の生年月日は誤り');
 }
 
 let fail = 0;
