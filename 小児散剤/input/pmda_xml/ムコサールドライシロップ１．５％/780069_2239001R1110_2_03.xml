@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2239001-S0004" referenceOfPrecautionsForHandling="2239001-T0004" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2239001R1110_2_03</PackageInsertNo>
+  <CompanyIdentifier>780069</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872239</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">気道潤滑去痰剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ムコサールドライシロップ1.5%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2239001R1110</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Mucosal Dry Syrup</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>むこさーるどらいしろっぷ1.5%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX02036</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1998-10</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アンブロキソール塩酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中アンブロキソール塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">15mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">エリスリトール、ヒドロキシプロピルセルロース、アスパルテーム（L-フェニルアラニン化合物）、グリチルリチン酸モノアンモニウム、フマル酸一ナトリウム、安息香酸ナトリウム、香料（ヨーグルトフレーバー）、含水二酸化ケイ素</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">ドライシロップ剤</Lang>
+            </Formulation>
+            <Odor>
+              <Lang xml:lang="ja">ヨーグルトようのにおい</Lang>
+            </Odor>
+            <Taste>
+              <Lang xml:lang="ja">味は甘い</Lang>
+            </Taste>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～微黄色の粒状または粉末</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患の去痰</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">急性気管支炎、気管支喘息</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、幼・小児に1日0.06g/kg（アンブロキソール塩酸塩として0.9mg/kg）を3回に分け、用時溶解して経口投与する。<?enter?>なお、年齢・症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で母乳中へ移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児及び新生児を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230220164308_1">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発疹、顔面浮腫、呼吸困難、血圧低下等があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230220164308_2">
+            <Header>
+              <Lang xml:lang="ja">皮膚粘膜眼症候群（Stevens-Johnson症候群）（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="10%" />
+            <Col width="15%" />
+            <Col width="50%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">胃不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">胃痛、腹部膨満感、腹痛、下痢、嘔気、嘔吐、便秘、食思不振、消化不良（胃部膨満感、胸やけ等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、蕁麻疹様紅斑、そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">血管浮腫（顔面浮腫、眼瞼浮腫、口唇浮腫等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">肝機能障害（AST上昇、ALT上昇等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口内しびれ感、上肢のしびれ感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は錠、液、シロップ及び徐放カプセルの承認時までの臨床試験及び使用成績調査を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男子16名に本剤2g（アンブロキソール塩酸塩として30mg）<CommentRef ref="TBLFN_01" /> を経口投与した時の平均血漿中濃度は、投与約2時間後に最高値60.3ng/mLに達したのち、漸減し、投与30時間後には最高値の約1/20となった<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ムコサールドライシロップ1.5%と標準製剤を、クロスオーバー法によりそれぞれ2g（アンブロキソール塩酸塩として30mg）<CommentRef ref="TBLFN_01" /> 健康成人男子16名に空腹時単回経口投与して血漿中アンブロキソール濃度を測定し、得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）について統計解析を行った結果、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="fig01.gif" />
+          </Graphic>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="40%" />
+              <Col width="30%" />
+              <Col width="30%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ムコサールドライシロップ1.5%、30mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">482.1±157.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">60.3±22.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準製剤（ドライシロップ、30mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">463.6±111.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">56.4±13.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D.、n=16）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度並びにAUC、C<Sub>max</Sub>等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認用量は幼・小児に1日0.06g/kg（アンブロキソール塩酸塩として0.9mg/kg）である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">溶出挙動</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ムコサールドライシロップ1.5%は、日本薬局方外医薬品規格第3部に定められたアンブロキソール塩酸塩ドライシロップの溶出規格に適合していることが確認されている<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">気道、肺においてアンブロキソールは、気道粘膜組織機能を亢進させて、気道液量を増加させるとともに粘液の粘度を低下させ、更に線毛運動の亢進及び肺表面活性物質（肺サーファクタント）の分泌促進により、これらが総合的に作用して粘液の移動を容易にさせ、気道壁の潤滑化と相乗して喀痰喀出効果を高める。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">喀痰喀出効果</Lang>
+      </Header>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">肺表面活性物質の分泌促進作用<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /> （正常ラット、レセルピン処理ラット、未熟ウサギ胎児、病態マウス、珪肺症患者）</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">気道液の分泌促進作用<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /> （病態ウサギ、正常ウサギ）</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">線毛運動亢進作用<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /> （正常ハト、病態ウサギ）</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+      <Detail>
+        <Lang xml:lang="ja">これらが総合的に作用して喀痰喀出効果を示すものと考えられる。この際、肺表面活性物質の役割としては、線毛の存在しない肺胞や呼吸細気管支を含め気道中の粘性物質を排出しやすくするものと考えられている<ReferenceBookRef ref="DOC_11" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アンブロキソール塩酸塩<?enter?>（Ambroxol Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Italic>trans</Italic>-4-［(2-amino-3,5-dibromobenzyl)amino］cyclohexanol hydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>13</Sub>H<Sub>18</Sub>Br<Sub>2</Sub>N<Sub>2</Sub>O・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">414.56</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末で、においはなく、わずかに特異な味がある。<?enter?>メタノールにやや溶けやすく、水又はエタノール（99.5）にやや溶けにくく、酢酸（100）に溶けにくく、ジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約235℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は、湿気を避けて遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100g［瓶、乾燥剤入り］<?enter?>500g［瓶、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：溶出試験</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：肺表面活性物質の生合成および分泌促進作用 (第1報)</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">社内資料：肺表面活性物質の生合成および分泌促進作用 (第2報)</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">宮田 健　他：日薬理誌. 1986;88:57-64</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">千田勝一　他：薬理と治療. 1981;9(2):483-6</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Curti P C：Pneumonologie. 1972;147(1):62-74</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">前多治雄　他：薬理と治療. 1981;9(2):487-90</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Curti P C, et al.：Arzneim-Forsch. 1978;28(5a):922-5</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">社内資料：気道(粘)液及び線毛運動に対する作用</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">長岡 滋　他：薬理と治療. 1981;9(5):1845-54</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">サノフィ株式会社<?enter?>コールセンター　くすり相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒163-1488　東京都新宿区西新宿三丁目20番2号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル 0120-109-905</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">サノフィ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">〒163-1488　東京都新宿区西新宿三丁目20番2号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

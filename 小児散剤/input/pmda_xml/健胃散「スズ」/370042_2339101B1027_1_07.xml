@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2339101-S0001" referenceOfPrecautionsForHandling="2339101-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2339101B1027_1_07</PackageInsertNo>
+  <CompanyIdentifier>370042</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872339</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">健胃消化剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">健胃散「スズ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2339101B1027</YJCode>
+      </BrandCode>
+      <BrandNameInHiragana>
+        <NameInHiragana>けんいさんすず</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>14200AZZ05768000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-05</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">炭酸水素ナトリウム・ニガキ</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20221111201124_1">
+        <Detail>
+          <Lang xml:lang="ja">ナトリウム摂取制限を必要とする患者（高ナトリウム血症、浮腫、妊娠高血圧症候群等）[ナトリウムの貯留増加により、症状が悪化するおそれがある。]<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221111201124_4" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20221111201124_2">
+        <Detail>
+          <Lang xml:lang="ja">ヘキサミン投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>日本薬局方　炭酸水素ナトリウム　700㎎<?enter?>日本薬局方　ニガキ末　　　　　　300㎎</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <ColorTone>
+              <Lang xml:lang="ja">淡黄色</Lang>
+            </ColorTone>
+            <Taste>
+              <Lang xml:lang="ja">味は苦い</Lang>
+            </Taste>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">下記消化器症状の改善<?enter?>食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人1回1g、1日3回経口投与する。なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221111201124_3">
+          <Header>
+            <Lang xml:lang="ja">重篤な消化管潰瘍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">炭酸水素ナトリウムを配合しているため、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221111201124_4">
+          <Header>
+            <Lang xml:lang="ja">心不全の患者、高血圧症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ナトリウム過剰により、これらの症状が悪化するおそれがある。<HeaderRef ref="HDR_PMDA_ContraIndications_20221111201124_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221111201124_5">
+          <Header>
+            <Lang xml:lang="ja">肺機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸性アルカローシスになるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221111201124_6">
+          <Header>
+            <Lang xml:lang="ja">低クロル性アルカローシス等の電解質失調の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> 症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">ナトリウム貯留による浮腫があらわれるおそれがある。<HeaderRef ref="HDR_PMDA_ContraIndications_20221111201124_1" /></Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に使用すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="706px">
+            <Col width="89.05px" />
+            <Col width="244.93px" />
+            <Col width="350.02px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミン（ヘキサミン静注液）<HeaderRef ref="HDR_PMDA_ContraIndications_20221111201124_2" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤はヘキサミンの効果を減弱させることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミンは酸性尿中でホルムアルデヒドとなり抗菌作用を発現するが、本剤は尿のpHを上昇させヘキサミンの効果を減弱させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <ExplanatoryNotesForPrecautions>
+          <Lang xml:lang="ja">本剤は制酸作用等を有しているので、他の薬剤の吸収・排泄に影響を与えることがある。</Lang>
+        </ExplanatoryNotesForPrecautions>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤は原料に生薬が含まれているので、その産地、採取時期等により、製品の色調、味等が一定しないことがある。<?enter?>また、黒色様のものが認められることもあるが、原料生薬由来によるもので、薬効に変化はない。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500g（袋、箱入り）</Lang>
+    </Detail>
+  </Package>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">鈴粉末薬品株式会社</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-0045　大阪市中央区道修町3-4-11</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL：06-6202-3818<?enter?>FAX：06-6203-0716</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">鈴粉末薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府東大阪市山手町11-16</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

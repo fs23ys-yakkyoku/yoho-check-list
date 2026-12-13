@@ -1,0 +1,653 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3111003-S0001" referenceOfPrecautionsForHandling="3111003-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3111003S1039_3_01</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873111</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ビタミンA剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">チョコラA滴0.1万単位／滴</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3111003S1039</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Chocola A Drops</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ちょこらAてき0.1まんたんい／てき</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10507000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1951-03</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">12ヵ月</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">パルミチン酸レチノール</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230203135351_1">
+        <Detail>
+          <Lang xml:lang="ja">レチノイド製剤（エトレチナート、トレチノイン、タミバロテン、ベキサロテン）を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">妊娠3ヵ月以内又は妊娠を希望する女性へのビタミンA5,000IU／日以上の投与（ビタミンA欠乏症の女性は除く）<HeaderRef ref="HDR_PMDA_UseInPregnant_20230203135351_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>レチノールパルミチン酸エステル</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">20mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">ビタミンAとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">30,000ビタミンA単位</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">クエン酸水和物、サッカリンナトリウム水和物、ジブチルヒドロキシトルエン、水素添加ヒマシ油ポリオキシエチレン-60モルエーテル、デヒドロ酢酸ナトリウム、ブチルヒドロキシアニソール、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡黄色のほとんど澄明な液体で、オレンジ油のにおいがあり味は甘い。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンA欠乏症の予防および治療</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">（夜盲症、結膜乾燥症、角膜乾燥症、角膜軟化症）</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンAの需要が増大し、食事からの摂取が、不十分な際の補給</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">（妊産婦、授乳婦、乳幼児、消耗性疾患など）</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患のうち、ビタミンAの欠乏または代謝障害が関与すると推定される場合</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">角化性皮膚疾患</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">補給の目的には、通常成人、1日2～4滴（ビタミンAとして、2,000～4,000ビタミンA単位）を経口投与する。なお、年齢により適宜減量する。<?enter?>治療の目的には、通常成人、1日3～100滴（ビタミンAとして、3,000～100,000ビタミンA単位）を経口投与する。なお、年齢・症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.４ 生殖能を有する者-->
+    <MalesAndFemalesOfReproductivePotential heading="fixing" id="HDR_MalesAndFemalesOfReproductivePotential">
+      <Detail>
+        <Lang xml:lang="ja">
+          <HeaderRef ref="HDR_PMDA_UseInPregnant_20230203135351_3" />
+        </Lang>
+      </Detail>
+    </MalesAndFemalesOfReproductivePotential>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20230203135351_3">
+          <Header>
+            <Lang xml:lang="ja">妊娠3ヵ月以内又は妊娠を希望する女性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ビタミンA欠乏症の治療に用いる場合を除いて本剤を投与しないこと。なお、ビタミンAの補給を目的として本剤を用いる場合は食品などからの摂取量に注意し、本剤による投与は5,000IU／日未満に留めるなど必要な注意を行うこと。<?enter?>外国において、妊娠前3ヵ月から妊娠初期3ヵ月までにビタミンAを10,000IU／日以上摂取した女性から出生した児に、頭蓋神経堤などを中心とする奇形発現の増加が推定されたとする疫学調査結果がある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_MalesAndFemalesOfReproductivePotential" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20230203135351_4">
+          <Header>
+            <Lang xml:lang="ja">妊婦（妊娠3ヵ月以内の女性を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エトレチナート</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">（チガソン）</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <HeaderRef ref="HDR_PMDA_ContraIndications_20230203135351_1" />
+                    </Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ビタミンAの正常血中濃度には影響を及ぼさないが、ビタミンA過剰症と類似した副作用症状があらわれることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">エトレチナートのビタミンA様作用により、ビタミンAの作用が増強される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トレチノイン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">（ベサノイド）</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <HeaderRef ref="HDR_PMDA_ContraIndications_20230203135351_1" />
+                    </Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ビタミンA過剰症と類似した副作用症状を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">トレチノインはビタミンAの活性代謝物である。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">タミバロテン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">（アムノレイク）</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ベキサロテン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">（タルグレチン）</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <HeaderRef ref="HDR_PMDA_ContraIndications_20230203135351_1" />
+                    </Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">ビタミンA過剰症と類似した副作用症状を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これら薬剤はビタミンAと同じレチノイドである。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">パクリタキセル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">パクリタキセルの血中濃度が上昇する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤によるチトクロームP450（CYP2C8）に対する競合的阻害作用による。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="70%">
+            <Col width="20%" />
+            <Col width="80%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">脳神経系<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">胃腸<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">皮膚<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">その他<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">大泉門膨隆、神経過敏、頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">肝腫大</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">脱毛、瘙痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">体重増加停止、四肢痛、骨痛、関節痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_01">
+              <Lang xml:lang="ja">大量・長期投与によるビタミンA過剰症状<HeaderRef ref="HDR_PMDA_OverDosage_20230203135351_5" /></Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20230203135351_5">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンA過剰症はビタミンA摂取後12時間前後で発病する急性過剰症（急性症）とビタミンAを数ヵ月以上摂取して次第に症状のあらわれる慢性過剰症（慢性症）とがある。<HeaderRef ref="HDR_OtherAdverseEvents" /></Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_OverDosage_20230203135351_6">
+            <Header>
+              <Lang xml:lang="ja">急性症状</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">ビタミンA摂取後数時間～24時間（約12時間）であらわれ、摂取中止後1～2日後に症状は消失し何ら後遺症を残さない。主症状は小児では急性脳水腫に起因し、嘔吐、不眠、嗜眠、興奮のほか大泉門が膨隆して茸状に膨れあがる。乳幼児ではそのほか吐乳、下痢、不機嫌、不安症状、痙攣、水頭症の報告もある。髄膜症はみられない。成人では全身倦怠、悪心、嘔吐、腹痛、めまい、運動鈍化が起こり、嗜眠状態となり、その後全身の皮膚が剝離し回復する。臨床検査成績としては脳脊髄液圧がやや亢進するほか病的所見はみられず、大泉門膨隆程度と脳圧間に必ずしも平行関係はないといわれ、脳波にも異常なく眼底変化はみられない。<?enter?>急性症は成人にはまれで大多数乳幼児である。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_OverDosage_20230203135351_7">
+            <Header>
+              <Lang xml:lang="ja">慢性症状</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">主症状は小児では食欲不振、体重増加停止、便秘、不機嫌、不眠、興奮、ときに肝肥大などの一般症状、中枢神経症状としては頭痛、嘔吐、神経過敏、痙攣、複視、斜視、脳圧亢進、脳水腫など、骨症状は四肢の有痛性長管骨腫脹が特徴的で、骨幹が紡錘状に腫脹し、X線で骨膜増殖、尺骨、蹠骨の限局性皮質性骨肥厚、限局性骨粗鬆症を起こし歩行障害を訴える。成人では最も著明な症状は全身倦怠である。皮膚症状はまず毛髪乾燥、ついで脱毛、脂漏、瘙痒症、尋常性痤瘡、落屑、口唇乾燥亀裂、口角亀裂、舌縁疼痛、水疱形成など、腹部では肝・脾肥大、リンパ腺軽度肥大、泌尿器では尿意頻回などが起こり、神経系の障害は小児ほど著明でない。血液では軽い貧血、白血球増多又は減少などが起こるが血液化学や肝機能検査では著しい障害は認められない。血漿中ビタミンA量が上昇しエステル型よりアルコール型ビタミンAの増量が著しく、血清リポイド、アルカリ性フォスファターゼ値が増加する。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20230203135351_8">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンA摂取を中止することで容易に治癒する。このほかの処置としては下剤服用、必要なら補液を行う（急性症）。出血性素因にはビタミンK使用、罹患肢の固定を行う。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ビタミンAは、網膜中で11-cisレチナールとなり、暗所でものを見るのに必要なロドプシン（視紅）を形成し、視覚に対する効果を発揮する<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">網膜の暗順応を高める</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">網膜に存在する光感受性色素に関連し暗順応を高める<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">粘膜の異常乾燥、角化を改善する</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">粘膜の異常乾燥と変性、角化、損傷、眼球乾燥症及び角膜軟化症を改善し、疾病に対する抵抗力を増す<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">レチノールパルミチン酸エステル<?enter?>（Retinol Palmitate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>E</Italic>,4<Italic>E</Italic>,6<Italic>E</Italic>,8<Italic>E</Italic>)-3,7-Dimethyl-9-(2,6,6-trimethylcyclohex-1-en-1-yl)nona-2,4,6,8-tetraen-1-yl palmitate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>36</Sub>H<Sub>60</Sub>O<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">524.86</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">レチノールパルミチン酸エステルは淡黄色～黄赤色の固体油脂状又は油状の物質で、敗油性でない僅かに特異なにおいがある。<?enter?>本品は石油エーテルに極めて溶けやすく、エタノール（95）に溶けにくく、水にほとんど溶けない。<?enter?>本品は空気又は光によって分解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig01.gif" scale="80" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">開栓後は遮光し、密栓して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">15mL［1瓶（褐色）］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Stryer L.：J. Biol. Chem., 1991；266(17)：10711–10714［A-0170］</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">舛重正一：油化学, 1988；37(10)：934–941［A-0171］</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書 廣川書店 2021；C-6209 - C-6213［A-0169］</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">エーザイ株式会社　hhcホットライン</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒112-8088 東京都文京区小石川4-6-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-419-497</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address modified="今回">
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">エーザイ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都文京区小石川4-6-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

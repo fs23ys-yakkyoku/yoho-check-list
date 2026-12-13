@@ -1,0 +1,390 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="7213013-S0001" referenceOfPrecautionsForHandling="7213013-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>7213013D1023_1_07</PackageInsertNo>
+  <CompanyIdentifier>710068</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2022-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>877213</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">X線診断二重造影用発泡剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug2">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">バロス発泡顆粒</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>7213013D1023</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>BAROS EFFERVESCENT GRANULES</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ばろすはっぽうかりゅう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>14500AMZ00544000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1970-08</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">2年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">炭酸水素ナトリウム・酒石酸配合剤</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200708142542_1">
+        <Detail>
+          <Lang xml:lang="ja">消化管の穿孔又はその疑いのある患者［消化管が膨らみ、穿孔部位を伸展させ腹痛等の症状を悪化させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200708142542_2">
+        <Detail>
+          <Lang xml:lang="ja">消化管に急性出血のある患者［消化管が膨らみ、出血部位を伸展させる。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug2">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中　日局 炭酸水素ナトリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">460mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局 酒石酸</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">420mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、サッカリンナトリウム水和物、アスパルテーム（L-フェニルアラニン化合物）、ジメチルポリシロキサン、二酸化ケイ素、ポビドン、モノラウリン酸ソルビタン、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug2">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の顆粒</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">胃および十二指腸の透視・撮影の造影補助</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">透視開始に際して、造影剤投与開始直前あるいは投与開始後、年齢、胃内容積の個人差、造影の体位に応じて、約100～400mLの炭酸ガスの発生量に相当する量を、少量の水または、造影剤と共に経口投与する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200708142542_3">
+        <Detail>
+          <Lang xml:lang="ja">消化管内で発生する炭酸ガスにより、短時間に消化管内圧が上昇し、一過性の血圧低下が発症することが報告されているので、投与に際しては十分に注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200708142542_4">
+          <Header>
+            <Lang xml:lang="ja">消化管に瘻孔又はその疑いのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">消化管が膨らみ、瘻孔部位を伸展させる。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200708142542_5">
+          <Header>
+            <Lang xml:lang="ja">消化管の狭窄又は閉塞、あるいはそれらが疑われる患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">消化管が膨らみ、狭窄又は閉塞部位の口側を伸展させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200708142542_6">
+          <Header>
+            <Lang xml:lang="ja">穿孔を生ずるおそれのある患者（胃・十二指腸潰瘍、腫瘍、憩室炎、寄生虫感染、生体組織検査後間もない患者等）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">消化管が膨らみ、穿孔を生ずるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200708142542_7">
+          <Header>
+            <Lang xml:lang="ja">消化管に炎症や出血の疑われる患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">消化管内で発生する炭酸ガスにより短時間に消化管内圧が上昇するので、その症状を増悪させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200708142542_8">
+          <Header>
+            <Lang xml:lang="ja">全身衰弱の強い患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">診断上の有益性が危険性を上回ると判断された場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。消化管運動機能等が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="32.57px" />
+            <Col width="35.43px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹部膨満感、おくび</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">胃内で発生した炭酸ガスはそのままおくびとして口腔より排泄されるか、又は消化管より吸収されて肺胞内におけるガス交換により体外に排泄される<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /> 。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <MeasurementMethod id="HDR_MeasurementMethod" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は胃内で炭酸ガスを発生させることにより、胃及び十二指腸内壁を十分に伸展させ、硫酸バリウム造影剤を胃及び十二指腸粘膜の微細部分に均一に付着させると共に、X線透過率の差を大きくしてコントラストを上昇させる<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /> 。</Lang>
+      </Detail>
+    </MeasurementMethod>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.1 炭酸水素ナトリウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">炭酸水素ナトリウム（Sodium Bicarbonate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Sodium hydrogen carbonate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">NaHCO<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">84.01</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、特異な塩味がある。水にやや溶けやすく、エタノール（95）又はジエチルエーテルにほとんど溶けない。湿った空気中で徐々に分解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.2 酒石酸</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">酒石酸（Tartaric Acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（2R,3R）-2,3-Dihydroxybutanedioic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>4</Sub>H<Sub>6</Sub>O<Sub>6</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">150.09</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">無色の結晶又は白色の結晶性の粉末で、においはなく、強い酸味がある。水に極めて溶けやすく、エタノール（95）に溶けやすく、ジエチルエーテルに溶けにくい。水溶液（1→10）は右旋性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">［ポリプロピレン容器］<?enter?>5.0g×50本（乾燥剤入り）、5.0g×200本（乾燥剤入り）<?enter?>6.0g×50本（乾燥剤入り）、6.0g×200本（乾燥剤入り）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">McIver, M. A., et al.：Am. J. Physiol. 1926；76：92-111</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">藤原元始他監訳：グッドマン・ギルマン薬理書（廣川書店）. 1992；第8版：400-402</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">白壁彦夫編：胃二重造影法（文光堂）. 1970；4-6</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">市川平三郎他：胃X線診断の実際（文光堂）. 1972；60-82</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">堀井薬品工業株式会社　安全性情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒540-0038　大阪市中央区内淡路町1丁目2番6号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　06-6942-3487<?enter?>FAX　06-6942-1505</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">堀井薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区内淡路町1丁目2番6号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

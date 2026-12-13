@@ -1,0 +1,4430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1179050-S0001" referenceOfPrecautionsForHandling="1179050-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1179050S1022_1_10</PackageInsertNo>
+  <CompanyIdentifier>530471</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2024-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2020-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871179</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">注意欠陥/多動性障害治療剤（選択的ノルアドレナリン再取り込み阻害剤）</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ストラテラ内用液0.4%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1179050S1022</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Strattera<Sup>®</Sup> Oral Solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX01785</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2013-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">24ヵ月</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アトモキセチン塩酸塩内用液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">MAO阻害剤（セレギリン塩酸塩、ラサギリンメシル酸塩、サフィナミドメシル酸塩）を投与中あるいは投与中止後2週間以内の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な心血管障害のある患者［血圧又は心拍数を上昇させ、症状を悪化させるおそれがある。］<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail modified="今回">
+          <Lang xml:lang="ja">褐色細胞腫又はパラガングリオーマ若しくはその既往歴のある患者［急激な血圧上昇及び心拍数増加の報告がある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［散瞳があらわれることがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中アトモキセチン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">4.6mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">アトモキセチンとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">4mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">安息香酸ナトリウム、リン酸二水素ナトリウム水和物、リン酸、D-ソルビトール液、キシリトール、香料、エチルバニリン、バニリン、プロピレングリコール、スクラロース、水酸化ナトリウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色澄明の液(経口液剤)</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">注意欠陥/多動性障害（AD/HD）</Lang>
+        </Header>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_EfficacyRelatedPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">6歳未満の患者における有効性及び安全性は確立していない。<HeaderRef ref="HDR_PediatricUse" />,<HeaderRef ref="HDR_EfficacyAndSafety_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_2" />,<HeaderRef ref="HDR_EfficacyAndSafety_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_EfficacyRelatedPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">AD/HDの診断は、米国精神医学会の精神疾患の診断・統計マニュアル（DSM<CommentRef ref="TBLFN_01" />）等の標準的で確立した診断基準に基づき慎重に実施し、基準を満たす場合にのみ投与すること。</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">Diagnostic and Statistical Manual of Mental Disorders</Lang></Comment></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈18歳未満の患者〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、18歳未満の患者には、アトモキセチンとして1日0.5mg/kg（0.125mL/kg）より開始し、その後1日0.8mg/kg（0.2mL/kg）とし、さらに1日1.2mg/kg（0.3mL/kg）まで増量した後、1日1.2～1.8mg/kg（0.3～0.45mL/kg）で維持する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">ただし、増量は1週間以上の間隔をあけて行うこととし、いずれの投与量においても1日2回に分けて経口投与する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">なお、症状により適宜増減するが、1日量は1.8mg/kg（0.45mL/kg）又は120mg（30mL）のいずれか少ない量を超えないこと。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈18歳以上の患者〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、18歳以上の患者には、アトモキセチンとして1日40mg（10mL）より開始し、その後1日80mg（20mL）まで増量した後、1日80～120mg（20～30mL）で維持する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">ただし、1日80mg（20mL）までの増量は1週間以上、その後の増量は2週間以上の間隔をあけて行うこととし、いずれの投与量においても1日1回又は1日2回に分けて経口投与する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">なお、症状により適宜増減するが、1日量は120mg（30mL）を超えないこと。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">CYP2D6阻害作用を有する薬剤を投与中の患者又は遺伝的にCYP2D6の活性が欠損していることが判明している患者（Poor Metabolizer）では、本剤の血中濃度が上昇し、副作用が発現しやすいおそれがあるため、投与に際しては忍容性に問題がない場合にのみ増量するなど、患者の状態を注意深く観察し、慎重に投与すること。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_9" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_Metabolism_1" />,<HeaderRef ref="HDR_Metabolism_2" />,<HeaderRef ref="HDR_DrugAndDrugInteractions_5" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">中等度（Child-Pugh分類B）の肝機能障害を有する患者においては、開始用量及び維持用量を通常の50%に減量すること。また、重度（Child-Pugh分類C）の肝機能障害を有する患者においては、開始用量及び維持用量を通常の25%に減量すること。<HeaderRef ref="HDR_PatientsWithHepaticImpairment" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤を投与する医師又は医療従事者は、投与前に患者（小児の場合には患者及び保護者又はそれに代わる適切な者）に対して、本剤の治療上の位置づけ及び本剤投与による副作用発現等のリスクについて、十分な情報を提供するとともに、適切な使用方法について指導すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤を長期間投与する場合には、必要に応じて休薬期間を設定するなどして、定期的に有用性の再評価を実施すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">臨床試験で本剤投与中の小児患者において、自殺念慮や関連行動が認められているため、本剤投与中の患者ではこれらの症状の発現について注意深く観察すること。<HeaderRef ref="HDR_InformationBasedOnClinicalUse_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">攻撃性、敵意はAD/HDにおいてしばしば観察されるが、本剤の投与中にも攻撃性、敵意の発現や悪化が報告されている。投与中は、攻撃的行動、敵意の発現又は悪化について観察すること。<HeaderRef ref="HDR_InformationBasedOnClinicalUse_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">通常量の本剤を服用していた精神病性障害や躁病の既往歴がない患者において、幻覚等の精神病性又は躁病の症状が報告されている。このような症状の発現を認めたら、本剤との関連の可能性を考慮すること。投与中止が適切な場合もある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">眠気、めまい等が起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないよう注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">心血管系に対する影響を観察するため、本剤の投与開始前及び投与期間中は定期的に、血圧及び心拍数（脈拍数）を測定すること。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_8" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は血圧又は心拍数に影響を与えることがあるので、本剤を心血管障害のある患者に投与する際は、循環器を専門とする医師に相談するなど、慎重に投与の可否を検討すること。また、患者の心疾患に関する病歴、突然死や重篤な心疾患に関する家族歴等から、心臓に重篤ではないが異常が認められる、若しくはその可能性が示唆される患者に対して本剤の投与を検討する場合には、投与開始前に心電図検査等により心血管系の状態を評価すること。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_9" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">小児において本剤の投与初期に体重増加の抑制、成長遅延が報告されている。本剤の投与中は小児患者の成長に注意し、身長や体重の増加が思わしくないときは減量又は投与の中断等を考慮すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">痙攣発作又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">痙攣を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">心疾患（QT延長を含む）又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化又は再発させるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">先天性QT延長症候群の患者又はQT延長の家族歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">QT延長を起こすおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高血圧又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化又は再発させるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">脳血管障害又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化又は再発させるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_InformationBasedOnClinicalUse_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">起立性低血圧の既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤の投与による起立性低血圧の報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">精神系疾患（精神病性障害、双極性障害）のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">行動障害、思考障害又は躁病エピソードの症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">排尿困難のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_9" heading="free">
+          <Header>
+            <Lang xml:lang="ja">遺伝的にCYP2D6の活性が欠損していることが判明している患者（Poor Metabolizer）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_Metabolism_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">血中濃度が上昇するおそれがある。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験（ラット）において胎盤通過性が認められている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）において乳汁中への移行が認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児、新生児、乳児、6歳未満の幼児を対象とした臨床試験は実施していない。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_1" />,<HeaderRef ref="HDR_EfficacyAndSafety_2" />,<HeaderRef ref="HDR_EfficacyAndSafety_3" /></Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、主に肝薬物代謝酵素CYP2D6で代謝される。<HeaderRef ref="HDR_Metabolism_1" /></Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="595.07px">
+            <Col width="198.31px" />
+            <Col width="198.45px" />
+            <Col width="198.31px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">MAO阻害剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">セレギリン塩酸塩(エフピー)</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ラサギリンメシル酸塩(アジレクト)</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">サフィナミドメシル酸塩(エクフィナ)</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">両薬剤の作用が増強されることがある。MAO阻害剤の投与中止後に本剤を投与する場合には、2週間以上の間隔をあけること。また、本剤の投与中止後にMAO阻害剤を投与する場合は、2週間以上の間隔をあけること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">脳内モノアミン濃度が高まる可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="595.07px">
+            <Col width="198.45px" />
+            <Col width="198.31px" />
+            <Col width="198.31px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">サルブタモール硫酸塩(静脈内投与等の全身性投与。吸入投与を除く)</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja"><HeaderRef ref="HDR_DrugAndDrugInteractions_3" />,<HeaderRef ref="HDR_DrugAndDrugInteractions_4" /></Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">心拍数、血圧が上昇したとの報告があるので、注意して投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">心血管系への作用を増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">β-受容体刺激剤(サルブタモール硫酸塩を除く)</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の心拍数、血圧上昇作用が増強するおそれがあるので、注意して投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の心血管系への作用を増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">CYP2D6阻害剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">パロキセチン塩酸塩水和物等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja"><HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_DrugAndDrugInteractions_5" /></Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の血中濃度が上昇することがあるので、経過を観察しながら時間をかけて本剤を増量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤のCYP2D6阻害作用により本剤の血中濃度が上昇するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">昇圧作用を有する薬剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ドパミン塩酸塩等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の血圧上昇作用が増強するおそれがあるので、注意して投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の血圧への作用に影響する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ノルアドレナリンに影響する薬剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">三環系抗うつ剤(イミプラミン塩酸塩等)</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">選択的セロトニン・ノルアドレナリン再取り込み阻害剤</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">メチルフェニデート塩酸塩等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の作用が増強するおそれがあるので、注意して投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤のノルアドレナリンへの作用を相加的又は相乗的に増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸、肝不全（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">肝機能検査値の上昇を伴う肝機能障害、黄疸、肝不全があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシー（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">血管神経性浮腫、蕁麻疹等のアナフィラキシーがあらわれることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="665.00px">
+            <Col width="133.00px" />
+            <Col width="133.00px" />
+            <Col width="133.00px" />
+            <Col width="133.00px" />
+            <Col width="133.00px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">泌尿・生殖器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心(31.5%)、食欲減退(19.9%)、腹痛、嘔吐、便秘、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">下痢、消化不良、口内乾燥</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">鼓腸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛(15.4%)、傾眠(15.8%)、浮動性めまい、不眠症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">体位性めまい、睡眠障害、易刺激性、不快気分</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">早朝覚醒型不眠症、気分変化、振戦、抑うつ気分、錯感覚、不安、感覚鈍麻、幻覚を含む感覚障害、うつ病、攻撃性、リビドー減退、チック、激越、落ち着きのなさ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">びくびく感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻脈、血圧上昇、心拍数増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">心電図QT延長、失神</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">レイノー現象、潮紅</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">多汗症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">皮膚炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">排尿困難、勃起不全、不規則月経</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">生殖器痛、尿閉、月経困難症、射精障害、前立腺炎、頻尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">持続勃起、勃起時疼痛、射精不能、精巣痛、オルガズム異常、尿意切迫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">体重減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">胸痛、無力症、疲労、ほてり、悪寒、味覚異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">結膜炎、胸部不快感、末梢冷感、冷感、筋痙縮</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">散瞳</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">副作用の発現頻度は小児はLYBD試験、LYBC試験、LYDA試験に基づき、成人はLYED試験、LYEH試験、LYEE試験、LYEK試験に基づき算出した。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">過量投与時には、痙攣、QT延長、傾眠、興奮、運動亢進、異常行動、消化器症状、散瞳、頻脈、口渇、浮動性めまい、振戦及び血圧上昇等が認められている。また、本剤及び他剤を同時に過量投与した場合には、死亡例も報告されている。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤は蛋白結合率が高いため、透析は有効ではない。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">内服用にのみ使用させること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤を希釈しないこと。本剤は瓶包装品のまま交付すること。やむを得ず本剤を小分けする場合は、本剤の専用容器を使用すること。また、患者（小児の場合には患者及び保護者又はそれに代わる適切な者）に対し、本剤に添付されている使用説明書を渡し、服用方法を指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">小児の手の届かない所に保管するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">眼球刺激性があるため、内用液が眼球に付着した場合はすぐに水で洗浄し、医師に相談するよう指導すること。また、手やその他の付着した可能性のある箇所は、すぐ水で洗浄するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnClinicalUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国の小児及び青少年を対象としたプラセボ対照短期試験（AD/HD患者における11試験及び遺尿症患者における1試験の計12試験）の併合解析において、プラセボ投与群に対してアトモキセチン投与群では投与初期の自殺念慮のリスクが大きかったとの報告がある（アトモキセチン投与群5/1357（0.37%）、プラセボ投与群0/851（0%））。なお、これらの試験において既遂例は認められなかった。また、AD/HDに併存する精神系疾患は自殺念慮、自殺行動のリスクの増加に関連しているとの外国の報告がある。<HeaderRef ref="HDR_ImportantPrecautions_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">外国の小児及び青少年を対象としたプラセボ対照短期試験（AD/HD患者における11試験）の併合解析において、攻撃的行動、敵意の発現率はアトモキセチン投与群21/1308（1.6%）、プラセボ投与群9/806（1.1%）であった。日本及び外国の成人を対象としたプラセボ対照短期試験（AD/HD患者における9試験）の併合解析において、攻撃的行動、敵意の発現率はアトモキセチン投与群6/1697（0.35%）、プラセボ投与群4/1560（0.26%）であった。<HeaderRef ref="HDR_ImportantPrecautions_4" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">国内外の臨床試験データの併合解析において、小児及び成人の5.9～11.6%に血圧上昇（収縮期20mmHg以上、拡張期15mmHg以上）又は心拍数増加（20bpm以上）が認められたとの報告がある<ReferenceBookRef ref="DOC_01" />。<HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_ImportantPrecautions_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">幼若ラットにアトモキセチン1、10及び50mg/kgを約75日間反復投与したところ、1mg/kg以上で性成熟のわずかな遅延、10mg/kg以上で精巣上体尾部重量の低下及び精巣上体中の精子数減少が見られたが、性成熟後の生殖能や受胎能に影響はなかった。ラットで生じたこれらの変化は軽度であったが、そのときの血漿中濃度（AUC）を臨床最大用量投与時（1.8mg/kg）のAUCと比較すると1mg/kgでは最大で0.2倍（CYP2D6通常活性、EM）又は0.02倍（CYP2D6活性欠損、PM）、10mg/kgでは最大で1.9倍（EM）又は0.2倍（PM）であり、臨床用量での安全域は確保されていない。なお、外国の小児及び青少年患者において、第二次性徴に対する影響を調べた臨床試験ではアトモキセチン投与の性成熟に対する影響は示唆されなかった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">妊娠ウサギに器官形成期を通じてアトモキセチンを経口投与した3試験のうち1試験において、最高用量の100mg/kgで生存胎児数の減少、早期吸収胚の増加、総頚動脈起始異常と鎖骨下動脈欠損の発現率の微増が認められたが、これらの変化は背景データの範囲内であった。この用量では軽度の体重増加の抑制及び摂餌量の低下等の母体毒性も認められており、このときのAUCは臨床最大用量投与時（1.8 mg/kg）のAUCと比較すると2.6倍（EM）又は0.3倍（PM）であった。なお、これらの所見が認められたのは3試験のうち1試験であり、アトモキセチン投与との関連性及びヒトへの外挿性は不明である。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">CYP2D6の遺伝子型の解析</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本臨床評価に際し、CYP2D6活性を遺伝子型により分類し、不活性型アレルをホモで有する場合を不活性（Poor Metabolizer、PM）、それ以外を通常活性（Extensive Metabolizer、EM）と定義した。日本人ではPMの割合が少ないことから、EMを更に細分化し、CYP2D6の活性が低下した遺伝子が関連するIntermediate Metabolizer（IM）を定義した。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1）遺伝子に基づいたCYP2D6分類</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="601.30px">
+              <Col width="97.30px" />
+              <Col width="252.00px" />
+              <Col width="252.00px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CYP2D6</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">表現型</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CYP2D6</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">表現型の詳細分類</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CYP2D6遺伝子型<CommentRef ref="TBLFN_02" /></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(アレル/アレル)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">PM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">PM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">不活性型/不活性型</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">EM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">UM(Ultra rapid Metabolizer)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">通常活性型/通常活性型<CommentRef ref="TBLFN_03" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">EM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">通常活性型/通常活性型</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">IM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">通常活性型/活性低下型</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">通常活性型/不活性型</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">活性低下型/活性低下型</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">活性低下型/不活性型</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_02"><Lang xml:lang="ja">通常活性型:*1（野生型）, *2, *35<?enter?>活性低下型:*9, *10, *17, *29, *41<?enter?>不活性型:*3, *4, *5, *6, *7, *8, *11, *12, *14/*14A, *15, *19, *20, *21, *36, *40</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_03"><Lang xml:lang="ja">通常活性型を3以上有する場合</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン50mgに相当する内用液又はカプセルを空腹時単回経口投与<CommentRef ref="TBLFN_19" />したとき、内用液はカプセルと生物学的に同等であることが確認された。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="530471_1179050S1022_1_10_fig01.gif" scale="98" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">図1）CYP2D6 EM健康成人にアトモキセチン50mgに相当する内用液又はカプセルを空腹時単回経口投与したときの血漿中アトモキセチン濃度（標準偏差）</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表2）CYP2D6 EM健康成人にアトモキセチン50mgに相当する内用液又はカプセルを単回経口投与したときのアトモキセチンの薬物動態学的パラメータ［算術平均値（CV%）］</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="595.00px">
+              <Col width="80.15px" />
+              <Col width="132.72px" />
+              <Col width="101.01px" />
+              <Col width="92.96px" />
+              <Col width="101.01px" />
+              <Col width="87.15px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">製剤</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)<CommentRef ref="TBLFN_04" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)<CommentRef ref="TBLFN_04" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-t</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng・h/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">内用液<?enter?>(n=40)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.5mL</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50-6.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">477 (26)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.48</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.85-7.12)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2650 (61)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">カプセル<?enter?>(n=40)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25mgカプセルx2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50-6.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">515 (33)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.37</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.90-5.33)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2570 (62)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_04"><Lang xml:lang="ja">T<Sub>max</Sub>及びT<Sub>1/2</Sub>:中央値（範囲）</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン10、40、90又は120mgを単回経口投与<CommentRef ref="TBLFN_19" />したときの最高血漿中濃度（C<Sub>max</Sub>）及び血漿中濃度曲線下面積（AUC）は、投与量に比例して増加した。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="530471_1179050S1022_1_10_fig02.gif" scale="84" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">図2）CYP2D6 EM健康成人にアトモキセチン10、40、90又は120mgを単回経口投与したときの血漿中アトモキセチン濃度（標準偏差）</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表3）CYP2D6 EM健康成人にアトモキセチンを単回経口投与したときのアトモキセチンの薬物動態学的パラメータ［算術平均値（CV%）］</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="665.49px">
+              <Col width="85.05px" />
+              <Col width="115.57px" />
+              <Col width="114.80px" />
+              <Col width="122.50px" />
+              <Col width="122.50px" />
+              <Col width="105.07px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)<CommentRef ref="TBLFN_05" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)<CommentRef ref="TBLFN_06" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(L/hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=22)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.574(70.2)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">110.53(33.2)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.25</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～2.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.46</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.85～6.61)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.93(43.0)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">40mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=21)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.51(68.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">478.36(33.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～4.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.12</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(2.09～7.06)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.18(47.0)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">90mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=20)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.30(54.2)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">920.03(33.1)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.75</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～6.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.01</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(2.16～7.03)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.50(39.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">120mg</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=19)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.43(37.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1086.23(30.6)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～4.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.27</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(2.86～6.23)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.43(38.7)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_05"><Lang xml:lang="ja">T<Sub>max</Sub>:中央値（範囲）</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_06"><Lang xml:lang="ja">T<Sub>1/2</Sub>:算術平均値（範囲）</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン1回40mg又は60mgを1日2回7日間反復経口投与<CommentRef ref="TBLFN_19" />したときの血漿中濃度は、初回投与約1時間後にそれぞれC<Sub>max</Sub>427.34ng/mL及び615.52ng/mLに達した。反復投与開始から約24時間で定常状態に達すると予測され、反復投与時において最終投与約1時間後にC<Sub>max</Sub>604.52ng/mL及び874.33ng/mLに達した。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表4）CYP2D6 EM健康成人にアトモキセチンを反復経口投与したときのアトモキセチンの薬物動態学的パラメータ［算術平均値（CV%）］</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="662.97px">
+              <Col width="130.90px" />
+              <Col width="72.87px" />
+              <Col width="158.20px" />
+              <Col width="150.50px" />
+              <Col width="150.50px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub>(hr)<CommentRef ref="TBLFN_07" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">40mg(n=10)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">初回</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.95(38.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">427.34(33.9)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.25</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～2.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">40mg(n=10)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">反復</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.47(42.0)<CommentRef ref="TBLFN_08" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">604.52(35.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～1.50)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">60mg(n=10)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">初回</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.14(41.6)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">615.52(32.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.00～2.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">60mg(n=9)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">反復</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.73(41.8)<CommentRef ref="TBLFN_08" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">874.33(26.2)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～2.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_07"><Lang xml:lang="ja">T<Sub>max</Sub>:中央値（範囲）</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_08"><Lang xml:lang="ja">AUC<Sub>0-t</Sub></Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">成人と患児の薬物動態比較</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人と患児（7～14歳）の薬物動態を比較した結果を示した。患児と成人のC<Sub>max</Sub>（投与量を体重で補正）及び消失半減期は同程度であることが示された。体重補正したクリアランスと分布容積にも両者間で大きな違いは認められなかった（外国人データ）。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表5）CYP2D6 EM AD/HD患児群とCYP2D6 EM健康成人群（臨床薬理試験統合解析）のアトモキセチンの薬物動態学的パラメータの比較（最小二乗幾何平均値）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="714.70px">
+              <Col width="92.33px" />
+              <Col width="162.40px" />
+              <Col width="162.40px" />
+              <Col width="95.20px" />
+              <Col width="114.80px" />
+              <Col width="87.57px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">集団</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><CommentRef ref="TBLFN_09" /></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)/(mg/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max,ss</Sub><CommentRef ref="TBLFN_09" /></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)/(mg/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(L/hr/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Vz/F</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(L/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">患児EM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">512</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">524</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.19</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.435</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">成人EM</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">569</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">667</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.56</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.352</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.82</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_09"><Lang xml:lang="ja">体重当たりの投与量で補正した。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">絶対的生物学的利用率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM及びPM健康成人における絶対的生物学的利用率はそれぞれ約63%及び94%であった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Absorption_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン40mg又は60mgを空腹時又は食後に単回経口投与<CommentRef ref="TBLFN_19" />したとき、高脂肪食摂取によって空腹時に比較してC<Sub>max</Sub>は37%減少し、T<Sub>max</Sub>は約2時間遅延したが、AUCには差は認められなかった。CYP2D6 EM患児における母集団薬物動態解析の結果では、食事によるC<Sub>max</Sub>の減少は9%であった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">アトモキセチン静脈内投与後の分布容積は0.85L/kg（CYP2D6 EM健康成人）及び0.91L/kg（CYP2D6 PM健康成人）であり、主に全体液中に広く分布すると考えられた（外国人データ）。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">アトモキセチン濃度150～3000ng/mLの範囲において、<Italic>in vitro</Italic>ヒト血漿蛋白結合率は約98%であり、主にアルブミンに結合する。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">代謝酵素及び代謝物</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンは主に薬物代謝酵素CYP2D6によって代謝される。主要酸化代謝物は4-ヒドロキシ体であり、これはすぐにグルクロン酸抱合化される。4-ヒドロキシ体はアトモキセチンとほぼ同等のノルアドレナリン取り込み阻害作用を有するが血漿中濃度は非常に低い。4-ヒドロキシ体は主にCYP2D6により生成されるが、CYP2D6活性が欠損していても、他の数種のCYP酵素から低速ながら生成される（外国人データ）。また、CYP2D6活性が欠損した被験者から得たヒト肝ミクロソームを用いた<Italic>in vitro</Italic>試験では、アトモキセチンとCYP2D6阻害剤を併用しても4-ヒドロキシ体生成に対して阻害は認められなかった。ヒト肝ミクロソーム及び培養肝細胞を用いた<Italic>in vitro</Italic>試験により、アトモキセチンはCYP1A2又はCYP3Aを誘導しないこと、CYP1A2、CYP3A、CYP2D6又はCYP2C9を阻害しないことが確認された。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_Interactions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">CYP2D6遺伝子多型の薬物動態に及ぼす影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">外国のPM健康成人では、EM健康成人に比較して定常状態のアトモキセチンの平均血漿中濃度（C<Sub>av,ss</Sub>）が約10倍、定常状態のC<Sub>max,ss</Sub>が約5倍高値であった。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表6）外国人健康成人における臨床薬理試験統合解析から得られたアトモキセチンの薬物動態学的パラメータ（幾何平均値（被験者間CV%））</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="693.84px">
+              <Col width="102.27px" />
+              <Col width="120.40px" />
+              <Col width="121.10px" />
+              <Col width="130.27px" />
+              <Col width="103.60px" />
+              <Col width="116.20px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">遺伝子型</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>av,ss</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)/</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(mg/kg)<CommentRef ref="TBLFN_10" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max,ss</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)/</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(mg/kg)<CommentRef ref="TBLFN_10" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub>(hr)<CommentRef ref="TBLFN_11" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F(L/hr/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">EM(n=223)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">249(58.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">667(41.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00(0.50,2.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.56(27.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.352(55.7)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">PM(n=28)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2540(14.0)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3220(11.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.50(1.00,6.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.6(17.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.0337(18.8)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_10"><Lang xml:lang="ja">体重当たりの投与量で補正した。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_11"><Lang xml:lang="ja">T<Sub>max</Sub>:中央値（10パーセント点，90パーセント点）</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">日本人において、EMを更に3つに分類した場合（UM、EM及びIM<CommentRef ref="TBLFN_12" />）、IM<CommentRef ref="TBLFN_12" />のAUCの算術平均値はEM<CommentRef ref="TBLFN_12" />に比較して約1.4倍高値であった。なお、日本人にはUMは該当がなかった。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_9" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表7）日本人CYP2D6 EM健康成人にアトモキセチン120mgを単回経口投与したときのアトモキセチンの薬物動態学的パラメータ［算術平均値（CV%）］</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="686.14px">
+              <Col width="134.47px" />
+              <Col width="171.50px" />
+              <Col width="171.50px" />
+              <Col width="208.67px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">遺伝子型</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)<CommentRef ref="TBLFN_13" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">EM<CommentRef ref="TBLFN_12" />(n=5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.95(39.4)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">861(23.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.87(2.85～4.87)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">IM<CommentRef ref="TBLFN_12" />(n=14)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.96(34.4)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1170(28.9)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.41(3.04～6.23)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_12"><Lang xml:lang="ja">表1 遺伝子に基づいたCYP2D6分類中のCYP2D6表現型の詳細分類に従って分類した。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_13"><Lang xml:lang="ja">T<Sub>1/2</Sub>:算術平均値（範囲）</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人統合解析におけるアトモキセチンの平均消失半減期は、CYP2D6 EM及びPMでそれぞれ3.6時間及び20.6時間であった。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">健康成人にアトモキセチン1回20mgを1日2回5日反復経口投与<CommentRef ref="TBLFN_19" />した後に、<Sup>14</Sup>C標識アトモキセチン20mgを単回経口投与したときの放射能は、CYP2D6 EMでは投与後168時間以内に投与量の約96%が尿中にほとんど代謝物として排泄され、糞中には約2%が排泄された。CYP2D6 PMでは、投与後264時間以内に投与した放射能の約80%が尿中にほとんど代謝物として排泄され、糞中には約17%が排泄された。また、尿中から回収された放射能のうち、未変化体は約1%（EM）及び約2%（PM）であり、主代謝物の4-ヒドロキシアトモキセチン-O-グルクロン酸抱合体は84%（EM）及び31%（PM）であった（外国人データ）。</Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表8）外国人健康成人男性に<Sup>14</Sup>C-アトモキセチン20mgを単回経口投与後の放射能の累積排泄率（%）［算術平均値±標準誤差］</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="546.35px">
+          <Col width="132.23px" />
+          <Col width="138.04px" />
+          <Col width="138.04px" />
+          <Col width="138.04px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle" />
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">尿</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">糞</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">尿糞</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">EM(n=4)<CommentRef ref="TBLFN_14" /></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">95.81±2.16</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1.67±0.32</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">97.48±1.92</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">PM(n=3)<CommentRef ref="TBLFN_15" /></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">79.92±2.39</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16.91±2.50</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">96.83±1.09</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja"><Comment id="TBLFN_14"><Lang xml:lang="ja"><Sup>14</Sup>C-アトモキセチン投与後168時間まで採取した検体で評価</Lang></Comment></Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja"><Comment id="TBLFN_15"><Lang xml:lang="ja"><Sup>14</Sup>C-アトモキセチン投与後264時間まで採取した検体で評価</Lang></Comment></Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害時の血漿中濃度</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EMの成人腎不全患者にアトモキセチン20mgを単回経口投与<CommentRef ref="TBLFN_19" />したとき、末期腎不全患者において、健康成人に比較して64%のAUCの増大が認められたが、体重で補正した投与量に換算することによって、その差は24%になった（外国人データ）。<HeaderRef ref="HDR_PatientsWithRenalImpairment" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表9）健康成人と成人腎不全患者のアトモキセチンの薬物動態学的パラメータ（最小二乗幾何平均値）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="713.93px">
+              <Col width="145.60px" />
+              <Col width="120.40px" />
+              <Col width="198.80px" />
+              <Col width="83.93px" />
+              <Col width="165.20px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)/(mg/kg)<CommentRef ref="TBLFN_16" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(ng/mL)/(mg/kg)<CommentRef ref="TBLFN_16" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人(n=6)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.469</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.26</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">86.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">415</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">腎不全患者(n=6)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.769</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.80</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">92.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">336</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_16"><Lang xml:lang="ja">体重当たりの投与量で補正した。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害時の血漿中濃度</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EMの成人肝硬変患者にアトモキセチン20mgを単回経口投与<CommentRef ref="TBLFN_19" />したとき、中等度（Child-Pugh分類B）及び重度（Child-Pugh分類C）肝硬変患者において、それぞれ健康成人に比較してAUCが約2倍及び約4倍に増大した（外国人データ）。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表10）健康成人と成人肝硬変患者のアトモキセチンの薬物動態学的パラメータ［算術平均値（CV%）］</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="713.37px">
+              <Col width="145.60px" />
+              <Col width="105.07px" />
+              <Col width="91.00px" />
+              <Col width="139.30px" />
+              <Col width="133.00px" />
+              <Col width="99.40px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub>(hr)<CommentRef ref="TBLFN_17" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)<CommentRef ref="TBLFN_18" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/F(L/hr/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=10)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.706</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(67.9)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">142</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(36.0)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.02</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～1.55)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.26</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(2.35～8.03)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.506</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(53.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">中等度肝硬変患者</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=6)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.17</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(36.7)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">116</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(55.2)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.27</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～6.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.0</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(7.85～17.9)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.208</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(28.1)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">重度肝硬変患者</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(n=4)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.73</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(63.0)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">126</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(44.8)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.98</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(0.50～12.02)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.0</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(7.21～26.3)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.155</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(78.5)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_17"><Lang xml:lang="ja">T<Sub>max</Sub>:中央値（範囲）</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_18"><Lang xml:lang="ja">T<Sub>1/2</Sub>:算術平均値（範囲）</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">蛋白結合率の高い薬剤との併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンは、治療濃度のアセチルサリチル酸、ジアゼパム、フェニトイン、ワルファリンのヒト血漿蛋白結合率に影響を及ぼさなかった。同様に上記薬剤は、アトモキセチンのヒト血漿蛋白結合率に影響を及ぼさなかった（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">メチルフェニデートとの併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にメチルフェニデート60mgを1日1回5日間経口投与し、アトモキセチン60mgを3、4、5日目に1日2回3日間経口投与<CommentRef ref="TBLFN_19" />したとき、アトモキセチンとメチルフェニデートの併用により、メチルフェニデート単剤投与時に認められた心拍数及び収縮期・拡張期血圧への影響は増強しなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">吸入サルブタモールとの併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン80mgを1日1回経口投与時<CommentRef ref="TBLFN_19" />の定常状態で、サルブタモール200μgを吸入投与したとき、アトモキセチンと吸入サルブタモール併用により心拍数及び血圧への影響が認められたが、わずかであった。アトモキセチン存在下及び非存在下で吸入サルブタモールを反復投与した後も心拍数は変化しなかった（外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">サルブタモール静脈内投与との併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人においてアトモキセチン60mgを1日2回5日間経口投与<CommentRef ref="TBLFN_19" />し、サルブタモールを1、3、5日目に5μg/minの流速で2時間かけて静脈内投与したとき、サルブタモール静脈内投与に起因する心拍数及び収縮期血圧を含む心血管変化に増強が認められた（外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">CYP2D6阻害剤との併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EMの健康成人にパロキセチン20mgを1日1回経口投与時の定常状態で、アトモキセチン20mgを1日2回反復経口投与<CommentRef ref="TBLFN_19" />したとき、パロキセチンとの併用により、定常状態におけるアトモキセチンのC<Sub>max</Sub>及びAUCはそれぞれ約3.5倍及び約6.5倍に増加し、そのときの血中濃度はCYP2D6 PM健康成人にアトモキセチンを単剤投与したときの血中濃度と同程度であった（外国人データ）。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表11）アトモキセチン単剤又はパロキセチンと併用投与したときのアトモキセチンの薬物動態パラメータ（最小二乗幾何平均値）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="595.14px">
+              <Col width="225.12px" />
+              <Col width="123.34px" />
+              <Col width="123.34px" />
+              <Col width="123.34px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub><?enter?>(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub>(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">アトモキセチン単剤(n=21)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.77</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">173</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.92</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">パロキセチン併用(n=14)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">612</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にフルオキセチン（国内未承認）60mgを1日1回で7日間経口投与、次に20mgを1日1回14日間投与、最後に20mg1日1回とアトモキセチン（10、45、75mg）1日2回を15日間投与<CommentRef ref="TBLFN_19" />したとき、EM被験者では、フルオキセチンを併用することによりPM被験者に近いアトモキセチンの血漿中濃度が認められた。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">胃のpHに影響する薬剤との併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人にアトモキセチン40mg単回経口投与<CommentRef ref="TBLFN_19" />、あるいはオメプラゾール80mg又はマグネシウム/アルミニウム水酸化物20mLを併用投与したとき、アトモキセチンの生物学的利用率は変化しなかった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_7" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ミダゾラムとの併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 PM健康成人にアトモキセチン60mgを1日2回12日間経口投与<CommentRef ref="TBLFN_19" />し、CYP3A4の基質であるミダゾラム5mgを単回経口投与したとき、ミダゾラムのC<Sub>max</Sub>とAUC<Sub>0-∞</Sub>は約16%増加したが被験者内変動に含まれるものであった（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">エタノールとの併用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 EM健康成人及びCYP2D6 PM健康成人にアトモキセチン40mgを1日2回5日間経口投与<CommentRef ref="TBLFN_19" />し、エタノール2.0mL/kg（0.6mg/kg）を単回経口投与したとき、疲労スケール、複合鎮静スコア、継続的注意力で示されるエタノールの中枢作用をアトモキセチンは増強も減弱もしなかった（外国人データ）。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">　</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_19"><Lang xml:lang="ja">本剤の承認された用法・用量は、「小児:1日0.5mg/kg（0.125mL/kg）より開始し、その後1日0.8mg/kg（0.2mL/kg）とし、さらに1日1.2mg/kg（0.3mL/kg）まで増量した後、1日1.2～1.8mg/kg（0.3～0.45mL/kg）で維持する。成人:1日40mg（10mL）より開始し、その後1日80mg（20mL）まで増量した後、1日80～120mg（20～30mL）で維持する。」である。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈小児AD/HD患者〉</Lang>
+          </Header>
+        </Item>
+      </SimpleList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第II/III相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">小児AD/HD患者（6歳以上18歳未満）を対象に実施したプラセボ対照二重盲検群間比較試験において、有効性の評価尺度であるADHD RS-IV日本語版（医師用）総スコアは下表のとおりであった<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1）ADHD RS-IV日本語版（医師用）のベースラインから最終観察時までの変化（LYBC試験）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="662.76px">
+              <Col width="69.51px" />
+              <Col width="37.80px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="49.77px" />
+              <Col width="50.61px" />
+              <Col width="87.57px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">N</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ベース<?enter?>ライン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">最終<?enter?>観察時</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">変化量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">差<CommentRef ref="TBLFN_20" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">95%信頼<?enter?>区間<CommentRef ref="TBLFN_20" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">p値<CommentRef ref="TBLFN_21" />Williams</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準<?enter?>偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準<?enter?>偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準<?enter?>偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">信頼<?enter?>下限</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">信頼<?enter?>上限</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">61</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">32.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-8.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 0.5<CommentRef ref="TBLFN_25" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">32.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-1.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-4.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 1.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">58</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">33.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-10.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-2.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-5.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.037</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 1.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">60</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">31.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-11.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-3.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-6.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-0.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.010</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N:最大の解析対象集団の症例数  ATX:アトモキセチン（数値の単位:mg/kg/日）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_20"><Lang xml:lang="ja">差及び信頼区間は、ベースラインを共変量、投与群を要因とする共分散分析モデルを用いて投与群とプラセボとの対比較に基づき算出された。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_21"><Lang xml:lang="ja">p値（片側）はWilliams検定に基づき算出された。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンを投与された183例中92例（50.3%）に副作用が認められた。主な副作用（5%以上）は頭痛（11.5%、21/183例）、食欲減退（11.5%、21/183例）、傾眠（9.3%、17/183例）、悪心（7.1%、13/183例）であった。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" />,<HeaderRef ref="HDR_PediatricUse" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内第III相長期継続投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">小児AD/HD患者（6歳以上18歳未満）を対象に実施したプラセボ対照二重盲検群間比較試験を完了した小児患者を対象に実施した長期継続投与試験において、有効性の評価尺度であるADHD RS-IV日本語版（医師用）総スコアの推移は下表のとおりであった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表2）ADHD RS-IV日本語版（医師用）総スコアの推移（LYDA試験）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="420.28px">
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">期間(月)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">228</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">221</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">204</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">206</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">169</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">146</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">24</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">104</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">36</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">48</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N:最大の解析対象集団の症例数</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンを投与された228例中155例（68.0%）に副作用が認められる。主な副作用（10%以上発現）は頭痛（18.9%、43/228例）、傾眠（13.6%、31/228例）、食欲減退（11.0%、25/228例）、腹痛（10.5%、24/228例）であった。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" />,<HeaderRef ref="HDR_PediatricUse" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">外国第III相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">外国の小児AD/HD患者（8歳以上18歳未満）を対象に実施したプラセボ対照二重盲検群間比較試験において、有効性の評価尺度であるADHD RS-IV-Parent:Inv総スコアは下表のとおりであった<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表3）ADHD RS-IV-Parent:Invのベースラインから最終観察時までの変化（LYAC試験）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="732.69px">
+              <Col width="93.87px" />
+              <Col width="46.20px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+              <Col width="87.57px" />
+              <Col width="67.20px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">N</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ベースライン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">最終観察時</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">変化量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">p値<CommentRef ref="TBLFN_22" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">83</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">38.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">32.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-5.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 0.5<CommentRef ref="TBLFN_25" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">43</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">40.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">30.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-9.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 1.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">84</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">39.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-13.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">&lt;0.001</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX 1.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">82</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">39.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-13.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">&lt;0.001</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N:最大の解析対象集団の症例数  ATX:アトモキセチン（数値の単位:mg/kg/日）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_22"><Lang xml:lang="ja">p値は、治験医師、投与群、CYP2D6代謝能を要因、ベースラインを共変量とする共分散分析モデルの最小二乗平均を用いてプラセボとの対比較により算出し、Dunnettの方法を用いて多重性を調整した。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンを投与された211例中98例（46.4%）に副作用が認められた。主な副作用（5%以上）は頭痛（14.7%、31/211例）、食欲減退（8.5%、18/211例）、傾眠（6.6%、14/211例）、嘔吐（5.7%、12/211例）であった。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" />,<HeaderRef ref="HDR_PediatricUse" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈成人AD/HD患者〉</Lang>
+          </Header>
+        </Item>
+      </SimpleList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_EfficacyAndSafety_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国際共同第III相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人AD/HD患者（18歳以上）を対象に実施したプラセボ対照二重盲検群間比較試験において、有効性の評価尺度であるCAARS-inv:SV AD/HD症状総スコアは下表のとおりであった<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表4）CAARS-inv:SV AD/HD症状総スコアのベースラインから最終観察時までの変化（LYEE試験）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="665.00px">
+              <Col width="72.10px" />
+              <Col width="50.40px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="52.50px" />
+              <Col width="70.00px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">N</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ベース</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">ライン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">最終</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">観察時</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">変化量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">差<CommentRef ref="TBLFN_23" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">95%信頼</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">区間<CommentRef ref="TBLFN_23" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">p値<CommentRef ref="TBLFN_23" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">信頼</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">下限</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">信頼</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">上限</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">195</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">33.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-8.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+                <SimpTblCell align="center" valign="middle" />
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ATX</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">191</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">33.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-14.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-5.78</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-7.66</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">-3.91</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">&lt;0.001</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N:最大の解析対象集団の症例数  ATX:アトモキセチン</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_23"><Lang xml:lang="ja">p値、差及び信頼区間は、投与群、国を要因、ベースラインを共変量とする共分散分析モデルに基づき算出された。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンを投与された193例中142例（73.6%）に副作用が認められた。主な副作用（10%以上）は悪心（40.4%、78/193例）、食欲減退（22.8%、44/193例）、傾眠（15.0%、29/193例）、口内乾燥（10.4%、20/193例）であった。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国際共同第III相長期継続投与試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">成人AD/HD患者（18歳以上）を対象に実施したプラセボ対照二重盲検群間比較試験を完了した患者を対象に実施した長期継続投与試験において、有効性の評価尺度であるCAARS-inv:SV AD/HD症状総スコアの推移は下表のとおりであった<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表5）CAARS-inv:SV AD/HD症状総スコアの推移（LYEK試験）</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="420.28px">
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+              <Col width="105.07px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">期間(月)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">N</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">平均</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">標準偏差</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">211</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">211</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">206</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">19.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">203</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">17.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">190</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">175</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">173</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">163</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">15.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">155</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">149</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">144</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">140</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">138</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">135</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">N:最大の解析対象集団の症例数</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">LYEK試験の試験開始時点（LYEE試験での10週間時点）を投与0ヵ月とした。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンを投与された211例中139例（65.9%）に副作用が認められた。主な副作用（10%以上）は悪心（42.2%、89/211例）、口渇（12.8%、27/211例）であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">QT間隔に対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">CYP2D6 PM健康成人（131例）に、アトモキセチン20mg、アトモキセチン60mg、プラセボをそれぞれ1日2回反復経口投与<CommentRef ref="TBLFN_25" />、モキシフロキサシン400mg（陽性対照）単回経口投与の4期クロスオーバーのtQT試験を行った。血中アトモキセチン濃度の上昇に伴いわずかにQTcM間隔（時点を一致させたベースラインからのQT間隔変化量を応答変数、時間を一致させたベースラインからのRR間隔変化量、時間、治療及び時間×治療を固定効果、被験者、被験者×時間及び被験者×治療を変量効果とする混合効果モデルにより算出した）の延長が認められたが、臨床使用で想定される最高血中濃度においてもアトモキセチンのQTc間隔に対する影響はプラセボと比較して臨床的に意義のある差ではなかった（外国人データ）。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表6）QTcMの時点を一致させたベースラインからの変化量の最小二乗平均値のプラセボとの差の最大値</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="634.27px">
+              <Col width="287.07px" />
+              <Col width="116.90px" />
+              <Col width="230.30px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与後時間</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボとの差</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">[90% 信頼区間](msec)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">アトモキセチン20mgBID</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5 [-1.2, 2.2]</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">アトモキセチン60mgBID</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.2 [2.5, 6.0]</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">モキシフロキサシン400mg<CommentRef ref="TBLFN_24" /></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.8 [3.3, 6.4]</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">QTcM:統計モデルによる補正QT間隔</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_24"><Lang xml:lang="ja">モキシフロキサシンの血漿中濃度は予想よりも低く、そのためにQTc間隔の延長も少なかった。QTcFのモキシフロキサシンとプラセボとの差は、モキシフロキサシンの血漿中濃度と線形性があると報告されており、本試験の回帰直線の傾きは0.00395msec/（ng/mL）と、報告値の0.0039msec/（ng/mL）と同程度であり、分析感度が保証された。</Lang></Comment></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">　</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja"><Comment id="TBLFN_25"><Lang xml:lang="ja">本剤の承認された用法・用量は、「小児:1日0.5mg/kg（0.125mL/kg）より開始し、その後1日0.8mg/kg（0.2mL/kg）とし、さらに1日1.2mg/kg（0.3mL/kg）まで増量した後、1日1.2～1.8mg/kg（0.3～0.45mL/kg）で維持する。成人:1日40mg（10mL）より開始し、その後1日80mg（20mL）まで増量した後、1日80～120mg（20～30mL）で維持する。」である。</Lang></Comment></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">臨床における有用性には神経終末のノルアドレナリントランスポーターに対する選択的阻害作用が関与していることが可能性としては考えられるものの、明確な機序は不明である。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">モノアミン取り込み阻害作用（<Italic>in vitro</Italic>）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンはラット脳シナプトソームへのノルアドレナリン取り込みを強力に阻害した（Ki:4.47nM）。アトモキセチンのノルアドレナリン取り込み阻害作用はセロトニン及びドパミン取り込み阻害作用に比較して30倍以上選択的であった。なお、アトモキセチンは各種神経伝達物質受容体にはほとんど親和性を示さなかった<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">モノアミン取り込み阻害作用（<Italic>in vivo</Italic>）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンは神経毒によるノルアドレナリン枯渇を阻害したが（ED<Sub>50</Sub>:2.5mg/kg，p.o．）、セロトニン枯渇に対してはほとんど作用を示さなかった<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">細胞外モノアミン濃度に及ぼす影響（<Italic>in vivo</Italic>）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アトモキセチンは前頭前野におけるノルアドレナリン及びドパミンの細胞外濃度を有意に上昇させたが（0.3～3mg/kg，i.p.）、線条体や側坐核における細胞外ドパミン濃度には影響を及ぼさなかった<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アトモキセチン塩酸塩（Atomoxetine Hydrochloride）〔JAN〕</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(3<Italic>R</Italic>)-<Italic>N</Italic>-Methyl-3-(2-methylphenoxy)-3-phenylpropan-1-amine monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>17</Sub>H<Sub>21</Sub>NO・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">291.82</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の粉末又は塊で、メタノールに溶けやすく、エタノール（99.5）にやや溶けやすく、水にやや溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="530471_1179050S1022_1_10_fig03.gif" scale="48" /></Lang>
+        </Detail>
+      </StructuralFormula>
+      <PartitionCoefficient>
+        <Detail>
+          <Lang xml:lang="ja">3.8（1-オクタノール－水系）</Lang>
+        </Detail>
+      </PartitionCoefficient>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100mL［1瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">社内資料:Analysis of the Changes in Hemodynamic Parameters of Blood Pressure and Heart Rate Associated with Atomoxetine Treatment in Pediatric and Adult Patients with ADHD in Clinical Trials and in Healthy Adult Subjects who are CYP-2D6 Poor Metabolizers</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Takahashi M, et al.: J. Child Adolesc. Psychopharmacol. 2009; 19(4): 341-51</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料:小児AD/HD患者に対する第III相長期継続投与臨床試験</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Michelson D, et al.: Pediatrics. 2001; 108(5): e83</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">社内資料:成人AD/HD患者に対する第III相短期投与プラセボ対照二重盲検比較試験 (2012年8月24日承認、CTD2.5.4.2.3)</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料:成人AD/HD患者に対する第III相長期継続投与臨床試験 (2012年8月24日承認、CTD2.5.4.2.4)</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">社内資料:モノアミン取り込み阻害作用の検討</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Bymaster FP, et al.: Neuropsychopharmacology. 2002; 27(5): 699-711</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日本イーライリリー株式会社　医薬情報問合せ窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒651-0086　神戸市中央区磯上通5丁目1番28号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL:0120-360-605（医療関係者向け）</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">medical.lilly.com/jp</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日本イーライリリー株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">神戸市中央区磯上通5丁目1番28号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+  <ReferenceInformation>
+    <Detail>
+      <Lang xml:lang="ja">Ⓡ:登録商標</Lang>
+    </Detail>
+  </ReferenceInformation>
+</PackIns>

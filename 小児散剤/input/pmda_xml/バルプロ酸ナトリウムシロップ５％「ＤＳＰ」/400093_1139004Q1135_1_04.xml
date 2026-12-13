@@ -1,0 +1,2011 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1139004-S0005" referenceOfPrecautionsForHandling="1139004-T0011" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1139004Q1135_1_04</PackageInsertNo>
+  <CompanyIdentifier>400093</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871139</SccjNo>
+    <SccjNo>871179</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗てんかん剤</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">躁病・躁状態治療剤</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">片頭痛治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">バルプロ酸ナトリウムシロップ5％「DSP」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1139004Q1135</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Sodium Valproate Syrups “DSP”</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30100AMX00382</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">4年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">バルプロ酸ナトリウムシロップ</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">バルプロ酸ナトリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_ContraIndications_1">
+            <Detail>
+              <Lang xml:lang="ja">重篤な肝障害のある患者<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20200518113718_17" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ContraIndications_20200518113718_2">
+            <Detail>
+              <Lang xml:lang="ja">カルバペネム系抗生物質を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ContraIndications_20200518113718_3">
+            <Detail>
+              <Lang xml:lang="ja">尿素サイクル異常症の患者［重篤な高アンモニア血症があらわれることがある。］</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_ContraIndications_4">
+            <Detail>
+              <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_PMDA_UseInPregnant_20200518113718_19" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中日局バルプロ酸ナトリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、精製白糖、pH調節剤、エタノール、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色〜微黄色澄明の粘稠な液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">におい・味</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">特異な芳香があり、味は甘い。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">各種てんかん（小発作・焦点発作・精神運動発作ならびに混合発作）およびてんかんに伴う性格行動障害（不機嫌・易怒性等）の治療</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">躁病および躁うつ病の躁状態の治療</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">片頭痛発作の発症抑制</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20200518113718_5">
+            <Detail>
+              <Lang xml:lang="ja">本剤は、片頭痛発作の急性期治療のみでは日常生活に支障をきたしている患者にのみ投与すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_EfficacyRelatedPrecautions_20200518113718_6">
+            <Detail>
+              <Lang xml:lang="ja">本剤は発現した頭痛発作を緩解する薬剤ではないので、本剤投与中に頭痛発作が発現した場合には必要に応じて頭痛発作治療薬を頓用させること。投与前にこのことを患者に十分に説明しておくこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療、躁病および躁うつ病の躁状態の治療〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常1日量8～24mL（バルプロ酸ナトリウムとして400～1,200mg）を1日2～3回に分けて経口投与する。<?enter?>ただし、年齢・症状に応じ適宜増減する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常1日量8～16mL（バルプロ酸ナトリウムとして400～800mg）を1日2～3回に分けて経口投与する。<?enter?>なお、年齢・症状に応じ適宜増減するが、1日量として20mL（バルプロ酸ナトリウムとして1,000mg）を超えないこと。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈躁病および躁うつ病の躁状態の治療〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">バルプロ酸の躁病および躁うつ病の躁状態に対する、3週間以上の長期使用については、国内外の臨床試験で明確なエビデンスは得られていない<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_ImportantPrecautions_20200518113718_7" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">重篤な肝障害（投与初期6ヵ月以内に多い）があらわれることがあるので、投与初期6ヵ月間は定期的に肝機能検査を行うなど、患者の状態を十分に観察すること。その後も連用中は定期的に肝機能検査を行うことが望ましい。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_32" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_ImportantPrecautions_20200518113718_8" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">高アンモニア血症を伴う意識障害があらわれることがあるので、定期的にアンモニア値を測定するなど観察を十分に行うこと。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_33" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_ImportantPrecautions_20200518113718_9" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">連用中は定期的に腎機能検査、血液検査を行うことが望ましい。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_34" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_36" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_PMDA_ImportantPrecautions_20260305102559_01" heading="free">
+            <Detail modified="今回">
+              <Lang xml:lang="ja">眠気、注意力・集中力・反射運動能力等の低下が起こることがある。自動車の運転等危険を伴う機械操作の適否は、関連学会の留意事項<ReferenceBookRef ref="DOC_37" />を十分理解の上、医師が慎重に判断し、危険を伴う機械操作を行う場合には十分な注意が必要であることを適切に患者に指導すること。また、眠気等があらわれた場合には、自動車の運転等危険を伴う機械の操作に従事しないよう、患者に指導すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_ImportantPrecautions_20200518113718_11" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">連用中における投与量の急激な減少ないし投与の中止により、てんかん重積状態があらわれることがあるので、投与を中止する場合には、徐々に減量するなど慎重に行うこと。<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_16" />,<HeaderRef ref="HDR_PMDA_UseInTheElderly_20200518113718_30" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_PMDA_ImportantPrecautions_20200518113718_12" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">患者の日常生活への支障がなくなったら一旦本剤の投与を中止し、投与継続の必要性について検討すること。症状の改善が認められない場合には、漫然と投与を継続しないこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈躁病および躁うつ病の躁状態の治療、片頭痛発作の発症抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_PMDA_ImportantPrecautions_20260305102559_02" heading="free">
+            <Detail modified="今回">
+              <Lang xml:lang="ja">眠気、注意力・集中力・反射運動能力等の低下が起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないよう注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+        </Item>
+      </SimpleList>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_13" heading="free">
+          <Header>
+            <Lang xml:lang="ja">薬物過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_14" heading="free">
+          <Header>
+            <Lang xml:lang="ja">自殺企図の既往及び自殺念慮のある躁病及び躁うつ病の躁状態の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">自殺企図や自殺念慮が悪化するおそれがある。<HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20240816212058_01" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_15" heading="free">
+          <Header>
+            <Lang xml:lang="ja">尿素サイクル異常症が疑われる患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">以下のような患者においては、本剤投与前にアミノ酸分析等の検査を考慮するとともに、本剤投与中は、アンモニア値の変動に注意し、十分な観察を行うこと。重篤な高アンモニア血症があらわれるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_33" /></Lang>
+          </Detail>
+          <UnorderedList>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">原因不明の脳症若しくは原因不明の昏睡の既往のある患者</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">尿素サイクル異常症又は原因不明の乳児死亡の家族歴のある患者</Lang>
+              </Detail>
+            </Item>
+          </UnorderedList>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療〉</Lang>
+          </Header>
+        </Item>
+      </SimpleList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_16" heading="free">
+          <Header>
+            <Lang xml:lang="ja">虚弱者</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">投与を中止する場合には、徐々に減量するなど特に注意すること。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_11" /></Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_PatientsWithRenalImpairment_20230510144433_01" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">蛋白結合率の低下等の要因により、遊離型薬物濃度が上昇するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_PatientsWithRenalImpairment_20230510144433_02" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液透析患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血液透析による本剤の除去や蛋白結合能の変化により遊離型薬物濃度が低下するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_PatientsWithHepaticImpairment_20200518113718_17" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。肝障害が強くあらわれ致死的になるおそれがある。<HeaderRef ref="HDR_ContraIndications_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害又はその既往歴のある患者（重篤な肝障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能障害が強くあらわれるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200518113718_32" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.４ 生殖能を有する者-->
+    <MalesAndFemalesOfReproductivePotential id="HDR_MalesAndFemalesOfReproductivePotential" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊娠する可能性のある女性に使用する場合には、本剤による催奇形性について十分に説明し、本剤の使用が適切であるか慎重に判断すること。本剤で催奇形性が認められている。<HeaderRef ref="HDR_PMDA_UseInPregnant_20200518113718_22" />,<HeaderRef ref="HDR_PMDA_UseInPregnant_20200518113718_26" /></Lang>
+      </Detail>
+    </MalesAndFemalesOfReproductivePotential>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_19" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、投与しないこと。<HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療、躁病および躁うつ病の躁状態の治療〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_20" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上やむを得ないと判断される場合を除き、投与しないこと。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_21" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">妊娠中にやむを得ず本剤を投与する場合、可能な限り単独投与することが望ましい。他の抗てんかん剤（特にカルバマゼピン）と併用時に、奇形を有する児を出産した例が本剤単独投与時と比較して多いとの疫学的調査報告がある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_22" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">二分脊椎児を出産した母親の中に、本剤の成分を妊娠初期に投与された例が対照群より多いとの疫学的調査報告があり、また、本剤の成分を投与された母親に、心室中隔欠損等の心奇形や多指症、口蓋裂、尿道下裂等の外表奇形、その他の奇形を有する児を出産したとの報告がある。また、特有の顔貌（前頭部突出、両眼離開、鼻根偏平、浅く長い人中溝、薄い口唇等）を有する児を出産したとの報告がある。<HeaderRef ref="HDR_MalesAndFemalesOfReproductivePotential" /></Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_23" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">妊娠中の投与により、新生児に呼吸障害、肝障害、低フィブリノーゲン血症、低血糖、退薬症候（神経過敏、過緊張、痙攣、嘔吐）等があらわれるとの報告がある。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_24" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">海外で実施された観察研究において、妊娠中に抗てんかん薬を投与されたてんかん患者からの出生児224例を対象に6歳時の知能指数（IQ）［平均値（95%信頼区間）］を比較した結果、本剤を投与されたてんかん患者からの出生児のIQ［98（95-102）］は、ラモトリギン［108（105-111）］、フェニトイン［109（105-113）］、カルバマゼピン［106（103-109）］を投与されたてんかん患者からの出生児のIQと比較して低かったとの報告がある。なお、本剤の投与量が1,000mg/日（本研究における中央値）未満の場合は［104（99-109）］、1,000mg/日を超える場合は［94（90-99）］であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_25" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">海外で実施された観察研究において、妊娠中に本剤を投与された母親からの出生児508例は、本剤を投与されていない母親からの出生児655,107例と比較して、自閉症発症リスクが高かったとの報告がある［調整ハザード比：2.9（95%信頼区間：1.7-4.9）］<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_PMDA_UseInPregnant_20200518113718_26" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">動物実験（マウス）で、本剤が葉酸代謝を阻害し、新生児の先天性奇形に関与する可能性があるとの報告がある<ReferenceBookRef ref="DOC_05" />。<HeaderRef ref="HDR_MalesAndFemalesOfReproductivePotential" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。ヒト母乳中へ移行することがある。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_PMDA_PediatricUse_20200518113718_27" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">低出生体重児又は新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_PMDA_PediatricUse_20200518113718_28" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈効能共通〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_PMDA_UseInTheElderly_20200518113718_29" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">用量に留意して慎重に投与すること。本剤は、血漿アルブミンとの結合性が強いが、高齢者では血漿アルブミンが減少していることが多いため、遊離の薬物の血中濃度が高くなるおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_PMDA_UseInTheElderly_20200518113718_30" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">投与を中止する場合には、徐々に減量するなど特に注意すること。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_11" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_PMDA_UseInTheElderly_20200518113718_31" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">高齢者を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カルバペネム系抗生物質</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">パニペネム・ベタミプロン<?enter?>（カルベニン）<?enter?>メロペネム水和物<?enter?>（メロペン）<?enter?>イミペネム水和物・シラスタチン<?enter?>（チエナム）</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レレバクタム水和物・イミペネム水和物・シラスタチン<?enter?>（レカルブリオ）<?enter?>ビアペネム<?enter?>（オメガシン）<?enter?>ドリペネム水和物<?enter?>（フィニバックス）<?enter?>テビペネム　ピボキシル<?enter?>（オラペネム）</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20200518113718_2" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">てんかんの発作が再発することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の血中濃度が低下する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="151.2px" />
+            <Col width="188.79px" />
+            <Col width="297.01px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">バルビツール酸剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェノバルビタール等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が減弱、左記薬剤の作用が増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤がバルプロ酸の代謝を誘導し、バルプロ酸の血中濃度が低下する。また、左記薬剤の血中濃度を上昇させる<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェニトイン<?enter?>カルバマゼピン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が減弱、左記薬剤の作用が増強又は減弱することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤がバルプロ酸の代謝を誘導し、バルプロ酸の血中濃度が低下する。また、左記薬剤の血中濃度を上昇又は低下させる<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェニトイン</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">ホスフェニトイン</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">フェノバルビタール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸による高アンモニア血症のリスクが増加するとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明である。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">エトスクシミド<?enter?>アミトリプチリン<?enter?>ノルトリプチリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用が増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の血中濃度を上昇させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クロバザム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、バルプロ酸の血中濃度が上昇する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ラモトリギン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の消失半減期が約2倍延長するとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">肝におけるグルクロン酸抱合が競合する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ロラゼパム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の消失半減期が延長することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">肝におけるグルクロン酸抱合が競合する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">グルクロン酸抱合を誘導する薬剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">リトナビル</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ニルマトレルビル・リトナビル</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ロピナビル・リトナビル配合剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が減弱することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">肝における本剤のグルクロン酸抱合が促進される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ベンゾジアゼピン系薬剤<?enter?>  ジアゼパム等<?enter?>ワルファリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の作用が増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">遊離型の左記薬剤の血中濃度を上昇させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail modified="前回">
+                <Lang xml:lang="ja">クロザピン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の副作用（心筋炎および好中球減少症）が増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明である。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">サリチル酸系薬剤</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja"> アスピリン等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">遊離型バルプロ酸濃度が上昇する。また、バルプロ酸の代謝が阻害される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">エリスロマイシン<?enter?>シメチジン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">バルプロ酸の作用が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤が肝チトクロームP-450による薬物代謝を抑制し、バルプロ酸の血中濃度が上昇する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クロナゼパム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アブサンス重積（欠神発作重積）があらわれたとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明である。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_32" heading="free">
+            <Header>
+              <Lang xml:lang="ja">劇症肝炎等の重篤な肝障害、黄疸、脂肪肝等（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">肝障害とともに急激な意識障害があらわれることがある。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_7" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_33" heading="free">
+            <Header>
+              <Lang xml:lang="ja">高アンモニア血症を伴う意識障害（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_8" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_15" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_34" heading="free">
+            <Header>
+              <Lang xml:lang="ja">溶血性貧血、赤芽球癆、汎血球減少、重篤な血小板減少、顆粒球減少（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_9" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_35" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性膵炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">激しい腹痛、発熱、嘔気、嘔吐等の症状があらわれたり、膵酵素値の上昇が認められた場合には、投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_36" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性腎炎、ファンコニー症候群（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20200518113718_9" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_37" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_38" heading="free">
+            <Header>
+              <Lang xml:lang="ja">過敏症症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">初期症状として発疹、発熱がみられ、さらにリンパ節腫脹、肝機能障害、白血球増加、好酸球増多、異型リンパ球出現等の症状があらわれた場合には投与を中止し、適切な処置を行うこと。なお、発疹、発熱、肝機能障害等の症状が再燃あるいは遷延化することがあるので注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_39" heading="free">
+            <Header>
+              <Lang xml:lang="ja">脳の萎縮、認知症様症状、パーキンソン様症状（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">認知症様症状として健忘、見当識障害、言語障害、寡動、知能低下、感情鈍麻等があらわれることがある。パーキンソン様症状として静止時振戦、硬直、姿勢・歩行異常等があらわれることがある。なお、これらの症状が発現した例では中止により、ほとんどが1～2ヵ月で回復している 。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_40" heading="free">
+            <Header>
+              <Lang xml:lang="ja">横紋筋融解症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">筋肉痛、脱力感、CK上昇、血中及び尿中ミオグロビンの上昇等が認められた場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_41" heading="free">
+            <Header>
+              <Lang xml:lang="ja">抗利尿ホルモン不適合分泌症候群（SIADH）（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">低ナトリウム血症、低浸透圧血症、尿中ナトリウム量の増加、高張尿等があらわれた場合には、水分摂取の制限等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20200518113718_42" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎、好酸球性肺炎（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">咳嗽、呼吸困難、発熱等が認められた場合には、速やかに胸部X線、胸部CT等の検査を実施すること。間質性肺炎、好酸球性肺炎が疑われた場合には投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail modified="前回">
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">生殖器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE10">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上<CommentRef ref="TBLFN_PMDA_20230510150236_01" /></Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満<CommentRef ref="TBLFN_PMDA_20230510150236_01" /></Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満<CommentRef ref="TBLFN_PMDA_20230510150236_01" /></Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">白血球減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">貧血、好酸球増多、血小板凝集能低下、低フィブリノーゲン血症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">傾眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">失調、頭痛、不眠、不穏、視覚異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">感覚変化</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">振戦、めまい、抑うつ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐、食欲不振、胃部不快感、便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">口内炎、下痢</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">食欲亢進、腹痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇、Al-P上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">胸膜炎、胸水（好酸球性を含む）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">脱毛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja"> 夜尿・頻尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja"> 血尿、尿失禁</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">月経異常（月経不順、無月経）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">多嚢胞性卵巣、精子数減少<CommentRef ref="TBLFN_PMDA_20230510150315_01" /> 、精子運動性低下<CommentRef ref="TBLFN_PMDA_20230510150315_01" /></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、鼻血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">口渇、浮腫、発熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">高アンモニア血症、歯肉肥厚、体重増加、カルニチン減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_20230510150236_01">
+              <Lang xml:lang="ja">発現頻度は副作用頻度調査を含む。</Lang>
+            </Comment>
+            <Comment id="TBLFN_PMDA_20230510150315_01">
+              <Lang xml:lang="ja">本剤の投与中止後に、改善されたとの報告がある。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20200518113718_43">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">誤飲や自殺企図による過量服用により意識障害（傾眠、昏睡）、痙攣、呼吸抑制、高アンモニア血症、脳水腫を起こした例が報告されている。外国では死亡例が報告されている。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20200518113718_44">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">下剤、活性炭投与を行い、尿排泄を促進させる。また、必要に応じて直接血液灌流、血液透析を行う。ナロキソンの投与が有効であったとする報告がある。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20240816212058_01">
+          <Detail>
+            <Lang xml:lang="ja">海外で実施された本剤を含む複数の抗てんかん薬における、てんかん、精神疾患等を対象とした199のプラセボ対照臨床試験の検討結果において、自殺念慮及び自殺企図の発現のリスクが、抗てんかん薬の服用群でプラセボ群と比較して約2倍高く（抗てんかん薬服用群：0.43%、プラセボ群：0.24%）、抗てんかん薬の服用群では、プラセボ群と比べ1,000人あたり1.9人多いと計算された（95%信頼区間：0.6-3.9）。また、てんかん患者のサブグループでは、プラセボ群と比べ1,000人あたり2.4人多いと計算されている。<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200518113718_14" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20240816212058_02">
+          <Detail>
+            <Lang xml:lang="ja">本剤との因果関係は明らかではないが、北欧で実施された観察研究において、受胎前の3ヵ月間に本剤に曝露した父親の児は、ラモトリギン又はレベチラセタムに曝露した父親の児と比較して、神経発達症リスクの増加を示唆する報告がある（調整ハザード比1.50 ［95%信頼区間：1.09-2.07］）<ReferenceBookRef ref="DOC_35" />。一方で、てんかんを有する父親を対象とした海外で実施された観察研究において、受胎前の120日間に本剤に曝露した父親の児は、本剤に曝露していない父親の児と比較して、統計学的に有意な神経発達症リスクの増加は認められないとする報告もある<ReferenceBookRef ref="DOC_36" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人8例にバルプロ酸ナトリウム600mg（錠200mgを3錠）を単回経口投与したときの血清中バルプロ酸濃度の推移及び薬物動態パラメータは以下のとおりであった<ReferenceBookRef ref="DOC_07" />。<HeaderRef ref="HDR_Absorption_2" /></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="400093_1139004Q1135_fig01.gif" />
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">健康成人に単回経口投与したときの薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="19.75%" />
+              <Col width="17.78%" />
+              <Col width="16.04%" />
+              <Col width="14.31%" />
+              <Col width="16.04%" />
+              <Col width="16.04%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja" />
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>max</Sub><?enter?>（h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL<CommentRef ref="TBLFN_03" /><?enter?>（L/h）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Vd<?enter?>（L）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">空腹時投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.92<?enter?>±0.57</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">59.4<?enter?>±6.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">964<?enter?>±236</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.73</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.67<?enter?>±1.17</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">食後投与</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.46<?enter?>±0.66</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">50.6<?enter?>±4.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">868<?enter?>±195</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.83</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">9.09<?enter?>±0.42</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n=8）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Comment id="TBLFN_03">
+                <Lang xml:lang="ja">Vd、Kelより算出</Lang>
+              </Comment>
+            </Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">クリアランス</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バルプロ酸の吸収率を100%と仮定したとき、全身クリアランスは外国人健康成人（16～60歳）で6～8mL/h/kg、外国人小児てんかん患者（3～16歳）で13～18mL/h/kgとの報告がある<ReferenceBookRef ref="DOC_08" />。<?enter?>外国人高齢者では、全身クリアランスは成人と差はないが、遊離型のクリアランスは低下するとの報告がある<ReferenceBookRef ref="DOC_09" />。<?enter?>バルプロ酸の全身クリアランスは主に肝固有クリアランスと血漿蛋白非結合率の影響を受ける<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人にバルプロ酸ナトリウム錠100mg「DSP」<ReferenceBookRef ref="DOC_11" />又はバルプロ酸ナトリウム錠200mg「DSP」<ReferenceBookRef ref="DOC_12" />とデパケン錠100mg又はデパケン錠200mgを、クロスオーバー法によりそれぞれバルプロ酸ナトリウムとして200mg空腹時1回経口投与して血漿中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）について90%信頼区間法にて統計解析を行った結果、log(0.8)〜log(1.25)の範囲内であり、両剤の生物学的同等性が確認された。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="30.23%" />
+              <Col width="19.67%" />
+              <Col width="25.04%" />
+              <Col width="25.04%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与製剤</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0〜48</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">バルプロ酸ナトリウム錠100mg「DSP」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg（2錠）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">367.9±108.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.6±3.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">デパケン錠100mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg（2錠）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">360.7±102.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.5±2.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n＝16）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="400093_1139004Q1135_fig02.gif" />
+          </Graphic>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="30.23%" />
+              <Col width="19.67%" />
+              <Col width="25.04%" />
+              <Col width="25.04%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与製剤</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0〜48</Sub>（μg・h/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">バルプロ酸ナトリウム錠200mg「DSP」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg（1錠）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">295.2±50.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.6±2.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">デパケン錠200mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">200mg（1錠）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">298.1±57.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.6±2.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n＝16）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="400093_1139004Q1135_fig03.gif" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度ならびにAUC、C<Sub>max</Sub>等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。<?enter?>なお、バルプロ酸ナトリウム錠200mg「DSP」とデパケン錠200mgとの生物学的同等性試験<ReferenceBookRef ref="DOC_12" />で得られたバルプロ酸ナトリウム錠200mg「DSP」のT<Sub>max</Sub>およびt<Sub>1/2</Sub>（平均値±標準偏差）はそれぞれ0.7±0.3h、13.5±2.0hであった（n=16）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">バイオアベイラビリティ</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バルプロ酸のバイオアベイラビリティは剤形の違いによらず約100%との報告がある<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Absorption_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人8例にバルプロ酸ナトリウム600mg（錠200mgを3錠）を空腹時及び食後に単回経口投与したとき、空腹時投与と比べて食後投与では吸収速度定数及びC<Sub>max</Sub>の有意な低下、t<Sub>max</Sub>の有意な延長が認められた<ReferenceBookRef ref="DOC_07" />。<HeaderRef ref="HDR_BloodLevel_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液－脳関門通過性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">手術前の外国人脳腫瘍患者9例にバルプロ酸ナトリウム（600～1,600mg/日<CommentRef ref="TBLFN_04" />）を投与したとき、脳内濃度は、血漿中濃度の6.8～27.9%であった<ReferenceBookRef ref="DOC_14" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液－胎盤関門通過性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">妊娠中のてんかん患者4例にバルプロ酸ナトリウム（600～1,200mg/日）を経口投与したとき、臍帯血中濃度は、母体血漿中濃度の1.7倍であった<ReferenceBookRef ref="DOC_15" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">母乳中への移行性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">授乳期の患者2例にバルプロ酸ナトリウム（1,000～1,400mg/日<CommentRef ref="TBLFN_04" />）を投与したとき、母乳中濃度は、血中濃度の3～6%であった<ReferenceBookRef ref="DOC_16" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">髄液への移行性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">てんかん患者3例にバルプロ酸ナトリウム錠を経口投与したとき、髄液中濃度は、血清中濃度の12%であった<ReferenceBookRef ref="DOC_17" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">蛋白結合率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バルプロ酸の血漿蛋白結合率は90%超であり、総血清中濃度がおよそ100μg/mL以上では結合が飽和するとの報告がある<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。<?enter?>蛋白結合率が低下した場合、定常状態では平均総血漿中濃度は低下すると考えられるが、平均遊離型濃度は低下しないとされている<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">分布容積</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バルプロ酸の分布容積は0.1～0.4L/kgであり、ほぼ細胞外液に相当するとの報告がある<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">バルプロ酸の大半は肝臓で代謝され、ヒトでは主に、グルクロン酸抱合、β-酸化、ω、ω1及びω2-酸化を受けることが報告されている<ReferenceBookRef ref="DOC_13" />。<?enter?>関与する代謝酵素の割合はチトクロームP-450（CYP）が10%、グルクロン酸転移酵素（UGT）が40%、β-酸化が30～35%程度であることが報告されている<ReferenceBookRef ref="DOC_06" />。<?enter?>4-en体の生成には主にCYP2A6、2B6、2C9分子種が、バルプロ酸のグルクロン酸抱合体の生成にはUGT2B7分子種が関与することが報告されている<ReferenceBookRef ref="DOC_20" /><Sup>,</Sup><ReferenceBookRef ref="DOC_21" />（<Italic>in vitro</Italic>）。<?enter?>活性のある代謝物として2位の二重結合体及び4位の二重結合体が知られている<ReferenceBookRef ref="DOC_22" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人6例を対象にバルプロ酸ナトリウム錠を600mg単回経口投与したとき、尿中への総排泄量は投与後5日以内に投与量の約60%（バルプロ酸当量）であった。尿中へは主に3-keto体として排泄され、以下バルプロ酸のグルクロン酸抱合体、3-OH体、2-propyl-glutaric acid、4-OH体、5-OH体、4-keto体、cis-2-en体、trans-2-en体の順であり、未変化体、3-en体、4-en体はほとんど排泄されなかった<ReferenceBookRef ref="DOC_23" />。<?enter?>なお、バルプロ酸の未変化体の尿中排泄率は1～3%との報告がある<ReferenceBookRef ref="DOC_24" />。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.８ その他-->
+    <PharmacokineticsEtc id="HDR_PharmacokineticsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PharmacokineticsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">有効血中濃度</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈各種てんかんおよびてんかんに伴う性格行動障害の治療〉</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_PharmacokineticsEtc_2" heading="free">
+                  <Detail>
+                    <Lang xml:lang="ja">有効血中濃度は40～120μg/mLと報告されているが、各種の報告があり、その下限は50μg/mLを示唆する報告や上限は150μg/mLとする報告もある。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈躁病および躁うつ病の躁状態の治療〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_PharmacokineticsEtc_3" heading="free">
+                  <Detail>
+                    <Lang xml:lang="ja">有効血中濃度は40～120μg/mLと報告されているが、各種の報告があり、その下限は50μg/mLを示唆する報告や上限は150μg/mLとする報告もある。急性期治療を目的としているため、原則的に血中濃度モニタリングは必須ではないが、本剤の用量増減時に臨床状態の変化があった場合や、予期した治療効果が得られない場合等には、必要に応じ血中濃度モニタリングを行い、用量調整することが望ましい。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈片頭痛発作の発症抑制〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_PharmacokineticsEtc_4" heading="free">
+                  <Detail>
+                    <Lang xml:lang="ja">有効血中濃度が明確になっていないため、原則的に血中濃度モニタリングは必須ではないが、本剤の用量増減時に臨床状態の悪化があった場合等には、必要に応じ血中濃度モニタリングを行い、用量調整することが望ましい。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </SimpleList>
+        </Item>
+      </OrderedList>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_04">
+            <Lang xml:lang="ja">本剤の承認された1日通常用量はバルプロ酸ナトリウムとして400～1,200mgである。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </PharmacokineticsEtc>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈躁病および躁うつ病の躁状態の治療〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外二重盲検比較試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">米国で、双極性障害患者179例を対象に、バルプロ酸、リチウム又はプラセボを3週間投与する二重盲検比較試験が実施された。その結果、著明改善（躁病評価尺度で少なくとも50%以上改善）を示した割合は、バルプロ酸群48%、リチウム群49%であり、バルプロ酸群及びリチウム群ともにプラセボ群25%に比べ有意に優れていた。有害事象についてバルプロ酸群で多く発現した事象は、嘔吐及び疼痛のみであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外二重盲検比較試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">米国で、リチウムに反応しないかあるいは忍容性のない36例の双極性障害患者について、プラセボを対照にバルプロ酸の安全性と有効性が二重盲検比較試験により検討された。その結果、主要有効性評価項目である躁病評価尺度総合点中央値の変化の割合はバルプロ酸群で54%、プラセボ群で5%とバルプロ酸群で有意に優れていた。プラセボ群に比べバルプロ酸群で有意に発現頻度の高い有害事象は認められなかった<ReferenceBookRef ref="DOC_02" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">バルプロ酸ナトリウムの投与により脳内GABA濃度、ドパミン濃度の上昇とともに、セロトニン代謝が促進されることが認められている。これらの事実から、バルプロ酸ナトリウムの抗てんかん作用は神経伝達物質の作用を介した脳内の抑制系の賦活作用に基づくと推定されている<ReferenceBookRef ref="DOC_25" />。<?enter?>抗躁作用及び片頭痛発作の発症抑制作用についてもGABA神経伝達促進作用が寄与している可能性が考えられている<ReferenceBookRef ref="DOC_26" /><Sup>,</Sup><ReferenceBookRef ref="DOC_27" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">各種誘発痙攣に対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">最大電撃痙攣（マウス、ラット、ウサギ）、ストリキニーネ痙攣（マウス）、ピクロトキシン痙攣（マウス）、聴原発作（ラット）、無酸素痙攣（マウス）、ペンテトラゾール痙攣（マウス、ウサギ）、ベメグライド痙攣（マウス）を抑制する<ReferenceBookRef ref="DOC_28" /><Sup>,</Sup><ReferenceBookRef ref="DOC_29" /><Sup>,</Sup><ReferenceBookRef ref="DOC_30" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">全般てんかんモデルに対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">全般てんかんモデルの聴原発作（マウス）を抑制する<ReferenceBookRef ref="DOC_31" /><Sup>,</Sup><ReferenceBookRef ref="DOC_32" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">部分てんかんモデルに対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">部分てんかんモデルのKindling痙攣（ネコ）を抑制する<ReferenceBookRef ref="DOC_33" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">海馬後放電及び扁桃核の発作性放電に及ぼす影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">海馬後放電及び扁桃核の発作性放電を抑制する（ウサギ）<ReferenceBookRef ref="DOC_28" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">中脳網様体刺激による筋肉微細振動の増強効果に及ぼす影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">中脳網様体刺激による筋肉微細振動の増強効果を鋭敏に抑制する（ウサギ）<ReferenceBookRef ref="DOC_28" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">躁病の動物モデルに対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">躁病の動物モデルと考えられる、デキサンフェタミンとクロロジアゼポキシドとの併用投与により生じる自発運動亢進作用を有意に抑制する（マウス、ラット）<ReferenceBookRef ref="DOC_34" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">バルプロ酸ナトリウム（Sodium Valproate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosodium 2-propylpentanoate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>15</Sub>NaO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">166.19</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。水に極めて溶けやすく、エタノール（99.5）又は酢酸（100）に溶けやすい。吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400093_1139004Q1135_fig04.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">使用後は瓶の口の周囲をよく拭いてからキャップをしめること。瓶の口からシロップがたれて固まり、キャップがあかない原因となる。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">120mL［1瓶］<?enter?>500mL［1瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Bowden CL, et al. : JAMA. 1994; 271: 918-924</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Pope HG Jr, et al. : Arch Gen Psychiatry. 1991; 48: 62-68</Lang>
+    </Reference>
+    <Reference id="DOC_37" modified="今回">
+      <Lang xml:lang="ja">日本てんかん学会：抗てんかん発作薬を服用しているてんかんのある人において、自動車運転や危険を伴う機械操作を行う際の留意事項（2026年3月17日）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Meador KJ, et al. : Lancet Neurol. 2013; 12: 244-252</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Christensen J, et al. : JAMA. 2013; 309: 1696-1703</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Delgado-Escueta AV, et al. : Neurology. 1992; 42: 149-160</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Riva R, et al. : Clin Pharmacokinet. 1996; 31: 470-493</Lang>
+    </Reference>
+    <Reference id="DOC_35">
+      <Lang xml:lang="ja">PASS -Paternal exposure to valproate -Updated Abstract Following Reanalysis of Norway Data of Corrigendum to Final Study Report Version 1.1 and Addendum Version 2 Valproate EU consortium Stand Alone Abstract V2.0：https://catalogues.ema.europa.eu/system/files/2024-02/Valproate_PASS_Abstract_V2.0_0.pdf</Lang>
+    </Reference>
+    <Reference id="DOC_36">
+      <Lang xml:lang="ja">Christensen J, et al.: JAMA Netw Open. 2024; 7: e2414709</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">武田明夫ほか : てんかん研究. 1988; 6: 196-203</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Levy RH, et al. : Antiepileptic Drugs. 4th ed. New York: Raven Press; 1995. p605-619</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Perucca E, et al. : Br J Clin Pharmacol. 1984; 17: 665-669</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">緒方宏泰ほか : 臨床薬物動態学－薬物治療の適正化のために－. 東京: 丸善; 2000. p125-128</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">社内資料：バルプロ酸ナトリウム錠100mg「DSP」の生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">社内資料：バルプロ酸ナトリウム錠200mg「DSP」の生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Zaccara G, et al. : Clin Pharmacokinet. 1988; 15: 367-389</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Vajda FJE, et al. : Neurology. 1981; 31: 486-487</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Ishizaki T, et al. : Pediatr Pharmacol. 1981; 1: 291-303</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">前田共秀ほか : 九州薬学会会報. 1986; 40: 27-30</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">武田明夫ほか : 脳と発達. 1976; 8: 401-408</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Gómez BMJ, et al. : J Clin Pharm Ther. 1993; 18: 191-197</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">Scheyer RD, et al. : Antiepileptic Drugs. 4th ed. New York: Raven Press; 1995. p621-631</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Anari MR, et al. : J Chromatogr B. 2000; 742: 217-227</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">Jin C, et al. : J Pharmacol Exp Ther. 1993; 264: 475-479</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">Löscher W. : Arch Int Pharmacodyn Ther. 1981; 249: 158-163</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">龍原徹ほか : 臨床薬理. 1988; 19: 749-757</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">Gugler R, et al. : Eur J Clin Pharmacol. 1977; 12: 125-132</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">Kukino K, et al. : Chem Pharm Bull. 1977; 25: 2257-2262</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">Emrich HM, et al. : Arch Psychiat Nervenkr. 1980; 229: 1-16</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">Cutrer FM, et al. : Br J Pharmacol, 1995; 116: 3199-3204</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">君島健次郎ほか : 米子医誌. 1969; 20: 317-325</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">石飛達男ほか : 福岡医誌. 1969; 60: 806-809</Lang>
+    </Reference>
+    <Reference id="DOC_30">
+      <Lang xml:lang="ja">周藤勝一ほか : 応用薬理. 1970; 4: 937-949</Lang>
+    </Reference>
+    <Reference id="DOC_31">
+      <Lang xml:lang="ja">Simler S, et al. : Biochem Pharmacol. 1973; 22: 1701-1708</Lang>
+    </Reference>
+    <Reference id="DOC_32">
+      <Lang xml:lang="ja">Anlezark G, et al. : Biochem Pharmacol. 1976; 25: 413-417</Lang>
+    </Reference>
+    <Reference id="DOC_33">
+      <Lang xml:lang="ja">Leviel V, et al. : Epilepsia. 1977; 18: 229-234</Lang>
+    </Reference>
+    <Reference id="DOC_34">
+      <Lang xml:lang="ja">Cao BJ, et al. : Eur J Pharmacol. 1993; 237: 177-181</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">住友ファーマ株式会社</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-0045　大阪市中央区道修町2-6-8</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">くすり情報センター<?enter?>TEL　0120-034-389</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">住友ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町2-6-8</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,744 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3222012Q1030_1_05</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873222</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">鉄欠乏性貧血治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">インクレミンシロップ5％</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3222012Q1030</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>INCREMIN Syrup 5%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>いんくれみんしろっぷ5%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21900AMX01295</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1965-10</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">2年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">溶性ピロリン酸第二鉄</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">鉄欠乏状態にない患者［鉄過剰症を起こすおそれがある。］</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中溶性ピロリン酸第二鉄</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">鉄として</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">6mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ソルビン酸、安息香酸ナトリウム、D-ソルビトール、香料、バニリン、エタノール、黄色5号、塩酸、水酸化ナトリウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">4.5～6.0</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">芳香と甘味のあるだいだい色で粘稠性のある澄明なシロップ剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">鉄欠乏性貧血</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常次の量を1日量とし、3～4回に分けて経口投与する。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="44.52%" />
+          <Col width="55.47%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">年　齢</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">シロップとして<?enter?>（mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1歳未満</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2～4</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">1～5歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">3～10</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">6～15歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">10～15</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+      <Detail>
+        <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">1日量は以下のとおりである。</Lang>
+        </Detail>
+        <TblBlock>
+          <WidthDefinition totalWidth="100%">
+            <Col width="26.76%" />
+            <Col width="39.9%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <SimpleTable>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">年　齢</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">溶性ピロリン酸<?enter?>第二鉄として（mg）</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">鉄として<?enter?>（mg）</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1歳未満</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">100～200</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">12～24</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">1～5歳</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">150～500</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">18～60</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">6～15歳</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">500～750</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">60～90</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+          </SimpleTable>
+        </TblBlock>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">下痢、吐乳等を起こしやすい低出生体重児、新生児又は乳児に投与する場合、初め少量から開始し、身体の様子を見ながら徐々に通常1日量まで増量すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">消化性潰瘍、慢性潰瘍性大腸炎、限局性腸炎等の胃腸疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を増悪させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">発作性夜間血色素尿症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">溶血を誘発することがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="34.97%" />
+            <Col width="32.5%" />
+            <Col width="32.5%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テトラサイクリン系抗生物質</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">テトラサイクリン<?enter?>ミノサイクリン<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">相互に吸収を阻害し、効果が減弱するおそれがある。<?enter?>両剤の服用間隔を2～4時間とすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤とテトラサイクリン系抗生物質が消化管内で難溶性のキレートを形成して、両剤の吸収を阻害し、血中濃度が低下する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">制酸剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の吸収が阻害され、効果が減弱するおそれがあるので、投与間隔をあけること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">消化管pH上昇により、鉄の溶解性が減少する。また、難溶性塩を形成し、鉄の消化管吸収が阻害されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">セフジニル<?enter?>ニューキノロン系抗菌剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">オフロキサシン<?enter?>シプロフロキサシン<?enter?>塩酸塩水和物<?enter?>ノルフロキサシン<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの薬剤の吸収を阻害し、効果を減弱させるおそれがあるので、投与間隔をあけること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">キレートを形成し、吸収を阻害すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">甲状腺ホルモン製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レボチロキシンナトリウム<?enter?>リオチロニンナトリウム<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">甲状腺ホルモン製剤の吸収を阻害し、効果を減弱させるおそれがあるので、投与間隔をあけること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">難溶性の複合体を形成し、吸収を阻害すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">タンニン酸を含有する食品</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の吸収が阻害され、効果が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">不溶性の塩を形成し、吸収が阻害されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="14.52%" />
+            <Col width="85.47%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮　膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心、嘔吐、食欲不振、腹痛、下痢、便秘、胃部不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">光線過敏症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、そう痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">潜血反応で偽陽性となることがある。</Lang>
+    </Detail>
+  </InfluenceOnLaboratoryValues>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">主な症状は胃粘膜刺激による悪心、嘔吐、腹痛、血性下痢、吐血等の消化器症状である。また、頻脈、血圧低下、チアノーゼ等がみられる。重症の場合は、昏睡、ショック、肝壊死、肝不全に至ることがある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">服用初期には催吐、胃洗浄が有効である。その他に下剤、鉄排泄剤（デフェロキサミン）等の投与を行う。血圧低下や循環虚脱があらわれた場合には、昇圧剤、輸液等による対症療法を行う。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnClinicalUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤の投与により、一過性に歯又は舌が着色（黒色等）することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤の投与により、一過性に便が黒色を呈することがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">動物実験において、鉄剤と大量のアロプリノールとの併用で、肝の鉄貯蔵量が増加したとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤の2mL/kg（鉄として12mg/kg）をビーグル犬に、単回経口投与したときの外因性の血清鉄の平均血清中濃度は、投与2時間後に平均最高血清中濃度211.5μg/dLを示し、以後下図のような推移を示した。</Lang>
+      </Detail>
+      <Graphic>
+        <GraphicCaption>
+          <Lang xml:lang="ja">図　インクレミンシロップ単回経口投与後の血清鉄濃度<?enter?>（ビーグル犬）</Lang>
+        </GraphicCaption>
+        <GraphicBody gfname="530258_3222012Q1030_fig01.gif" />
+      </Graphic>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">Cmax<?enter?>（μg/dL）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">AUC<?enter?>（μg・hr/dL）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">T1/2<?enter?>（hr）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">217.6±10.3</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">2031±139</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">6.5±1.1</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="right">
+          <Detail>
+            <Lang xml:lang="ja">平均値±S.E.（n＝10）</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </BloodLevel>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">鉄欠乏性貧血患者を対象に国内7施設で総計149例について実施された臨床試験において有効率は77.9%（116/149）であり、副作用及び臨床検査値の異常は認められなかった<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。<?enter?>なお、年齢別有効率は下記のとおりである。<?enter?>1歳未満……………74.4%（61/82）<?enter?>1～5歳……………82.4%（42/51）<?enter?>6～15歳……………81.3%（13/16）</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">赤血球造血での構成要素として使用され、鉄欠乏性貧血の症状を改善する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">造血作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">瀉血により貧血状態にしたラットに、ピロリン酸第二鉄を混餌投与した実験では、対照群に比し血色素量、組織鉄の増加が認められた<ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">溶性ピロリン酸第二鉄（Ferric Pyrophosphate，Soluble）</Lang>
+        </Detail>
+      </GeneralName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">Fe<Sub>4</Sub>（P<Sub>2</Sub>O<Sub>7</Sub>）<Sub>3</Sub>・4Na<Sub>3</Sub>C<Sub>6</Sub>H<Sub>5</Sub>O<Sub>7</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">1777.49</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡緑色透明な薄片又は顆粒状の砕片で、光により変化する。水溶液（1→10）は弱酸性である。水に溶けやすく、エタノールにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PrecautionsForHandling_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">0℃を下回る場合、D-ソルビトールの結晶が析出することがある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PrecautionsForHandling_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">光により変色することがあるので、他の容器に分割して使用する場合には遮光して保存すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">250mL［ガラス瓶（褐色）］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">西村昻三　他：薬理と治療.1982;10（11）:6583-6591</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">竹下茂夫：薬理と治療.1982;10（8）:4995-5001</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">岡本健治　他：薬理と治療.1982;10（8）:4987-4993</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">西田五郎：薬理と治療.1982;10（10）:6065-6069</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">能勢　修：薬理と治療.1982;10（10）:6055-6063</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">山田忠正　他：基礎と臨床.1982;16（12）:6935-6940</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">木下敏子　他：佼成医誌.1982;7（1）:64-68</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">滝野義忠　他：日本血液学会雑誌.1957;20（6）:455-464</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社　製品情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒540-8575 大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 06-6941-0306　FAX 06-6943-8212</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

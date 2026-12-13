@@ -1,0 +1,828 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3939001-S0001" referenceOfPrecautionsForHandling="3939001-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3939001B1034_1_07</PackageInsertNo>
+  <CompanyIdentifier>400315</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873939</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗酒癖剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ノックビン原末</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3939001B1034</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>NOCBIN</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>のっくびんげんまつ</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX02130</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1983-03</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">ジスルフィラム</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ジスルフィラム原末</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230331172454_1">
+        <Detail>
+          <Lang xml:lang="ja">重篤な心障害のある患者［原疾患が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">重篤な肝・腎機能障害のある患者<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20230331172454_19" />,<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20230331172454_21" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230331172454_3">
+        <Detail>
+          <Lang xml:lang="ja">重篤な呼吸器疾患のある患者［原疾患が悪化するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_4">
+        <Detail>
+          <Lang xml:lang="ja">アルコールを含む医薬品（エリキシル剤、薬用酒等）・食品（奈良漬等）・化粧品（アフターシェーブローション等）を使用又は摂取中の患者<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_8" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_9" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_5">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1g中）日局　ジスルフィラム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">1g</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～帯黄白色・結晶性の粉末</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">慢性アルコール中毒に対する抗酒療法</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">ジスルフィラムとして、通常、1日0.1～0.5gを1～3回に分割経口投与する。<?enter?>本剤を1週間投与した後に通常実施する飲酒試験の場合には、患者の平常の飲酒量の1/10以下の酒量を飲ませる。<?enter?>飲酒試験の結果発現する症状の程度により本剤の用量を調整し、維持量を決める。<?enter?>維持量としては、通常0.1～0.2gで、毎日続けるか、あるいは1週ごとに1週間の休薬期間を設ける。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤による治療に先立ち、本剤服用中に飲酒した場合の反応を説明して、患者及びその家族等の了解を得ること。また、飲酒試験が終了するまでは、入院させることが望ましい。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_7">
+        <Detail>
+          <Lang xml:lang="ja">投与前に、アルコールの体内残留の有無を確かめること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_8">
+        <Detail>
+          <Lang xml:lang="ja">本剤服用中は、医師の指示によらないアルコール摂取を禁じること。<HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_9">
+        <Detail>
+          <Lang xml:lang="ja">本剤服用中は、アルコールを含む食品（奈良漬等）の摂取や、アルコールを含む化粧品（アフターシェーブローション等）の使用を避けさせるよう十分に指導すること。<HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_10">
+        <Detail>
+          <Lang xml:lang="ja">飲酒試験時に、急激なジスルフィラム-アルコール反応（顔面潮紅、血圧降下、胸部圧迫感、心悸亢進、呼吸困難、失神、頭痛、悪心・嘔吐、めまい、幻覚、錯乱、痙攣等）があらわれることがあるので、本剤の投与量、飲酒量等の個人差及び飲酒速度を考慮し、慎重に飲酒試験を行うこと。<?enter?>なお、症状が激しい場合には、酸素吸入、昇圧剤、輸液の投与等適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_11">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与開始後1週間は飲酒試験を行わないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_7">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与中は、肝機能検査を定期的に行うこと。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230331172454_24" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230331172454_13">
+        <Detail>
+          <Lang xml:lang="ja">眠気、注意力・集中力・反射運動能力等の低下が起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないように注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230331172454_14">
+          <Header>
+            <Lang xml:lang="ja">てんかん等の痙攣性疾患又はこれらの既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">痙攣を誘発することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230331172454_15">
+          <Header>
+            <Lang xml:lang="ja">脳器質障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">脳障害が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230331172454_16">
+          <Header>
+            <Lang xml:lang="ja">糖尿病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">動物実験でジスルフィラム-アルコール反応により血糖降下作用がみられる。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230331172454_17">
+          <Header>
+            <Lang xml:lang="ja">甲状腺機能低下症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">動物実験で甲状腺機能低下作用が報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230331172454_18">
+          <Header>
+            <Lang xml:lang="ja">本剤に対して過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230331172454_19">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。原疾患が悪化するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230331172454_20">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害のある患者（重篤な腎機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎排泄の抑制により副作用が強くあらわれるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230331172454_21">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。原疾患が悪化するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230331172454_22">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害のある患者（重篤な肝機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能障害が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。妊娠中のジスルフィラム投与については、海外で7例の報告がある。胎児8例（うち1例双子）中4例に先天性奇形、5例に自然流産が報告されている<ReferenceBookRef ref="DOC_01" />。<HeaderRef ref="HDR_ContraIndications_5" /></Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30.04%" />
+            <Col width="33.4%" />
+            <Col width="36.54%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む医薬品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エリキシル剤<?enter?>薬用酒等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_8" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_9" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧降下、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジスルフィラム-アルコール反応を起こすおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む食品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">奈良漬等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_8" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_9" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧降下、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジスルフィラム-アルコール反応を起こすおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む化粧品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アフターシェーブローション等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_ContraIndications_4" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_8" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230331172454_9" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧降下、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジスルフィラム-アルコール反応を起こすおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30.48%" />
+            <Col width="33.18%" />
+            <Col width="36.31%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤はテオフィリンの肝における代謝を抑制し、血中テオフィリン濃度を上昇させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェニトイン<?enter?>エトトイン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤はフェニトインの肝における代謝を抑制し、血中フェニトイン濃度を上昇させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">バルビツール酸系化合物</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤は肝におけるバルビツール酸系化合物の代謝を抑制する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">抗凝血剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ワルファリン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ワルファリンの肝における代謝を阻害することが考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギタリス製剤（散・錠）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジゴキシン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジスルフィラム-アルコール反応時に過呼吸により血中カリウム値が低下することによる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">イソニアジド<?enter?>メトロニダゾール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">精神症状があらわれることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、酵素抑制の結果と思われる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リトナビル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧降下、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">リトナビルはエタノールを含有するので、ジスルフィラム-アルコール反応を起こすおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230331172454_23">
+            <Header>
+              <Lang xml:lang="ja">精神神経系（0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">重篤な脳障害（見当識障害、記憶障害、錯乱等）があらわれたとの報告がある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230331172454_24">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTP、LDH、ALP、ビリルビン等の上昇を伴う肝機能障害、黄疸があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_7" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25.56%" />
+            <Col width="74.43%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">末梢神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">抑うつ、情動不安定、幻覚、錯乱、せん妄<?enter?>　　（アルコールの禁断による場合もある）<?enter?>頭痛、めまい、耳鳴、眠気、睡眠障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">手根管症候群<?enter?>多発性神経炎、末梢神経炎<?enter?>　　（長期投与の場合）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">視神経炎（長期投与の場合）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、下痢、腹痛、腹部緊張感、便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、陰萎、熱感、関節痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">本剤による治療中、原因不明の突然死が報告されている。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">吸収部位</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤は経口投与量の80%以上が消化管から速やかに吸収される<ReferenceBookRef ref="DOC_02" />（外国人のデータ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">代謝経路</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤は、血液中でグルタチオンレダクターゼによって速やかに還元されジエチルジチオカルバミン酸となる。その後ジエチルジチオメチルカルバメートを経て、いずれも活性体のジエチルチオメチルカルバメート及びその酸化体（スルホキシド体、スルホン体）となる。その他の代謝物として、ジエチルアミン、二硫化炭素、カルボニルスルフィド等がみられる<ReferenceBookRef ref="DOC_02" />（外国人のデータ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">主にグルクロン酸抱合体として65%が尿中に排泄される。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">肝臓中のアルデヒドデヒドロゲナーゼを阻害することにより、飲酒時の血中アセトアルデヒド濃度を上昇させる<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アルコール摂取後5～10分で顔面潮紅、熱感、頭痛、悪心・嘔吐などの急性症状を発現させる<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アルコールに対する感受性はジスルフィラム服用後少なくとも14日間は持続する<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ジスルフィラム（Disulfiram）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Tetraethylthiuram disulfide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>10</Sub>H<Sub>20</Sub>N<Sub>2</Sub>S<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">296.54</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯黄白色の結晶又は結晶性の粉末である。アセトン又はトルエンに溶けやすく、メタノール又はエタノール（95）にやや溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400315_3939001B1034_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">70～73℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">25g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">小澤　光 監訳: 妊娠期授乳期 医薬品の安全度判読事典. 1992; 312-313</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Johansson B.: Acta Psychiatr Scand Suppl. 1992; 369:15-26</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Gilman AG.: The Pharmacological Basis of Therapeutics 9th ed. 1996; 391-396</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社　くすり相談センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-8505 大阪市中央区道修町3-2-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話 0120-753-280</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町3-2-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

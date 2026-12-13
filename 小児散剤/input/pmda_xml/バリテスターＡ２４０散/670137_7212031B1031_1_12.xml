@@ -1,0 +1,585 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="7212031-S0002" referenceOfPrecautionsForHandling="7212031-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>7212031B1031_1_12</PackageInsertNo>
+  <CompanyIdentifier>670137</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2021-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>877212</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">上部消化管X線造影剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">バリテスターA240散</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>7212031B1031</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Barytester A240 Powder</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ばりてすたーえーにひゃくよんじゅうさん</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21400AMZ00166000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2002-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">硫酸バリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210419144543_1">
+        <Detail>
+          <Lang xml:lang="ja">消化管の穿孔又はその疑いのある患者［消化管外（腹腔内等）に漏れることにより、バリウム腹膜炎等の重篤な症状を引き起こすおそれがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210930101423_2">
+        <Detail>
+          <Lang xml:lang="ja">消化管に急性出血のある患者［出血部位に穿孔を生ずるおそれがある。また、粘膜損傷部等より硫酸バリウムが血管内に侵入するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210419144543_3">
+        <Detail>
+          <Lang xml:lang="ja">消化管の閉塞又はその疑いのある患者［穿孔を生ずるおそれがある。］<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210930101423_4">
+        <Detail>
+          <Lang xml:lang="ja">全身衰弱の強い患者[全身状態がさらに悪化するおそれがある。]</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20210930101423_5">
+        <Detail>
+          <Lang xml:lang="ja">硫酸バリウム製剤に対し、過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">100g中　日局硫酸バリウム98.5g</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">カラギーナン、カオリン、ベントナイト、クエン酸ナトリウム水和物、亜硫酸水素ナトリウム、ソルビン酸、シリコーン樹脂、ソルビタン脂肪酸エステル、グリセリン脂肪酸エステル、ショ糖脂肪酸エステル、トウモロコシ油、プロピレングリコール、ラウロマクロゴール、D-ソルビトール、エリスリトール、サッカリンナトリウム水和物、pH調節剤、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～淡黄白色の粉末</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">食道・胃・十二指腸二重造影撮影</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">本剤100gに対し水18～26mLを加えて200w/v%～240w/v%の濃度の懸濁液とし、その適量を経口投与する。<?enter?>通常成人は下記量を標準とする。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="21.44%" />
+          <Col width="25.29%" />
+          <Col width="28.25%" />
+          <Col width="25%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">検査部位</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">検査方法</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">硫酸バリウム濃度（w/v%）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">用量（mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">食道</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">二重造影</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">200～240</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">30～50</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">胃・十二指腸</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">二重造影</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">200～240</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">200～230</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210419144543_6">
+        <Detail>
+          <Lang xml:lang="ja">消化管内に硫酸バリウムが停留することにより、まれに消化管穿孔、腸閉塞、大腸潰瘍、大腸炎、憩室炎、バリウム虫垂炎等を引き起こすことが報告されているので、次の点に留意すること 。<HeaderRef ref="HDR_PMDA_UseInTheElderly_20210930101423_18" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210930101423_7">
+            <Detail>
+              <Lang xml:lang="ja">患者の日常の排便状況に応じた下剤投与を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210930101423_8">
+            <Detail>
+              <Lang xml:lang="ja">迅速に硫酸バリウムを排出する必要があるため、十分な水分の摂取を患者に指導すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210930101423_9">
+            <Detail>
+              <Lang xml:lang="ja">患者に排便状況を確認させ、持続する排便困難、腹痛等の消化器症状があらわれた場合には、直ちに医療機関を受診するよう指導すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210930101423_10">
+            <Detail>
+              <Lang xml:lang="ja">腹痛等の消化器症状があらわれた場合には、腹部の診察や画像検査（単純X線、超音波、CT等）を実施し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_11">
+          <Header>
+            <Lang xml:lang="ja">消化管に瘻孔又はその疑いのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">穿孔を生じ、消化管外に漏れるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_12">
+          <Header>
+            <Lang xml:lang="ja">穿孔を生ずるおそれのある患者（胃・十二指腸潰瘍、虫垂炎、憩室炎、潰瘍性大腸炎、腸重積症、腫瘍、寄生虫感染、生体組織検査後間もない患者等）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">穿孔を生ずるおそれがある 。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_13">
+          <Header>
+            <Lang xml:lang="ja">消化管の狭窄又はその疑いのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腸閉塞、穿孔等を生ずるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_14">
+          <Header>
+            <Lang xml:lang="ja">腸管憩室のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">憩室炎、穿孔を生ずるおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_21" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1">
+          <Header>
+            <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者（硫酸バリウム製剤に対し、過敏症の既往歴のある患者を除く）</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">
+              <HeaderRef ref="HDR_PMDA_InformationBasedOnClinicalUse_20260302113553_02" />
+            </Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_15">
+          <Header>
+            <Lang xml:lang="ja">他の医薬品に対し過敏症の既往歴のある患者、喘息、アトピー性皮膚炎等過敏症反応を起こしやすい体質を有する患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与に際しては問診を行い、観察を十分に行うこと。ショック、アナフィラキシーがあらわれるおそれがある 。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210930101423_20" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210930101423_16">
+          <Header>
+            <Lang xml:lang="ja">心臓に基礎疾患を有する患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">観察に留意すること。不整脈・心電図異常があらわれることが報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210930101423_17">
+          <Header>
+            <Lang xml:lang="ja">誤嚥を起こすおそれのある患者（高齢者、嚥下困難者、喘息患者等）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">経口投与する際には注意すること。誤嚥した場合には、観察を十分に行い、急速に進行する呼吸困難、低酸素血症、胸部X線による両側性びまん性肺浸潤陰影が認められた場合には、呼吸管理、循環管理等の適切な処置を行うこと。誤嚥により、呼吸困難、肺炎、肺肉芽腫の形成等を引き起こすおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInTheElderly_20210930101423_18">
+          <Detail>
+            <Lang xml:lang="ja">検査後の硫酸バリウムの排泄については十分に留意すること。消化管運動機能が低下していることが多いため、硫酸バリウムの停留により、消化管穿孔が起こりやすく、また、起こした場合には、より重篤な転帰をたどることがある 。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20210419144543_6" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInTheElderly_20210930101423_19">
+          <Detail>
+            <Lang xml:lang="ja">観察に留意すること。不整脈・心電図異常があらわれることが報告されている。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20210930101423_20">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">顔面蒼白、四肢冷感、血圧低下、チアノーゼ、意識消失、潮紅、蕁麻疹、顔面浮腫、喉頭浮腫、呼吸困難等があらわれた場合には、適切な処置を行うこと 。<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_15" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20210930101423_21">
+            <Header>
+              <Lang xml:lang="ja">消化管穿孔、腸閉塞、腹膜炎（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">大腸潰瘍、大腸炎、憩室炎、バリウム虫垂炎等から消化管穿孔に至るおそれもあるので、観察を十分に行い、検査後、腹痛等の異常が認められた場合には、腹部の診察や画像検査（単純X線、超音波、CT等）を実施し、適切な処置を行うこと。<HeaderRef ref="HDR_PMDA_ContraIndications_20210419144543_1" />,<HeaderRef ref="HDR_PMDA_ContraIndications_20210419144543_3" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20210419144543_6" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_11" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_12" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_13" />,<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210419144543_14" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="610px">
+            <Col width="84.56px" />
+            <Col width="509.44px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 排便困難、便秘、一過性の下痢・腹痛、肛門部痛・出血、悪心、嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja"> 発疹、そう痒感、蕁麻疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20210930101423_22">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">調製した懸濁液はできるだけ速やかに使用すること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20210930101423_23">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与後の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">排便困難や便秘を防ぐため検査後、水分の摂取・下剤投与等の処置をすること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20260302113553_01">
+          <Detail>
+            <Lang xml:lang="ja">硫酸バリウム製剤が消化管損傷部等を介して組織内（腹腔、腸管、肺等）に停留した場合、肉芽腫を形成することがあるとの報告がある。<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20260302113553_02">
+          <Detail modified="今回">
+            <Lang xml:lang="ja">本剤は添加剤として亜硫酸塩を含有している。喘息患者では非喘息患者よりも亜硫酸塩に対する過敏症が多く認められるとの報告がある。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">投与された硫酸バリウムは吸収されない。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">消化管を通じて糞便と共に体外に排泄される。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <MeasurementMethod id="HDR_MeasurementMethod" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">硫酸バリウムは生理活性を示さない。硫酸バリウムがX線の透過を阻害する物理的性質を利用し、消化管の病変を診断する。<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /></Lang>
+      </Detail>
+    </MeasurementMethod>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">硫酸バリウム（Barium Sulfate）（JAN）</Lang>
+        </Detail>
+      </GeneralName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">BaSO<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">233.39</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の粉末で、におい及び味はない。<?enter?>水、エタノール（95）又はジエチルエーテルにほとんど溶けない。塩酸、硝酸又は水酸化ナトリウム試液に溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">［ポリエチレン袋］<?enter?>1.2kg×10袋<?enter?>［ポリプロピレンボトル］<?enter?>300g×30本、350g×30本、1.2kg×12本<?enter?>［ポリエチレンボトル］<?enter?>3.6kg×4本</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">大原昌樹 他：香川県内科医会誌.1991；28：104-108</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Shintaku M. et al.：Acta Histochem. Cytochem. 1985；18（6）：589-595</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">大木道則 他編：化学大辞典.東京化学同人.1989；2497</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">白壁彦夫編：胃二重造影法.文光堂.1970；4-6</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">伏見製薬株式会社　医薬情報管理室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒164-0013　東京都中野区弥生町2-41-5</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 03-5328-7801<?enter?>FAX 03-5328-7802</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">株式会社伏見製薬所</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">香川県丸亀市中津町1676番地</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">伏見製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">香川県丸亀市中津町1676番地</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

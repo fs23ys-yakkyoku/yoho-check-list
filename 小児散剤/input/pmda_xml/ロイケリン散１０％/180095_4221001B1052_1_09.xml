@@ -1,0 +1,717 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="4221001-S0001" referenceOfPrecautionsForHandling="4221001-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>4221001B1052_1_09</PackageInsertNo>
+  <CompanyIdentifier>180095</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>874221</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">メルカプトプリン製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ロイケリン散10%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>4221001B1052</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>LEUKERIN POWDER 10%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ろいけりんさん10%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX01936000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1957-01</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">36箇月</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">メルカプトプリン水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230814093826_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し重篤な過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230814093826_2">
+        <Detail>
+          <Lang xml:lang="ja">フェブキソスタット、トピロキソスタットを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230814093826_3">
+        <Detail>
+          <Lang xml:lang="ja">生ワクチンを接種しないこと<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中日局メルカプトプリン水和物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">100mgを含有</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、バレイショデンプン、ポリビニルアルコール（部分けん化物）</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">散剤</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">黄白色</Lang>
+            </ColorTone>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">黄白色の粉末</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患の自覚的並びに他覚的症状の緩解</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">急性白血病、慢性骨髄性白血病</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">緩解導入量としては、メルカプトプリン水和物として、通常成人1日2〜3mg／kgを単独又は他の抗腫瘍剤と併用して経口投与する。緩解後は緩解導入量を下回る量を単独又は他の抗腫瘍剤と併用して経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ImportantPrecautions_1">
+        <Detail>
+          <Lang xml:lang="ja">骨髄抑制、肝障害等の重篤な副作用が起こることがあるので、頻回に臨床検査（血液検査、肝機能・腎機能検査等）を行うなど、患者の状態を十分に観察すること。異常が認められた場合には、減量、休薬等の適切な処置を行うこと。また、使用が長期間にわたると副作用が強くあらわれ、遷延性に推移することがあるので、投与は慎重に行うこと。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230814093826_9" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_2">
+        <Detail>
+          <Lang xml:lang="ja">感染症・出血傾向の発現又は増悪に十分注意すること。<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">骨髄抑制のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">骨髄抑制を増悪させるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230814093826_9" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">感染症を合併している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">骨髄抑制により感染を増悪させるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230814093826_9" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230814093826_8" heading="free">
+          <Header>
+            <Lang xml:lang="ja">水痘患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">致命的な全身障害があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">副作用が強くあらわれるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_1" /></Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">副作用が強くあらわれるおそれがある。<HeaderRef ref="HDR_ImportantPrecautions_1" /></Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.４ 生殖能を有する者-->
+    <MalesAndFemalesOfReproductivePotential id="HDR_MalesAndFemalesOfReproductivePotential" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児及び生殖可能な年齢の患者に投与する必要がある場合には、性腺に対する影響を考慮すること。</Lang>
+      </Detail>
+    </MalesAndFemalesOfReproductivePotential>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないことが望ましい。動物実験（ラット、マウス、ウサギ、ニワトリ）で胎児の発育不全、吸収胎児数の増加、奇形等が認められている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある<ReferenceBookRef ref="DOC_08" /> 。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。腎機能等生理機能が低下していることが多く、副作用があらわれやすい。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">生ワクチン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">乾燥弱毒生麻しんワクチン</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">乾燥弱毒生風しんワクチン</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">経口生ポリオワクチン</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">乾燥BCG　等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <HeaderRef ref="HDR_PMDA_ContraIndications_20230814093826_3" />
+                    </Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">免疫抑制下で生ワクチンを接種すると発症するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">免疫抑制下で生ワクチンを接種すると増殖し、病原性を現す可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェブキソスタット<?enter?>（フェブリク）</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">トピロキソスタット<?enter?>（トピロリック、ウリアデック）</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">
+                      <HeaderRef ref="HDR_PMDA_ContraIndications_20230814093826_2" />
+                    </Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">骨髄抑制等の副作用を増強する可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤の代謝酵素であるキサンチンオキシダーゼが阻害されることにより、本剤の血中濃度が上昇することがアロプリノールで知られている。これらの薬剤もキサンチンオキシダーゼ阻害作用をもつことから、同様の可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アロプリノール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の副作用を増強する。<?enter?>併用する場合は本剤の用量を通常量の1/3～1/4に減量すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アロプリノールが本剤の代謝酵素であるキサンチンオキシダーゼを阻害するため、本剤の血中濃度が上昇する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ワルファリンカリウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">抗凝血作用が減弱するとの報告がある。併用する場合には凝固能の変動に十分注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は明らかではないが、本剤は肝の薬物代謝酵素を誘導し、ワルファリンカリウムの代謝を促進させると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">不活化ワクチン</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">B型肝炎ワクチン</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">インフルエンザワクチン　等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">不活化ワクチンの作用を減弱させるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">免疫抑制作用によってワクチンに対する免疫が得られない可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アミノサリチル酸誘導体</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">メサラジン</Lang>
+                      </Detail>
+                    </Item>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">サラゾスルファピリジン　等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">骨髄抑制が起こるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アミノサリチル酸誘導体が本剤の代謝酵素であるチオプリンメチルトランスフェラーゼ（TPMT）を阻害するとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230814093826_9">
+            <Header>
+              <Lang xml:lang="ja">骨髄抑制（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">汎血球減少、無顆粒球症、白血球減少、血小板減少、貧血等の骨髄抑制があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="80%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">出血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">肝障害、黄疸、AST、ALTの上昇等肝機能検査値異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血尿、乏尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、悪心、嘔吐、潰瘍性口内炎、下痢</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹、紅斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発熱、脱毛、膵炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230814093826_12">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤の微粉末を吸入しないよう注意すること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_InformationBasedOnClinicalUse_20230814093826_10" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤と他の抗悪性腫瘍剤を併用した患者に、急性白血病、骨髄異形成症候群（MDS）等の二次発癌が発生したとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PMDA_InformationBasedOnClinicalUse_20230814093826_11" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤の代謝に関わる酵素であるNudix hydrolase 15（NUDT15）について、遺伝子多型が報告されており、NUDT15Arg139Cys遺伝子多型を有する患者では、本剤投与後に白血球減少等の発現の可能性が高くなるとの報告がある<ReferenceBookRef ref="DOC_01" /> 。なお、日本人でNUDT15Arg139Cys遺伝子多型をホモ接合体（Cys/Cys）で有する頻度は1%程度、ヘテロ接合体（Arg/Cys、Cys/His）で有する頻度は20%程度との報告がある<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は、細胞増殖に重要な意義をもつ核酸の生合成を阻害する。メルカプトプリンは細胞内でinosinic acidのチオ同族体thioinosinic acid（TIMP）に変換し、このTIMPは主としてinosinic acidからのadenylosuccinic acid及びxanthylic acidへの転換を阻害し、adenine, guanine ribonucleotideの生合成を阻害するとされている<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">メルカプトプリン水和物（Mercaptopurine Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">1,7-Dihydro-6<Italic>H</Italic>-purine-6-thione monohydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>5</Sub>H<Sub>4</Sub>N<Sub>4</Sub>S・H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">170.19</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">本品は淡黄色～黄色の結晶又は結晶性の粉末で、においはない。<?enter?>本品は水、アセトン又はジエチルエーテルにほとんど溶けない。本品は水酸化ナトリウム試液又はアンモニア試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig01.gif" scale="66" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">バラ　25g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_08" modified="今回">
+      <Lang xml:lang="ja">Albiroty, K., et al.: J. Pediatr. Hematol. Oncol. 2023;45:162-163</Lang>
+    </Reference>
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Yoichi Tanaka., et al.: British Journal of Haematology. 2015;171:109–115</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Yoichi Kakuta., et al.: J Gastroenterol. 2018;53(2):172-180</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Yoichi Kakuta., et al.: J Gastroenterol. 2018;53(9):1065-1078</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Salser, J. S., et al.: J. Biol. Chem. 1960;235(2):429-432</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Davidson, J. D.: Cancer Res. 1960;20:225-232</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Salser, J. S., et al.: Cancer Res. 1965;25:539-543</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Goodman, L. S., et al.: The Pharmacological Basis of Therapeutics 6th Edition. 1980;1285-1286</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">大原薬品工業株式会社　お客様相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒104-6591　東京都中央区明石町8-1聖路加タワー36階</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-419-363　FAX 03-6740-7702<?enter?>URL　<Link url="https://www.ohara-ch.co.jp">https://www.ohara-ch.co.jp</Link></Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">大原薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">滋賀県甲賀市甲賀町鳥居野121-15</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

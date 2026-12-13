@@ -1,0 +1,968 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3327002-S0003" referenceOfPrecautionsForHandling="3327002-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3327002Q1062_3_03</PackageInsertNo>
+  <CompanyIdentifier>650037</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873327</SccjNo>
+    <SccjNo>87449</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗プラスミン剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">トランサミンシロップ5%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3327002Q1062</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>TRANSAMIN SYRUP</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>とらんさみんしろっぷ5%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22000AMX00190</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1966-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">トラネキサム酸</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">トロンビンを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>日本薬局方　トラネキサム酸</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">白糖、クエン酸水和物、クエン酸ナトリウム水和物、パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、ソルビン酸カリウム、ピロ亜硫酸カリウム、赤色3号、香料、エタノール、グリセリン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">5.7～6.5</Lang>
+            </pH>
+            <Odor>
+              <Lang xml:lang="ja">芳香（オレンジ臭）</Lang>
+            </Odor>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡赤色の溶液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">全身性線溶亢進が関与すると考えられる出血傾向</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">（白血病、再生不良性貧血、紫斑病等、及び手術中・術後の異常出血）</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">局所線溶亢進が関与すると考えられる異常出血</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">（肺出血、鼻出血、性器出血、腎出血、前立腺手術中・術後の異常出血）</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患における紅斑・腫脹・そう痒等の症状</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">湿疹及びその類症、蕁麻疹、薬疹・中毒疹</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患における咽頭痛・発赤・充血・腫脹等の症状</Lang>
+        </Header>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">扁桃炎、咽喉頭炎</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">口内炎における口内痛及び口内粘膜アフター</Lang>
+        </Header>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">トラネキサム酸として通常下記1日量を3～4回に分割経口投与する。なお、症状により適宜増減する。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">年齢</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">1日量（mg）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">1日量（mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">～1歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">75～200</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">1.5～4</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">2～3歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">150～350</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">3～7</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">4～6歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">250～650</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">5～13</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">7～14歳</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">400～1,000</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">8～20</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">15歳～</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">750～2,000</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">15～40</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221227184457_1">
+          <Header>
+            <Lang xml:lang="ja">血栓のある患者（脳血栓、心筋梗塞、血栓性静脈炎等）及び血栓症があらわれるおそれのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血栓を安定化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221227184457_2">
+          <Header>
+            <Lang xml:lang="ja">消費性凝固障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヘパリン等と併用すること。血栓を安定化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221227184457_3">
+          <Header>
+            <Lang xml:lang="ja">術後の臥床状態にある患者及び圧迫止血の処置を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">静脈血栓を生じやすい状態であり、本剤投与により血栓を安定化するおそれがある。離床、圧迫解除に伴い肺塞栓症を発症した例が報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221227184457_4">
+          <Header>
+            <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20221227184457_5">
+          <Header>
+            <Lang xml:lang="ja">腎不全のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血中濃度が上昇することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PatientsWithRenalImpairment_2">
+          <Header>
+            <Lang xml:lang="ja">人工透析患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20221227184457_7" />
+            </Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="26.12%" />
+            <Col width="27.54%" />
+            <Col width="46.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">トロンビン<?enter?><HeaderRef ref="HDR_ContraIndications" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血栓形成傾向があらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">血栓形成を促進する作用があり、併用により血栓形成傾向が増大する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="26.12%" />
+            <Col width="27.54%" />
+            <Col width="46.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ヘモコアグラーゼ</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">大量併用により血栓形成傾向があらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ヘモコアグラーゼによって形成されたフィブリン塊は、本剤の抗プラスミン作用によって比較的長く残存し閉塞状態を持続させるおそれがあると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">バトロキソビン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血栓・塞栓症を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">バトロキソビンによって生成するdesAフィブリンポリマーの分解を阻害する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">凝固因子製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エプタコグアルファ等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">口腔等、線溶系活性が強い部位では凝固系がより亢進するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">凝固因子製剤は凝固系を活性化させることにより止血作用を発現する。一方、本剤は線溶系を阻害することにより止血作用を発現する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20221227184457_7">
+            <Header>
+              <Lang xml:lang="ja">痙攣（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">人工透析患者において痙攣があらわれることがある。<HeaderRef ref="HDR_PatientsWithRenalImpairment_2" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="18.44%" />
+            <Col width="53.02%" />
+            <Col width="28.53%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1％未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒感、発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、悪心、嘔吐、下痢、胸やけ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">本剤は添加剤として亜硫酸塩を含有している。喘息患者では非喘息患者よりも亜硫酸塩に対する過敏症が多く認められるとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">イヌに長期・大量投与したところ網膜変性があらわれたとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性15例にトラネキサム酸（錠<Sup>注）</Sup>、カプセル<Sup>注）</Sup>）を単回経口投与したとき、血漿中濃度推移及び薬物動態パラメータは次のとおりであった<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicCaption>
+              <Lang xml:lang="ja">トラネキサム酸単回経口投与時の血漿中濃度推移</Lang>
+            </GraphicCaption>
+            <GraphicBody gfname="650037_3327002Q1062_fig01.gif" />
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">単回経口投与時のトラネキサム酸の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="23.9%" />
+              <Col width="8.73%" />
+              <Col width="25.45%" />
+              <Col width="21.85%" />
+              <Col width="20.04%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">錠250mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="3">
+                  <Detail>
+                    <Lang xml:lang="ja">2～3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">錠500mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">6.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">カプセル500mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">5.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">マウスに<Sup>14</Sup>C-トラネキサム酸を40mg/kgの投与量で単回経口投与したところ、大部分の臓器において投与1～2時間後に最高濃度を示し、組織内分布は、肝、腎、肺、膵で高く、子宮、脾、心、筋肉がこれに次ぎ、脳では低かった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人男性15例にトラネキサム酸を250mg（錠<Sup>注）</Sup>）又は500mg（錠<Sup>注）</Sup>、カプセル<Sup>注）</Sup>）単回経口投与したとき、投与後24時間以内に投与量の約40～70％が未変化体として尿中に排泄された<ReferenceBookRef ref="DOC_01" />。<?enter?><?enter?>注）本剤の承認された剤形はシロップ剤である。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈全身性線溶亢進が関与すると考えられる出血傾向及び局所線溶亢進が関与すると考えられる異常出血〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">全身性線溶亢進が関与すると考えられる白血病、再生不良性貧血、紫斑病等の出血傾向及び肺出血、性器出血、腎出血、手術中・術後等の異常出血に対する止血効果は73.6％（2,063/2,802例）に認められた。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈湿疹及びその類症、蕁麻疹、薬疹・中毒疹における紅斑・腫脹・そう痒等の症状〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">皮膚疾患（湿疹及びその類症、蕁麻疹、薬疹・中毒疹等）の患者223例を対象にした一般臨床試験では、そう痒、腫脹、紅斑等の症状に対する効果は60.5％（135/223例）に認められた。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内二重盲検比較試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">皮膚疾患（湿疹及びその類症、薬疹・中毒疹）の患者67例を対象に、そう痒、発赤、腫脹等の症状に対する効果を本剤（1日3回6カプセル<Sup>注）</Sup>（トラネキサム酸として1.5g））35例とプラセボ32例との二重盲検比較試験により検討した結果、有効以上はプラセボ31.3％（10/32例）に対し本剤62.9％（22/35例）で、本剤が有意（p＜0.05）に優れていた<ReferenceBookRef ref="DOC_03" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈扁桃炎、咽喉頭炎における咽頭痛・発赤・充血・腫脹等の症状、口内炎における口内痛及び口内粘膜アフター〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内一般臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">扁桃炎、咽喉頭炎、口内炎及び歯肉炎等の患者168例を対象にした一般臨床試験では、疼痛、腫脹及び発赤等に対する効果は70.8％（119/168例）に認められた。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内二重盲検比較試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">耳鼻咽喉科疾患（急性咽喉頭炎、急性扁桃炎、口内炎等）の患者168例を対象に疼痛、腫脹及び発赤に対する効果を本剤（1日3回6カプセル<Sup>注）</Sup>（トラネキサム酸として1.5g））84例とプラセボ84例との二重盲検比較試験により検討した結果、有効以上はプラセボ26.2％（22/84例）に対し本剤52.4％（44/84例）で、本剤が有意（p＜0.05）に優れていた<ReferenceBookRef ref="DOC_04" />。<?enter?><?enter?></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">注）本剤の承認された剤形はシロップ剤である。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">線維素溶解現象（線溶現象）は生体の生理的ならびに病的状態において、フィブリン分解をはじめ、血管の透過性亢進等に関与し、プラスミンによって惹起される生体反応を含め、種々の出血症状やアレルギー等の発生進展や治癒と関連している。<?enter?>トラネキサム酸は、このプラスミンの働きを阻止し、抗出血・抗アレルギー・抗炎症効果を示す。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗プラスミン作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">トラネキサム酸は、プラスミンやプラスミノゲンのフィブリンアフィニティー部位であるリジン結合部位（LBS）と強く結合し、プラスミンやプラスミノゲンがフィブリンに結合するのを阻止する。このため、プラスミンによるフィブリン分解は強く抑制される。更に、α<Sub>2</Sub>-マクログロブリン等血漿中アンチプラスミンの存在下では、トラネキサム酸の抗線溶作用は一段と強化される<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">止血作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">異常に亢進したプラスミンは、血小板の凝集阻止、凝固因子の分解等を起こすが、軽度の亢進でも、フィブリン分解がまず特異的に起こる。したがって一般の出血の場合、トラネキサム酸は、このフィブリン分解を阻害することによって止血すると考えられる<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗アレルギー・抗炎症作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">トラネキサム酸は、血管透過性の亢進、アレルギーや炎症性病変の原因になっているキニンやその他の活性ペプチド等のプラスミンによる産生を抑制する（モルモット、ラット）<ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">トラネキサム酸（Tranexamic Acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Italic>trans</Italic> -4-(Aminomethyl) cyclohexanecarboxylic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>15</Sub>NO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">157.21</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">白色の結晶又は結晶性の粉末である。</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">水に溶けやすく、エタノール（99.5）にほとんど溶けない。</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="650037_3327002Q1062_fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">小分け後は遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500mL　1瓶</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">佐野光司ほか：臨床薬理　1976；7(4)：375-382</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">豊島　滋ほか：基礎と臨床　1971；5(4)：740-748</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">宗像　醇：西日本皮膚科　1969；31(2)：141-146</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">宮城　平：臨床と研究　1969；46(1)：243-245</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">安孫子雍史：Med Pharm. 1976；10(1)：7-11</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Iwamoto M：Thrombos Diathes Haemorrh. 1975；33(3)：573-585</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Markus G, et al.：J Biol Chem. 1979；254(4)：1211-1216</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Abiko Y, et al.：Biochim Biophys Acta. 1969；185(2)：424-431</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Abiko Y, et al.：Biochim Biophys Acta. 1970；214(3)：411-418</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">山田外春ほか：プラスミン研究会報告集　1974；14：364-366</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">木村義民ほか：アレルギー　1966；15(9)：755-763</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">近藤元治：プラスミン研究会報告集　1966；6：36-37</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">山崎英正ほか：日本薬理学雑誌　1967；63(6)：560-571</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="前回">
+        <Lang xml:lang="ja">ニプロ株式会社　医薬品情報室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒566-8510 大阪府摂津市千里丘新町3番26号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL　0120-226-898<?enter?>FAX　050-3535-8939</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">ニプロファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府摂津市千里丘新町3番26号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="前回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">ニプロ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府摂津市千里丘新町3番26号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

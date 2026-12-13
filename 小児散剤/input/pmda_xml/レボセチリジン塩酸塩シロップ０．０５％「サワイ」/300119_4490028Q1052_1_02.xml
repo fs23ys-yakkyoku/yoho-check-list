@@ -1,0 +1,2976 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="4490028-S0002" referenceOfPrecautionsForHandling="4490028-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>4490028Q1052_1_02</PackageInsertNo>
+  <CompanyIdentifier>300119</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87449</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">持続性選択H<Sub>1</Sub>受容体拮抗・アレルギー性疾患治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">レボセチリジン塩酸塩シロップ0.05％「サワイ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>4490028Q1052</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>LEVOCETIRIZINE HYDROCHLORIDE Syrup [SAWAI]</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>れぼせちりじんえんさんえんしろっぷ</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30200AMX00232000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2020-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">レボセチリジン塩酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分又はピペラジン誘導体（セチリジン、ヒドロキシジンを含む）に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重度の腎障害（クレアチニンクリアランス10mL/min未満）のある患者<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">1mL中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">レボセチリジン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">0.5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">還元麦芽糖水アメ、グリセリン、酢酸、酢酸Na、サッカリンNa、トコフェロール、バニリン、パラオキシ安息香酸プロピル、パラオキシ安息香酸メチル、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">シロップ剤</Lang>
+            </Formulation>
+            <pH>
+              <Lang xml:lang="ja">4.7～5.3</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色澄明の液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">［成人］</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">アレルギー性鼻炎</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+    <Detail>
+      <Lang xml:lang="ja">［小児］</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">アレルギー性鼻炎</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［成人］</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人には1回10mL（レボセチリジン塩酸塩として5mg）を1日1回、就寝前に経口投与する。なお、年齢、症状により適宜増減するが、最高投与量は1日20mL（レボセチリジン塩酸塩として10mg）とする。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［小児］</Lang>
+          </Header>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">通常、6ヵ月以上1歳未満の小児には1回2.5mL（レボセチリジン塩酸塩として1.25mg）を1日1回経口投与する。<?enter?>通常、1歳以上7歳未満の小児には1回2.5mL（レボセチリジン塩酸塩として1.25mg）を1日2回、朝食後及び就寝前に経口投与する。<?enter?>通常、7歳以上15歳未満の小児には1回5mL（レボセチリジン塩酸塩として2.5mg）を1日2回、朝食後及び就寝前に経口投与する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">腎障害患者では、血中濃度半減期の延長が認められ、血中濃度が増大するため、クレアチニンクリアランスに応じて、下表のとおり投与量の調節が必要である。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_2" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+        </Detail>
+        <TblBlock>
+          <TblCaption align="top">
+            <Lang xml:lang="ja">成人患者の腎機能に対応する用法及び用量の目安</Lang>
+          </TblCaption>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+            <Col width="20%" />
+          </WidthDefinition>
+          <SimpleTable>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle" rspan="2">
+                <Detail>
+                  <Lang xml:lang="ja" />
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle" cspan="4">
+                <Detail>
+                  <Lang xml:lang="ja">クレアチニンクリアランス（mL/min）</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">≧80</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">50～79</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">30～49</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">10～29</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+            <SimpTblRow>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">推奨用量</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">5mgを1日に1回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">2.5mgを1日に1回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">2.5mgを2日に1回</Lang>
+                </Detail>
+              </SimpTblCell>
+              <SimpTblCell align="center" valign="middle">
+                <Detail>
+                  <Lang xml:lang="ja">2.5mgを週に2回<?enter?>（3～4日に1回）</Lang>
+                </Detail>
+              </SimpTblCell>
+            </SimpTblRow>
+          </SimpleTable>
+        </TblBlock>
+        <Detail>
+          <Lang xml:lang="ja">腎障害を有する小児患者では、各患者の腎クリアランスと体重を考慮して、個別に用量を調整すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">高齢者では、低用量（例えば2.5mg）から投与を開始するなど慎重に投与すること。<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_ImportantPrecautions_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">眠気を催すことがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作には従事させないよう十分注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_ImportantPrecautions_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">効果が認められない場合には、漫然と長期にわたり投与しないように注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈アレルギー性鼻炎〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_ImportantPrecautions_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">季節性の患者に投与する場合は、好発季節を考えて、その直前から投与を開始し、好発季節終了時まで続けることが望ましい。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">てんかん等の痙攣性疾患又はこれらの既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">痙攣を発現するおそれがある。<HeaderRef ref="HDR_SeriousAdverse_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重度の腎障害（クレアチニンクリアランス10mL/min未満）のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。高い血中濃度が持続するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithRenalImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎障害のある患者（重度の腎障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高い血中濃度が持続するおそれがある。<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高い血中濃度が持続するおそれがある。<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験（ラット）で胎盤を通過することが報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。セチリジン<Sup>注）</Sup>塩酸塩において、ヒト乳汁中へ移行することが報告されている。<?enter?>注）ラセミ体であるセチリジンの<Italic>R</Italic>-エナンチオマーがレボセチリジンである。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">6ヵ月未満の乳児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">慎重に投与し、異常が認められた場合は減量又は休薬するなど適切な処置を行うこと。腎機能が低下していることが多く、高い血中濃度が持続するおそれがある。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_SpecificPopulation_3" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30%" />
+            <Col width="40%" />
+            <Col width="30%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セチリジン<Sup>注）</Sup>塩酸塩との併用により、テオフィリンの薬物動態に変化はないが、セチリジン<Sup>注）</Sup>塩酸塩のクリアランスが16%減少する。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は明らかではない。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リトナビル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セチリジン<Sup>注）</Sup>塩酸塩との併用により、セチリジン<Sup>注）</Sup>塩酸塩の曝露量の増加（40%）及びリトナビルの曝露量のわずかな変化（-11%）が報告されている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">リトナビルによりセチリジン<Sup>注）</Sup>塩酸塩の腎排泄が阻害される可能性が考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経抑制剤<?enter?>アルコール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経系に影響を与える可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経抑制作用が増強される可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ピルシカイニド塩酸塩水和物</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">セチリジン<Sup>注）</Sup>塩酸塩との併用により、両剤の血中濃度が上昇し、ピルシカイニド塩酸塩水和物の副作用が発現したとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は明らかではない。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+        <ExplanatoryNotesForPrecautions>
+          <Lang xml:lang="ja">注）ラセミ体であるセチリジンの<Italic>R</Italic>-エナンチオマーがレボセチリジンである。</Lang>
+        </ExplanatoryNotesForPrecautions>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverse_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（呼吸困難、血圧低下、蕁麻疹、発赤等）があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">痙攣（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">
+                <HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />
+              </Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害（0.6%）、黄疸（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTP、LDH、Al-Pの上昇等の肝機能障害（初期症状：全身倦怠感、食欲不振、発熱、嘔気等）、黄疸があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">血小板減少（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">眼</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">腎臓・泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気、倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、頭重感、ふらふら感、しびれ感、めまい、浮遊感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">不眠、振戦、抑うつ、激越、攻撃性、傾眠、疲労、無力症、睡眠障害、錯感覚、幻覚、自殺念慮、失神、健忘<Sup>注）</Sup>、不随意運動<Sup>注）</Sup>、意識消失<Sup>注）</Sup>、悪夢</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">口渇、嘔気、食欲不振</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">胃不快感、下痢、消化不良、腹痛、腹部不快感、胃痛、口唇炎、便秘、口唇乾燥感、嘔吐、味覚異常、口内炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">腹部膨満感、食欲亢進</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">動悸、血圧上昇、不整脈（房室ブロック<Sup>注）</Sup>、期外収縮、頻脈、発作性上室性頻拍<Sup>注）</Sup>、心房細動）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多<Sup>注）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">好中球減少、リンパ球増多<Sup>注）</Sup>、白血球増多、白血球減少、単球増多<Sup>注）</Sup>、血小板増加<Sup>注）</Sup>、血小板減少<Sup>注）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、浮腫、かぶれ、そう痒感、血管性浮腫</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">多形紅斑、薬疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">結膜充血、霧視</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">視覚障害、眼球回転発作</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ALT上昇、AST上昇、総ビリルビン上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">Al-P上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">尿蛋白<Sup>注）</Sup>、BUN上昇、尿糖<Sup>注）</Sup>、ウロビリノーゲンの異常<Sup>注）</Sup>、頻尿、血尿<Sup>注）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">排尿困難、尿閉、遺尿<Sup>注）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">耳鳴、月経異常、胸痛、ほてり、息苦しさ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">関節痛、手足のこわばり、嗅覚異常、鼻出血、脱毛、咳嗽、体重増加、筋肉痛、呼吸困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）セチリジン塩酸塩でのみ認められている副作用。<?enter?>副作用発現頻度についてはセチリジン塩酸塩の発現状況に基づき記載した。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">アレルゲン皮内反応を抑制するため、アレルゲン皮内反応検査を実施する3～5日前より本剤の投与を中止することが望ましい。</Lang>
+    </Detail>
+  </InfluenceOnLaboratoryValues>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">傾眠傾向があらわれることがある。特に小児では激越、落ち着きのなさがあらわれることがある。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤の特異的な解毒剤はなく、また本剤は透析で除去されない。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性20例にレボセチリジン塩酸塩5mg（シロップ）を空腹時単回経口投与した時、血漿中レボセチリジン濃度は投与後0.75時間には最高血漿中濃度203.3ng/mLに到達した。血漿中濃度の消失半減期は約7.9時間であった。セチリジン塩酸塩10mg（ドライシロップ）を空腹時単回経口投与した時、血漿中レボセチリジン濃度は投与後1時間には最高血漿中濃度196.5ng/mLに到達し、血漿中濃度の消失半減期は約7.9時間であった<ReferenceBookRef ref="DOC_01" />。レボセチリジン塩酸塩（シロップ）はセチリジン塩酸塩（ドライシロップ）の半量で同様の血漿中レボセチリジン濃度が得られ、血漿中レボセチリジンのCmax及びAUC<Sub>0-48</Sub>は同等であった。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1　レボセチリジンの薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="16%" />
+              <Col width="16%" />
+              <Col width="16%" />
+              <Col width="16%" />
+              <Col width="16%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与薬剤</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng.hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">レボセチリジン<?enter?>（シロップ）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75<?enter?>（0.50-1.50）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">203.3±42.49</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.91±1.00</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1844.7±317.56</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン<?enter?>（ドライシロップ）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00<?enter?>（0.50-1.50）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">196.5±31.31</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.85±1.00</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1737.1±278.99</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">20例、平均値±標準偏差、tmax：中央値（範囲）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性20例にレボセチリジン塩酸塩5mg（錠剤）を空腹時単回経口投与した時、血漿中レボセチリジン濃度は投与後1時間には最高血漿中濃度232.6ng/mLに到達した。血漿中濃度の消失半減期は約7.3時間であった。また、10mgを単回経口投与した時、投与量増量に伴うCmaxの上昇及びAUCの増加が認められた。セチリジン塩酸塩10mg（錠剤）を空腹時単回経口投与した時、血漿中レボセチリジン濃度は投与後1時間には最高血漿中濃度228.3ng/mLに到達し、血漿中濃度の消失半減期は約7.3時間であった<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" />。<?enter?>レボセチリジン塩酸塩（錠剤）はセチリジン塩酸塩（錠剤）の半量で同様の血漿中レボセチリジン濃度が得られ、血漿中レボセチリジンのCmax及びAUC<Sub>0-48</Sub>は同等であった。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表2　レボセチリジンの薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="16.66%" />
+              <Col width="16.66%" />
+              <Col width="16.66%" />
+              <Col width="16.66%" />
+              <Col width="16.66%" />
+              <Col width="16.66%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与薬剤</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng.hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">レボセチリジン<?enter?>（錠剤）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00<?enter?>（0.25-4.00）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">232.60±64.49</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.33±0.98</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1814.06±392.49</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.75<?enter?>（0.50-2.00）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">480.00±104.01</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.57±0.89</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3546.51±712.14</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン<?enter?>（錠剤）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.00<?enter?>（0.50-2.00）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">228.30±40.67</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.32±0.78</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1875.37±377.94</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">20例、平均値±標準偏差、tmax：中央値（範囲）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人20例にレボセチリジン塩酸塩5mgを1日1回8日間空腹時反復経口投与した時、血漿中レボセチリジン塩酸塩濃度は投与開始後2日までに定常状態に到達し、AUC<Sub>0-24</Sub>について算出した累積係数は1.08であった<ReferenceBookRef ref="DOC_04" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レボセチリジン塩酸塩シロップ0.05％「サワイ」とザイザルシロップ0.05％を健康成人男子にそれぞれ10mL（レボセチリジン塩酸塩として5mg）空腹時単回経口投与（クロスオーバー法）し、血漿中レボセチリジン濃度を測定した。得られた薬物動態パラメータ（AUC、Cmax）について90％信頼区間法にて統計解析を行った結果、log（0.80）～log（1.25）の範囲内であり、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表3　各製剤10mL投与時の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja" />
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-30hr</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">レボセチリジン塩酸塩シロップ0.05％「サワイ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">206.8±43.71</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0±0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.9±1.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1978±367.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ザイザルシロップ0.05％</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">212.9±49.41</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0±0.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.8±1.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1930±371.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D., n=22）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicBody gfname="300119_4490028Q1052_1_fig01.jpg" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度ならびにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人20例にレボセチリジン塩酸塩5mgを食後（高脂肪食）又は空腹時に単回経口投与した時、空腹時投与と比べ、食後投与の血漿中レボセチリジン塩酸塩のtmaxは約1.3時間遅延し、Cmaxが約35%低下したが、AUCに顕著な差はみられなかった<ReferenceBookRef ref="DOC_06" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">分布容積</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性20例にレボセチリジン塩酸塩5mgを空腹時単回経口投与した時、レボセチリジンの見かけの分布容積は25.14Lであった<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血漿蛋白結合率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>In vitro</Italic>での［<Sup>14</Sup>C］-レボセチリジン（0.2～5μg/mL）のヒト血漿蛋白結合率は約92%であった<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">代謝酵素</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">レボセチリジンの代謝経路はフェニル基の水酸化、<Italic>N</Italic>-及び<Italic>O</Italic>-脱アルキル化並びにタウリン抱合体の生成である。<Italic>In vitro</Italic>において、レボセチリジンは主にCYP3A4で脱アルキル体に、複数のCYP分子種（未同定）でフェニル基の水酸化体に代謝された<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">代謝酵素阻害・誘導</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>In vitro</Italic>において、レボセチリジンは臨床用量のCmax付近の濃度でCYP1A2、2C9、2C19、2D6、2E1及び3A4を阻害せず、UGT1A並びにCYP1A2、2C9及び3A4を誘導しなかった<ReferenceBookRef ref="DOC_10" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Excretion_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性20例にレボセチリジン塩酸塩5mg及び10mgを空腹時単回経口投与した時の見かけの全身クリアランスは、それぞれ2.435±0.567L/hr及び2.482±0.582L/hrであった<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Excretion_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">健康成人20例にレボセチリジン塩酸塩5mgを空腹時単回経口投与した時の投与後48時間までのレボセチリジン塩酸塩の累積尿中排泄率は約73%であった<ReferenceBookRef ref="DOC_12" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Excretion_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">健康成人男性4例に［<Sup>14</Sup>C］-レボセチリジン塩酸塩溶液5mgを空腹時単回経口投与した時の投与後168時間までの尿及び糞中の放射能回収率はそれぞれ85.4%及び12.9%であった<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能低下者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">クレアチニンクリアランスが45～90mL/min（軽度）、10～45mL/min（中等度）の腎機能低下者、及び血液透析を必要とする重度の腎機能低下者にレボセチリジン塩酸塩5mgを単回経口投与した時、腎機能正常者に比べ、腎機能低下者では、レボセチリジン塩酸塩のAUC<Sub>0-∞</Sub>は約1.8～5.7倍増加し、t<Sub>1/2</Sub>は約1.4～3.9倍に延長した<ReferenceBookRef ref="DOC_14" />（外国人データ）。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_2" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表4　腎機能低下者におけるレボセチリジン塩酸塩の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">腎機能</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">正常<?enter?>（6例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">軽度低下<?enter?>（6例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">中等度低下<?enter?>（6例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">重度低下<?enter?>（5例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CLcr<?enter?>（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">98.7±7.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">62.4±9.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26.4±10.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">220.5±68.78</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">295.2±60.76</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">320.0±67.06</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">358.0±90.64</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng.hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2212.5±282.60</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3884.4±769.85</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8290.9±3653.54</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12579±3518.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.4±2.76</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.9±3.12</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25.2±9.73</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">41.0±15.54</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CLr<?enter?>（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25.6±4.64</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">14.3±5.13</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.2±2.33</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">－</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">CL/f（L/hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.29±0.27</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.33±0.25</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.68±0.22</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.43±0.15</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差<?enter?>CLcr：クレアチニンクリアランス<?enter?>CLr：腎クリアランス<?enter?>CL/f：全身クリアランス</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能低下者におけるレボセチリジン塩酸塩の薬物動態の検討は行われていない。<?enter?>なお、原発性胆汁性肝硬変患者にセチリジン塩酸塩10mgを単回経口投与した場合、肝機能正常者に比べ、血清中濃度消失半減期の延長、Cmaxの上昇、AUCの増大が認められた<ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />（外国人データ）。<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" /></Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表5　肝障害のある患者におけるセチリジン塩酸塩の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="24%" />
+              <Col width="19%" />
+              <Col width="19%" />
+              <Col width="19%" />
+              <Col width="19%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">被験者</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<?enter?>（mg.hr/L）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人<?enter?>（14例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0±0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">384±103</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.4±1.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.3±0.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">原発性胆汁性肝硬変患者<?enter?>（6例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0±0.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">498±118</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13.8±1.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.4±1.6</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_SpecificPopulation_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高齢者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高齢者（65～74歳）9例にレボセチリジン塩酸塩30mg<Sup>注）</Sup>を1日1回6日間反復経口投与した時のレボセチリジン塩酸塩の全身クリアランスは、健康成人（21～60歳）と比較して約25%低かった<ReferenceBookRef ref="DOC_18" />（外国人データ）。<HeaderRef ref="HDR_UseInTheElderly" /><?enter?>注）本剤の承認用量は、通常、成人には1回10mL（レボセチリジン塩酸塩として5mg）を1日1回、就寝前に経口投与、最高投与量は1日20mL（レボセチリジン塩酸塩として10mg）である。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表6　高齢者におけるレボセチリジン塩酸塩の薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">被験者</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng.hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">健康成人<?enter?>（27例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.58<?enter?>（0.58-2.08）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1635±268</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.92±1.10</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">13855±2340</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">高齢者<?enter?>（9例）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.08<?enter?>（0.58-2.08）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1596±287</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">8.92±1.71</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">20382±6025</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差、tmax：中央値（範囲）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_SpecificPopulation_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">小児等</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アレルギー性鼻炎もしくは皮膚疾患に伴うそう痒を有する小児（生後6ヵ月以上2歳未満）に、レボセチリジン塩酸塩1.25mgを生後6ヵ月以上1歳未満の小児には1日1回、1歳以上2歳未満の小児には1日2回投与した時、血漿中レボセチリジン濃度は下記の通りであった<ReferenceBookRef ref="DOC_19" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表7　小児におけるレボセチリジン濃度</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">被験者</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmin（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">生後6ヵ月以上1歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">216.1±81.7<?enter?>（29）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">21.6±19.2<?enter?>（30）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1歳以上2歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">203.4±69.1<?enter?>（29）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">53.8±25.8<?enter?>（29）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差（例数）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">セチリジン塩酸塩の臨床試験</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈アレルギー性鼻炎〉</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_2" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内後期第Ⅱ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">通年性アレルギー性鼻炎患者を対象として、セチリジン塩酸塩錠10mgを1日1回2週間投与した時、最終全般改善度の中等度改善以上の割合は53.8%（21/39例）であった<ReferenceBookRef ref="DOC_20" />。<?enter?>副作用発現頻度は13.0%（6/46例）であり、主な副作用は眠気4.3%（2/46例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_3" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">通年性アレルギー性鼻炎患者を対象として、セチリジン塩酸塩錠10mgを1日1回4週間投与した時、最終全般改善度の中等度改善以上の割合は47.9%（45/94例）であった<ReferenceBookRef ref="DOC_21" />。<?enter?>副作用発現頻度は5.5%（6/110例）であり、主な副作用は眠気3.6%（4/110例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_4" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験、小児）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">通年性アレルギー性鼻炎患者を対象として、セチリジン塩酸塩ドライシロップ［2歳以上7歳未満：1回0.2g（セチリジン塩酸塩として2.5mg）を1日2回、7歳以上15歳未満：1回0.4g（セチリジン塩酸塩として5mg）を1日2回］あるいはプラセボを2週間投与した。総合鼻症状スコア（くしゃみ発作、鼻汁、鼻閉、鼻内そう痒感）の変化量（解析対象122例）を表1に示した。その結果から、プラセボに対するセチリジン塩酸塩の優越性が検証された<ReferenceBookRef ref="DOC_22" />。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表1　全治療評価期間における総合鼻症状スコア<Sup>注1）</Sup>の変化量</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">例数</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">ベースライン<?enter?>評価期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療<?enter?>評価期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" cspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">変化量<Sup>注2）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">調整済み平均値<Sup>注3）</Sup><?enter?>（標準誤差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン<?enter?>塩酸塩</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">122</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">6.66<?enter?>（1.26）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">4.79<?enter?>（1.96）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.87<?enter?>（1.79）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.85<?enter?>（0.18）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">プラセボ</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">117</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">6.84<?enter?>（1.52）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">5.51<?enter?>（2.04）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.33<?enter?>（1.79）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.25<?enter?>（0.18）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                  </TblBlock>
+                  <TblBlock>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="25%" />
+                      <Col width="25%" />
+                      <Col width="25%" />
+                      <Col width="25%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン塩酸塩<?enter?>vsプラセボ</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">点推定値<Sup>注3）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">95%信頼区間<Sup>注3）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.60</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">［0.15～1.05］</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p=0.0087</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">注1）総合鼻症状スコアが10を超える患児は組入れから除外<?enter?>注2）変化量＝｛ベースライン評価期間（治験薬投与開始日の前3日間）－全治療評価期間｝<?enter?>注3）ベースライン評価期間スコア及び年齢層を共変量とした共分散分析により算出</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">副作用発現頻度は9.8%（12/122例）であり、主な副作用はALT増加5.7%（7/122例）、AST増加1.6%（2/122例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_5" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（一般臨床試験、小児）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">通年性アレルギー性鼻炎患者を対象として、セチリジン塩酸塩ドライシロップ［2歳以上7歳未満：1回0.2g（セチリジン塩酸塩として2.5mg）を1日2回、7歳以上15歳未満：1回0.4g（セチリジン塩酸塩として5mg）を1日2回］を12週間投与した。総合鼻症状スコアのベースライン評価期間からの変化量の推移（平均値±標準偏差、解析対象36例）は、投与4週時：2.81±2.62、投与8週時：3.66±2.75、投与12週時：3.40±3.01であり、効果は投与終了時まで減弱することなく、安定していた<ReferenceBookRef ref="DOC_23" />。<?enter?>副作用発現頻度は2.8%（1/36例）であり、主な副作用は白血球数増加1例であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈蕁麻疹〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_6" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内後期第Ⅱ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン塩酸塩錠10mgを1日1回投与した時、投与3日後、投与1週後及び投与2週後における全般改善度の中等度改善以上の割合は、それぞれ、47.9%（34/71例）、64.9%（48/74例）及び71.6%（48/67例）であった<ReferenceBookRef ref="DOC_24" />。<?enter?>副作用発現頻度は10.8%（9/83例）であり、主な副作用は眠気4.8%（4/83例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_7" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン塩酸塩錠10mgを1日1回投与した時、投与3日後、投与1週後及び投与2週後における全般改善度の中等度改善以上の割合は、それぞれ、56.4%（53/94例）、71.3%（77/108例）及び82.2%（88/107例）であった<ReferenceBookRef ref="DOC_25" />。<?enter?>副作用発現頻度は15.9%（21/132例）であり、主な副作用は眠気10.6%（14/132例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_8" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（一般臨床試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン塩酸塩錠10mgを1日1回投与した時、投与3日後、投与1週後及び投与2週後における全般改善度の中等度改善以上の割合は、それぞれ、46.7%（14/30例）、53.2%（33/62例）及び72.9%（43/59例）であった<ReferenceBookRef ref="DOC_26" />。<?enter?>副作用発現頻度は4.4%（3/68例）であり、主な副作用は眠気2.9%（2/68例）であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈湿疹・皮膚炎、痒疹、皮膚そう痒症〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_10" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（一般臨床試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">セチリジン塩酸塩錠10mgを1日1回2週間投与した時、最終全般改善度の中等度改善以上の割合は、湿疹・皮膚炎群で65.9%（81/123例）、痒疹群で57.7%（30/52例）、皮膚そう痒症で74.5%（41/55例）であった<ReferenceBookRef ref="DOC_27" />。<?enter?>副作用発現頻度は全体で5.5%（13/236例）であり、主な副作用は眠気3.4%（8/236例）であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_11" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（二重盲検比較試験、小児）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">アトピー性皮膚炎を対象とした二重盲検比較試験において、セチリジン塩酸塩ドライシロップ［3歳以上7歳未満：1回0.2g（セチリジン塩酸塩として2.5mg）を1日2回、7歳以上15歳未満：1回0.4g（セチリジン塩酸塩として5mg）を1日2回］あるいはケトチフェンフマル酸塩ドライシロップ［3歳以上7歳未満：1回0.6g（ケトチフェンとして0.6mg）を1日2回、7歳以上15歳未満：1回1g（ケトチフェンとして1mg）を1日2回］を2週間投与した。そう痒の重症度の変化量（解析対象134例）を表2に示した。その結果から、ケトチフェンフマル酸塩に対するセチリジン塩酸塩の非劣性が検証された<ReferenceBookRef ref="DOC_28" />。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表2　全治療評価期間におけるそう痒の重症度の変化量</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="16%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">例数<Sup>注1）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">ベースライン<?enter?>評価期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療<?enter?>評価期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" cspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">変化量<Sup>注2）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値<?enter?>（標準偏差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">調整済み平均値<Sup>注3）</Sup><?enter?>（標準誤差）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン<?enter?>塩酸塩</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">134</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">2.41<?enter?>（0.52）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.96<?enter?>（0.64）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.45<?enter?>（0.67）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.43<?enter?>（0.05）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">ケトチフェン<?enter?>フマル酸塩</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">126</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">2.40<?enter?>（0.52）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.88<?enter?>（0.63）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.52<?enter?>（0.62）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.51<?enter?>（0.05）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                  </TblBlock>
+                  <TblBlock>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="33.33%" />
+                      <Col width="33.33%" />
+                      <Col width="33.33%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン塩酸塩<?enter?>vsケトチフェンフマル酸塩</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">点推定値<Sup>注3）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">95%信頼区間<Sup>注3）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">-0.08</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">［-0.22～0.06］</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">注1）変化量が算出可能な被験者数<?enter?>注2）変化量＝｛ベースライン評価期間（治験薬投与開始日の前3日間）－全治療評価期間｝<?enter?>注3）ベースライン評価期間のそう痒の重症度及び年齢層を共変量とした共分散分析により算出</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">副作用発現頻度は2.7%（4/148例）であり、主な副作用は傾眠1.4%（2/148例）であった。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_12" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（一般臨床試験、小児）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">蕁麻疹、湿疹・皮膚炎、痒疹、皮膚そう痒症を対象とした試験において、セチリジン塩酸塩ドライシロップ［2歳以上7歳未満：1回0.2g（セチリジン塩酸塩として2.5mg）を1日2回、7歳以上15歳未満：1回0.4g（セチリジン塩酸塩として5mg）を1日2回］を12週間投与した。そう痒の重症度の治療期開始日からの変化量の推移（平均値±標準偏差）は、投与4週時：0.83±0.79、投与8週時：0.97±0.90、投与12週時：1.03±0.90であり、効果は投与終了時まで減弱することなく、安定していた<ReferenceBookRef ref="DOC_29" />。<?enter?>副作用発現頻度は1.4%（1/73例）であり、傾眠1例であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_13" heading="free">
+          <Header>
+            <Lang xml:lang="ja">レボセチリジン塩酸塩の臨床試験</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈アレルギー性鼻炎、皮膚疾患に伴うそう痒〉</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_14" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">国内第Ⅲ相試験（非対照非盲検試験、小児）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">生後6ヵ月以上2歳未満のアレルギー性鼻炎もしくは皮膚疾患に伴うそう痒を有する小児を対象として、レボセチリジン塩酸塩シロップ1.25mgを6ヵ月以上1歳未満の小児では1日1回、1歳以上2歳未満の小児では1日2回、2週間投与した。<?enter?>アレルギー性鼻炎の症状について医師が評価した全般改善度において、改善を示した被験者の割合（「中等度改善」以上の症例/総症例）は、75%（15/20例）であった。<?enter?>皮膚疾患に伴うそう痒の症状について医師が評価した全般改善度において、改善を示した被験者の割合（「中等度改善」以上の症例/総症例）は、73%（29/40例）であった。また、そう痒の重症度の治療期開始日からの変化量（平均値±標準偏差）は、投与1週時：0.7±0.85、投与2週時：1.0±1.01であった<ReferenceBookRef ref="DOC_30" />。<?enter?>副作用の発現は認められなかった（解析対象60例）。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈アレルギー性鼻炎〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_15" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">季節性アレルギー性鼻炎患者を対象として、レボセチリジン塩酸塩錠5mg群とセチリジン塩酸塩錠10mg群の臨床的同等性を検討した。主要評価項目である4症状（くしゃみ発作、鼻汁、鼻のそう痒及び眼のそう痒）の合計スコアの調整済み平均値の差は-0.12であり、レボセチリジン塩酸塩錠5mg群とセチリジン塩酸塩錠10mg群は臨床的に同等であることが示された。また、両剤はプラセボ群に比較して有意に4症状の合計スコアを改善した。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表3　4症状の合計スコアによる同等性分析（Per Protocol解析集団）</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="15%" />
+                      <Col width="16%" />
+                      <Col width="14%" />
+                      <Col width="14%" />
+                      <Col width="17%" />
+                      <Col width="24%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">症例数</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">平均値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">調整済み平均値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">調整済み平均値の差<Sup>注）</Sup><?enter?>（90%CI）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">投与前</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">レボセチリジン5mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">281</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">7.91</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">－</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">－</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン10mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">278</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">7.81</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療期間</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">レボセチリジン5mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">280</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">4.03</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">4.00</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">-0.12<?enter?>（-0.41,0.17）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">セチリジン10mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">278</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">3.87</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">3.89</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">4症状の合計スコアの調整済み平均値の差の90%CIがセチリジン10mgの4症状の合計スコアの平均値から算出した20%の範囲（-0.78,0.78）に含まれた。<?enter?>注）セチリジン10mgの調整済み平均値からレボセチリジン5mgの調整済み平均値を減じた。</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">主な副作用は、レボセチリジン塩酸塩錠5mg群（解析対象319例）で傾眠26件、頭痛9件、口内乾燥8件であり、セチリジン塩酸塩錠10mg群（解析対象318例）で傾眠20件、頭痛11件、口内乾燥6件であった<ReferenceBookRef ref="DOC_31" />。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_16" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">季節性アレルギー性鼻炎患者を対象として、レボセチリジン塩酸塩錠5mgを1日1回、2週間投与した時、季節性アレルギー性鼻炎患者に対し、レボセチリジン塩酸塩錠5mg群はプラセボ群に比し主要評価項目とした4症状（くしゃみ発作、鼻汁、鼻のそう痒及び眼のそう痒）の合計スコアを有意に改善した。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表4　4症状の合計スコアの平均値</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">症例数</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与前</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療期間<?enter?>調整済み平均値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p値<Sup>注）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">プラセボ</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">117</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">8.50</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">6.09</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">0.003</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">レボセチリジン5mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">118</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">8.40</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">5.20</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">注）共分散分析（共変量：投与群、投与前値、施設）</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">主な副作用は、レボセチリジン塩酸塩錠5mg群（解析対象119例）で傾眠6件、頭痛5件であった<ReferenceBookRef ref="DOC_32" />。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_17" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">通年性アレルギー性鼻炎患者を対象として、レボセチリジン塩酸塩錠5mgを1日1回、6週間投与した時、レボセチリジン塩酸塩錠5mg群はプラセボ群に比し主要評価項目とした4症状（くしゃみ発作、鼻汁、鼻のそう痒及び眼のそう痒）の合計スコアを有意に改善した<ReferenceBookRef ref="DOC_33" /><Sup>,</Sup><ReferenceBookRef ref="DOC_34" />。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表5　4症状の合計スコアの平均値</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">症例数</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与前</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療期間<?enter?>調整済み平均値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p値<Sup>注）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">プラセボ</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">142</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">7.44</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">5.10</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">&lt;0.001</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">レボセチリジン5mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">150</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">7.69</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">3.93</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">注）共分散分析（共変量：投与群、投与前値、施設）</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">主な副作用は、レボセチリジン塩酸塩錠5mg群（解析対象150例）で傾眠8件、頭痛6件、口内乾燥6件であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈蕁麻疹〉</Lang>
+              </Header>
+              <OrderedList numberContinued="true">
+                <Item id="HDR_EfficacyAndSafety_18" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">慢性特発性蕁麻疹患者を対象として、レボセチリジン塩酸塩錠5mgを1日1回、4週間投与した時、レボセチリジン塩酸塩錠5mg群はプラセボ群に比し主要評価項目としたそう痒重症度スコアを有意に改善した<ReferenceBookRef ref="DOC_35" /><Sup>,</Sup><ReferenceBookRef ref="DOC_36" />。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <TblCaption align="top">
+                      <Lang xml:lang="ja">表6　そう痒重症度スコアの平均値</Lang>
+                    </TblCaption>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                      <Col width="20%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">症例数</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">投与前</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">全治療期間<?enter?>調整済み平均値</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p値<Sup>注）</Sup></Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">プラセボ</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">82</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">2.06</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">1.56</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">&lt;0.001</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">レボセチリジン5mg</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">80</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">2.07</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">0.94</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                    <SimpTblFoot align="left">
+                      <Detail>
+                        <Lang xml:lang="ja">注）共分散分析（共変量：投与群、投与前値、施設）</Lang>
+                      </Detail>
+                    </SimpTblFoot>
+                  </TblBlock>
+                  <Detail>
+                    <Lang xml:lang="ja">副作用発現頻度はレボセチリジン塩酸塩錠5mg群で18.5%（15/81例）であり、主な副作用は疲労9.9%（8/81例）、頭痛6.2%（5/81例）であった。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </SimpleList>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_ResultsOfClinicalTrialsEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">眠気に対する影響（小児）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">国内4つの小児臨床試験の併合解析の結果、セチリジン塩酸塩の眠気の発現率は1.0%（5/480例）と低かった<ReferenceBookRef ref="DOC_23" /><Sup>,</Sup><ReferenceBookRef ref="DOC_28" /><Sup>,</Sup><ReferenceBookRef ref="DOC_29" /><Sup>,</Sup><ReferenceBookRef ref="DOC_37" />。小児通年性アレルギー性鼻炎に対するプラセボを対照とした二重盲検比較試験の結果、セチリジン塩酸塩の眠気の発現率は1.0%未満（1/122例）であり、プラセボ（0/117例）と同程度であった<ReferenceBookRef ref="DOC_22" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">レボセチリジンは、ラセミ体であるセチリジンの<Italic>R</Italic>-エナンチオマーであり、セチリジンと同様に、持続性選択ヒスタミンH<Sub>1</Sub>受容体拮抗・アレルギー性疾患治療薬である。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ヒスタミンH<Sub>1</Sub>受容体拮抗作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ヒスタミンH<Sub>1</Sub>受容体に選択的に結合することにより、ヒスタミンの作用を阻害する。ヒスタミンH<Sub>1</Sub>受容体に対する親和性はセチリジンよりも約2倍高い。ヒスタミンH<Sub>2</Sub>、ヒスタミンH<Sub>3</Sub>、アドレナリン、ドパミン、アセチルコリン、セロトニンの各受容体に対する親和性は低い（ヒト、ラット、モルモット）<ReferenceBookRef ref="DOC_38" /><Sup>,</Sup><ReferenceBookRef ref="DOC_39" />。摘出臓器（モルモット気管）のヒスタミン反応を濃度依存的に抑制した<ReferenceBookRef ref="DOC_40" />。また、ヒスタミン誘発皮膚反応における膨疹及び発赤抑制作用は投与後1時間から認められ、投与後32時間まで持続した（ヒト）<ReferenceBookRef ref="DOC_41" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">好酸球に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Italic>In vitro</Italic>において、エオタキシン刺激による好酸球の血管内皮細胞間隙遊走を抑制した（ヒト）<ReferenceBookRef ref="DOC_42" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">細胞接着分子産生抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">花粉抗原刺激による皮膚血管内皮細胞からのVCAM-1産生を抑制した（ヒト）<ReferenceBookRef ref="DOC_43" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">レボセチリジン塩酸塩（Levocetirizine Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-(2-{4-[(<Italic>R</Italic>)-(4-Chlorophenyl)phenylmethyl]piperazin-1-yl}ethoxy)acetic acid dihydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>21</Sub>H<Sub>25</Sub>ClN<Sub>2</Sub>O<Sub>3</Sub>・2HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">461.81</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="300119_4490028Q1052_1_fig02.jpg" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ガラス容器開栓後は、遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">瓶：200mL</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Ino, H. et al.：J. Drug Assess., 2014；3：38-42</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">井野比呂子他：臨床薬理, 2010；41：309-315</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">単回投与（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.6）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">反復投与（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">信岡史将他：診療と新薬, 2020；57（8）：793-798</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">食事の影響（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">分布容積（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.5, 2.7.6.6）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">血漿蛋白結合率（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">代謝酵素（ザイザル錠：2010年10月27日承認、申請資料概要2.6.4.5）</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">代謝酵素阻害・誘導（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">排泄①（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.5, 2.7.6.6）</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">排泄②（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.1）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Benedetti, M. S. et al.：Eur. J. Clin. Pharmacol., 2001；57：571-582</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">腎機能低下者（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">肝障害のある患者（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Simons, F. E. R. et al.：J. Clin. Pharmacol., 1993；33：949-954</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Matzke, G. R. et al.：Ann. Allergy, 1987；59：25-30</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">高齢者（ザイザル錠：2010年10月27日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">小児等（ザイザルシロップ：2014年1月17日承認、申請資料概要2.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">奥田稔他：耳鼻咽喉科展望, 1994；37：754-779</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">奥田稔他：耳鼻咽喉科展望, 1995；38：116-136</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">斎藤博久：臨床医薬, 2010；26：141-154</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">斎藤博久他：臨床医薬, 2010；26：127-139</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">吉田彦太郎他：基礎と臨床, 1994；28：2107-2129</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">吉田彦太郎他：基礎と臨床, 1994；28：2131-2145</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">吉田彦太郎他：基礎と臨床, 1994；28：2163-2173</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">吉田彦太郎他：基礎と臨床, 1994；28：2147-2162</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">中川秀己他：臨床医薬, 2010；26：155-167</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">中川秀己他：臨床医薬, 2010；26：169-181</Lang>
+    </Reference>
+    <Reference id="DOC_30">
+      <Lang xml:lang="ja">国内第Ⅲ相試験（非対照非盲検試験、小児）（ザイザルシロップ：2014年1月17日承認、申請資料概要2.7.6）</Lang>
+    </Reference>
+    <Reference id="DOC_31">
+      <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）①（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.31）</Lang>
+    </Reference>
+    <Reference id="DOC_32">
+      <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）②（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.32）</Lang>
+    </Reference>
+    <Reference id="DOC_33">
+      <Lang xml:lang="ja">Potter, P. C. et al.：Allergy, 2003；58：893-899</Lang>
+    </Reference>
+    <Reference id="DOC_34">
+      <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）③（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.35）</Lang>
+    </Reference>
+    <Reference id="DOC_35">
+      <Lang xml:lang="ja">Kapp, A. et al.：Int. J. Dermatol., 2006；45：469-474</Lang>
+    </Reference>
+    <Reference id="DOC_36">
+      <Lang xml:lang="ja">海外第Ⅲ相試験（二重盲検比較試験、成人）④（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.43）</Lang>
+    </Reference>
+    <Reference id="DOC_37">
+      <Lang xml:lang="ja">小児アレルギー性鼻炎を対象とした二重盲検比較試験（ジルテックドライシロップ/錠：2009年4月22日承認、申請資料概要2.7.6.3）</Lang>
+    </Reference>
+    <Reference id="DOC_38">
+      <Lang xml:lang="ja">Gillard, M. et al.：Mol. Pharmacol., 2002；61：391-399</Lang>
+    </Reference>
+    <Reference id="DOC_39">
+      <Lang xml:lang="ja">ヒスタミンH<Sub>1</Sub>受容体拮抗作用（ザイザル錠：2010年10月27日承認、申請資料概要2.6.2.3）</Lang>
+    </Reference>
+    <Reference id="DOC_40">
+      <Lang xml:lang="ja">Christophe, B. et al.：Eur. J. Pharmacol., 2003；470：87-94</Lang>
+    </Reference>
+    <Reference id="DOC_41">
+      <Lang xml:lang="ja">Devalia, J. L. et al.：Allergy, 2001；56：50-57</Lang>
+    </Reference>
+    <Reference id="DOC_42">
+      <Lang xml:lang="ja">Thomson, L. et al.：Clin. Exp. Allergy, 2002；32：1187-1192</Lang>
+    </Reference>
+    <Reference id="DOC_43">
+      <Lang xml:lang="ja">細胞接着分子産生抑制作用（ザイザル錠：2010年10月27日承認、申請資料概要2.7.6.25）</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">沢井製薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒532-0003　大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail modified="今回">
+          <Lang xml:lang="ja">TEL：0120-381-999　FAX：06-7708-8966</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">沢井製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市淀川区宮原5丁目2-30</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

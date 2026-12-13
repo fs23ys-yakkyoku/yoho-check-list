@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="6131002-S0002" referenceOfPrecautionsForHandling="6131002-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6131002R1110_1_09</PackageInsertNo>
+  <CompanyIdentifier>780009</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2022-09</YearMonth>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>876131</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ペニシリン系抗生物質製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ビクシリンドライシロップ10%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6131002R1110</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>VICCILLIN DRY SYRUP</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>びくしりんどらいしろっぷ10%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX00957000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1966-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アンピシリン水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">伝染性単核症のある患者［発疹の発現頻度を高めることがある。］</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <OtherComposition>
+              <CategoryName>
+                <Lang xml:lang="ja">有効成分</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">1g中日局アンピシリン水和物100mg（力価）</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherComposition>
+            <OtherComposition>
+              <CategoryName>
+                <Lang xml:lang="ja">添加剤</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">ヒドロキシプロピルセルロース、安息香酸ナトリウム、塩化ナトリウム、サッカリンナトリウム水和物、シリコーン樹脂、精製白糖、黄色五号アルミニウムレーキ<?enter?>香料、プロピレングリコール、グリセリン脂肪酸エステル、カルボキシメチルセルロースナトリウム、微結晶セルロース、微粒二酸化ケイ素、乳糖、精製カラギナン、バニリン、エチルバニリン、ジブチルヒドロキシトルエン、トコフェロール</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherComposition>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">細粒</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">淡紅色</Lang>
+            </ColorTone>
+            <Odor>
+              <Lang xml:lang="ja">芳香</Lang>
+            </Odor>
+            <Taste>
+              <Lang xml:lang="ja">味は甘い</Lang>
+            </Taste>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="3" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、腸球菌属、淋菌、炭疽菌、放線菌、大腸菌、赤痢菌、プロテウス・ミラビリス、インフルエンザ菌</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症、外傷・熱傷及び手術創等の二次感染、乳腺炎、骨髄炎、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、肺膿瘍、膿胸、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、淋菌感染症、腹膜炎、肝膿瘍、感染性腸炎、子宮内感染、眼瞼膿瘍、麦粒腫、角膜炎（角膜潰瘍を含む）、中耳炎、副鼻腔炎、歯周組織炎、歯冠周囲炎、顎炎、抜歯創・口腔手術創の二次感染、猩紅熱、炭疽、放線菌症</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="3" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈咽頭・喉頭炎、扁桃炎、急性気管支炎、感染性腸炎、中耳炎、副鼻腔炎〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">「抗微生物薬適正使用の手引き」<ReferenceBookRef ref="DOC_01" />を参照し、抗菌薬投与の必要性を判断した上で、本剤の投与が適切と判断される場合に投与すること。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="3" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">用時溶解し、通常成人には1回本剤2.5～5g［アンピシリン水和物として250～500mg（力価）］を1日4～6回経口投与する。<?enter?>小児には体重1kg当り本剤0.25～0.5g［アンピシリン水和物として25～50mg（力価）］を1日量とし、4回に分けて経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ショックを起こすおそれがあるので、十分な問診を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">無顆粒球症、溶血性貧血があらわれることがあるので、定期的に検査を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_3" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">急性腎障害等の重篤な腎障害があらわれることがあるので、定期的に検査を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_4" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_5" heading="free">
+        <Detail modified="今回">
+          <Lang xml:lang="ja">肝機能障害があらわれることがあるので、定期的に検査を行うこと。<HeaderRef ref="HDR_SeriousAdverseEvents_6" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ペニシリン系又はセフェム系抗生物質に対し過敏症の既往歴のある患者（ただし、本剤に対し過敏症の既往歴のある患者には投与しないこと）</Lang>
+          </Header>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">本人又は両親、兄弟に気管支喘息、発疹、蕁麻疹等のアレルギー症状を起こしやすい体質を有する患者</Lang>
+          </Header>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">経口摂取の不良な患者又は非経口栄養の患者、全身状態の悪い患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">観察を十分に行うこと。ビタミンK欠乏症状があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高度の腎障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与間隔をあけて使用すること。血中濃度が持続する。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。大量（3,000mg/kg/day）投与でラットに催奇形性が報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。母乳中へ移行することが報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">次の点に注意し、用量並びに投与間隔に留意するなど患者の状態を観察しながら慎重に投与すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">生理機能が低下していることが多く副作用が発現しやすい。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">ビタミンK欠乏による出血傾向があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="607.74px">
+            <Col width="108.50px" />
+            <Col width="227.57px" />
+            <Col width="271.67px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">経口避妊薬</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">経口避妊薬の効果が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">腸内細菌叢を変化させ、経口避妊薬の腸肝循環による再吸収を抑制すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">不快感、口内異常感、喘鳴、眩暈、便意、耳鳴等があらわれた場合には、投与を中止し、適切な処置を行うこと。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）<ReferenceBookRef ref="DOC_02" />（0.1%未満）、皮膚粘膜眼症候群（Stevens-Johnson症候群）<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" />（0.1%未満）、急性汎発性発疹性膿疱症（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">無顆粒球症、溶血性貧血（いずれも0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_ImportantPrecautions_3" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害等の重篤な腎障害（0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_ImportantPrecautions_4" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header>
+              <Lang xml:lang="ja">偽膜性大腸炎等の血便を伴う重篤な大腸炎<ReferenceBookRef ref="DOC_05" />（0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">腹痛、頻回の下痢があらわれた場合には、直ちに投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害（頻度不明）</Lang>
+            </Header>
+            <Detail modified="今回">
+              <Lang xml:lang="ja">AST、ALTの上昇等を伴う肝機能障害があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_5" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="581.00px">
+            <Col width="112.21px" />
+            <Col width="136.29px" />
+            <Col width="122.50px" />
+            <Col width="210.0px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">菌交代症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">ビタミン欠乏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上又は<?enter?>頻度不明</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発熱、発疹、蕁麻疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多、顆粒球減少、血小板減少、貧血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">下痢、悪心、食欲不振等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">口内炎、カンジダ症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">ビタミンK欠乏症状（低プロトロンビン血症、出血傾向等）、ビタミンB群欠乏症状（舌炎、口内炎、食欲不振、神経炎等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の投与により、ベネディクト試薬、フェーリング試薬による尿糖検査では偽陽性を呈することがあるので注意すること。</Lang>
+    </Detail>
+  </InfluenceOnLaboratoryValues>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">シロップ剤にする際は、以下の点に注意するよう指導すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">シロップ剤にして冷蔵庫中に10日間保存しても力価の低下は認められないが、なるべく早く服用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">シロップ剤にしてしばらくすると沈殿を生じるので、使用の際はよく振盪すること。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">アンピシリンとアロプリノールとの併用により、発疹の発現が増加するとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤250mg（力価）を小児（n＝5、体重15.0～18.3kg；平均16.8kg）に単回経口投与した場合の血中濃度のピークは、投与1時間後にみられ、2.24μg/mLの値を示し、以後漸減した<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤250mg（力価）を小児（n＝5、体重15.0～18.3kg；平均16.8kg）に単回経口投与した場合、6時間までの尿中排泄は約30%であった。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">細菌の細胞壁合成阻害により、殺菌的に作用する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja"><Italic>in vitro</Italic>抗菌作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ベンジルペニシリン感性黄色ブドウ球菌、化膿レンサ球菌、肺炎球菌、エンテロコッカス・フェカーリスなどのグラム陽性菌及び赤痢菌、大腸菌、プロテウス・ミラビリス、インフルエンザ菌などのグラム陰性菌に強い抗菌作用を示した<ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アンピシリン水和物（Ampicillin Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(2<Italic>S</Italic>,5<Italic>R</Italic>,6<Italic>R</Italic>)-6-[(2<Italic>R</Italic>)-2-Amino-2-phenylacetylamino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid trihydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>16</Sub>H<Sub>19</Sub>N<Sub>3</Sub>O<Sub>4</Sub>S・3H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">403.45</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">アンピシリン水和物は白色～淡黄白色の結晶又は結晶性の粉末である。<?enter?>本品は水にやや溶けにくく、メタノールに溶けにくく、エタノール（95）に極めて溶けにくく、アセトニトリルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="780009_6131002R1110_1_09_fig01.gif" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+      <PartitionCoefficient>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="780009_6131002R1110_1_09_fig02.gif" scale="100" /></Lang>
+        </Detail>
+      </PartitionCoefficient>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">略号</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">ABPC</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ボトル開封後は密栓し、湿気を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ボトル（乾燥剤入）　100g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">厚生労働省健康局結核感染症課編：抗微生物薬適正使用の手引き</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">立田京子ほか：臨床皮膚科. 1981；35（4）：339-342</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Howell, C. G., et al.：J. Pediatr. Surg. 1987；22（11）：994-995</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Frank, S., et al.：Clin. Pediatr. 1984；23（7）：412-414</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Keating, J. P., et al.：Am. J. Dis. Child. 1974；128（3）：369-370</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">中沢　進ほか：ビクシリンドライシロップ臨床文献集. 1966：4</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Rolinson, G. N., et al.：Br. Med. J. 1961；2（5246）：191-196</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">Meiji Seika ファルマ株式会社　くすり相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒104-8002　東京都中央区京橋2-4-16</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル（0120）093-396　電話（03）3273-3539<?enter?>FAX（03）3272-2438</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">Meiji Seika ファルマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都中央区京橋2-4-16</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

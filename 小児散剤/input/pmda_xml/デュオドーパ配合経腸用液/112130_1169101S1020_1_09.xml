@@ -1,0 +1,1554 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1169101-S0002" referenceOfPrecautionsForHandling="1169101-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1169101S1020_1_09</PackageInsertNo>
+  <CompanyIdentifier>112130</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-01</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871169</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗パーキンソン剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">デュオドーパ配合経腸用液</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1169101S1020</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Duodopa enteral combination solution</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>でゅおどーぱはいごうけいちょうようえき</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22800AMX00438000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2016-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">凍結を避け2～8℃で保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">15週間</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">レボドパ・カルビドパ水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ContraIndications_1">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［眼圧上昇を起こし、症状が悪化するおそれがある。］<HeaderRef ref="HDR_ImportantPrecautions_6" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20211129152920_38" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20211129152920_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <OtherComposition>
+              <CategoryName>
+                <Lang xml:lang="ja">成分・含量</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">1カセット100mL中<?enter?>日局 レボドパ 2000mg<?enter?>日局 カルビドパ水和物 500mg（カルビドパとして 463mg）</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherComposition>
+            <OtherComposition>
+              <CategoryName>
+                <Lang xml:lang="ja">添加物</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">カルメロースナトリウム</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherComposition>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">形態</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">薬液充填済みのポンプ装着型カセット</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～淡黄色のゲル状懸濁液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">レボドパ含有製剤を含む既存の薬物療法で十分な効果が得られないパーキンソン病の症状の日内変動（wearing-off現象）の改善</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <Detail>
+      <Lang xml:lang="ja">本剤は経口レボドパ含有製剤に対する治療反応性及び忍容性が認められるパーキンソン病患者に対して使用すること。</Lang>
+    </Detail>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">本剤投与前の経口レボドパ量に応じて初回投与量を決定し、朝の投与及び持続投与に分けて胃瘻を通じて空腸に直接投与する。その後は患者の症状により、以下の用量範囲で投与量を調整する。なお、必要に応じて持続投与中に追加投与を行うことができる。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には、朝の投与として5～10mL（レボドパ/カルビドパ水和物として100/25～200/50mg）を10～30分かけて投与した後、2～6mL/時間（レボドパ/カルビドパ水和物として40/10～120/30mg/時間）で持続投与する。なお、1日の最大投与時間は16時間とする。1回あたりの追加投与は0.5～2.0mL（レボドパ/カルビドパ水和物として10/2.5～40/10mg）とする。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">本剤の投与量は症状により適宜増減するが、朝の投与は15mL（レボドパ/カルビドパ水和物として300/75mg）、持続投与は10mL/時間（レボドパ/カルビドパ水和物として200/50mg/時間）を超えないこととする。また、1日総投与量は100mL（レボドパ/カルビドパ水和物として2000/500mg）を超えないこととする。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与開始時は、原則として入院管理下で十分な観察を行い、患者毎の適切な投与量を決定すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は専用のポンプ（CADD-Legacy 1400ポンプ）及びチューブ等（アッヴィPEGキット及びアッヴィJチューブあるいはアッヴィPEGキット及びL-ドパ持続経腸療法用Jチューブ）を使用して投与すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">胃瘻造設前に本治療システムが患者に適合することを確認するため、専用の経鼻空腸内投与用チューブ（アッヴィNJチューブ）を使用した、本剤の短期間の経鼻空腸内投与を考慮すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与時間は日中の16時間以内とすること。本剤投与終了後の夜間及び就寝後にパーキンソン病の症状管理が必要な場合は、経口レボドパ・カルビドパ水和物製剤を用いて管理を行うこと。日中16時間を超えて投与したとき、及び夜間の就寝中に投与したときの有効性及び安全性は確立していない。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤開始前までに、使用中の全てのレボドパ含有製剤を経口レボドパ・カルビドパ水和物製剤に切り替え、経口レボドパ・カルビドパ水和物製剤のレボドパ量をもとに本剤投与開始日の投与量を決定すること。その他のパーキンソン病治療薬は、本剤開始前までに可能な限り中止することが望ましいが、やむを得ず本剤と併用する場合には、当該薬剤の用量を漸減し、本剤の用量調整中は当該薬剤の用量を変更しないこと。なお、併用薬を中止する場合は各薬剤の電子添文を参照し、必要に応じて用量を漸減すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_8" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">朝の投与は以下に従い行うこと。</Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">本剤投与開始日の朝の投与量</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">前日の朝に使用した経口レボドパ・カルビドパ水和物製剤のレボドパ量に応じ、以下に従って算出すること。</Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="100%">
+                <Col width="30%" />
+                <Col width="70%" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">前日朝のレボドパ量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">本剤投与開始日の朝の投与量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">0～200mg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">［前日朝の経口レボドパ量（mg）×0.8÷20（mg/mL）］（mL）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">201～399mg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">［前日朝の経口レボドパ量（mg）×0.7÷20（mg/mL）］（mL）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">400mg以上</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">［前日朝の経口レボドパ量（mg）×0.6÷20（mg/mL）］（mL）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_10" heading="free">
+            <Header>
+              <Lang xml:lang="ja">チューブ充填量</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">本剤を経胃瘻空腸内投与する場合、毎日、朝の投与量とともにチューブ充填量を投与すること。本剤を経鼻空腸内投与する場合は、本剤投与開始日のみ、朝の投与量とともにチューブ充填量を投与すること。なお、チューブ充填量は、以下のとおりである。</Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="100%">
+                <Col width="80%" />
+                <Col width="20%" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">チューブの種類</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">チューブ充填量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">経胃瘻空腸内投与用チューブ（アッヴィJチューブ又はL-ドパ持続経腸療法用Jチューブ）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">経鼻空腸内投与用チューブ（アッヴィNJチューブ）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_11" heading="free">
+            <Header>
+              <Lang xml:lang="ja">用量調整</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">前日の朝の投与後1時間以内の臨床反応が不十分な場合、以下に従って朝の投与量を調整すること。</Lang>
+            </Detail>
+            <UnorderedList>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">前日の朝の投与量が6mL以下の場合：1mL毎に増量する。</Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">前日の朝の投与量が6mLを超えている場合：2mL毎に増量する。</Lang>
+                </Detail>
+              </Item>
+            </UnorderedList>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_12" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">持続投与は以下に従い行うこと。</Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_13" heading="free">
+            <Header>
+              <Lang xml:lang="ja">本剤投与開始日の持続投与速度</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">前日に使用したレボドパ量に応じ、下式に従って算出すること。<?enter?>1時間あたりの投与速度（mL/時間）＝［前日の日中16時間の経口レボドパ・カルビドパ水和物製剤のレボドパ量（mg）－前日朝の経口レボドパ・カルビドパ水和物製剤のレボドパ量（mg）］×0.9÷20（mg/mL）÷16（時間）</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_14" heading="free">
+            <Header>
+              <Lang xml:lang="ja">用量調整</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">持続投与速度の調整は0.1mL/時間（レボドパとして2mg/時間）毎を目安とすること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_15" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">追加投与を行う場合には、以下に従い行うこと。</Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_16" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">1回あたり1mL（レボドパとして20mg）から開始すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_InfoPrecautionsDosage_20211129152920_17" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">前回の追加投与から2時間以上あけることとし、頻回（1日5回を超える）の追加投与が必要となった場合は持続投与量の増量を検討すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PMDA_ImportantPrecautions_20211129152920_18" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与にあたっては、パーキンソン病治療に精通し、本剤の治療システムについて十分な知識のある医師又はその指導の下で、本治療システムの使用が適切と判断される症例においてのみ使用すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20211129152920_19" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ニューロパチーがあらわれることがあるため、本剤投与中は、関連症状（感覚障害等）に注意し、必要に応じて神経伝導検査の実施や必要なビタミン等の補充を考慮すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">溶血性貧血、血小板減少症があらわれることがあるため、定期的に血液検査を実施すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20211129152920_35" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の急激な減量又は中止により悪性症候群があらわれることがあるため、本剤の減量、中止が必要な場合は、患者の状態を注意深く観察しながら用量を漸減すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20211129152920_33" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20211129152920_22" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">医療機器（チューブ等）関連消化管事象及び胃瘻造設関連合併症として胃石、イレウス（腸閉塞）、胃瘻部位びらん・潰瘍、術後創傷感染、腸出血、腸管虚血、腸管穿孔、腸重積、膵炎、腹膜炎、気腹、膿瘍、敗血症、肺炎（誤嚥性肺炎を含む）が発現するおそれがあり、これらは重篤な転帰（死亡等）に至るおそれがあるため、十分注意すること。また、腹痛、悪心、嘔吐等の上記に関連する症状が認められた場合には、直ちに投与を中止し、適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障のおそれのある場合は、隅角検査あるいは眼圧検査を行うことが望ましい。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20211129152920_38" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">前兆のない突発的睡眠、傾眠、調節障害及び注意力・集中力・反射機能等の低下が起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作には従事させないよう注意すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20211129152920_36" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20211129152920_25" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">レボドパ又はドパミン受容体作動薬の投与により、病的賭博（個人的生活の崩壊等の社会的に不利な結果を招くにもかかわらず、持続的にギャンブルを繰り返す状態）、病的性欲亢進、強迫性購買、暴食等の衝動制御障害が報告されている。また、レボドパを投与された患者において、衝動制御障害に加えてレボドパを必要量を超えて求めるドパミン調節障害症候群が報告されている。患者及び家族等にこれらの症状について説明し、これらの症状が発現した場合には、減量又は投与を中止するなど適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PMDA_ImportantPrecautions_20211129152920_26" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">セレギリン塩酸塩等（B型モノアミン酸化酵素阻害剤）との併用に際しては、使用前に必ずセレギリン塩酸塩等の電子添文を参照すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_27">
+          <Header>
+            <Lang xml:lang="ja">胃潰瘍、十二指腸潰瘍のある患者又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_28">
+          <Header>
+            <Lang xml:lang="ja">重篤な心疾患のある患者又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_29">
+          <Header>
+            <Lang xml:lang="ja">肺疾患、気管支喘息又は内分泌系疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_30">
+          <Header>
+            <Lang xml:lang="ja">慢性開放隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">眼圧上昇を起こし、緑内障が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_31">
+          <Header>
+            <Lang xml:lang="ja">自殺傾向など精神症状のある患者又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">精神症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20211129152920_32">
+          <Header>
+            <Lang xml:lang="ja">糖尿病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血糖値の上昇を誘発し、インスリン必要量を増大させるとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">副作用の発現が増加するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <Detail>
+        <Lang xml:lang="ja">副作用の発現が増加するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないことが望ましい。動物実験（ウサギ）で催奇形性が報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。乳汁分泌が抑制されるおそれがある。レボドパはヒト乳汁中に分泌される。また、動物実験（ラット）でカルビドパの乳汁移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の状態を観察しながら慎重に投与すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.3%" />
+            <Col width="33.3%" />
+            <Col width="33.3%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">血圧降下剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">メチルドパ水和物<?enter?>レセルピン<?enter?>節遮断剤 等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">起立性低血圧等の症候性低血圧が発現するおそれがある。本剤開始時や増量時には血圧降下剤の減量を考慮すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">レボドパの血圧降下作用により、相加的に血圧降下作用が増強すると考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">レセルピン製剤<?enter?>テトラベナジン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。パーキンソン症状の悪化についてモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤の脳内ドパミン減少作用により、パーキンソン症状が悪化する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ドパミンD<Sub>2</Sub>受容体遮断作用を有する薬剤（抗精神病薬等）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェノチアジン系薬剤<?enter?>ブチロフェノン系薬剤<?enter?>リスペリドン<?enter?>ペロスピロン塩酸塩 等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。パーキンソン症状の悪化についてモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ドパミン作動性神経において本剤と作用が拮抗するため。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">鉄剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。パーキンソン症状の悪化についてモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">キレートを形成し、本剤の吸収が減少する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">イソニアジド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。パーキンソン症状の悪化についてモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序不明であるが、イソニアジドによるドパ脱炭酸酵素阻害により脳内でのドパミンへの変換が抑制されるためと考えられている。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">パパベリン塩酸塩</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。パーキンソン症状の悪化についてモニタリングすること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序不明</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">スピラマイシン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">レボドパの血中濃度が低下し、本剤の作用が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">カルビドパの吸収が阻害されることにより、レボドパの血中濃度が低下したとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">NMDA受容体拮抗剤</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">メマンチン塩酸塩 等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用を増強するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">左記薬剤がドパミン遊離を促進する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">他の抗パーキンソン剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">抗コリン剤<?enter?>アマンタジン塩酸塩<?enter?>ブロモクリプチンメシル酸塩</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">精神神経系等の副作用が増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">併用によりレボドパの効果増強につながるが、同時に精神神経系等の副作用が増強する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_33" heading="free">
+            <Header>
+              <Lang xml:lang="ja">悪性症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急激な減量又は投与中止により、高熱、意識障害、高度の筋強剛、不随意運動、ショック状態、精神状態変化（激越、錯乱、昏睡等）、自律神経症状、CK上昇等があらわれ、まれに横紋筋融解症を続発するおそれがある。本剤の急激な減量又は中止は避けるとともに、このような症状が認められた場合には、再投与後、漸減し、体冷却、水分補給等適切な処置を行うこと。<HeaderRef ref="HDR_ImportantPrecautions_4" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_34" heading="free">
+            <Header>
+              <Lang xml:lang="ja">幻覚（頻度不明）、錯乱（頻度不明）、抑うつ（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_35" heading="free">
+            <Header>
+              <Lang xml:lang="ja">溶血性貧血（頻度不明）、血小板減少症（頻度不明）<HeaderRef ref="HDR_ImportantPrecautions_3" /></Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_36" heading="free">
+            <Header>
+              <Lang xml:lang="ja">突発的睡眠（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">前兆のない突発的睡眠があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_7" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_37" heading="free">
+            <Header>
+              <Lang xml:lang="ja">悪性黒色腫（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_PMDA_SeriousAdverseEvents_20211129152920_38" heading="free">
+            <Header>
+              <Lang xml:lang="ja">閉塞隅角緑内障（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急激な眼圧上昇を伴う閉塞隅角緑内障を起こすことがあるので、霧視、眼痛、充血、頭痛、嘔気等が認められた場合には、投与を中止し、直ちに適切な処置を行うこと。<HeaderRef ref="HDR_ContraIndications_1" />,<HeaderRef ref="HDR_ImportantPrecautions_6" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="10%" />
+            <Col width="30%" />
+            <Col width="30%" />
+            <Col width="30%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神・神経</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">代謝・栄養</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">感覚器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE10">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器・<?enter?>生殖器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE11">
+              <Detail>
+                <Lang xml:lang="ja">血液・<?enter?>リンパ</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE12">
+              <Detail>
+                <Lang xml:lang="ja">全身症状</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE13">
+              <Detail modified="前回">
+                <Lang xml:lang="ja">感染症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE14">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE15">
+              <Detail>
+                <Lang xml:lang="ja">投与部位</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、便秘、口腔咽頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">下痢、悪心、腹部不快感、腹部膨満、消化管穿孔、気腹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">放屁、虚血性大腸炎、上腹部痛、嚥下障害、口内乾燥、流涎過多、胃腸出血、食欲不振、胸やけ、口内炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">ALT上昇、AST上昇、血中アルカリホスファターゼ増加、LDH上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚潰瘍</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、脱毛症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ジスキネジア、頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">不眠症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">激越、精神病性障害、失見当識、自殺企図、多発ニューロパチー、睡眠発作、睡眠障害、不随意運動、病的賭博、病的性欲亢進、不安・焦燥感、歩行障害、傾眠、めまい、味覚異常、興奮、振戦の増強、しびれ感、ドパミン調節障害症候群</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">鼻出血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">誤嚥性肺炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血圧低下、血圧上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">心拍数不整、動悸、 低血圧、起立性低血圧</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">体重減少、食欲減退</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">血中ホモシステイン増加、高ホモシステイン血症、ビタミンB12減少、ビタミンB12欠乏、ビタミンB6減少、ビタミンB6欠乏</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格系胸痛、筋骨格痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">筋痙縮、筋肉痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">視覚異常</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">排尿異常、BUN上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE11" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">顆粒球減少、貧血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">異常高熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">転倒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE12" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">疲労、無力症、胸痛、浮腫、倦怠・脱力感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ー</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ー</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE13" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">尿路感染</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE14" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE14" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE14" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">抗DNA抗体・クームス試験の陽性例、のぼせ感、発汗、嗄声、唾液・痰・口腔内粘膜・汗・便・尿の変色（黒色等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE15" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">切開部位痛、過剰肉芽組織、術後疼痛、切開部位紅斑、医療機器挿入合併症（腹痛、腹部不快感、腹部膨満、気腹等）、ストーマ部感染、切開部位発疹、縫合関連合併症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE15" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">チューブ留置部位疼痛、チューブ留置部位そう痒感、チューブ位置異常、チューブ屈曲、チューブ留置部位感染、切開部位蜂巣炎、切開部位皮膚炎、切開部位感染、ストーマ部蜂巣炎、術後イレウス、ストーマ部紅斑、創合併症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE15" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">―</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues heading="fixing" id="HDR_InfluenceOnLaboratoryValues">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_InfluenceOnLaboratoryValues_20211129152920_39">
+        <Detail>
+          <Lang xml:lang="ja">ニトロプルシドナトリウム水和物の検尿テープによる尿検査ではケトン体が偽陽性になる場合がある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_InfluenceOnLaboratoryValues_20211129152920_40">
+        <Detail>
+          <Lang xml:lang="ja">ブドウ糖酸化酵素法による尿検査では尿糖が偽陰性になる場合がある。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfluenceOnLaboratoryValues>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20211129152920_41">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">異常な不随意運動、混乱、不眠、まれに悪心、嘔吐、不整脈等が起こるおそれがある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_OverDosage_20211129152920_42">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">速やかに投与を中止しポンプを外すこと。ピリドキシンは本剤の作用反転に有用でない。透析による除去効果は明らかでない。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_45">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤の投与は専用の治療システムと組み合わせて行うため、ポンプ及びチューブ等の専用機器の電子添文、説明書等を熟読し、これらの指示及び注意に従い適切に投与すること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_46">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与前の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_47">
+          <Detail>
+            <Lang xml:lang="ja">ポンプの誤操作等により、過量投与若しくは不足となる可能性があるため、本剤の投与前にポンプ等の操作を十分習得すること。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_48">
+          <Detail>
+            <Lang xml:lang="ja">投与を開始する20分前に冷蔵庫及び外箱からカセットを取り出しておくこと。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_49">
+          <Detail>
+            <Lang xml:lang="ja">本剤のカセットのチューブとアッヴィJチューブ、L-ドパ持続経腸療法用Jチューブ又はアッヴィNJチューブが正常に接続されていることを確認すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_50">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PrecautionsForApplication_OtherInformation_3_1">
+          <Detail>
+            <Lang xml:lang="ja">本剤のカセットは単回使用とし、開封したカセットを再度使用しないこと。冷蔵庫から取り出した後は16時間を超えて使用しないこととし、残薬があっても廃棄すること。室温ではカルビドパの分解が進みやすく、経時的にヒドラジンの量が増加することが示されている。<HeaderRef ref="HDR_InformationBasedOnNonclinicalStudies" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_52">
+          <Detail>
+            <Lang xml:lang="ja">急激な治療反応の低下が見られた場合はチューブの状態（アッヴィJチューブ又はL-ドパ持続経腸療法用Jチューブの先端部位の転位、本剤のカセットのチューブならびにアッヴィJチューブ、L-ドパ持続経腸療法用Jチューブ又はアッヴィNJチューブの閉塞、本剤のカセットのチューブとアッヴィJチューブ、L-ドパ持続経腸療法用Jチューブ又はアッヴィNJチューブとの接続不良等）やポンプの動作等を調査し、必要に応じて適切な処置を行うこと。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_53">
+          <Detail>
+            <Lang xml:lang="ja">日中に一時的に投与中断する場合やポンプの故障や誤作動が生じた場合等に備えて、経口レボドパ・カルビドパ水和物製剤を常に用意しておくこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20211129152920_54">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与終了時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">経胃瘻空腸投与する場合は、本剤の投与終了後、毎日、アッヴィJチューブ又はL-ドパ持続経腸療法用Jチューブをフラッシングすること。本剤を長期投与することによりチューブが閉塞するおそれがある。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20211129152920_43">
+          <Detail>
+            <Lang xml:lang="ja">抗パーキンソン剤はフェノチアジン系化合物、レセルピン誘導体等による口周部等の不随意運動（遅発性ジスキネジア）を通常軽減しない。場合によってはこのような症状を増悪顕性化させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20211129152920_44">
+          <Detail>
+            <Lang xml:lang="ja">高蛋白食によりレボドパの吸収が低下するとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies heading="fixing" id="HDR_InformationBasedOnNonclinicalStudies">
+      <Detail>
+        <Lang xml:lang="ja">本剤には、カルビドパの分解物であるヒドラジンが含有されており、ヒドラジンは動物試験において遺伝毒性及びがん原性を示すことが報告されている。<HeaderRef ref="HDR_PrecautionsForApplication_OtherInformation_3_1" /></Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">日本人の進行期パーキンソン病患者による第Ⅱ相臨床試験において本剤を空腸内投与したところ、レボドパは迅速に治療血漿中濃度に達し、投与時間を通して安定した濃度を維持した（下図）。本剤投与後の血漿中レボドパ濃度の被験者内変動は、レボドパ・カルビドパ水和物錠投与時に比べ約1/4に低下した（それぞれ10%及び38%）<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <Graphic>
+        <GraphicBody gfname="112130_1169101S1020_1_09_fig01.gif" />
+        <GraphicCaption>
+          <Lang xml:lang="ja">図1 日本人進行期パーキンソン病患者に本剤を16時間空腸内投与したときの血漿中レボドパ濃度推移</Lang>
+        </GraphicCaption>
+      </Graphic>
+      <Detail>
+        <Lang xml:lang="ja">（n= 5、用量：レボドパ1370±353mg、カルビドパ342±88mg）</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤は空腸に直接投与される。レボドパは高分子量の中性アミノ酸（LNAA）輸送体を介し、腸管より速やかにかつ効率的に吸収される<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" />（外国人データ及び<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">赤血球及び血漿間のレボドパの分配比は約1である<ReferenceBookRef ref="DOC_04" />。レボドパの血漿蛋白結合率はごくわずかである（約10～30%）<ReferenceBookRef ref="DOC_05" />。カルビドパは血漿蛋白に約36%結合する<ReferenceBookRef ref="DOC_06" />（<Italic>in vitro</Italic>）。<?enter?>ラットにおいてレボドパはLNAA輸送体により脳内に移行し、カルビドパは脳血液関門を透過しなかった。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">カルビドパとの併用時、レボドパの消失半減期は約1.5時間であった<ReferenceBookRef ref="DOC_07" />。レボドパは代謝によって完全に消失し、生成した代謝物は主として尿中に排泄された。レボドパは主として芳香族アミノ酸脱炭酸酵素（AAAD）及びカテコール-<Italic>O</Italic>-メチルトランスフェラーゼ（COMT）による代謝を介して消失する。その他の代謝経路としてアミノ基転移及び酸化がある<ReferenceBookRef ref="DOC_08" />。酵素阻害剤を併用投与しないとき、AAADを介するレボドパからドパミンへの脱炭酸が主代謝経路になる。COMTを介するレボドパの<Italic>O</Italic>-メチル化により3-<Italic>O</Italic>-メチルドパが生成する。<?enter?>カルビドパは2種類の主代謝物（α-メチル-3-メトキシ-4-ヒドロキシフェニルプロピオン酸及びα-メチル-3,4-ジヒドロキシフェニルプロピオン酸）に代謝される。これら2種類の代謝物は未変化体又はグルクロン酸抱合体として主として尿中に排泄される<ReferenceBookRef ref="DOC_09" />。カルビドパの消失半減期は約2時間であった<ReferenceBookRef ref="DOC_07" />（外国人データ）。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">パーキンソン病患者に放射能標識したレボドパを経口投与したところ、24時間までに投与量の約85%の放射能及び0.8%の未変化体が尿中に排泄された。糞中の放射能排泄率は2%未満であった<ReferenceBookRef ref="DOC_10" />。<?enter?>パーキンソン病患者に放射能標識したカルビドパを経口投与したところ、投与量の約50%及び35%の放射能がそれぞれ尿中及び糞中に排泄された。尿中の標識物質の32%が未変化体であった<ReferenceBookRef ref="DOC_06" />（外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">レボドパは、LNAA輸送体の基質の一種であり、この輸送体が腸における吸収及び脳への輸送を促進している<ReferenceBookRef ref="DOC_11" />。COMT阻害剤であるエンタカポンとの併用経口投与は血漿中濃度を増加させなかった<ReferenceBookRef ref="DOC_12" />（外国人データ）。</Lang>
+      </Detail>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国際共同第Ⅲ相試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">既存治療で十分な効果が得られない、継続した重度の運動合併症を有する日本人を含む進行期パーキンソン病患者（オフ時のHoehn &amp; Yahrの重症度分類Ⅳ及びⅤ）を対象として本剤を非盲検で単独投与した。短期間（平均6.9日間）の経鼻空腸内投与の後、胃瘻が造設され、12週間経胃瘻空腸内投与された。<?enter?>経胃瘻空腸内投与12週時の1日あたりの本剤の投与量（レボドパ量）（平均値±標準偏差）は、朝の投与量120.9±64.45mg、維持投与量976.1±410.91mg、追加投与量72.6±65.19mg、総投与量1206.3±493.62mgであった。<?enter?>有効性評価対象（29例［日本人22例］）における標準化した1日あたりの平均オフ時間のベースラインからの変化量は下表のとおりであり、有意な減少が認められた。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表1　標準化した1日あたりの平均オフ時間</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+              <Col width="20%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">オフ時間（時間）<Sup>※</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">ベースラインからの変化量（時間）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">95%信頼区間</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">p値<Sup>§</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ベースライン</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">最終評価時</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7.37±2.263</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.72±2.320</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">–4.64±2.992</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">［–5.78、–3.50］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">＜0.001</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差<?enter?>※1日を16時間（起きている時間）として補正した数値<?enter?>§一標本t検定</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">安全性評価対象31例（日本人23例）のうち、30例（96.8%）で副作用が認められた。主な副作用は切開部位痛13例（41.9%）、過剰肉芽組織10例（32.3%）、術後疼痛5例（16.1%）、切開部位紅斑、ジスキネジア各4例（12.9%）であった。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">レボドパ</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ドパミンの前駆体であるレボドパは、血液脳関門を通過し、脳内でドパミンに変換され、レボドパがパーキンソン病の症状を軽減すると考えられる。レボドパは末梢でDDC及びCOMTにより大部分が代謝されるため、代謝酵素阻害剤を併用しない場合、脳内に取り込まれるレボドパ量はごくわずかである。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">カルビドパ水和物</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">カルビドパは末梢性ドパ脱炭酸阻害薬である。カルビドパの脱炭酸酵素阻害活性は脳外組織に限定されるため、カルビドパとレボドパとの併用投与によって、カルビドパは末梢におけるレボドパの脱炭酸化を阻害し、脳内に移行するレボドパ量を増加させ、また、レボドパの脱炭酸反応に起因する末梢作用（悪心、嘔吐など）を軽減する。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">レボドパ（Levodopa）［JAN］</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">3-Hydroxy-L-tyrosine</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>9</Sub>H<Sub>11</Sub>NO<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">197.19</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色又はわずかに灰色を帯びた白色の結晶又は結晶性の粉末で、においはない。ギ酸に溶けやすく、水に溶けにくく、エタノール（95）にほとんど溶けない。希塩酸に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="112130_1169101S1020_1_09_fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">カルビドパ水和物（Carbidopa Hydrate）［JAN］</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（2S）-2-（3,4-Dihydroxybenzyl）-2-hydrazinopropanoic acid monohydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>10</Sub>H<Sub>14</Sub>N<Sub>2</Sub>O<Sub>4</Sub>・H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">244.24</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯黄白色の粉末である。メタノールにやや溶けにくく、水に溶けにくく、エタノール（95）に極めて溶けにくく、ジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="112130_1169101S1020_1_09_fig03.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">冷蔵庫内では外箱に入れて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ConditionsOfApproval_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">デュオドーパ配合経腸用液：7カセット</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Othman AA, et al. ： Clin. Pharmacokinet., 2015；54：975-984.</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Lennernäs H, et al. ： Br. J. Clin. Pharmacol., 1993；35：243-250.</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Wade DN, et al. ： Nature, 1973；242：463-465.</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Floud A, et al. ： Biochim. Biophys. Acta, 1981；645：165-169.</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Hinterberger H, et al. ： Arch. Neurol., 1972；26：245-252.</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Vickers S, et al. ： Drug Metab. Dispos., 1974；2：9-22.</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Yeh KC, et al. ： Neurology, 1989；39（Suppl 2）：25-38.</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Nutt JG, et al. ： Clin. Neuropharmacol., 1984；7：35-49.</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Vickers S, et al. ： J. Med. Chem., 1975；18：134-138.</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Morgan JP, et al. ： Arch. Neurol., 1971；25：39-44.</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Wade L, et al. ： Life Sci. 1975；17：131-136.</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Nutt JG, et al.： Advances in Neurology, 1996；69：493-496.</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">アッヴィ合同会社 くすり相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒108-0023 東京都港区芝浦3-1-21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル 0120-587-874</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">アッヴィ合同会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都港区芝浦3-1-21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

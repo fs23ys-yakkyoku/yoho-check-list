@@ -1,0 +1,549 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3160002-S0003" referenceOfPrecautionsForHandling="3160002-T0003" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3160002Q1040_3_02</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87316</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ビタミンK<Sub>2</Sub>シロップ剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ケイツーシロップ0.2%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3160002Q1040</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Kaytwo Syrup</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>けいつーしろっぷ0.2%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10431000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1984-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">メナテトレノン</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中　メナテトレノン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">2mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">安息香酸ナトリウム、クエン酸水和物、ゴマ油、水酸化ナトリウム、ソルビタン脂肪酸エステル、D-ソルビトール液、パラオキシ安息香酸エチル、プロピレングリコール、ポリオキシエチレン硬化ヒマシ油60、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">3.0～5.0</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">黄色澄明の液で、オレンジようのにおいを有するシロップ剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">新生児出血症及び新生児低プロトロンビン血症の治療</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">新生児・乳児ビタミンK欠乏性出血症の予防</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions heading="fixing" id="HDR_EfficacyRelatedPrecautions" wordingPatternOfEfficacyRelatedPrecautions="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈新生児出血症及び新生児低プロトロンビン血症の治療〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">治療の適用対象は、例えばトロンボテスト値20%以下又はヘパプラスチンテスト値30%以下の症例をいう。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈新生児出血症及び新生児低プロトロンビン血症の治療〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常1日1回、1mL（メナテトレノンとして2mg）を経口投与する。<?enter?>なお、症状に応じて3mL（メナテトレノンとして6mg）まで増量する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈新生児・乳児ビタミンK欠乏性出血症の予防〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、出生後、哺乳が確立したことを確かめてから、1回1mL（メナテトレノンとして2mg）を経口投与する。その後、2回目として生後1週間又は産科退院時のいずれか早い時期、3回目として生後1ヵ月時にそれぞれ1回1mLを経口投与する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈新生児・乳児ビタミンK欠乏性出血症の予防〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_InfoPrecautionsDosage_20230203083216_1">
+            <Detail>
+              <Lang xml:lang="ja">1ヵ月健診時にビタミンK欠乏が想定される症例では、生後1ヵ月を超えて投与を継続すること等を考慮する。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20230203083216_2">
+          <Header>
+            <Lang xml:lang="ja">低出生体重児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">低出生体重児を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+            <Col width="33.33%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クマリン系抗凝血薬<?enter?>（ワルファリンカリウム）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">併用に注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ワルファリンの作用を減弱する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230203083216_4">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230203083216_5">
+          <Detail>
+            <Lang xml:lang="ja">出生後早期の新生児への投与は白湯で10倍程度に薄めるか、又は哺乳確立後に投与を行うこと。本剤は、シロップ剤で高浸透圧になっている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230203083216_6">
+          <Detail>
+            <Lang xml:lang="ja">新生児又は乳児では、スティック包装から哺乳瓶やスプーン等に移して服用させること。スティック包装から直接服用させると誤嚥や口唇が傷付くおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈新生児・乳児ビタミンK欠乏性出血症の予防〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item heading="free" id="HDR_PMDA_InformationBasedOnClinicalUse_20230203083216_3">
+              <Detail>
+                <Lang xml:lang="ja">予防投与においては国内のガイドライン等、最新の情報を参考にすること。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">メナテトレノンとして30mg<CommentRef ref="TBLFN_01" /> を健康成人男子3名に単回経口投与したときの体内薬物動態はビタミンK<Sub>2</Sub>注射剤の筋肉内投与と比較して最高血漿中濃度到達時間（t<Sub>max</Sub>）3.7時間、最高血漿中濃度時間曲線下面積（AUC<Sub>（0～∞）</Sub>）1,463ng・hr／mLでありほぼ同等、最高血漿中濃度（C<Sub>max</Sub>）325ng／mLは筋肉内投与に比較し約7倍高かった<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認された用量は、新生児出血症及び新生児低プロトロンビン血症の治療においては1回2～6mg、新生児・乳児ビタミンK欠乏性出血症の予防においては1回2mgである。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+      <Graphic>
+        <GraphicBody gfname="fig01.gif" />
+        <GraphicCaption>
+          <Lang xml:lang="ja">ケイツーシロップ0.2%及びビタミンK<Sub>2</Sub>注射剤投与後の血漿中メナテトレノン濃度</Lang>
+        </GraphicCaption>
+      </Graphic>
+    </BloodLevel>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内二重盲検試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">新生児低プロトロンビン血症（トロンボテスト値20%未満）を対象とした148症例の二重盲検試験で本剤の有用性が認められている。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+              <Col width="33.33%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">投与群／有効率（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">有効以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">やや有効以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6mg投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">63%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">91%</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2mg投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">59%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">84%</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ投与群</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">26%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">43%</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">ビタミンK<Sub>2</Sub>（以下K<Sub>2</Sub>）投与群はプラセボ投与群に比較して有意に優れていた。また、高ビリルビン血症などの副作用は認められなかった<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyAndSafety_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内一般臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">新生児出血（吐血、下血、臍出血）にK<Sub>2</Sub> 2mg経口投与したところ、出血症状は1回投与で13例中10例が治癒し、K<Sub>2</Sub> 2mg追加投与で残りの3例のうち2例が、K<Sub>2</Sub> 6mg追加投与で1例が止血し、本剤投与後トロンボテスト値、ヘパプラスチンテスト値も有意に改善した<ReferenceBookRef ref="DOC_03" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">K<Sub>2</Sub>は、血液凝固因子（プロトロンビン、VII、IX、X）の蛋白合成過程で、グルタミン酸残基が、生理活性を有するγ-カルボキシグルタミン酸に変換する際のカルボキシル化反応に関与する。<?enter?>すなわち、K<Sub>2</Sub>は、正常プロトロンビン等の肝での合成を促進し、生体の止血機構を賦活して生理的に止血作用を発現する<ReferenceBookRef ref="DOC_04" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">低プロトロンビン血症改善作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">健康成人男子5名にワルファリンカリウム40mgを経口投与して低プロトロンビン血症を誘発させ、低下した凝血能に対する回復効果をクロスオーバー法でビタミンK<Sub>1</Sub>（以下K<Sub>1</Sub>）30mgあるいはK<Sub>2</Sub> 30mg<Sup>注）</Sup>を単回経口投与して比較検討した。プロトロンビン時間（%）の回復はK<Sub>2</Sub>投与群がK<Sub>1</Sub>投与群より速やかであった<ReferenceBookRef ref="DOC_05" /> 。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">抗凝血薬ワルファリンカリウムにより低プロトロンビン血症を誘発した雄ウサギにK<Sub>1</Sub>又はK<Sub>2</Sub>を1、2mg／kg経口投与したところ、K<Sub>2</Sub>はK<Sub>1</Sub>より速やかに低プロトロンビン血症を改善した<ReferenceBookRef ref="DOC_06" /> 。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">止血作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">抗凝血薬ジクマロール50mg／kg／日を10日間反復投与によるマウスの出血死を、K<Sub>1</Sub>群は5mg／kg／日経口投与の併用により50%阻止したのに対して、K<Sub>2</Sub>群ではK<Sub>1</Sub>群と同量経口投与で100%阻止した<ReferenceBookRef ref="DOC_07" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">メナテトレノン（Menatetrenone）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Methyl-3-[(2<Italic>E</Italic>,6<Italic>E</Italic>,10<Italic>E</Italic>)-3,7,11,15-tetramethylhexadeca-2,6,10,14-tetraen-1-yl]-1,4-naphthoquinone</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>31</Sub>H<Sub>40</Sub>O<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">444.65</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">メナテトレノンは黄色の結晶、結晶性の粉末、ろう様の塊又は油状である。本品はヘキサンに極めて溶けやすく、エタノール（99.5）にやや溶けやすく、2-プロパノールにやや溶けにくく、メタノールに溶けにくく、水にほとんど溶けない。<?enter?>本品は光によって分解し、着色が強くなる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約37℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1mL　50包（アルミラミネート分包）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">森下亘通ら：基礎と臨床, 1981；15：2081-2088［KTZ-0177］</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">真木正博ら：医学のあゆみ, 1982；120：222-233［KTZ-0202］</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">浮田昌彦ら：産科と婦人科, 1984；51：1367-1375［KTZ-0329］</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Stenflo J. et al.：Proc. Natl. Acad. Sci. USA, 1974；71(7)：2730-2733［KY-0071］</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">森口尊文ら：新薬と臨床, 1981；30：1687-1697［KTZ-0138］</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">田島鉄弥ら：日薬理誌, 1971；67：412-418［KTZ-0030］</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">田島鉄弥ら：日薬理誌, 1971；67：406-411［KTZ-0029］</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">エーザイ株式会社　hhcホットライン</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒112-8088　東京都文京区小石川4-6-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-419-497</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２５.保険給付上の注意-->
+  <AttentionOfInsurance id="HDR_AttentionOfInsurance" heading="fixing">
+    <ContentOfAttentionOfInsurance>
+      <Detail>
+        <Lang xml:lang="ja">本剤を「新生児・乳児ビタミンK欠乏性出血症の予防」の目的で使用した場合には、保険給付の対象とはなりません。</Lang>
+      </Detail>
+    </ContentOfAttentionOfInsurance>
+  </AttentionOfInsurance>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address modified="今回">
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">エーザイ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都文京区小石川4-6-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

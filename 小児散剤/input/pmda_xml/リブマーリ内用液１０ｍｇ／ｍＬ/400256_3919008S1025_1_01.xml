@@ -1,0 +1,1947 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3919008S1025_1_01</PackageInsertNo>
+  <CompanyIdentifier>400256</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回" created="1">
+      <YearMonth>2025-03</YearMonth>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873919</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">回腸胆汁酸トランスポーター阻害剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">リブマーリ内用液10mg/mL</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3919008S1025</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Livmarli oral solution 10mg/mL</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>りぶまーりないようえき10mg/mL</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30700AMX00081</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2025-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">30ヵ月</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">マラリキシバット塩化物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>マラリキシバット塩化物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">マラリキシバットとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">9.5mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">プロピレングリコール、エデト酸ナトリウム水和物、スクラロース、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">3.8～4.8</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～黄色澄明の液剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">次の疾患における胆汁うっ滞に伴うそう痒</Lang>
+    </Detail>
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">アラジール症候群</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">進行性家族性肝内胆汁うっ滞症</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈進行性家族性肝内胆汁うっ滞症〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Italic>ABCB11</Italic>遺伝子変異を有する患者のうち、胆汁酸塩排出ポンプ蛋白質（BSEP）の機能を完全に喪失する変異を有する患者では、本剤の効果は期待できない。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈アラジール症候群〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、マラリキシバット塩化物として、200μg/kgを1日1回食前に経口投与する。1週間後、400μg/kg 1日1回に増量する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈進行性家族性肝内胆汁うっ滞症〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、マラリキシバット塩化物として、300μg/kgを1日1回食前に経口投与する。1週間後、1回300μg/kg 1日2回に増量する。さらに、1週間後、1回600μg/kg 1日2回に増量する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を3ヵ月間投与しても効果が認められない場合には、投与継続の是非を検討すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈アラジール症候群〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤投与に際しては、下記の体重別投与量表を参考にすること。</Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="100%">
+                <Col width="25.5300006866455%" />
+                <Col width="38.7200012207031%" />
+                <Col width="35.7400016784668%" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle" rspan="2">
+                    <Detail>
+                      <Lang xml:lang="ja">体重</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">200μg/kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">400μg/kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1回投与量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1回投与量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">4kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.15mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">5～6kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">7～9kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.15mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">10～12kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.45mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">13～15kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.6mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">16～19kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.35mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.7mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">20～24kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.45mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.9mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">25～29kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">30～34kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.6mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">35～39kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.7mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">40～49kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.9mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.75mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">50～59kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">60～69kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">70kg以上</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈進行性家族性肝内胆汁うっ滞症〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤投与に際しては、下記の体重別投与量表を参考にすること。</Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="100%">
+                <Col width="27%" />
+                <Col width="35.8600006103516%" />
+                <Col width="37.1300010681152%" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle" rspan="2">
+                    <Detail>
+                      <Lang xml:lang="ja">体重</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">300μg/kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">600μg/kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1回投与量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1回投与量</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">4kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">5kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.15mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">6～7kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.4mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">8～9kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">10～12kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.35mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.6mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">13～15kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.4mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.8mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">16～19kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">20～24kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.6mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">25～29kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.8mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">30～34kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">0.9mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">35～39kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">40～49kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.75mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">50～59kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">1.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">60～69kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">70～79kg</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.25mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">80kg以上</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">2.5mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="top">
+                    <Detail>
+                      <Lang xml:lang="ja">3mL</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与中に腹痛や下痢が持続し、他の原因が認められない場合は、減量又は休薬を検討すること。下痢による脱水に注意し、異常が認められた場合には速やかに適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与開始前及び投与中は定期的に肝機能検査を行い、患者の状態を十分に観察すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与開始前及び投与中は定期的に血中脂溶性ビタミン（A、D、E、K）濃度及びプロトロンビン時間国際標準比（PT-INR）を測定して患者の状態について十分に観察を行い、必要に応じて脂溶性ビタミンの補給を考慮すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">1ヵ月齢未満の新生児を対象とした臨床試験は実施されていない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="27.7%" />
+            <Col width="72.29%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢（23.3%）、腹痛（13.3%）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">患者又は保護者に対し、使用説明書及び投与量に応じた専用の経口投与用ディスペンサーを渡し、服用方法を指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">小児の手の届かない所に保管するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_1_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">開封後は室温（1～30℃）で保管するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_1_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">開封後は130日以内に使用し、使用されなかった薬液は廃棄するよう指導すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">内服用にのみ使用させること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人12例を対象に、マラリキシバット塩化物30mg<Sup>注）</Sup>を空腹時に単回経口投与したときのT<Sub>max</Sub>の中央値は0.75時間、C<Sub>max</Sub>及びAUC<Sub>last</Sub>の平均値（標準偏差）はそれぞれ1.65（1.10）ng/mL及び3.43（2.13）ng·hr/mLであった。t<Sub>1/2</Sub>の平均値は1.8時間であった<ReferenceBookRef ref="DOC_01" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_BloodLevel_3" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">日本人のアラジール症候群患者7例（4ヵ月齢～10歳）及び進行性家族性肝内胆汁うっ滞症（PFIC）患者5例（4～11歳）にマラリキシバット塩化物をそれぞれ400μg/kgを1日1回、600μg/kgを1日2回反復経口投与した場合の血漿中濃度の平均値は、400μg/kgを1日1回経口投与での投与4時間後では0.96ng/mL、600μg/kgを1日2回経口投与での投与2.5時間後では0.39ng/mLであり、日本人のアラジール症候群患者2例及びPFIC患者2例で定量下限（0.250ng/mL）未満であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_BloodLevel_4" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">健康成人8例を対象に、マラリキシバット塩化物100mg<Sup>注）</Sup>を食直前に1日1回反復経口投与したとき、血漿中での蓄積は認められなかった<ReferenceBookRef ref="DOC_01" />（外国人データ）。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人各群12例を対象に、マラリキシバット塩化物30mg又は45mg<Sup>注）</Sup>を高脂肪食摂取後に単回経口投与したときのAUC<Sub>last</Sub>及びC<Sub>max</Sub>は、空腹時投与と比較して、69.3%～85.8%及び64.8%～73.2%減少した<ReferenceBookRef ref="DOC_03" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">
+          <Italic>In vitro</Italic>試験において、マラリキシバットのヒト血漿タンパク結合率は91%であった<ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人8例を対象に、［<Sup>14</Sup>C］マラリキシバット塩化物5mg<Sup>注）</Sup>を空腹時に単回経口投与したとき、血漿中に代謝物は認められなかった<ReferenceBookRef ref="DOC_01" />（外国人データ）。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人8例を対象に、［<Sup>14</Sup>C］マラリキシバット塩化物5mg<Sup>注）</Sup>を空腹時に単回経口投与したとき、投与放射能量の72%が糞中に、0.066%が尿中に排泄され、糞中の放射能の94%が未変化体であった<ReferenceBookRef ref="DOC_01" />（外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">
+              <Italic>In vitro</Italic>試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">マラリキシバットはOATP2B1に対する阻害作用を示した<ReferenceBookRef ref="DOC_05" />。<?enter?>注）本剤の承認用量（最大投与量）は、アラジール症候群患者に対しては400µg/kg 1日1回、進行性家族性肝内胆汁うっ滞症患者に対しては1回600µg/kg 1日2回、経口投与である。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈アラジール症候群〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（非盲検非対照試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">日本人アラジール症候群患者7例（4ヵ月齢～10歳）を対象に、非盲検下、2週間の用量漸増後、マラリキシバット塩化物400μg/kgを1日1回経口投与した。18週から22週までの空腹時血清総胆汁酸濃度（主要評価項目）及びItch Reported Outcome（Observer）［ItchRO（Obs）］スコアで測定した朝のそう痒の週平均重症度スコアの変化量は下表のとおりであった<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">ITT解析対象集団における18週から22週までの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="18.98%" />
+                  <Col width="11.81%" />
+                  <Col width="34.59%" />
+                  <Col width="34.59%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">17.64±53.29<?enter?>[-31.64, 66.92]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-0.28±0.43<?enter?>[-0.68, 0.12]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">MRX：マラリキシバット塩化物<?enter?>平均値±標準偏差、[　　]は両側95%信頼区間<?enter?>注）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">ベースラインから18週までの空腹時血清総胆汁酸濃度及びItchRO（Obs）スコアで測定した朝のそう痒の週平均重症度スコアの変化量は下表のとおりであった<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">ITT解析対象集団におけるベースラインから18週までの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="18.98%" />
+                  <Col width="11.81%" />
+                  <Col width="34.59%" />
+                  <Col width="34.59%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8.30±49.43<?enter?>[-37.41, 54.01]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.33±0.84<?enter?>[-2.11, -0.55]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">MRX：マラリキシバット塩化物<?enter?>平均値±標準偏差、[　　]は両側95%信頼区間<?enter?>注）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度（48週まで）は14.3%（1/7例）であり、認められた副作用は便意切迫であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外第Ⅱ相試験（プラセボ対照二重盲検比較試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">1歳以上のアラジール症候群患者31例を対象に、非盲検下、6週間の用量漸増後、マラリキシバット塩化物400μg/kgを1日1回12週間経口投与し、二重盲検下、プラセボ又はマラリキシバット塩化物400μg/kgを1日1回4週間経口投与した。なお、その後、すべての患者に非盲検下でマラリキシバット塩化物400μg/kgを1日1回投与した。18週から22週までの空腹時血清総胆汁酸濃度（主要評価項目）及びItchRO（Obs）で測定した朝のそう痒の週平均重症度スコアの変化量は、下表のとおりであった<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">Modified ITT解析対象集団<Sup>注1）</Sup>における18週から22週までの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="10.97%" />
+                  <Col width="8.02%" />
+                  <Col width="18.56%" />
+                  <Col width="23.2%" />
+                  <Col width="18.56%" />
+                  <Col width="20.68%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="top" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注2）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="top">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PBO</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">10</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">95.55±30.49<?enter?>[29.12, 161.97]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-117.28±52.83<?enter?>[-232.38, -2.18]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.11±0.20<?enter?>[1.69, 2.54]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-2.05±0.35<?enter?>[-2.80, -1.29]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-21.73±43.13<?enter?>[-115.69, 72.23]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.07±0.28<?enter?>[-0.54, 0.68]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">PBO：プラセボ、MRX：マラリキシバット塩化物<?enter?>最小二乗平均値±標準誤差、[　　]は両側95%信頼区間<?enter?>注1）治験薬を18週間投与され、12週又は18週の時点で空腹時血清総胆汁酸濃度がベースラインから50%以上低下したすべての被験者をModified ITT解析対象集団に含めた。<?enter?>注2）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">ベースラインから18週までの空腹時血清総胆汁酸濃度及びItchRO（Obs）スコアで測定した朝のそう痒の週平均重症度スコアの変化量は下表のとおりであった<ReferenceBookRef ref="DOC_07" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">ITT解析対象集団におけるベースラインから18週までの変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="18.98%" />
+                  <Col width="11.81%" />
+                  <Col width="34.59%" />
+                  <Col width="34.59%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">29</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-87.73±119.98<?enter?>[-133.37, -42.09]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.70±0.91<?enter?>[-2.05, -1.36]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">MRX：マラリキシバット塩化物<?enter?>平均値±標準偏差、[　　]は両側95%信頼区間<?enter?>注）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度（48週まで）は、本剤投与において38.7%（12/31例）であり、主な副作用は腹痛29.0%（9/31例）、下痢22.6%（7/31例）であった<ReferenceBookRef ref="DOC_09" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈進行性家族性肝内胆汁うっ滞症〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験（非盲検非対照試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">日本人PFIC患者5例（4～11歳）を対象に、非盲検下、4週間（最長6週間）の用量漸増後、マラリキシバット塩化物600μg/kgを1日2回経口投与した。PFIC2<Sup>※</Sup>患者において、ItchRO（Obs）スコアで測定した朝のそう痒の重症度スコアの15週から26週までの平均値を用いたベースラインからの変化量（主要評価項目）及びベースラインから26週までの空腹時血清総胆汁酸濃度の変化量は下表のとおりであった<ReferenceBookRef ref="DOC_10" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">PFIC2<Sup>※</Sup>患者における変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="18.98%" />
+                  <Col width="11.81%" />
+                  <Col width="34.59%" />
+                  <Col width="34.59%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-149.90±165.65<?enter?>[-561.40, 261.60]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.51±0.86<?enter?>[-3.65, 0.63]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">MRX：マラリキシバット塩化物<?enter?>平均値±標準偏差、[　　]は両側95%信頼区間<?enter?>※PFIC2：BSEP欠損、ただしBSEP機能の完全喪失を除く<?enter?>注）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">本試験に組み入れられた全PFIC<Sup>※</Sup>患者において、ItchRO（Obs）スコアで測定した朝のそう痒の重症度スコアの15週から26週までの平均値を用いたベースラインからの変化量及びベースラインから26週までの空腹時血清総胆汁酸濃度の変化量は下表のとおりであった<ReferenceBookRef ref="DOC_10" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">全PFIC<Sup>※</Sup>患者における変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="18.98%" />
+                  <Col width="11.81%" />
+                  <Col width="34.59%" />
+                  <Col width="34.59%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-97.24±137.82<?enter?>[-268.37, 73.89]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-0.99±0.96<?enter?>[-2.18, 0.20]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">MRX：マラリキシバット塩化物<?enter?>平均値±標準偏差、[　　]は両側95%信頼区間<?enter?>※全PFIC：PFIC1（FIC1欠損）、PFIC2（BSEP欠損、ただしBSEP機能の完全喪失を除く）<?enter?>注）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度（48週まで）は20.0%（1/5例）であり、認められた副作用は下痢、皮膚炎であった<ReferenceBookRef ref="DOC_10" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外第Ⅲ相試験（プラセボ対照二重盲検比較試験）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">1歳以上のPFIC患者93例を対象に二重盲検下、4週間（最長6週間）の用量漸増後、プラセボ又はマラリキシバット塩化物600μg/kgを1日2回経口投与した。本試験に組み入れられたPFIC2<Sup>※</Sup>患者において、ItchRO（Obs）スコアで測定した朝のそう痒の重症度スコアの15週から26週までの平均値を用いたベースラインからの変化量及び空腹時血清総胆汁酸濃度の18週、22週及び26週の平均値を用いたベースラインからの変化量は下表のとおりであり、主要評価項目であるItchRO（Obs）スコアでプラセボに対するマラリキシバットの優越性が認められた<ReferenceBookRef ref="DOC_11" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">PFIC2<Sup>※</Sup>患者における変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="10.97%" />
+                  <Col width="8.02%" />
+                  <Col width="18.56%" />
+                  <Col width="23.2%" />
+                  <Col width="18.56%" />
+                  <Col width="20.68%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注1）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差<Sup>注2）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差<Sup>注3）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PBO</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">17</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">11.19±33.74<?enter?>[-58.07, 80.45]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-186.72±51.95<?enter?>[-293.45, -79.99]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-0.63±0.25<?enter?>[-1.14, -0.12]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.09±0.37<?enter?>[-1.85, -0.33]<?enter?>p=0.0063</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">14</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-175.54±39.49<?enter?>[-256.72, -94.36]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.72±0.27<?enter?>[-2.27, -1.16]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">PBO：プラセボ、MRX：マラリキシバット塩化物<?enter?>最小二乗平均値±標準誤差、[　　]は両側95%信頼区間<?enter?>※PFIC2：BSEP欠損、ただしBSEP機能の完全喪失を除く<?enter?>注1）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。<?enter?>注2）投与群、時点、投与群と時点の交互作用、ベースライン値、ベースライン値と時点の交互作用を説明変数とし、被験者内誤差の分散共分散構造に無構造を仮定したMixed-effects model for repeated measuresによる推定を行った後、3時点（18週、22週、26週）の各推定値を平均することにより算出<?enter?>注3）投与群、期間、投与群と期間の交互作用、ベースライン値、ベースライン値と期間の交互作用を説明変数とし、被験者内誤差の分散共分散構造に無構造を仮定したMixed-effects model for repeated measuresによる推定を行った後、3期間（15～18週、19～22週、23～26週）の各推定値を平均することにより算出、両側有意水準5%</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">本試験に組み入れられた全PFIC<Sup>※</Sup>患者において、ItchRO（Obs）スコアで測定した朝のそう痒の重症度スコアの15週から26週までの平均値を用いたベースラインからの変化量及び空腹時血清総胆汁酸濃度の18週、22週及び26週の平均値を用いたベースラインからの変化量は、下表のとおりであった<ReferenceBookRef ref="DOC_11" />。</Lang>
+              </Detail>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">全PFIC<Sup>※</Sup>患者における変化量</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="100%">
+                  <Col width="11.02%" />
+                  <Col width="8.05%" />
+                  <Col width="18.63%" />
+                  <Col width="20.76%" />
+                  <Col width="20.76%" />
+                  <Col width="20.76%" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">空腹時血清総胆汁酸濃度<?enter?>（μmol/L）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">そう痒<?enter?>ItchRO（Obs）スコア<Sup>注1）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja" />
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差<Sup>注2）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">変化量</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">群間差<Sup>注3）</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PBO</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">31</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.91±22.63<?enter?>[-42.32, 48.15]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-160.40±30.18<?enter?>[-220.84, -99.97]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-0.61±0.19<?enter?>[-1.00, -0.22]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.20±0.26<?enter?>[-1.73, -0.67]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">MRX</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">33</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-157.49±21.36<?enter?>[-200.28, -114.70]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">-1.81±0.18<?enter?>[-2.18, -1.44]</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">PBO：プラセボ、MRX：マラリキシバット塩化物<?enter?>最小二乗平均値±標準誤差、[　　]は両側95%信頼区間<?enter?>※全PFIC：PFIC1（FIC1欠損）、PFIC2（BSEP欠損、ただしBSEP機能の完全喪失を除く）、PFIC3（MDR3欠損）、PFIC4（ZO-2欠損）、PFIC10（MyosinVB欠損）<?enter?>注1）そう痒の評価尺度で、介護者が0点（無症状）～4点（非常に重度）の5段階で評価する。<?enter?>注2）投与群、時点、投与群と時点の交互作用、ベースライン値、ベースライン値と時点の交互作用、PFICタイプを説明変数とし、被験者内誤差の分散共分散構造に無構造を仮定したMixed-effects model for repeated measuresによる推定を行った後、3時点（18週、22週、26週）の各推定値を平均することにより算出<?enter?>注3）投与群、期間、投与群と期間の交互作用、ベースライン値、ベースライン値と期間の交互作用、PFICタイプを説明変数とし、被験者内誤差の分散共分散構造に無構造を仮定したMixed-effects model for repeated measuresによる推定を行った後、3期間（15～18週、19～22週、23～26週）の各推定値を平均することにより算出</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">副作用発現頻度は本剤群では38.3%（18/47例）であり、主な副作用は下痢27.7%（13/47例）、腹痛6.4%（3/47例）及び血中ビリルビン増加6.4%（3/47例）であった<ReferenceBookRef ref="DOC_12" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">マラリキシバットは、可逆的かつ選択的な回腸胆汁酸トランスポーター（IBAT）の阻害剤である。マラリキシバットは回腸末端部の管腔内で作用し、IBATを介した胆汁酸の再吸収を阻害することで胆汁酸の腸肝循環を阻害する<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">タウロコール酸の取込みに対する阻害作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">マラリキシバットは［<Sup>14</Sup>C］タウロコール酸の取込みを阻害した（IC<Sub>50</Sub>=0.28nM）（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">胆汁うっ滞モデルラットにおける薬力学的作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">胆管を部分結紮することで胆汁うっ滞を誘発する胆汁うっ滞モデルラットにおいて、マラリキシバットは反復経口投与により糞便中への胆汁酸排泄を増加させ、血清中の総胆汁酸濃度を低下させた。また、血清中のAST、ALT、ALP、GGT及び総ビリルビン値を低下させた<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">マラリキシバット塩化物（Maralixibat Chloride）〔JAN〕</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">1-{[4-({4-[(4<Italic>R</Italic>,5<Italic>R</Italic>)-3,3-Dibutyl-7-(dimethylamino)-4-hydroxy-1,1-dioxo-2,3,4,5-tetrahydro-1<Italic>H</Italic>-1λ<Sup>6</Sup>-benzothiepin-5-yl]phenoxy}methyl)phenyl]methyl}-1,4-diazabicyclo[2.2.2]octan-1-ium chloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>40</Sub>H<Sub>56</Sub>ClN<Sub>3</Sub>O<Sub>4</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">710.41</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～淡黄色の固体</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400256_3919008S1025_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">285℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２１.承認条件-->
+  <ConditionsOfApproval id="HDR_ConditionsOfApproval" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">医薬品リスク管理計画を策定の上、適切に実施すること。</Lang>
+    </Detail>
+  </ConditionsOfApproval>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">30mL［1瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">マラリキシバットの薬物動態試験成績①（2025年3月27日承認、CTD 2.7.2.2.2.1）</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">マラリキシバットの薬物動態試験成績②（2025年3月27日承認、CTD 2.7.2.2.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">マラリキシバットの薬物動態試験成績③（2025年3月27日承認、CTD 2.7.1.2.1.1）</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">マラリキシバットの薬物動態試験成績④（2025年3月27日承認、CTD 2.7.2.3.1.2）</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">マラリキシバットの薬物動態試験成績⑤（2025年3月27日承認、CTD 2.6.4.7.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">マラリキシバットの国内第Ⅲ相臨床試験成績（ALGS）（2025年3月27日承認、CTD 2.7.6.17）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">マラリキシバットの海外第Ⅱ相臨床試験成績（ALGS）①（2025年3月27日承認、CTD 2.7.3.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">マラリキシバットの海外第Ⅱ相臨床試験成績（ALGS）②（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">マラリキシバットの海外第Ⅱ相臨床試験成績（ALGS）③（2025年3月27日承認、CTD 2.7.4.2.1.3）</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">マラリキシバットの国内第Ⅲ相臨床試験成績（PFIC）（2025年3月27日承認、CTD 2.7.6.21）</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">マラリキシバットの海外第Ⅲ相臨床試験成績（PFIC）①（2025年3月27日承認、CTD 2.7.3.2.2）</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">マラリキシバットの海外第Ⅲ相臨床試験成績（PFIC）②（2025年3月27日承認、CTD 2.7.4.2.1.3）</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">マラリキシバットの薬理試験成績（2025年3月27日承認、CTD 2.6.2.2）</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">武田薬品工業株式会社　くすり相談室</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒103-8668　東京都中央区日本橋本町二丁目1番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-566-587<?enter?>受付時間　9:00～17:30（土日祝日・弊社休業日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">〒540-8645　大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">提携</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">mirum</Lang>
+      </Name>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

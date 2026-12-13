@@ -1,0 +1,918 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3932001-S0001" referenceOfPrecautionsForHandling="3932001-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3932001S1041_1_09</PackageInsertNo>
+  <CompanyIdentifier>400315</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-05</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873932</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">酒量抑制剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">シアナマイド内用液1%「タナベ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3932001S1041</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>CYANAMIDE ORAL SOLUTION「TANABE」</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>しあなまいどないようえき</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX01651</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1963-04</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">冷所保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">シアナミド液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230316145813_1">
+        <Detail>
+          <Lang xml:lang="ja">重篤な心障害のある患者［本剤の投与により増加するアルコール代謝物アセトアルデヒドが悪影響を及ぼすおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">重篤な肝機能障害のある患者<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230316145813_26" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_3">
+        <Detail>
+          <Lang xml:lang="ja">重篤な腎機能障害のある患者<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20230316145813_19" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230316145813_4">
+        <Detail>
+          <Lang xml:lang="ja">重篤な呼吸器疾患のある患者［本剤の投与により増加するアルコール代謝物アセトアルデヒドが呼吸機能に抑制的に作用する。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_5">
+        <Detail>
+          <Lang xml:lang="ja">アルコールを含む医薬品（エリキシル剤、薬用酒等）を投与中の患者<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230316145813_9" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_6">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1mL中）<?enter?>日局　シアナミド</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">メチルパラベン、塩酸、水酸化ナトリウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">液</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">無色澄明</Lang>
+            </ColorTone>
+            <Odor>
+              <Lang xml:lang="ja">においはないか又は僅かに特異なにおい</Lang>
+            </Odor>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" heading="fixing" id="HDR_IndicationsOrEfficacy">
+    <Detail>
+      <Lang xml:lang="ja">慢性アルコール中毒及び過飲酒者に対する抗酒療法</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" heading="fixing" id="HDR_InfoDoseAdmin">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">断酒療法として用いる場合には、シアナミドとして、通常1日50～200mg（1%溶液として5～20mL）を1～2回に分割経口投与する。<?enter?>本剤を1週間投与した後に通常実施する飲酒試験の場合には、患者の平常の飲酒量の十分の一以下の酒量を飲ませる。飲酒試験の結果発現する症状の程度により、本剤の用量を調整し、維持量を決める。<?enter?>節酒療法の目的で用いる場合には、飲酒者のそれまでの飲酒量によっても異なるが、酒量を清酒で180mL前後、ビールで600mL前後程度に抑えるには、通常シアナミドとして15～60mg（1%溶液として1.5～6mL）を1日1回経口投与する。飲酒抑制効果の持続するものには隔日に投与してもよい。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_7">
+        <Detail>
+          <Lang xml:lang="ja">本剤による治療に先立ち、本剤服用中に飲酒した場合の反応を説明して患者及びその家族等の了解を得ること。また、飲酒試験が終了するまでは、入院させることが望ましい。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_8">
+        <Detail>
+          <Lang xml:lang="ja">投与前に、アルコールの体内残留の有無を確かめること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_9">
+        <Detail>
+          <Lang xml:lang="ja">本剤服用中は、医師の指示によらないアルコール摂取を禁ずること。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_ContraIndicatedCombinations" />,<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_10">
+        <Detail>
+          <Lang xml:lang="ja">飲酒試験時に急激なシアナミド-アルコール反応（顔面潮紅、血圧低下、胸部圧迫感、心悸亢進、呼吸困難、失神、頭痛、悪心・嘔吐、めまい、痙攣等）があらわれることがあるので、本剤の投与量、飲酒量等の個人差及び飲酒速度を考慮し、慎重に飲酒試験を行うこと。なお、症状が激しい場合には、酸素吸入、昇圧剤、輸液の投与等適切な処置を行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_11">
+        <Detail>
+          <Lang xml:lang="ja">飲酒試験の際の飲酒は、本剤投与後10分～12時間以内に行うが、この場合清酒90mLを10～15分以上かけて飲むような、比較的遅い速度で行うことが望ましい。<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230316145813_12">
+        <Detail>
+          <Lang xml:lang="ja">注意力・集中力・反射運動能力等の低下が起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないように注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ImportantPrecautions_7">
+        <Detail>
+          <Lang xml:lang="ja">肝機能障害があらわれることがあるので、定期的に肝機能検査を実施すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230316145813_26" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230316145813_14">
+          <Header>
+            <Lang xml:lang="ja">てんかん等の痙攣性疾患又はこれらの既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">痙攣を誘発することがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230316145813_15">
+          <Header>
+            <Lang xml:lang="ja">脳の器質障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤の投与により増加するアルコール代謝物アセトアルデヒドが悪影響を及ぼすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230316145813_16">
+          <Header>
+            <Lang xml:lang="ja">糖尿病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アルコール性低血糖を起こしやすい。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230316145813_17">
+          <Header>
+            <Lang xml:lang="ja">甲状腺機能低下症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">類薬ジスルフィラムの動物実験で抗甲状腺作用が報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230316145813_18">
+          <Header>
+            <Lang xml:lang="ja">本剤に対して過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230316145813_19">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。腎機能障害を悪化させるおそれがある。<HeaderRef ref="HDR_ContraIndications_3" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230316145813_20">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害のある患者（重篤な腎機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">腎機能障害を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_1">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。スリガラス様封入体の発現により悪影響を及ぼすおそれがある。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230316145813_26" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PatientsWithHepaticImpairment_2">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害のある患者（重篤な肝機能障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">スリガラス様封入体の発現により悪影響を及ぼすおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230316145813_26" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。<HeaderRef ref="HDR_ContraIndications_6" /></Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions heading="fixing" id="HDR_Interactions">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations heading="fixing" id="HDR_ContraIndicatedCombinations">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition>
+            <Col width="29%" />
+            <Col />
+            <Col width="37%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む医薬品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">エリキシル剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">薬用酒等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230316145813_9" />,<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230316145813_11" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧下降、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">シアナミド-アルコール反応を起こすことがある。シアナミドはアルデヒドデヒドロゲナーゼを阻害し、肝でのエタノール代謝を抑制し、アセトアルデヒドを蓄積する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations heading="fixing" id="HDR_PrecautionsForCombinations">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="29%" />
+            <Col />
+            <Col width="37%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む食品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">奈良漬等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">アルコールを含む化粧品</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アフターシェーブローション等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230316145813_9" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧下降、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">シアナミド-アルコール反応を起こすおそれがある。シアナミドはアルデヒドデヒドロゲナーゼを阻害し、肝でのエタノール代謝を抑制し、アセトアルデヒドを蓄積する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェニトイン</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">エトトイン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">類似薬であるジスルフィラムはフェニトインの肝における代謝を抑制し、血中フェニトイン濃度を上昇させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギタリス製剤（散・錠）</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">ジゴキシン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">これらの医薬品の作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">類似薬であるジスルフィラムにおいてジスルフィラム-アルコール反応時に過呼吸により血中カリウム値が低下したとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">リトナビル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">急性アルコール中毒症状（顔面潮紅、血圧下降、悪心、頻脈、めまい、呼吸困難、視力低下）があらわれる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">リトナビルはエタノールを含有するので、シアナミド-アルコール反応を起こすおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents heading="fixing" id="HDR_SeriousAdverseEvents">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230316145813_23">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、落屑性紅斑（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230316145813_24">
+            <Header>
+              <Lang xml:lang="ja">薬剤性過敏症症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">初期症状として発疹、発熱がみられ、更に肝機能障害、リンパ節腫脹、白血球増加、好酸球増多、異型リンパ球出現等を伴う遅発性の重篤な過敏症状があらわれることがあるので、観察を十分に行い、このような症状があらわれた場合には投与を中止し、適切な処置を行うこと。なお、ヒトヘルペスウイルス6（HHV-6）等のウイルスの再活性化を伴うことが多く、投与中止後も発疹、発熱、肝機能障害等の症状が再燃あるいは遷延化することがあるので注意すること<ReferenceBookRef ref="DOC_01" />。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230316145813_25">
+            <Header>
+              <Lang xml:lang="ja">再生不良性貧血、汎血球減少、無顆粒球症、血小板減少（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230316145813_26">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTP、LDH、ALP、ビリルビン等の上昇を伴う肝機能障害や黄疸があらわれることがある。また、長期投与により肝細胞にスリガラス様封入体（ground glass inclusion）があらわれることがある<ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" />。<HeaderRef ref="HDR_ContraIndications_2" />,<HeaderRef ref="HDR_ImportantPrecautions_7" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col width="19%" />
+            <Col />
+            <Col width="46%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、不眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">苔癬型薬疹、脱毛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">白血球増多、味覚障害、発熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は、再評価結果の結果を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics heading="fixing" id="HDR_Pharmacokinetics">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel heading="fixing" id="HDR_BloodLevel">
+      <Detail>
+        <Lang xml:lang="ja">健康成人4例に本剤を0.3、1、1.5mg/kg<CommentRef ref="TBLFN_01" />を単回経口投与した場合、吸収は速やかで、最高血中濃度は10.5～15.5分後に得られ、血漿中濃度の半減期は39.9～76.5分であった<ReferenceBookRef ref="DOC_04" />（外国人のデータ）。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition>
+          <Col />
+          <Col />
+          <Col />
+          <Col />
+          <Col width="22%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">投与量<?enter?>（mg/kg）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">tmax<?enter?>（min）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">t<Sub>1/2</Sub><?enter?>（min）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">AUC<Sub>0-∞</Sub><?enter?>（ng・min/mL）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">0.3</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">15.5±5.3</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">197± 134</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">39.9± 7.5</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">10279± 5159</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">1</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">10.5±4.2</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">902± 362</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">76.5±13.3</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">48625± 3290</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">1.5</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">14.6±4.6</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">1706±1040</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">61.5± 2.8</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell valign="middle" align="center">
+              <Detail>
+                <Lang xml:lang="ja">83254±26144</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">（平均値±SD）</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption heading="fixing" id="HDR_Absorption">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_Absorption_1">
+          <Header>
+            <Lang xml:lang="ja">吸収部位</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">胃<ReferenceBookRef ref="DOC_05" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_Absorption_2">
+          <Header>
+            <Lang xml:lang="ja">バイオアベイラビリティ</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人に本剤を0.3、1mg/kg<CommentRef ref="TBLFN_01" />を単回経口投与した場合、53±24%、70±16%（平均値±SD）であった<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.４ 代謝-->
+    <Metabolism heading="fixing" id="HDR_Metabolism">
+      <Detail>
+        <Lang xml:lang="ja">シアナミドは十二指腸以下ではdicyandiamideに変化する<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">
+          <Comment id="TBLFN_01">
+            <Lang xml:lang="ja">本剤の承認用量は通常1日50～200mg（1%溶液として5～20mL）である。</Lang>
+          </Comment>
+        </Lang>
+      </Detail>
+    </Metabolism>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials heading="fixing" id="HDR_ResultsOfClinicalTrials">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety heading="fixing" id="HDR_EfficacyAndSafety">
+      <Detail>
+        <Lang xml:lang="ja">1,185例の慢性アルコール中毒患者及び過飲酒者等に節酒あるいは断酒を目的として治療を行った結果、有効率は76.2%（903例/1,185例）であった。</Lang>
+      </Detail>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology heading="fixing" id="HDR_EfficacyPharmacology">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction heading="fixing" id="HDR_MechanismOfAction">
+      <Detail>
+        <Lang xml:lang="ja">肝におけるアルデヒド脱水素酵素を阻害する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation heading="free" id="HDR_EfficacyPharmacology_1">
+      <Header>
+        <Lang xml:lang="ja">動物での作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_EfficacyPharmacology_2">
+          <Header>
+            <Lang xml:lang="ja">アルコール増強作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">マウスを用いた実験で、アルコール投与による正向反射消失の回復時間を約3倍延長する<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_EfficacyPharmacology_3">
+          <Header>
+            <Lang xml:lang="ja">アルデヒド脱水素酵素阻害作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラットに<Sup>14</Sup>Cラベル・シアナミドを腹腔内投与した場合、肝におけるアルデヒド脱水素酵素抑制の用量相関がみられた<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">シアナミド（Cyanamide）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Aminonitrile</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">CH<Sub>2</Sub>N<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">42.04</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末である。水、メタノール、エタノール（99.5）又はアセトンに極めて溶けやすい。1.0gを水100mLに溶かした液のpHは5.0～6.5である。吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">H<Sub>2</Sub>N-CN</Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約46℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">長時間加熱したり、煮沸してはならない。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package heading="fixing" id="HDR_Package">
+    <Detail>
+      <Lang xml:lang="ja">100mL×1（計量カップ付）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">厚生労働省：重篤副作用疾患別対応マニュアル 薬剤性過敏症症候群</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Suzuki Y, et al.：Alcohol Clin Exp Res. 2000；24（4）：100-105</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Yokoyama A, et al.：Alcohol Clin Exp Res. 1995；19（5）：1307-1311</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Obach R, et al.：Biopharm Drug Dispos. 1991；12（6）：425-434</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">向笠　寛：久留米医学会雑誌. 1959；22（4）：1632-1639</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">田辺ファーマ（株）：シアナミドの薬効薬理に関わる資料（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Ando H, et al.：The Journal of Biochemistry. 1961；50（5）：416-418</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Kitson TM, et al.：Biochem Pharmacol. 1979；28（17）：2551-2556</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Deitrich RA, et al.：Biochem Pharmacol. 1976；25（24）：2733-2737</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社　くすり相談センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-8505 大阪市中央区道修町3-2-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話 0120-753-280</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry modified="今回">
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">田辺ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町3-2-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

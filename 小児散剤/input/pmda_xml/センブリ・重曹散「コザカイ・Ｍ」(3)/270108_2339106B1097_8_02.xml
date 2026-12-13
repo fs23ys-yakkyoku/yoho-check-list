@@ -1,0 +1,407 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" referenceOfPrecautionsForUse="2339106-S0001" referenceOfPrecautionsForHandling="2339106-T0001" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2339106B1097_8_02</PackageInsertNo>
+  <CompanyIdentifier>270108</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872333</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">苦味健胃剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">センブリ・重曹散「コザカイ・M」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2339106B1097</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Swertia and Sodium Bicarbonate Powder</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>せんぶり・じゅうそうさん「こざかい・M」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>16000AMZ04505000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1967-05</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">センブリ・重曹散</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">センブリ・重曹散</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20221130153022_1">
+        <Detail>
+          <Lang xml:lang="ja">ナトリウム摂取制限を必要とする患者（高ナトリウム血症、浮腫、妊娠高血圧症候群等）[ナトリウムの貯留増加により、症状が悪化するおそれがある。]<HeaderRef ref="HDR_PMDA_UseInPregnant_20231005112617_01" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20221130153022_2">
+        <Detail>
+          <Lang xml:lang="ja">ヘキサミンを投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <CompositionAndPropertyTblTitle>
+              <Lang xml:lang="ja">100g中</Lang>
+            </CompositionAndPropertyTblTitle>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局　センブリ末</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">3g</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局　炭酸水素ナトリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">70g</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">バレイショデンプン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡灰黄色で、味は苦い。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">下記消化器症状の改善<?enter?>食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人1回0.5～1.0g、1日3回経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221130153022_3">
+          <Header>
+            <Lang xml:lang="ja">重篤な消化管潰瘍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"> 炭酸水素ナトリウムを配合しているため、症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221130153022_4">
+          <Header>
+            <Lang xml:lang="ja">心不全の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ナトリウムの過剰により、これらの症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221130153022_5">
+          <Header>
+            <Lang xml:lang="ja">高血圧症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ナトリウムの過剰により、これらの症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221130153022_6">
+          <Header>
+            <Lang xml:lang="ja">肺機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸性アルカローシスになるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20221130153022_7">
+          <Header>
+            <Lang xml:lang="ja">低クロル性アルカローシス等の電解質失調の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">ナトリウムの貯留による浮腫があらわれるおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20231005112617_01">
+          <Detail>
+            <Lang xml:lang="ja">妊娠高血圧症候群の患者</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。<HeaderRef ref="HDR_PMDA_ContraIndications_20221130153022_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPregnant_20231005112617_02">
+          <Detail>
+            <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="23.12%" />
+            <Col width="32.87%" />
+            <Col width="43.97%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミン<?enter?>（ヘキサミン静注液）</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20221130153022_2" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤はヘキサミンの効果を減弱させることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ヘキサミンは酸性尿中でホルムアルデヒドとなり抗菌作用を発現するが、本剤は尿のpHを上昇させヘキサミンの効果を減弱させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <Instructions>
+          <Detail>
+            <Lang xml:lang="ja">本剤は制酸作用等を有しているので、他の薬剤の吸収・排泄にも影響を与えることがある。</Lang>
+          </Detail>
+        </Instructions>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">作用機序は明確ではない。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">古くから使用されてきた健胃散である。制酸薬の炭酸水素ナトリウムに苦味健胃作用のあるセンブリ末を配合した苦味制酸健胃薬で、ジアスターゼその他を配合して繁用される<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.1 センブリ末</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">灰黄緑色～黄褐色を呈し、僅かににおいがあり、味は極めて苦く、残留性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">一般名</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">センブリ末（Powdered Swertia Herb）</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">19.2 炭酸水素ナトリウム</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">炭酸水素ナトリウム（Sodium Bicarbonate）</Lang>
+        </Detail>
+      </GeneralName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">NaHCO<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">84.01</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、特異な塩味がある。<?enter?>水にやや溶けやすく、エタノール（95）又はジエチルエーテルにほとんど溶けない。<?enter?>湿った空気中で徐々に分解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">本剤は生薬配合剤であるため、産地や採集時期等により多少色調が異なることがある。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500g［内装：ポリ袋、外装：紙箱］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書．廣川書店．2021：D-598-599</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">丸石製薬株式会社　学術情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒538-0042　大阪市鶴見区今津中2-4-2</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL.0120-014-561</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">小堺製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都墨田区両国4-36-9</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">発売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">丸石製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市鶴見区今津中2-4-2</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

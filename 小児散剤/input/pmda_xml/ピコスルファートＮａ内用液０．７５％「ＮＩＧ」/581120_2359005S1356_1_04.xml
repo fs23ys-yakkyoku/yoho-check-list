@@ -1,0 +1,654 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2359005-S0001" referenceOfPrecautionsForHandling="2359005-T0003" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2359005S1356_1_04</PackageInsertNo>
+  <CompanyIdentifier>581120</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-01</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872359</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">滴剤型緩下剤・大腸検査前処置用下剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ピコスルファートNa内用液0.75%「NIG」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2359005S1356</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Picosulfate Na Oral Solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>23000AMX00536</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1988-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ピコスルファートナトリウム水和物液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ContraIndications_20210204143528_1">
+            <Detail>
+              <Lang xml:lang="ja">急性腹症が疑われる患者［腸管蠕動運動の亢進により、症状が増悪するおそれがある。］</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ContraIndications_20210204143528_2">
+            <Detail>
+              <Lang xml:lang="ja">本剤の成分に対して過敏症の既往歴のある患者</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈大腸検査（X線・内視鏡）前処置における腸管内容物の排除〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_ContraIndications_20210204143528_3">
+            <Detail>
+              <Lang xml:lang="ja">腸管に閉塞のある患者又はその疑いのある患者［腸管蠕動運動の亢進により腸管の閉塞による症状が増悪し、腸管穿孔に至るおそれがある。］</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中：ピコスルファートナトリウム水和物</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">7.5mg（0.75%）</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-ソルビトール液、パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">5.0～7.5</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～微黄色の澄明な液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">各種便秘症、術後排便補助、造影剤（硫酸バリウム）投与後の排便促進、手術前における腸管内容物の排除、大腸検査（X線・内視鏡）前処置における腸管内容物の排除</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈各種便秘症〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人に対して1日1回10～15滴（0.67～1.0mL）を経口投与する。<?enter?>小児に対しては、1日1回、次の基準で経口投与する。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="566.58px">
+              <Col width="105.70px" />
+              <Col width="101.85px" />
+              <Col width="104.09px" />
+              <Col width="84.98px" />
+              <Col width="84.98px" />
+              <Col width="84.98px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">用量＼年齢</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6ヵ月以下</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7～12ヵ月</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1～3才</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4～6才</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7～15才</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">滴数<?enter?>（mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2<?enter?>（0.13）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3<?enter?>（0.20）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6<?enter?>（0.40）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">7<?enter?>（0.46）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10<?enter?>（0.67）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈術後排便補助〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人に対して1日1回10～15滴（0.67～1.0mL）を経口投与する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈造影剤（硫酸バリウム）投与後の排便促進〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人に対して6～15滴（0.40～1.0mL）を経口投与する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈手術前における腸管内容物の排除〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人に対して14滴（0.93mL）を経口投与する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈大腸検査（X線・内視鏡）前処置における腸管内容物の排除〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人に対して検査予定時間の10～15時間前に20mLを経口投与する。</Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈手術前における腸管内容物の排除〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210204143528_4">
+            <Detail>
+              <Lang xml:lang="ja">必要に応じて浣腸を併用すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈大腸検査（X線・内視鏡）前処置における腸管内容物の排除〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_ImportantPrecautions_2">
+            <Detail>
+              <Lang xml:lang="ja">腸管蠕動運動の亢進により腸管内圧の上昇を来し、虚血性大腸炎を生じることがある。また、腸管に狭窄のある患者では、腸閉塞を生じて腸管穿孔に至るおそれがあるので、投与に際しては次の点を留意すること。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210204143528_12" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20210204143528_13" /></Lang>
+            </Detail>
+            <OrderedList numberContinued="false">
+              <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210204143528_6">
+                <Detail>
+                  <Lang xml:lang="ja">患者の日常の排便状況を確認し、本剤投与前日あるいは投与前に通常程度の排便があったことを確認してから投与すること。</Lang>
+                </Detail>
+              </Item>
+              <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210204143528_7">
+                <Detail>
+                  <Lang xml:lang="ja">本剤投与後に腹痛等の異常が認められた場合には、腹部の診察や画像検査（単純X線、超音波、CT等）を行い、適切な処置を行うこと。</Lang>
+                </Detail>
+              </Item>
+            </OrderedList>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210204143528_8">
+            <Detail>
+              <Lang xml:lang="ja">自宅で行う際には、副作用があらわれた場合に対応が困難なことがあるので、ひとりでの服用は避けるよう指導すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20210204143528_9">
+            <Detail>
+              <Lang xml:lang="ja">水を十分に摂取させること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈大腸検査（X線・内視鏡）前処置における腸管内容物の排除〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210204143528_10">
+              <Header>
+                <Lang xml:lang="ja">腸管狭窄及び重度な便秘の患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">腸管蠕動運動の亢進により虚血性大腸炎又は腸閉塞を生じることがある。また、腸閉塞を生じた場合には腸管穿孔に至るおそれがある。</Lang>
+              </Detail>
+            </Item>
+            <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20210204143528_11">
+              <Header>
+                <Lang xml:lang="ja">腸管憩室のある患者</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">腸管蠕動運動の亢進により病態が増悪するおそれがある。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <SimpleList>
+          <Item>
+            <Header>
+              <Lang xml:lang="ja">〈大腸検査（X線・内視鏡）前処置における腸管内容物の排除〉</Lang>
+            </Header>
+            <OrderedList numberContinued="false">
+              <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20210204143528_12">
+                <Header>
+                  <Lang xml:lang="ja">腸閉塞、腸管穿孔（いずれも頻度不明）</Lang>
+                </Header>
+                <Detail>
+                  <Lang xml:lang="ja">腸管に狭窄のある患者において腸閉塞を生じ、腸管穿孔に至るおそれがあるので、観察を十分に行い、腹痛等の異常が認められた場合には適切な処置を行うこと。<HeaderRef ref="HDR_ImportantPrecautions_2" /></Lang>
+                </Detail>
+              </Item>
+              <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20210204143528_13">
+                <Header>
+                  <Lang xml:lang="ja">虚血性大腸炎（頻度不明）</Lang>
+                </Header>
+                <Detail>
+                  <Lang xml:lang="ja">
+                    <HeaderRef ref="HDR_ImportantPrecautions_2" />
+                  </Lang>
+                </Detail>
+              </Item>
+            </OrderedList>
+          </Item>
+        </SimpleList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="40%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、悪心、嘔吐、腹鳴、腹部膨満感、下痢等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">腹部不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹、発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">めまい<Sup>注2）</Sup>、一過性の意識消失<Sup>注2）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）副作用の頻度は承認時までの臨床試験及び使用成績調査を含む。<?enter?>注2）大腸検査前処置に用いた場合、排便や腹痛による血管迷走神経反射に伴い症状があらわれることがある。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230801143354_14">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">眼科用（点眼）として使用しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">
+          <Sup>14</Sup>C-ピコスルファートナトリウム水和物5mg/kgをラットに経口投与し放射能測定及び全身オートラジオグラフィーを実施した。その結果、大部分が胃腸管部に局在し、わずかが肝臓、腎臓、血液及び肺に分布した。また、繰り返し投与によってもほとんど変化がなかった<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに経口投与されたピコスルファートナトリウム水和物は、小腸内で加水分解されず大腸に移行し、大腸細菌叢由来の酵素アリルスルファターゼによりジフェノール体に加水分解される。ジフェノール体の一部は吸収され肝臓でグルクロン酸抱合を受ける<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">大腸で加水分解を受け生成したジフェノール体の大部分は、そのまま糞便中に排泄される。一部吸収されたジフェノール体は、肝臓でグルクロン酸抱合を受け、尿中に排泄されるか、胆汁とともに再度十二指腸内に分泌され腸管を経由して糞便中に排泄される<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" />。<?enter?>ラットに<Sup>14</Sup>C-ピコスルファートナトリウム水和物5mg/kgを経口投与し、72時間までの尿中、糞便中排泄量を測定した。その結果、体内からの放射能の排泄は、投与後48時間でほとんど終了した。更に72時間では投与量の21%が尿中に、72%が糞便中に排泄された<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ピコスルファートナトリウム水和物は、胃、小腸ではほとんど作用せず、大腸細菌叢由来の酵素アリルスルファターゼにより加水分解され、活性型のジフェノール体となる<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" />（ラット）。ジフェノール体は、腸管粘膜への以下の作用により瀉下作用を示す。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">腸管蠕動運動の亢進作用<ReferenceBookRef ref="DOC_07" />（ラット）</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">水分吸収阻害作用<ReferenceBookRef ref="DOC_08" />（ラット）</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ピコスルファートナトリウム水和物<?enter?>（Sodium Picosulfate Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Disodium 4,4'-(pyridin-2-ylmethylene)bis(phenyl sulfate)monohydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>13</Sub>NNa<Sub>2</Sub>O<Sub>8</Sub>S<Sub>2</Sub>・H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">499.42</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末で、におい及び味はない。水に極めて溶けやすく、メタノールにやや溶けやすく、エタノール（99.5）に溶けにくく、ジエチルエーテルにほとんど溶けない。光により徐々に着色する。1.0gを水20mLに溶かした液のpHは7.4～9.4である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_2359005S1356_1_fig01.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">10mL×10</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Jauch R, et al.: Arzneim-Forsch. 1977；27（5）: 1045-50.</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">大沼規男ほか.: 医薬品研究. 1977；8（4）: 485-90.</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">大沼規男ほか.: 医薬品研究. 1977；8（4）: 474-84.</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021：C-4263-66.</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">鶴見介登ほか.: 応用薬理. 1977；14（4）: 549-55.</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Jauch R, et al.: Arzneim-Forsch. 1975；25（11）: 1796-800.</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Pala G, et al.: Arch Int Pharmacodyn. 1966；164（2）: 356-69.</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Forth W, et al.: Naunyn-Schmiedeberg's Arch Pharmacol. 1972；274（1）: 46-53.</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215<?enter?>FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工岐阜工場株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="今回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

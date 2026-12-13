@@ -1,0 +1,971 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="4490005-S0001" referenceOfPrecautionsForHandling="4490005-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>4490005Q1051_1_04</PackageInsertNo>
+  <CompanyIdentifier>730869</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-07</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第5版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>874490</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アレルギー性疾患治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">オキサトミドシロップ小児用0.2%「VTRS」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>4490005Q1051</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>OXATOMIDE Syrup for pediatric</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>おきさとみどしろっぷしょうによう0.2%「VTRS」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22700AMX00228</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1998-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">オキサトミド</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200407161345_1">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20200407161345_2">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中　オキサトミド</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">2.0mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-ソルビトール、結晶セルロース、カルメロースナトリウム、ポビドン、ポリソルベート80、ソルビタンセスキオレイン酸エステル、安息香酸ナトリウム、亜硫酸水素ナトリウム、ジメチルポリシロキサン（内服用）、香料、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の水性懸濁液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">pH</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">3.0～5.0</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">小児</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">気管支喘息</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">アトピー性皮膚炎</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">蕁麻疹</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">痒疹</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、小児には1回オキサトミドとして0.5mg/kg（シロップとして0.25mL/kg）を朝及び就寝前の1日2回経口投与する。なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（シロップとして0.375mL/kg）を限度とする。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200407161345_3">
+            <Detail>
+              <Lang xml:lang="ja">眠気を催すことがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作には従事させないよう十分注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200407161345_4">
+            <Detail>
+              <Lang xml:lang="ja">本剤により、末梢血中好酸球が増加することがあるので、このような場合には経過観察を十分に行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈気管支喘息〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20200407161345_5">
+            <Detail>
+              <Lang xml:lang="ja">本剤は気管支拡張剤並びに全身性ステロイド剤と異なり、既に起こっている喘息発作を速やかに軽減する薬剤ではないので、このことは患者に十分注意しておく必要がある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20200407161345_6">
+          <Header>
+            <Lang xml:lang="ja">長期ステロイド療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤投与によりステロイド減量を図る場合には十分な管理下で徐々に行うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20200407161345_7">
+          <Header>
+            <Lang xml:lang="ja">肝機能障害又はその既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝機能障害が悪化又は再燃するおそれがある。<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20200407161345_8" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。動物実験（ラット）で口蓋裂、合指症、指骨の形成不全等の催奇形作用が報告されている。<HeaderRef ref="HDR_PMDA_ContraIndications_20200407161345_2" /></Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（イヌ）で乳汁移行が認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">過量投与を避けること。幼児（特に2歳以下）において錐体外路症状が発現するおそれがある。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">本剤は、主として肝臓で代謝されるが、高齢者では肝機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">アルコール性飲料</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経抑制剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">麻薬性鎮痛剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">鎮静剤</Lang>
+                  </Detail>
+                </Item>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">催眠剤等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">眠気、倦怠感等が強くあらわれるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">相加的に作用する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処理を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20200407161345_8">
+            <Header>
+              <Lang xml:lang="ja">肝炎、肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、γ-GTP、ビリルビン、Al-P、LDHの著しい上昇等を伴う肝炎、肝機能障害、黄疸（初期症状：全身倦怠感、食欲不振、発熱、嘔気・嘔吐等）があらわれることがある。<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20200407161345_7" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20200407161345_9">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">血圧低下、呼吸困難、全身紅潮、咽頭・喉頭浮腫等の症状があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20200407161345_10">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20200407161345_11">
+            <Header>
+              <Lang xml:lang="ja">血小板減少（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="42.29px" />
+            <Col width="72.26px" />
+            <Col width="46.45px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">錐体外路症状<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">内分泌</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">硬直（口周囲、四肢）、眼球偏位、後屈頸、攣縮、振戦</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、浮腫（顔面、手足等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">月経障害、乳房痛、女性化乳房</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気、倦怠感、口渇、頭痛・頭重、めまい・ふらつき・立ちくらみ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">しびれ感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">膀胱炎様症状（頻尿、排尿痛、血尿、残尿感等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">排尿困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢、腹痛、腹部不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">嘔気・嘔吐、胃部不快感、便秘、胃痛、食欲不振、食欲亢進、にがみ、口内炎、舌のあれ</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">好酸球増多</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">ほてり、鼻出血、発熱</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_01">
+              <Lang xml:lang="ja">必要に応じて抗パーキンソン剤の投与等の適切な処置を行うこと。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の投与は、アレルゲン皮内反応を抑制し、アレルゲンの確認に支障を来すので、アレルゲン皮内反応検査を実施する前は本剤を投与しないこと<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+    </Detail>
+  </InfluenceOnLaboratoryValues>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_OverDosage_20200407161345_12">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">頸部硬直等の錐体外路症状、痙攣、意識障害、傾眠、血圧低下、洞性徐脈、縮瞳等が発現した例がある。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20200407161345_13">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は、他の液シロップ剤と混合した場合に分散性が低下し、正確な用量調整が困難であるため配合しないこと。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">本剤は添加剤として亜硫酸塩を含有している。喘息患者では非喘息患者よりも亜硫酸塩に対する過敏症が多く認められるとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">オキサトミドシロップ小児用0.2%「VTRS」30mLとセルテクトドライシロップ2% 3.0g（それぞれオキサトミドとして60mg）をクロスオーバー法により健康成人男子に絶食時単回経口投与して血漿中オキサトミド濃度を測定し、得られた薬物動態パラメータ（AUC、C<Sub>max</Sub>）の平均値の差はセルテクトドライシロップ2%の20%以内であり、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">血漿中オキサトミドの薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+              <Col />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja" />
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>t</Sub><?enter?>(ng・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">C<Sub>max</Sub><?enter?>(ng/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>max</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">オキサトミドシロップ小児用0.2%「VTRS」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">127.40±103.88</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">17.12±13.68</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.57±0.65</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.76±1.70</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">セルテクトドライシロップ2%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">124.85±104.84</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18.24±14.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.36±0.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.58±1.33</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（平均値±標準偏差、n＝14）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Graphic>
+            <GraphicCaption>
+              <Lang xml:lang="ja">血漿中オキサトミドの濃度推移</Lang>
+            </GraphicCaption>
+            <GraphicBody gfname="730869_4490005Q1051_1_04_fig01.gif" />
+          </Graphic>
+          <Detail>
+            <Lang xml:lang="ja">血漿中濃度並びにAUC、C<Sub>max</Sub>等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">体組織への分布</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラットに<Sup>14</Sup>C-オキサトミド10mg/kgを経口投与した場合、投与後30分で、肝臓、腎臓、腸間膜リンパ節、肺、副腎の順に高い放射能濃度を示し、投与後1、2及び6時間においても上記組織で放射能濃度が認められたが、96時間にはほとんどの組織で検出限界値以下となった<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血液－胎盤関門通過性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">妊娠ラットに<Sup>14</Sup>C-オキサトミド10mg/kgを経口投与した結果、胎児内濃度は胎盤中濃度の1/4～1/5であり、母体に投与した量の0.08%であった<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">母乳中への移行性</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">分娩後のイヌに<Sup>14</Sup>C-オキサトミド10mg/kgを経口投与し、乳汁への移行性を検討した結果、血漿中及び乳汁中の放射能の最高値は、投与後2時間以内にほぼ同程度のレベルを示した<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒトで確認された代謝経路は、piperazine及びbenzimidazoloneのN位の酸化的脱アルキル化及びbenzimidazoloneの芳香環水酸化である<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">
+              <Italic>in vitro</Italic>試験において、本剤の代謝には、肝チトクロームP-450（主にCYP3A4、またCYP2D6）が関与することが示された<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健常成人に<Sup>14</Sup>C-オキサトミド60mgを経口投与した場合、放射能は投与後96時間までに尿中に投与量の40.1%、糞中に54.0%が排泄された<ReferenceBookRef ref="DOC_05" />（外国人データ）。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈本剤〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（気管支喘息）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">15歳以下の気管支喘息患者40例を対象に、オキサトミドシロップ1mg/kg/日（分2）、8週間経口投与した結果、臨床的改善度の改善率（「改善」以上）は、62.5%（25/40）であった<ReferenceBookRef ref="DOC_08" />。<?enter?>副作用発現率は、眠気2.5%（1/40例）であった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（アトピー性皮膚炎）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">15歳以下のアトピー性皮膚炎患者40例を対象に、オキサトミドシロップ1mg/kg/日（分2）、8週間経口投与した結果、臨床的効果が有効以上は、60.0%（24/40）であった<ReferenceBookRef ref="DOC_09" />。<?enter?>副作用発現率は、眠気2.5%（1/40例）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈セルテクトドライシロップ2%〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（気管支喘息）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">14歳以下の気管支喘息患者89例を対象に、オキサトミドドライシロップ1mg/kg/日（分2）、4週間経口投与した結果、最終全般改善度の改善率（「改善」以上）は、59.2%（45/76例）であった<ReferenceBookRef ref="DOC_10" />。<?enter?>副作用発現率は3.4%（3/89例）で、眠気2.2%（2/89例）、血尿1.1%（1/89例）であった。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験（アトピー性皮膚炎、蕁麻疹、痒疹）</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">14歳以下のアトピー性皮膚炎、蕁麻疹及び痒疹患者338例を対象に、オキサトミドドライシロップ0.4～1.9mg/kg/日（分2）、2週間経口投与した結果、臨床効果が「有効」以上は、アトピー性皮膚炎67.5%（158/234）、蕁麻疹89.0%（81/91）、痒疹・色素性蕁麻疹76.9%（10/13）であった<ReferenceBookRef ref="DOC_11" />。<?enter?>副作用発現率は、2.0%（7/344例）で、眠気1.2%（4/344例）、下痢0.6%（2/344例）、咳0.3%（1/344例）であった。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">オキサトミドは、アレルギー反応に関係する細胞内のカルシウム制御作用により、ヒスタミン、ロイコトリエン等のケミカルメディエーターの遊離を抑制する。また、アレルギー反応により遊離したメディエーターに対する拮抗作用も有し、特にアレルギー性疾患の慢性化と重症化に関係するロイコトリエンに対しては、拮抗作用とともにその合成酵素の阻害作用を有する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">細胞内カルシウム制御作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は、アレルギー反応によって誘発される細胞内カルシウム濃度の上昇を抑制する作用、いわゆる細胞内カルシウム制御作用を有することが、ラット腹腔肥満細胞を用いた実験で確認されている。このカルシウム制御作用により、本剤はアレルギー反応性細胞におけるケミカルメディエーターの遊離抑制作用を発現するものと考えられている。なお、心筋細胞内へのカルシウム流入を抑制する作用は弱い<ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ケミカルメディエーターの遊離抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤のヒスタミン遊離抑制作用が、ラット腹腔肥満細胞、ヒト白血球、アナフィラキシー反応時のラット皮膚を用いた実験で確認されている。また、ロイコトリエンの遊離抑制が、ヒト肺、ヒト白血球、ヒト好中球、ヒト好酸球、ラット腹腔肥満細胞を用いた実験で確認されている。更に、ロイコトリエンについて本剤は、その合成酵素である5-lipoxygenaseに対する阻害作用を示すことが認められている<ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ケミカルメディエーター拮抗作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤のロイコトリエン、ヒスタミン、セロトニン、アセチルコリン、ブラディキニンに対する拮抗作用が、ラット皮膚、モルモットの摘出回腸、摘出気管支を用いた実験で確認されている。また、血小板活性化因子（PAF）によるモルモット気道抵抗上昇に対しても抑制作用を示した<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">実験的アレルギー反応の抑制効果</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は、アレルギー反応のモデルである、抗原投与時のモルモット気道収縮反応、抗原投与時のイヌ気管縮小反応、ラット受身皮膚アナフィラキシー反応、モルモット摘出回腸及び気管のシュルツ・デール反応等を抑制する<ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">オキサトミド（Oxatomide）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">1-［3-［4-（Diphenylmethyl）-1-piperazinyl］propyl］-2-benzimidazol-2（3<Italic>H</Italic>）-one</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>27</Sub>H<Sub>30</Sub>N<Sub>4</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">426.55</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶性の粉末である。<?enter?>酢酸（100）又はクロロホルムに溶けやすく、エタノール（95）にやや溶けにくく、ジエチルエーテルに溶けにくく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="730869_4490005Q1051_1_04_fig02.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">155～161℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">用時よく振って用いること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500mL［瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">足立満ほか：新薬と臨床. 1984；33（8）：1127-1129</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験（オキサトミドシロップ小児用0.2%「VTRS」）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">柴田邦彦ほか：薬理と治療. 1984；12（9）：3887-3903</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Michiels M,et al.：Oyo Yakuri. 1984；28（2）：357-374</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Meuldermans W,et al.：Xenobiotica. 1984；14（6）：445-462</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Goto A,et al.：Biol Pharm Bull. 2004；27（5）：684-690</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Goto A,et al.：Biol Pharm Bull. 2005；28（2）：328-334</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">豊田茂ほか：医学と薬学. 1996；36（4）：655-662</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">豊田茂ほか：医学と薬学. 1996；36（4）：647-654</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">中村孝ほか：小児科臨床. 1985；38（2）：423-435</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">山本一哉ほか：日小皮会誌. 1984；3（1）：317-327</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Tasaka k,et al.：Int Arch Allergy Appl Immunol. 1987；83（4）：348-353</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Manabe H,et al.：Int Arch Allergy Appl Immunol. 1988；87（1）：91-97</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">大森健守ほか：日薬理誌. 1982；80（3）：251-260</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Kosaka Y,et al.：Agents Actions. 1987；21（1-2）：32-37</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Ohmori K,et al.：Arch Int Pharmacodyn Ther. 1985；275（1）：139-150</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">大森健守ほか：日薬理誌. 1983；81（5）：399-409</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Nijkamp FP,et al.：Naunyn Schmiedebergs Arch Pharmacol. 1989；340（1）：111-118</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">大森健守ほか：日薬理誌. 1982；80（6）：481-493</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">藤井一元ほか：日平滑筋雑誌. 1983；19（1）：47-54</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">ヴィアトリス製薬合同会社　メディカルインフォメーション部</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="前回">
+        <Lang xml:lang="ja">〒106-0041　東京都港区麻布台一丁目3番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">フリーダイヤル　0120-419-043</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry modified="前回">
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">ヴィアトリス・ヘルスケア合同会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都港区麻布台一丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="前回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">ヴィアトリス製薬合同会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都港区麻布台一丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

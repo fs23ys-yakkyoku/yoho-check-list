@@ -1,0 +1,804 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2362001-S0002" referenceOfPrecautionsForHandling="2362001-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2362001D1060_2_11</PackageInsertNo>
+  <CompanyIdentifier>400315</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2025-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872362</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">肝・胆・消化機能改善剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ウルソ顆粒5%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2362001D1060</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>URSO granules</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>うるそかりゅう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21600AMZ00044</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1964-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">5年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">ウルソデオキシコール酸顆粒</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ウルソデオキシコール酸顆粒</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ContraIndications_1">
+        <Detail>
+          <Lang xml:lang="ja">完全胆道閉塞のある患者<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20230616181756_5" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">劇症肝炎の患者<HeaderRef ref="HDR_PMDA_PatientsWithHepaticImpairment_20230616181756_6" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">（1g中）日局　ウルソデオキシコール酸</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">50mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、バレイショデンプン、カルメロースナトリウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色・においなし・顆粒</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患における利胆</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">胆道（胆管・胆のう）系疾患及び胆汁うっ滞を伴う肝疾患</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">慢性肝疾患における肝機能の改善</Lang>
+        </Header>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">下記疾患における消化不良</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">小腸切除後遺症、炎症性小腸疾患</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">外殻石灰化を認めないコレステロール系胆石の溶解</Lang>
+        </Header>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <TblBlock>
+        <WidthDefinition totalWidth="100%">
+          <Col width="48.29%" />
+          <Col width="51.7%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">効能又は効果</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">用法及び用量</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="top">
+              <UnorderedList>
+                <Item>
+                  <Header>
+                    <Lang xml:lang="ja">下記疾患における利胆</Lang>
+                  </Header>
+                  <SimpleList>
+                    <Item>
+                      <Header>
+                        <Lang xml:lang="ja">胆道（胆管・胆のう）系疾患及び胆汁うっ滞を伴う肝疾患</Lang>
+                      </Header>
+                    </Item>
+                  </SimpleList>
+                </Item>
+                <Item>
+                  <Header>
+                    <Lang xml:lang="ja">慢性肝疾患における肝機能の改善</Lang>
+                  </Header>
+                </Item>
+                <Item>
+                  <Header>
+                    <Lang xml:lang="ja">下記疾患における消化不良</Lang>
+                  </Header>
+                  <SimpleList>
+                    <Item>
+                      <Header>
+                        <Lang xml:lang="ja">小腸切除後遺症、炎症性小腸疾患</Lang>
+                      </Header>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </UnorderedList>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">ウルソデオキシコール酸として、通常、成人1回50mgを1日3回経口投与する。なお、年齢、症状により適宜増減する。</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="top">
+              <UnorderedList>
+                <Item>
+                  <Header>
+                    <Lang xml:lang="ja">外殻石灰化を認めないコレステロール系胆石の溶解</Lang>
+                  </Header>
+                </Item>
+              </UnorderedList>
+            </SimpTblCell>
+            <SimpTblCell align="left" valign="top">
+              <Detail>
+                <Lang xml:lang="ja">外殻石灰化を認めないコレステロール系胆石の溶解には、ウルソデオキシコール酸として、通常、成人1日600mgを3回に分割経口投与する。なお、年齢、症状により適宜増減する。</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230616181756_3">
+          <Header>
+            <Lang xml:lang="ja">重篤な膵疾患のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">原疾患が悪化するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230616181756_4">
+          <Header>
+            <Lang xml:lang="ja">消化性潰瘍のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">粘膜刺激作用があるため、症状が増悪するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230616181756_5">
+          <Header>
+            <Lang xml:lang="ja">完全胆道閉塞のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。利胆作用があるため、症状が増悪するおそれがある。<HeaderRef ref="HDR_ContraIndications_1" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230616181756_6">
+          <Header>
+            <Lang xml:lang="ja">劇症肝炎の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。症状が増悪するおそれがある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230616181756_7">
+          <Header>
+            <Lang xml:lang="ja">胆管に胆石のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">利胆作用があるため、胆汁うっ滞を惹起するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験（ラット）で妊娠前及び妊娠初期の大量（2,000mg/kg/日）投与により胎児毒性が報告されている。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。ヒトで母乳への移行が認められている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">用量に注意して投与すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="34.68%" />
+            <Col width="30.43%" />
+            <Col width="34.9%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">コレスチラミン<?enter?>コレスチミド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用を減弱するおそれがあるので、可能な限り間隔をあけて投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤と結合し、本剤の吸収を遅滞あるいは減少させるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">制酸剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">水酸化アルミニウムゲル<?enter?>合成ケイ酸アルミニウム<?enter?>水酸化アルミニウムゲル・水酸化マグネシウム</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルミニウムを含有する制酸剤は、本剤を吸着し、本剤の吸収を阻害するおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">脂質低下剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クロフィブラート<?enter?>ベザフィブラート<?enter?>フェノフィブラート</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤をコレステロール胆石溶解の目的で使用する場合は、本剤の作用を減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">クロフィブラート等は胆汁中へのコレステロール分泌を促進するため、コレステロール胆石形成が促進されるおそれがある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230616181756_8">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、咳嗽、呼吸困難、胸部X線異常を伴う間質性肺炎があらわれることがあるので、このような症状があらわれた場合には、投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="13.14%" />
+            <Col width="15.3%" />
+            <Col width="23.28%" />
+            <Col width="23.28%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1～1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪心、食欲不振、便秘、胸やけ、胃不快感、腹痛、腹部膨満</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒、発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ4">
+              <Detail>
+                <Lang xml:lang="ja">紅斑（多形滲出性紅斑等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇、ALP上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">ビリルビン上昇、γ-GTP上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">全身倦怠感、めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">白血球数減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は製造販売後調査の結果を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">過去に胆石治療のための十二指腸乳頭部の処置（内視鏡的乳頭切開術や胆道と十二指腸との吻合術など）を受けた患者において、本剤を長期使用した際に、ウルソデオキシコール酸を主成分とする胆石の形成が報告されている。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ウルソデオキシコール酸は胆汁分泌を促進する作用（利胆作用）により胆汁うっ滞を改善する。また、投与されたウルソデオキシコール酸は肝臓において、細胞障害性の強い疎水性胆汁酸と置き換わり、その相対比率を上昇させ、疎水性胆汁酸の肝細胞障害作用を軽減する（置換効果）。さらに、ウルソデオキシコール酸はサイトカイン・ケモカイン産生抑制作用や肝臓への炎症細胞浸潤抑制作用により肝機能を改善する。そのほか、下記の胆石溶解作用、消化吸収改善作用が知られている<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" /><Sup>,</Sup><ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">利胆作用及び胆汁うっ滞改善作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">胆石摘出術後患者5例にT-チューブドレナージを設置し、本剤150mg/日を14日間経口投与したところ、肝胆汁流量は投与5日目より増加した<ReferenceBookRef ref="DOC_01" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">エストラジオール-17β-D-グルクロニド誘発急性肝内胆汁うっ滞ラットに、ウルソデオキシコール酸24及び35mg/kgを、十二指腸内投与したところ、胆汁流量の減少を抑制した<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">17α-エチニルエストラジオール誘発慢性肝内胆汁うっ滞ラットに、ウルソデオキシコール酸20及び60mg/kg/日を7日間投与したところ、胆汁流量の減少を抑制した<ReferenceBookRef ref="DOC_02" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">肝機能改善作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝の摂取・排泄機能改善作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">慢性肝疾患患者に本剤150mg/日を3ヵ月間経口投与し、その前後に<Sup>99m</Sup>Tc-PMTを静注して動態解析を行ったところ、肝の摂取排泄曲線のピークタイムが有意に短縮した<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">動物モデルにおける肝障害抑制作用</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyPharmacology_OtherInformation_2_3" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">コンカナバリンA誘発肝障害モデルマウスにウルソデオキシコール酸50及び150mg/kgを経口投与したところ、血中AST及びALTの上昇を抑制した。また、本モデルにウルソデオキシコール酸150mg/kgを経口投与したところ、血中TNF-α、IL-6及びMIP-2（ヒトのIL-8に相当）上昇を抑制した。さらに、肝臓において好中球浸潤の指標となるミエロペルオキシダーゼ（MPO）活性の上昇を抑制した<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyPharmacology_OtherInformation_2_4" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">ケノデオキシコール酸（CDCA）誘発肝障害モデルハムスターにウルソデオキシコール酸50及び150mg/kgを経口投与したところ、血中ALTの上昇を抑制した<ReferenceBookRef ref="DOC_05" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_5" heading="free">
+          <Header>
+            <Lang xml:lang="ja">疎水性胆汁酸の肝細胞障害性に対する軽減作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒト肝細胞由来のChang細胞を用いたin vitro実験で、培養液中にCA、CDCAあるいはウルソデオキシコール酸を添加して細胞障害性を検討したところ、細胞障害性の強さはCDCAが最も強く、CAとウルソデオキシコール酸は同程度に弱かった。また、CDCAによる細胞障害性はウルソデオキシコール酸の添加により有意に低下した<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_2_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">細胞系に対するサイトカイン・ケモカイン産生抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">マウス肝非実質細胞とリンパ球を用いたin vitro試験で、コンカナバリンA添加によるTNF-α及びIL-6産生を抑制した<ReferenceBookRef ref="DOC_07" />。ラット肝実質細胞を用いたin vitro試験で、TNF-α添加によるRANTES産生を抑制した<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">消化吸収改善作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">回腸切除患者12例に本剤150mg/日を1ヵ月間経口投与し、その前後で血中高級脂肪酸、脂溶性ビタミン濃度を測定したところ、血中リノール酸、リノレン酸、ビタミンD、Eの各濃度が上昇した<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_3_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">膵液分泌促進作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラット及びイヌの十二指腸内に2.55×10<Sup>－2</Sup>Mに調製したウルソデオキシコール酸溶液2.5mL/kgを投与したところ、ラットにおいて膵液量の増加を、またイヌでは重炭酸濃度の増加及びアミラーゼなど膵酵素活性の上昇を認めた<ReferenceBookRef ref="DOC_10" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">胆石溶解作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_4_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">胆のう胆汁のコレステロール不飽和化作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">コレステロール系胆石症患者5例に本剤300mg/日を2ヵ月間、その後増量し、600mg/日を2ヵ月間経口投与したところ、いずれの用量においても胆のう胆汁中のコレステロールの相対比率は低下し、Lithogenic Indexの改善を認めた<ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_4_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">液晶形成作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">コレステロール系胆石症患者5例に本剤600mg/日を1週間経口投与し、胆のう胆汁を採取し、偏光顕微鏡で観察したところ、胆汁中に多成分型の液晶が認められ、コレステロールはこの液晶中に多量に可溶化されていた<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_4_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">コレステロールの腸管吸収抑制作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人6例に本剤600mg/日を1ヵ月間経口投与したところ、腸管におけるコレステロール吸収を抑制した<ReferenceBookRef ref="DOC_13" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ウルソデオキシコール酸（Ursodeoxycholic Acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">3α, 7β-Dihydroxy-5β-cholan-24-oic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>24</Sub>H<Sub>40</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">392.57</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は粉末で、味は苦い。メタノール、エタノール（99.5）又は酢酸（100）に溶けやすく、水にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400315_2362001D1060_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">201～205℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500g</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">吉岡正智, 他: 診断と治療. 1976; 64（10）: 1953-1963</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">田辺ファーマ（株）: ウルソデオキシコール酸の薬効薬理に関わる資料1（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">早川富博, 他: 日本消化器病学会雑誌. 1988; 85（11）: 2389-2395</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Ishizaki K, et al.: Eur J Pharmacol. 2008; 578（1）: 57-64</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Iwaki T, et al.: World J Gastroenterol. 2007; 13（37）: 5003-5008</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">木村恒夫: 日本消化器病学会雑誌. 1980; 77（2）: 185-194</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">田辺ファーマ（株）: ウルソデオキシコール酸の薬効薬理に関わる資料2（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">田辺ファーマ（株）: ウルソデオキシコール酸の薬効薬理に関わる資料3（社内資料）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">土屋周二, 他: 厚生省特定疾患消化吸収障害調査研究班 昭和57年度業績集. 1982; 99-104</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">原　泰寛, 他: 福岡医誌. 1974; 65（12）: 933-940</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">菅田文夫, 他: 日本消化器病学会雑誌. 1978; 75（4）: 492-499</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Igimi H, et al.: Gastroenterol Jpn. 1983; 18（2）: 93-97</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">堀内　至: 胆道. 1988; 2（3）: 239-247</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">武内喜茂, 他: 薬理と治療. 1998; 26（2）: 169-176</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Crosignani A, et al.: Hepatology. 1991; 14（6）: 1000-1007</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Terasaki S, et al.: Am J Gastroenterol. 1991; 86（9）: 1194-1199</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Yoshikawa M, et al.: Hepatology. 1992; 16（2）: 358-364</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Tanaka H, et al.: J Immunol. 1996; 156（4）: 1601-1608</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社　くすり相談センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒541-8505 大阪市中央区道修町3-2-10</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話 0120-753-280</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">田辺ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町3-2-10</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

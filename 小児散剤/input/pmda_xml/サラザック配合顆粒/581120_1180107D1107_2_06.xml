@@ -1,0 +1,1962 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="1180107-S0001" referenceOfPrecautionsForHandling="1180107-T0005" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1180107D1107_2_06</PackageInsertNo>
+  <CompanyIdentifier>581120</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-08</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第4版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87118</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">総合感冒剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">サラザック配合顆粒</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1180107D1107</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>SALAZAC Combination Granules</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>さらざっくはいごうかりゅう</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX01186</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1994-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">サリチルアミド・アセトアミノフェン・無水カフェイン・プロメタジンメチレンジサリチル酸塩配合顆粒</Lang>
+    </Detail>
+  </GenericName>
+  <!--１.警告-->
+  <Warnings id="HDR_Warnings" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_Warnings_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤中のアセトアミノフェンにより重篤な肝障害が発現するおそれがあるので注意すること。<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_Warnings_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤とアセトアミノフェンを含む他の薬剤（一般用医薬品を含む）との併用により、アセトアミノフェンの過量投与による重篤な肝障害が発現するおそれがあることから、これらの薬剤との併用を避けること。<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_3" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </Warnings>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ContraIndications_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分、サリチル酸製剤（アスピリン等）、フェノチアジン系化合物又はその類似化合物に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">消化性潰瘍のある患者［本剤中のサリチルアミドは消化性潰瘍を悪化させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">アスピリン喘息又はその既往歴のある患者［本剤中のサリチルアミドはアスピリン喘息を誘発するおそれがある。］<HeaderRef ref="HDR_SeriousAdverseEvents_5" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_4" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">昏睡状態の患者又はバルビツール酸誘導体・麻酔剤等の中枢神経抑制剤の強い影響下にある患者［本剤中のプロメタジンメチレンジサリチル酸塩は、昏睡状態の増強・持続、中枢神経抑制作用の増強や麻酔剤の作用時間の延長を来すおそれがある。］<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_5" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［本剤中のプロメタジンメチレンジサリチル酸塩が有する抗コリン作用により眼圧が上昇し、症状を悪化させることがある。］<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" />,<HeaderRef ref="HDR_SeriousAdverseEvents_11" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_6" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">前立腺肥大等下部尿路に閉塞性疾患のある患者［本剤中のプロメタジンメチレンジサリチル酸塩は抗コリン作用を有し、排尿困難を悪化させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_7" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">2歳未満の乳幼児<HeaderRef ref="HDR_PediatricUse_1" />,<HeaderRef ref="HDR_SeriousAdverseEvents_8" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ContraIndications_8" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">重篤な肝障害のある患者<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中：サリチルアミド</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">270mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">アセトアミノフェン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">150mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">無水カフェイン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">60mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">13.5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">塩化ナトリウム、含水二酸化ケイ素、精製白糖、トウモロコシデンプン、乳糖水和物、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の顆粒剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">感冒もしくは上気道炎に伴う下記症状の改善及び緩和<?enter?>鼻汁、鼻閉、咽・喉頭痛、頭痛、関節痛、筋肉痛、発熱</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人には1回1gを1日4回経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">眠気を催すことがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないように十分注意すること。</Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">出血傾向のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤中のサリチルアミドにより血小板機能異常を起こすおそれがある。<HeaderRef ref="HDR_SeriousAdverseEvents_4" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">気管支喘息のある患者（アスピリン喘息又はその既往歴のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤中のサリチルアミドにより喘息を悪化させるおそれがある。<HeaderRef ref="HDR_SeriousAdverseEvents_5" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">アルコール多量常飲者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝障害があらわれやすくなる。<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">絶食・低栄養状態・摂食障害等によるグルタチオン欠乏、脱水症状のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝障害があらわれやすくなる。<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_5" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">重篤な腎障害・肝障害（重篤な肝障害を除く）・敗血症・栄養障害等によるピログルタミン酸蓄積の素因のある患者</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">ピログルタミン酸の排泄阻害又はグルタチオン欠乏が生じているため、本剤投与によりピログルタミン酸の蓄積が促進された結果、アニオンギャップ開大性代謝性アシドーシスが発現するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" heading="free">
+          <Header>
+            <Lang xml:lang="ja">開放隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤中のプロメタジンメチレンジサリチル酸塩が有する抗コリン作用により眼圧が上昇し、症状を悪化させることがある。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_SeriousAdverseEvents_11" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">腎障害を悪化させるおそれがある。<HeaderRef ref="HDR_SeriousAdverseEvents_9" /></Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。本剤中のアセトアミノフェンの代謝が遅延し、肝障害を悪化させるおそれがある。<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PatientsWithHepaticImpairment_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者（重篤な肝障害のある患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤中のアセトアミノフェンの代謝が遅延し、肝障害を悪化させるおそれがある。<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。投与する際には、必要最小限にとどめ、羊水量、胎児の動脈管収縮を疑う所見を妊娠週数や投与日数を考慮して適宜確認するなど慎重に投与すること。</Lang>
+      </Detail>
+      <UnorderedList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">シクロオキシゲナーゼ阻害剤（経口剤、坐剤）を妊婦に使用し、胎児の腎機能障害及び尿量減少、それに伴う羊水過少症が起きたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">シクロオキシゲナーゼ阻害剤を妊娠中期以降の妊婦に使用し、胎児の動脈管収縮が起きたとの報告があり、また妊娠後期はその発現リスクがより高くなることが知られている。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">サリチル酸製剤（アスピリン等）では動物試験（ラット）で催奇形作用<ReferenceBookRef ref="DOC_01" />が、ヒトで妊娠後期にアスピリンを投与された患者及びその新生児に出血異常<ReferenceBookRef ref="DOC_02" />があらわれたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">妊娠後期の女性へのアセトアミノフェンの投与により胎児に動脈管収縮を起こすことがある。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">妊娠後期のラットにアセトアミノフェンを投与した試験で、弱い胎児の動脈管収縮が報告されている<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+      </UnorderedList>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。また、長期連用を避けること。本剤中のカフェインは母乳中に容易に移行する。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PediatricUse_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">2歳未満の乳幼児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。外国で、2歳未満の乳幼児へのプロメタジン製剤の投与により致死的な呼吸抑制が起こったとの報告がある。<HeaderRef ref="HDR_ContraIndications_7" />,<HeaderRef ref="HDR_SeriousAdverseEvents_8" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PediatricUse_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">2歳以上15歳未満の幼児、小児（水痘、インフルエンザの患者）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。サリチル酸系製剤の使用実態は我が国と異なるものの、米国においてサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある。［ライ症候群：小児において極めてまれに水痘、インフルエンザ等のウイルス性疾患の先行後、激しい嘔吐、意識障害、痙攣（急性脳浮腫）と肝臓ほか諸臓器の脂肪沈着、ミトコンドリア変形、AST・ALT・LDH・CKの急激な上昇、高アンモニア血症、低プロトロンビン血症、低血糖等の症状が短期間に発現する高死亡率の病態である。］</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PediatricUse_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">2歳以上15歳未満の幼児、小児（水痘、インフルエンザの患者を除く）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">減量するなど注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="577.50px">
+            <Col width="192.50px" />
+            <Col width="192.50px" />
+            <Col width="192.50px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">クマリン系抗凝血剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">ワルファリンカリウム</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">クマリン系抗凝血剤の作用を増強することがあるので、減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">サリチル酸製剤（アスピリン等）は血小板凝集抑制作用、消化管刺激による出血作用を有する。また、血漿蛋白に結合したクマリン系抗凝血剤と置換し、これらの薬剤を遊離させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">糖尿病用剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">インスリン製剤、トルブタミド等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">糖尿病用剤の作用を増強することがあるので、減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">サリチル酸製剤（アスピリン等）は血漿蛋白に結合した糖尿病用剤と置換し、これらの薬剤を遊離させる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">中枢神経抑制剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">鎮静剤、催眠剤、フェノチアジン誘導体等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_4" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">相互に中枢神経抑制作用を増強することがあるので、減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩は中枢神経抑制作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アルコール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja"><HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+              </Detail>
+              <SimpleList />
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">相互に中枢神経抑制作用を増強することがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩は中枢神経抑制作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アルコール</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja"><HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+              </Detail>
+              <SimpleList />
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アルコール多量常飲者がアセトアミノフェンを服用したところ肝不全を起こしたとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルコールによりアセトアミノフェンから肝毒性を持つ<Italic>N</Italic>-アセチル-<Italic>p</Italic>-ベンゾキノンイミンへの代謝が促進される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">降圧剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">カルシウム拮抗剤、アンジオテンシンⅡ受容体拮抗剤、アンジオテンシン変換酵素阻害剤等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">相互に降圧作用を増強することがあるので、減量するなど慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩は降圧作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">抗コリン作用を有する薬剤</Lang>
+                  </Detail>
+                  <SimpleList>
+                    <Item>
+                      <Detail>
+                        <Lang xml:lang="ja">フェノチアジン系化合物、三環系抗うつ剤等</Lang>
+                      </Detail>
+                    </Item>
+                  </SimpleList>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">臨床症状：相互に抗コリン作用を増強することがある。<?enter?>更には、腸管麻痺（食欲不振、悪心、嘔吐、著しい便秘、腹部の膨満あるいは弛緩及び腸内容物のうっ滞等の症状）を来し、麻痺性イレウスに移行することがある。なお、この悪心、嘔吐は、本剤及び他のフェノチアジン系化合物等の制吐作用により不顕性化することもあるので注意すること。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">措置方法：減量するなど慎重に投与すること。また、腸管麻痺があらわれた場合には投与を中止すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩は抗コリン作用を有する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail modified="今回">
+              <Lang xml:lang="ja">呼吸困難、全身潮紅、血管性浮腫、蕁麻疹等があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、急性汎発性発疹性膿疱症、剥脱性皮膚炎（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">薬剤性過敏症症候群（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">初期症状として発疹、発熱がみられ、更に肝機能障害、リンパ節腫脹、白血球増加、好酸球増多、異型リンパ球出現等を伴う遅発性の重篤な過敏症状があらわれることがある。なお、ヒトヘルペスウイルス6（HHV-6）等のウイルスの再活性化を伴うことが多く、投与中止後も発疹、発熱、肝機能障害等の症状が再燃あるいは遷延化することがあるので注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">再生不良性貧血、汎血球減少、無顆粒球症、溶血性貧血、血小板減少（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header>
+              <Lang xml:lang="ja">喘息発作の誘発（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_ContraIndications_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎、好酸球性肺炎（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">咳嗽、呼吸困難、発熱、肺音の異常等が認められた場合には、速やかに胸部X線、胸部CT、血清マーカー等の検査を実施すること。異常が認められた場合には投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">劇症肝炎、肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_Warnings_2" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_OverDosage_2" />,<HeaderRef ref="HDR_OverDosage_3" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">乳児突然死症候群（SIDS）、乳児睡眠時無呼吸発作（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">プロメタジン製剤を小児（特に2歳未満）に投与した場合、乳児突然死症候群（SIDS）及び乳児睡眠時無呼吸発作があらわれたとの報告がある<ReferenceBookRef ref="DOC_04" />。<HeaderRef ref="HDR_ContraIndications_7" />,<HeaderRef ref="HDR_PediatricUse_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性腎炎、急性腎障害（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_PatientsWithRenalImpairment" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_10" heading="free">
+            <Header>
+              <Lang xml:lang="ja">横紋筋融解症（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">筋肉痛、脱力感、CK上昇、血中及び尿中ミオグロビン上昇を特徴とする横紋筋融解症があらわれることがあるので、このような場合には投与を中止し、適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_11" heading="free">
+            <Header>
+              <Lang xml:lang="ja">緑内障（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">緑内障発作があらわれることがあるので、視力低下、眼痛等があらわれた場合には投与を中止し、適切な処置を行うこと。<HeaderRef ref="HDR_ContraIndications_5" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_6" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="577.57px">
+            <Col width="108.50px" />
+            <Col width="192.50px" />
+            <Col width="276.57px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">浮腫、鼻炎様症状、結膜炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">チアノーゼ、顆粒球減少、血小板減少、貧血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振、悪心、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">胸やけ、胃痛、嘔吐、消化管出血</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">めまい、倦怠感、頭痛、耳鳴、難聴、視覚障害、不安感、興奮、神経過敏、不眠、痙攣、せん妄</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">肝機能障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">腎障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血圧上昇、低血圧、頻脈</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">過呼吸、代謝性アシドーシス、尿閉、発汗、咳嗽、振戦</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_OverDosage_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">アセトアミノフェンの過量投与により、肝臓・腎臓・心筋の壊死（初期症状：悪心、嘔吐、発汗、全身倦怠感等）が起こったとの報告がある。<HeaderRef ref="HDR_Warnings_1" />,<HeaderRef ref="HDR_ContraIndications_8" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_1" />,<HeaderRef ref="HDR_PatientsWithHepaticImpairment_2" />,<HeaderRef ref="HDR_PrecautionsForCombinations" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_OverDosage_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">総合感冒剤や解熱鎮痛剤等の配合剤には、アセトアミノフェンを含むものがあり、本剤とアセトアミノフェン又はその配合剤との偶発的な併用により、アセトアミノフェンの過量投与による重篤な肝障害が発現するおそれがある。<HeaderRef ref="HDR_Warnings_2" />,<HeaderRef ref="HDR_SeriousAdverseEvents_7" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item id="HDR_OverDosage_4" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">アセトアミノフェン過量投与時の解毒（肝障害の軽減等）には、アセチルシステインの投与を考慮すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnClinicalUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤中のアセトアミノフェンの類似化合物（フェナセチン）の長期投与により、血色素異常を起こすことがあるので、長期投与を避けること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">腎盂及び膀胱腫瘍の患者を調査したところ、本剤中のアセトアミノフェンの類似化合物（フェナセチン）製剤を長期・大量に使用（例：総服用量1.5～27kg、服用期間4～30年）していた人が多いとの報告がある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">抗パーキンソン剤（本剤中のプロメタジンメチレンジサリチル酸塩）はフェノチアジン系化合物、ブチロフェノン系化合物等による口周部等の不随意運動（遅発性ジスキネジア）を通常軽減しない。場合によっては、このような症状を増悪、顕性化させることがある。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">本剤中のプロメタジンメチレンジサリチル酸塩は制吐作用を有するため、他の薬剤に基づく中毒、腸閉塞、脳腫瘍等による嘔吐症状を不顕性化することがあるので注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnClinicalUse_5" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">非ステロイド性消炎鎮痛剤を長期間投与されている女性において、一時的な不妊が認められたとの報告がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">本剤中のアセトアミノフェンの類似化合物（フェナセチン）を長期・大量投与した動物試験（マウス、ラット）で、腫瘍発生が認められたとの報告がある。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アセトアミノフェンは1～2時間後に最高血中濃度に達した後、約8時間後に血中にはほとんど検出できなくなる<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+      <OrderedList numberContinued="true">
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">サラザック配合顆粒とPL配合顆粒を、クロスオーバー法によりそれぞれ1g（サリチルアミド270mg、アセトアミノフェン150mg、無水カフェイン60mg、プロメタジンメチレンジサリチル酸塩13.5mg）健康成人男子に絶食単回経口投与して血清中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、Cmax）について統計解析を行った結果、両剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+          <UnorderedList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">サリチルアミド</Lang>
+              </Header>
+              <Graphic>
+                <GraphicBody gfname="581120_1180107D1107_2_06_fig01.gif" scale="69" />
+              </Graphic>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="577.64px">
+                  <Col width="126.07px" />
+                  <Col width="52.01px" />
+                  <Col width="122.71px" />
+                  <Col width="122.71px" />
+                  <Col width="77.07px" />
+                  <Col width="77.07px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="top" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与量</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-6</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（ng・hr/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Cmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（ng/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Tmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">サラザック配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">270</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">305±53</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">279±50</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.43±0.12</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.55±0.17</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PL配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">270</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">309±58</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">282±66</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.36±0.13</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.71±0.27</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（平均±標準偏差、n=14）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">アセトアミノフェン</Lang>
+              </Header>
+              <Graphic>
+                <GraphicBody gfname="581120_1180107D1107_2_06_fig02.gif" scale="69" />
+              </Graphic>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="577.64px">
+                  <Col width="126.07px" />
+                  <Col width="52.50px" />
+                  <Col width="122.99px" />
+                  <Col width="122.01px" />
+                  <Col width="70.00px" />
+                  <Col width="84.07px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="top" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与量</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-24</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（μg・hr/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Cmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Tmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">サラザック配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">150</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">10.32±1.67</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.26±0.35</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.93±0.39</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.79±1.58</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PL配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">150</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">10.57±1.50</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.43±0.56</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.00±0.48</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2.81±1.34</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（平均±標準偏差、n=14）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">無水カフェイン</Lang>
+              </Header>
+              <Graphic>
+                <GraphicBody gfname="581120_1180107D1107_2_06_fig03.gif" scale="69" />
+              </Graphic>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="577.71px">
+                  <Col width="126.07px" />
+                  <Col width="53.62px" />
+                  <Col width="121.87px" />
+                  <Col width="122.01px" />
+                  <Col width="77.07px" />
+                  <Col width="77.07px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="top" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与量</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-24</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（μg・hr/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Cmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（μg/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Tmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">サラザック配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">60</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">9.61±1.74</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.45±0.25</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.59±0.29</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4.96±2.13</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PL配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">60</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">9.70±1.88</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1.52±0.25</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0.59±0.29</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4.75±2.40</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（平均±標準偏差、n=14）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩</Lang>
+              </Header>
+              <Graphic>
+                <GraphicBody gfname="581120_1180107D1107_2_06_fig04.gif" scale="69" />
+              </Graphic>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">薬物動態パラメータ</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="577.57px">
+                  <Col width="126.07px" />
+                  <Col width="53.20px" />
+                  <Col width="122.08px" />
+                  <Col width="122.08px" />
+                  <Col width="77.07px" />
+                  <Col width="77.07px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="top" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与量</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（mg）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">AUC<Sub>0-48</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（ng・hr/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Cmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（ng/mL）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">Tmax</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">T<Sub>1/2</Sub></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">（hr）</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">サラザック配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">13.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">80.80±15.17</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4.94±0.67</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4.71±0.99</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">11.68±3.13</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">PL配合顆粒</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">13.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">79.44±15.59</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5.11±0.85</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5.00±1.24</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">11.34±3.07</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="right">
+                  <Detail>
+                    <Lang xml:lang="ja">（平均±標準偏差、n=14）</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+            </Item>
+          </UnorderedList>
+          <Detail>
+            <Lang xml:lang="ja">血清中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">アセトアミノフェンは経口投与後速やかに消化管から吸収される<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Metabolism_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">アセトアミノフェンは肝臓で主にグルクロン酸抱合体、硫酸抱合体に代謝される。また、一部はCYP2E1等により水酸化され、<Italic>N</Italic>-アセチル-<Italic>p</Italic>-ベンゾキノンイミンとなるが、肝細胞内でグルタチオン抱合を受け、メルカプツール酸となる<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">カフェインはCYP1A2による脱メチル化及び酸化によって代謝され、メチルキサンチンあるいはメチル尿酸となる<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Metabolism_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">プロメタジンは肝臓で主にプロメタジンスルホキシドとデスメチルプロメタジンに代謝される<ReferenceBookRef ref="DOC_10" />。肝代謝には主にCYP2D6が関与する<ReferenceBookRef ref="DOC_11" />（<Italic>in vitro</Italic>）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Excretion_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">カフェインはメチルキサンチンあるいはメチル尿酸となって尿中に排泄される<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Excretion_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">プロメタジンは尿中には主としてプロメタジンスルホキシドが排泄される<ReferenceBookRef ref="DOC_10" />（外国人データ）。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">国内臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">プラセボを対照薬とした二重盲検比較試験での症状別改善率は表17-1のとおりであった。サリチルアミド・アセトアミノフェン・無水カフェイン・プロメタジンメチレンジサリチル酸塩配合顆粒（以下、配合顆粒）はプラセボと比較して有意にすぐれた効果が確認された<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表17-1　臨床成績</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="567.91px">
+              <Col width="66.15px" />
+              <Col width="184.73px" />
+              <Col width="66.15px" />
+              <Col width="184.73px" />
+              <Col width="66.15px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">症状</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">配合顆粒</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">プラセボ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">改善例数<Sup>※</Sup>/<?enter?>有効性評価対象例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">改善率<?enter?>（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">改善例数<Sup>※</Sup>/<?enter?>有効性評価対象例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">改善率<?enter?>（%）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">鼻汁</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">63/73</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">86.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">45/66</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">68.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">鼻閉</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">44/48</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">91.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">23/44</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">52.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">咽頭痛</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">53/64</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">82.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">37/57</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">64.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">頭痛</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">41/45</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">91.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">34/47</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">72.3</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">※：投与2日後に、症状が消失・軽減した症例を改善症例とした。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+          <Detail>
+            <Lang xml:lang="ja">副作用発現頻度は3.8%（3/80例）であった。副作用は、悪心2.5%（2/80例）、眠気、口渇1.3%（各1/80例）であった<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">サリチルアミド（サリチル酸系）とアセトアミノフェン（アミノフェノール系）は、体温調節中枢に作用して皮膚血管を拡張し、熱の放散を盛んにして解熱効果を、また末梢性の鎮痛効果を示す<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">カフェインの中枢神経興奮作用は精神機能を活発にする<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩は、フェノチアジン系の抗ヒスタミン剤で抗ヒスタミン作用を有する<ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬理作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">鎮痛作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ウサギを用いた試験で、サリチルアミドとカフェインの併用により鎮痛作用の増強が認められた<ReferenceBookRef ref="DOC_15" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈サリチルアミド〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">サリチルアミド（Salicylamide）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Hydroxybenzamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>7</Sub>H<Sub>7</Sub>NO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">137.14</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、におい及び味はない。<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミドに極めて溶けやすく、エタノール（95）に溶けやすく、プロピレングリコールにやや溶けやすく、ジエチルエーテルにやや溶けにくく、水又はクロロホルムに溶けにくい。水酸化ナトリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_1180107D1107_2_06_fig05.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">139～143℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈アセトアミノフェン〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アセトアミノフェン（Acetaminophen）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja"><Italic>N</Italic>-(4-Hydroxyphenyl)acetamide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>9</Sub>NO<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">151.16</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末である。メタノール又はエタノール（95）に溶けやすく、水にやや溶けにくく、ジエチルエーテルに極めて溶けにくい。水酸化ナトリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_1180107D1107_2_06_fig06.gif" scale="69" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">169～172℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈無水カフェイン〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">無水カフェイン（Anhydrous Caffeine）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">1,3,7-Trimethyl-1<Italic>H</Italic>-purine-2,6(3<Italic>H</Italic>,7<Italic>H</Italic>)-dione</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>10</Sub>N<Sub>4</Sub>O<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">194.19</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は粉末で、においはなく、味は苦い。クロロホルムに溶けやすく、水、無水酢酸又は酢酸（100）にやや溶けにくく、エタノール（95）又はジエチルエーテルに溶けにくい。1.0gを水100mLに溶かした液のpHは5.5～6.5である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_1180107D1107_2_06_fig07.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">235～238℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈プロメタジンメチレンジサリチル酸塩〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">プロメタジンメチレンジサリチル酸塩<?enter?>（Promethazine Methylenedisalicylate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">※1：(2<Italic>RS</Italic>)-<Italic>N</Italic>,<Italic>N</Italic>-Dimethyl-1-(10<Italic>H</Italic>-phenothiazin-10-yl)propan-2-ylamine 5,5'-methylenedi(2-hydroxybenzoate)</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">※2：(2<Italic>RS</Italic>)-<Italic>N</Italic>,<Italic>N</Italic>-Dimethyl-1-(10<Italic>H</Italic>-phenothiazin-10-yl)propan-2-ylamine 3,5'-methylenedi(2-hydroxybenzoate)</Lang>
+        </Detail>
+        <Detail>
+          <Lang xml:lang="ja">※3：(2<Italic>RS</Italic>)-<Italic>N</Italic>,<Italic>N</Italic>-Dimethyl-1-(10<Italic>H</Italic>-phenothiazin-10-yl)propan-2-ylamine 3-(3-carboxy-4-hydroxybenzyl)-5,5'-methylenedi(2-hydroxybenzoate)</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">※1：C<Sub>34</Sub>H<Sub>40</Sub>N<Sub>4</Sub>S<Sub>2</Sub>・C<Sub>15</Sub>H<Sub>12</Sub>O<Sub>6<?enter?></Sub>※2：C<Sub>34</Sub>H<Sub>40</Sub>N<Sub>4</Sub>S<Sub>2</Sub>・C<Sub>15</Sub>H<Sub>12</Sub>O<Sub>6<?enter?></Sub>※3：C<Sub>51</Sub>H<Sub>60</Sub>N<Sub>6</Sub>S<Sub>3</Sub>・C<Sub>23</Sub>H<Sub>18</Sub>O<Sub>9</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">※1：857.09<?enter?>※2：857.09<?enter?>※3：1291.64</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄色の結晶性の粉末である。酢酸（100）に溶けやすく、エタノール（99.5）に極めて溶けにくく、水又はジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_1180107D1107_2_06_fig08.gif" scale="69" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">光により着色及び含量が低下することがあるので、外箱開封後は遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">120包［1g×3包×40、セロファンポリエチレンフィルム］、<?enter?>1200包［1g×3包×400、セロファンポリエチレンフィルム］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">長浜萬蔵ほか：先天異常. 1966；6：20-31</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Stuart, M. J. et al.：N. Engl. J. Med. 1982；307：909-912</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">門間和夫ほか：小児科の進歩. 1983；2：95-102</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Buck, M. L. et al.：Ann. Pharmacother. 1991；25：244-247</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021：C-146-C-150</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">東純一ほか：月刊薬事. 1998；40：3005-3016</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Bloomer, J. C. et al.：Xenobiotica. 1995；25：917-927</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021：C-1325-C-1332</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Taylor, G. et al.：Br. J. Clin. Pharmacol. 1983；15：287-293</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Nakamura, K. et al.：Pharmacogenetics. 1996；6：449-457</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">加地正郎ほか：臨牀と研究. 1977；54：205-213</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">島本暉朗ほか：薬理学. 1964：151-167</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021：C-5122-C-5126</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Lippert, T. H. et al.：Arzneim.-Forsch. 1965；15：1079-1080</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215<?enter?>FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工岐阜工場株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="前回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

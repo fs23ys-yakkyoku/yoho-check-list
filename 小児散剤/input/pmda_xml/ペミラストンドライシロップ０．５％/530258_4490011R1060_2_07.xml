@@ -1,0 +1,967 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="4490011-S0002" referenceOfPrecautionsForHandling="4490011-T0002" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>4490011R1060_2_07</PackageInsertNo>
+  <CompanyIdentifier>530258</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87449</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">アレルギー性疾患治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ペミラストンドライシロップ0.5%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>4490011R1060</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>PEMILASTON Dry Syrup 0.5%</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぺみらすとんどらいしろっぷ0.5%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21800AMX10725</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1992-08</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">シロップ用ペミロラストカリウム</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ペミロラストカリウム ドライシロップ</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_ContraIndications_1">
+        <Detail>
+          <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性<HeaderRef ref="HDR_UseInPregnant" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230308140756_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中ペミロラストカリウム（日局）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">5mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">精製白糖、クエン酸ナトリウム水和物</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色～微黄白色・シロップ（粒状）</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">におい、味</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">においはなく、味は甘い</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">気管支喘息</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">アレルギー性鼻炎</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈気管支喘息〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、小児にはペミロラストカリウムとして1回0.2mg/kgを1日2回、朝食後及び就寝前に、用時溶解して経口投与する。<?enter?>なお、年齢、症状により適宜増減する。<?enter?>年齢別の標準投与量は、通常、下記の用量を1回量とし、1日2回朝食後及び就寝前に、用時溶解して経口投与する。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="27.3%" />
+              <Col width="72.69%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">年　齢</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ドライシロップ1回投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1歳以上5歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5g（ペミロラストカリウムとして2.5mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5歳以上11歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0g（ペミロラストカリウムとして5.0mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11歳以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.0g（ペミロラストカリウムとして10.0mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈アレルギー性鼻炎〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、小児にはペミロラストカリウムとして1回0.1mg/kgを1日2回、朝食後及び就寝前に、用時溶解して経口投与する。<?enter?>なお、年齢、症状により適宜増減する。<?enter?>年齢別の標準投与量は、通常、下記の用量を1回量とし、1日2回朝食後及び就寝前に、用時溶解して経口投与する。</Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="27.3%" />
+              <Col width="72.69%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">年　齢</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ドライシロップ1回投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1歳以上5歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.25g（ペミロラストカリウムとして1.25mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5歳以上11歳未満</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5g（ペミロラストカリウムとして2.5mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11歳以上</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.0g（ペミロラストカリウムとして5.0mg）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <Detail>
+      <Lang xml:lang="ja">高齢者への本剤の投与により副作用があらわれた場合は、減量（例えば半量）又は休薬するなど注意すること。<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230308140756_3">
+            <Detail>
+              <Lang xml:lang="ja">本剤は、気管支拡張剤、ステロイド剤、抗ヒスタミン剤等と異なり、すでに起こっている発作や症状を速やかに軽減する薬剤ではないので、このことは患者に十分説明しておく必要がある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230308140756_4">
+            <Detail>
+              <Lang xml:lang="ja">本剤の使用によりステロイド維持量を減量し得た患者で、本剤の投与を中止する場合は、原疾患再発のおそれがあるので、注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230308140756_5">
+            <Detail>
+              <Lang xml:lang="ja">本剤を季節性の患者に投与する場合は、好発季節を考えて、その直前から投与を開始し、好発季節終了時まで続けることが望ましい。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230308140756_6">
+            <Detail>
+              <Lang xml:lang="ja">本剤の使用により効果が認められない場合には、漫然と長期にわたり投与しないよう注意すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈気管支喘息〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230308140756_7">
+            <Detail>
+              <Lang xml:lang="ja">本剤を投与中、大発作をみた場合は、気管支拡張剤あるいはステロイド剤を投与する必要がある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230308140756_8">
+          <Header>
+            <Lang xml:lang="ja">長期ステロイド療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤投与によりステロイドの減量をはかる場合は、十分な管理下で徐々に行うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には投与しないこと。動物実験（ラット）で大量投与により、胎児発育遅延が報告されている。<HeaderRef ref="HDR_ContraIndications_1" /></Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で乳汁中への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児、新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">一般に生理機能が低下している。<HeaderRef ref="HDR_InfoPrecautionsDosage" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="19.77%" />
+            <Col width="28.29%" />
+            <Col width="51.93%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">血　液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">肝　臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">腎　臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">――</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、そう痒、蕁麻疹、浮腫（顔面、四肢等）、湿疹、顔面潮紅</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">倦怠感、頭痛、頭がボーッとする</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、嘔気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">下痢、口渇、便秘、食欲不振、胸やけ、胃もたれ感、嘔吐、口内炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">――</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">貧血、血小板増加</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">ALT上昇、AST上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">γ-GTP上昇、Al-P上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">――</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">蛋白尿、BUN上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">――</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻尿、血尿等の膀胱炎様症状</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">――</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">全身関節痛、鼻腔乾燥感、鼻痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は、錠・ドライシロップに関する使用成績調査を含む</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230308140756_9">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は他剤と配合し液剤とした場合には、pHの変化により沈殿が生じることがあるので配合を避けること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児の気管支喘息患者6例（7～13歳、体重19～35kg）にペミロラストカリウム0.2mg/kgを食後経口投与したところ、投与後1.5時間で最高血漿中濃度（Cmax）0.682μg/mLに達し、半減期（T<Sub>1/2</Sub>）は4.12時間であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ペミロラストカリウム5mg錠、10mg錠及びドライシロップの生物学的同等性試験を12名の健康成人男子を対象として行った結果、3製剤は生物学的に同等であった<ReferenceBookRef ref="DOC_19" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">小児の気管支喘息患者6例（7～13歳、体重19～35kg）にペミロラストカリウム0.2mg/kgを食後経口投与したところ、投与後12時間以内に投与量の約70%が尿中に排出され、その大部分はグルクロン酸抱合体であった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈気管支喘息〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_2" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">後期第Ⅱ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">小児気管支喘息患者を対象に体重区分ごとに低用量あるいは高用量を無作為に割り付け、ペミロラストカリウム5mg/日、10mg/日又は20mg/日を1日2回6週間経口投与した。有用率<Sup>注1）</Sup>は低用量群（0.349mg/kg/日以下）でやや有用以上87.7％（71/81例）、高用量群（0.350mg/kg/日以上）でやや有用以上82.6％（71/86例）であった。副作用発現頻度は低用量群0％（0/87例）、高用量群3.2％（3/93例）であり、副作用は嘔気、蕁麻疹、AST上昇が各0.6％（1/180例）であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_4" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">二重盲検群間比較試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">小児気管支喘息患者を対象に体重区分ごとにペミロラストカリウム5mg/日、10mg/日、20mg/日を1日2回、又はトラニラスト57mg/日、81mg/日、114mg/日、162mg/日、213mg/日、267mg/日を1日3回6週間経口投与した。ペミロラストカリウム群はトラニラスト群に比し有意に有用率<Sup>注1）</Sup>が高かった。ペミロラストカリウム群の副作用発現頻度は1.8％（2/111例）であり、副作用はAST上昇0.9％（1/111例）及び判定不能1例であった。一方、トラニラスト群3.7％（4/109例）であった<ReferenceBookRef ref="DOC_03" />。</Lang>
+                  </Detail>
+                  <TblBlock>
+                    <WidthDefinition totalWidth="100%">
+                      <Col width="18.15%" />
+                      <Col width="16.37%" />
+                      <Col width="18.15%" />
+                      <Col width="18.15%" />
+                      <Col width="14.57%" />
+                      <Col width="14.57%" />
+                    </WidthDefinition>
+                    <SimpleTable>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="2" cspan="2" />
+                        <SimpTblCell align="center" valign="middle" cspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">投与群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="3">
+                          <Detail>
+                            <Lang xml:lang="ja">Fisher</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="3">
+                          <Detail>
+                            <Lang xml:lang="ja">U検定</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">ペミロラスト群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">トラニラスト群</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" cspan="2">
+                          <Detail>
+                            <Lang xml:lang="ja">n</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">108</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">102</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle" rspan="3">
+                          <Detail>
+                            <Lang xml:lang="ja">有用率<Sup>注1）</Sup><?enter?>（％）、（例数）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">極めて有用</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">16.7（18）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">7.8（8）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p=0.0607</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle" rspan="3">
+                          <Detail>
+                            <Lang xml:lang="ja">p=0.0049</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">有用以上</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">63.0（68）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">45.1（46）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p=0.0125</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                      <SimpTblRow>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">やや有用以上</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">81.5（88）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">70.6（72）</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                        <SimpTblCell align="center" valign="middle">
+                          <Detail>
+                            <Lang xml:lang="ja">p=0.0752</Lang>
+                          </Detail>
+                        </SimpTblCell>
+                      </SimpTblRow>
+                    </SimpleTable>
+                  </TblBlock>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_5" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">長期投与試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">小児気管支喘息患者を対象に体重区分に従いペミロラストカリウム5mg/日、10mg/日又は20mg/日を1日2回24週間経口投与した。有用率<Sup>注1）</Sup>は投与6週間でやや有用以上88.6％（70/79例）、投与24週間でやや有用以上93.3％（42/45例）であった。副作用発現頻度は1.3％（1/79例）で、副作用は嘔吐1.3％（1/79例）であった<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。</Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_6" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">非盲検・非対照試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">小児気管支喘息患者を対象に体重区分に従いペミロラストカリウム5mg/日、10mg/日又は20mg/日を1日2回6週間経口投与した。有用率<Sup>注1）</Sup>はやや有用以上92.6％（25/27例）であった。副作用発現頻度は3.3％（1/30例）で、副作用は腹痛3.3％（1/30例）であった<ReferenceBookRef ref="DOC_06" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">
+              <?enter?>注1）投与終了時に、観察項目、併用薬剤の使用状況より判断した最終全般改善度と概括安全度から総合的に評価した全般有用度から算出。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈アレルギー性鼻炎〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_7" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_8" heading="free">
+                  <Header>
+                    <Lang xml:lang="ja">後期第Ⅱ相試験</Lang>
+                  </Header>
+                  <Detail>
+                    <Lang xml:lang="ja">小児アレルギー性鼻炎患者を対象に体重区分ごとに低用量あるいは高用量を無作為に割り付け、ペミロラストカリウム2.5mg/日、5mg/日、10mg/日又は20mg/日を1日2回4週間経口投与した。有用率<Sup>注2）</Sup>は低用量群（平均投与量0.185mg/kg/日）でやや有用以上94.7％（36/38例）、高用量群（平均投与量0.387mg/kg/日）でやや有用以上92.6％（25/27例）であった。副作用発現頻度は低用量群2.5％（1/40例）、高用量群0％（0/30例）であり、副作用は下痢が1.4％（1/70例）であった<ReferenceBookRef ref="DOC_07" />。</Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">
+              <?enter?>注2）投与終了時に、投与全期間の改善度を対照観察期間中の自他覚所見と比較し判断した最終全般改善度と、概括安全度から総合的に評価した有用度から算出。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">イノシトールリン脂質代謝を阻害することにより、ケミカルメディエーターの遊離に重要な要素である細胞外Ca<Sup>2+</Sup>の流入と細胞内Ca<Sup>2+</Sup>の遊離を強く抑制し、また同時に、アラキドン酸遊離も阻害することが、ラット肥満細胞において認められている。更にホスホジエステラーゼ阻害に基づくc-AMP増加作用の関与も示唆されている<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">ケミカルメディエーター遊離抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ヒト肺組織、鼻粘膜擦過片、末梢白血球、ラット腹腔浸出細胞、肺組織、モルモット肺組織からのヒスタミン、ロイコトリエン（B<Sub>4</Sub>、D<Sub>4</Sub>、SRS-A）、プロスタグランジンD<Sub>2</Sub>、トロンボキサンA<Sub>2</Sub>、PAFの遊離を用量依存的に抑制する（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">好酸球機能抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ヒト好酸球のPAF刺激による遊走を抑制し、ヒト好酸球からのロイコトリエンC<Sub>4</Sub>、ECP遊離を抑制するほか、モルモット好酸球からのEPO、活性酸素遊離を抑制する（<Italic>in vitro</Italic>）<ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">Ⅰ型アレルギー反応に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラット及びモルモットの受身皮膚アナフィラキシー（PCA）反応を抑制する。また、ラット及びモルモットでの実験的喘息・鼻炎を抑制する<ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ペミロラストカリウム（Pemirolast Potassium）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monopotassium 5-(9-methyl-4-oxo-4<Italic>H</Italic>-pyrido[1,2-<Italic>a</Italic>]pyrimidin-3-yl)-1<Italic>H</Italic>-tetrazol-1-ide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>10</Sub>H<Sub>7</Sub>KN<Sub>6</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">266.30</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">淡黄色の結晶性の粉末である。<?enter?>水に溶けやすく、メタノールに溶けにくく、エタノール（99.5）に極めて溶けにくい。<?enter?>水酸化カリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530258_4490011R1060_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約322℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">0.5g×200［4連包×50］<?enter?>1g×200［4連包×50］<?enter?>100g［プラスチック瓶、バラ、乾燥剤入り］<?enter?>500g［プラスチック瓶、バラ、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">黒沼忠由樹　他：診療と新薬．1990；27：1961-1965</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">西野晴夫　他：薬理と治療．1992；20：869-877</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">三河春樹　他：小児科臨床．1990；43：1785-1799</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">馬場　實　他：小児科臨床．1990；43：2477-2484</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">三河春樹　他：基礎と臨床．1990；24：8085-8092</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">市村登寿　他：小児科臨床．1991；44：401-407</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">馬場　實　他：小児科臨床．1991；44：1071-1093</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">馬場駿吉　他：耳鼻咽喉科展望．1995；38：657-676</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Fujimiya，H．et al.：Int Arch Allergy Appl Immunol．1991；96：62-67</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Fujimiya，H．et al.：アレルギー．1994；43：142-151</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Yanagihara，Y．et al.：Jpn J Pharmacol．1988；48：103-112</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">川島敏男　他：アレルギー．1988；37：438-447</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Yanagihara，Y．et al.：Jpn J Pharmacol．1989；51：83-92</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Kawashima，T．et al.：応用薬理．1993；46：265-271</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">大塚博邦　他：薬理と治療．1992；20：4081-4087</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">Kawashima，T．et al.：Int Arch Allergy Appl Immunol．1994；103：405-409</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">高田秀之　他：アレルギー．1992；41：1187</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Yanagihara，Y．et al.：Jpn J Pharmacol．1988；48：91-101</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">鈴木義裕　他：応用薬理．1992；44：675-678</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社　製品情報部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒540-8575 大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 06-6941-0306　FAX 06-6943-8212</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">アルフレッサ ファーマ株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区石町二丁目2番9号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,887 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2229102-S0001" referenceOfPrecautionsForHandling="2229102-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2229102Q1170_2_01</PackageInsertNo>
+  <CompanyIdentifier>171911</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-08</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872229</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">鎮咳剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ライトゲン配合シロップ</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2229102Q1170</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Lightgen Combination Syrup</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>らいとげん</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22100AMX01349</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-08</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ジヒドロコデインリン酸塩・<Italic>dl</Italic>-メチルエフェドリン塩酸塩・クロルフェニラミンマレイン酸塩</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230530143323_1">
+        <Detail>
+          <Lang xml:lang="ja">重篤な呼吸抑制のある患者［呼吸抑制を増強するおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_ContraIndications_2">
+        <Detail>
+          <Lang xml:lang="ja">12歳未満の小児<HeaderRef ref="HDR_PMDA_PediatricUse_20230530143323_24" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230530143323_3">
+        <Detail>
+          <Lang xml:lang="ja">アヘンアルカロイドに対し過敏症の既往歴のある患者</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230530143323_4">
+        <Detail>
+          <Lang xml:lang="ja">閉塞隅角緑内障の患者［抗コリン作用により眼圧が上昇し、症状を悪化させることがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230530143323_5">
+        <Detail>
+          <Lang xml:lang="ja">前立腺肥大等下部尿路に閉塞性疾患のある患者［症状を悪化させるおそれがある。］</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ContraIndications_20230530143323_6">
+        <Detail>
+          <Lang xml:lang="ja">カテコールアミン製剤（アドレナリン、イソプロテレノール等）を投与中の患者<HeaderRef ref="HDR_ContraIndicatedCombinations" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局　ジヒドロコデインリン酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mL中30mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局　<Italic>dl</Italic>-メチルエフェドリン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mL中60mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局　クロルフェニラミンマレイン酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">10mL中12mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">赤色2号、黄色4号（タートラジン）、青色1号、香料、デヒドロ酢酸ナトリウム、白糖、水アメ</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">シロップ剤</Lang>
+            </Formulation>
+            <pH>
+              <Lang xml:lang="ja">5.0～6.0</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色調・性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">チョコレート色で、チョコレート臭及び甘味を有するシロップ剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患に伴う咳嗽<?enter?></Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">急性気管支炎、慢性気管支炎、感冒・上気道炎、肺炎、肺結核</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常成人1日10mLを3回に分割経口投与する。<?enter?>なお、症状により適宜増減する。<?enter?>小児には以下のように投与する。<?enter?>12歳以上15歳未満: 成人量の2/3</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230530143323_7">
+        <Detail>
+          <Lang xml:lang="ja">用法・用量通り正しく使用しても効果が認められない場合は、本剤が適当でないと考えられるので、投与を中止すること。また、経過の観察を十分に行うこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230530143323_8">
+        <Detail>
+          <Lang xml:lang="ja">過度の使用を続けた場合、不整脈、場合によっては心停止を起こすおそれがあるので、使用が過度にならないように注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230530143323_9">
+        <Detail>
+          <Lang xml:lang="ja">眠気、めまいが起こることがあるので、本剤投与中の患者には自動車の運転等危険を伴う機械の操作に従事させないよう注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_10">
+          <Header>
+            <Lang xml:lang="ja">18歳未満の肥満、閉塞性睡眠時無呼吸症候群又は重篤な肺疾患を有する患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。重篤な呼吸抑制のリスクが増加するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_11">
+          <Header>
+            <Lang xml:lang="ja">気管支喘息発作中の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">気道分泌を妨げるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_12">
+          <Header>
+            <Lang xml:lang="ja">心機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸抑制を増強するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_13">
+          <Header>
+            <Lang xml:lang="ja">呼吸機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">呼吸抑制を増強するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_14">
+          <Header>
+            <Lang xml:lang="ja">脳に器質的障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">脳血管を拡張し脳脊髄液圧を上昇させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_15">
+          <Header>
+            <Lang xml:lang="ja">ショック状態にある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_16">
+          <Header>
+            <Lang xml:lang="ja">代謝性アシドーシスのある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_17">
+          <Header>
+            <Lang xml:lang="ja">甲状腺機能異常のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_18">
+          <Header>
+            <Lang xml:lang="ja">副腎皮質機能低下症（アジソン病等）の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_19">
+          <Header>
+            <Lang xml:lang="ja">薬物依存の既往歴のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">薬物依存を生じるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_20">
+          <Header>
+            <Lang xml:lang="ja">衰弱者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">代謝・排泄機能が低下しているため、副作用が発現するおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_21">
+          <Header>
+            <Lang xml:lang="ja">高血圧症の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させるおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_22">
+          <Header>
+            <Lang xml:lang="ja">糖尿病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">血糖のコントロールに悪影響を及ぼすおそれがある。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230530143323_23">
+          <Header>
+            <Lang xml:lang="ja">開放隅角緑内障の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">抗コリン作用により眼圧が上昇し、症状を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <Detail>
+        <Lang xml:lang="ja">副作用が発現するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <Detail>
+        <Lang xml:lang="ja">副作用が発現するおそれがある。</Lang>
+      </Detail>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。ジヒドロコデインリン酸塩の類似化合物（モルヒネ）の動物実験で催奇形性が報告されている。分娩時の投与により新生児に呼吸抑制があらわれることがある。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">本剤投与中は授乳を避けさせること。ジヒドロコデインリン酸塩の類似化合物（コデイン）で、母乳への移行により、乳児でモルヒネ中毒（傾眠、哺乳困難、呼吸困難等）が生じたとの報告がある。なお、CYP2D6の活性が過剰であることが判明している患者（Ultra-rapid Metabolizer）では、母乳中のジヒドロモルヒネ濃度が高くなるおそれがある<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。<HeaderRef ref="HDR_InformationBasedOnClinicalUse" /></Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20230530143323_24">
+          <Header>
+            <Lang xml:lang="ja">12歳未満の小児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。呼吸抑制の感受性が高い。海外において、12歳未満の小児で死亡を含む重篤な呼吸抑制のリスクが高いとの報告がある。<HeaderRef ref="HDR_ContraIndications_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20230530143323_25">
+          <Header>
+            <Lang xml:lang="ja">肥満、閉塞性睡眠時無呼吸症候群又は重篤な肺疾患を有する小児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。重篤な呼吸抑制のリスクが増加するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">用量に注意すること。一般に生理機能が低下しているため、副作用が発現するおそれがある。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤に含まれるジヒドロコデインリン酸塩は、主として肝代謝酵素UGT2B7、UGT2B4及び一部CYP3A4、CYP2D6で代謝される。</Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.１ 併用禁忌（併用しないこと）-->
+    <ContraIndicatedCombinations id="HDR_ContraIndicatedCombinations" heading="fixing">
+      <ContraIndicatedCombination>
+        <ContraIndication>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30%" />
+            <Col width="35%" />
+            <Col width="35%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">カテコールアミン製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アドレナリン<?enter?>（ボスミン）<?enter?>イソプロテレノール<?enter?>（プロタノール等）<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <HeaderRef ref="HDR_PMDA_ContraIndications_20230530143323_6" />
+                </Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">不整脈、場合によっては心停止を起こすおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">メチルエフェドリン塩酸塩及びカテコールアミン製剤はともに交感神経刺激作用を持つ。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </ContraIndication>
+      </ContraIndicatedCombination>
+    </ContraIndicatedCombinations>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30%" />
+            <Col width="35%" />
+            <Col width="35%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">中枢神経抑制剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">フェノチアジン誘導体<?enter?>バルビツール酸誘導体<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン酸化酵素阻害剤<?enter?>三環系抗うつ剤<?enter?>アルコール</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">中枢抑制作用が増強されることがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジヒドロコデインリン酸塩、クロルフェニラミンマレイン酸塩はともに中枢神経抑制作用を持つ。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">抗コリン剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アトロピン硫酸塩水和物<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">便秘又は尿貯留が起こるおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">ジヒドロコデインリン酸塩は抗コリン作用を増強する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">モノアミン酸化酵素阻害剤<?enter?>甲状腺製剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">レボチロキシン<?enter?>リオチロニン<?enter?>等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">メチルエフェドリン塩酸塩の作用が増強されることがある。<?enter?>減量するなど注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">メチルエフェドリン塩酸塩は交感神経刺激作用を持つ。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ナルメフェン塩酸塩水和物</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の効果が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">μオピオイド受容体拮抗作用により、本剤の作用が競合的に阻害される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230530143323_26">
+            <Header>
+              <Lang xml:lang="ja">無顆粒球症、再生不良性貧血（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230530143323_27">
+            <Header>
+              <Lang xml:lang="ja">呼吸抑制（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">息切れ、呼吸緩慢、不規則な呼吸、呼吸異常等があらわれた場合には、投与を中止するなど適切な処置を行うこと。<?enter?>なお、ジヒドロコデインリン酸塩による呼吸抑制には、麻薬拮抗剤（ナロキソン、レバロルファン等）が拮抗する。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="97.63%">
+            <Col width="20%" />
+            <Col width="49.4%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">依存性<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">呼吸循環器系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">泌尿器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">顔面紅潮、発疹、そう痒感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血小板減少症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">薬物依存</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">心悸亢進、血圧変動</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">めまい、発汗、頭痛、神経過敏、熱感、眠気、疲労</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐、便秘、食欲不振、口渇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">多尿、排尿困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_01">
+              <Lang xml:lang="ja">反復使用により生じることがある。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">遺伝的にCYP2D6の活性が過剰であることが判明している患者（Ultra-rapid Metabolizer）では、本剤に含まれるジヒドロコデインリン酸塩の活性代謝産物であるジヒドロモルヒネの血中濃度が上昇し、副作用が発現しやすくなるおそれがある<ReferenceBookRef ref="DOC_03" /><Sup>,</Sup><ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。<HeaderRef ref="HDR_UseInNursing" /></Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈ジヒドロコデインリン酸塩〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">麻薬性中枢性鎮咳薬に分類される鎮咳薬である。コデインと同じくモルヒネ系鎮痛薬に属するので、薬理作用は質的にはモルヒネに準ずる<ReferenceBookRef ref="DOC_06" />。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈<Italic>dl</Italic>-メチルエフェドリン塩酸塩〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">交感神経興奮様薬物である。α及びβ受容体を刺激するが、作用の一部は交感神経終末からのノルアドレナリン遊離を介する間接的なものである。臨床的にはβ<Sub>2</Sub>受容体刺激による気管支拡張作用が利用される<ReferenceBookRef ref="DOC_07" />。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈クロルフェニラミンマレイン酸塩〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒスタミンH<Sub>1</Sub>受容体遮断薬である。H<Sub>1</Sub>受容体を介するヒスタミンによるアレルギー性反応（毛細血管の拡張と透過性亢進、気管支平滑筋の収縮など）を抑制する<ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈ジヒドロコデインリン酸塩〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ジヒドロコデインリン酸塩（Dihydrocodeine Phosphate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(5<Italic>R</Italic>,6<Italic>S</Italic>)-4,5-Epoxy-3-methoxy-17-methylmorphinan-6-ol monophosphate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>18</Sub>H<Sub>23</Sub>NO<Sub>3</Sub>・H<Sub>3</Sub>PO<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">399.38</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～帯黄白色の結晶性の粉末である。水又は酢酸（100）に溶けやすく、エタノール（95）に溶けにくく、ジエチルエーテルにほとんど溶けない。1.0gを水10mLに溶かした液のpHは3.0～5.0である。光によって変化する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="470310_2229102Q1170_1_09_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈<Italic>dl</Italic>-メチルエフェドリン塩酸塩〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Italic>dl</Italic>-メチルエフェドリン塩酸塩（<Italic>dl</Italic>-Methylephedrine Hydrochloride）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(1<Italic>RS</Italic>,2<Italic>SR</Italic>)-2-Dimethylamino-1-phenylpropan-1-ol monohydrochloride</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>11</Sub>H<Sub>17</Sub>NO・HCl</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">215.72</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">無色の結晶又は白色の結晶性の粉末である。水に溶けやすく、エタノール（99.5）にやや溶けにくく、酢酸（100）に溶けにくく、無水酢酸にほとんど溶けない。水溶液（1→20）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="470310_2229102Q1170_1_09_fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">207～211℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+    <PhyschemOfActIngredientsSection>
+      <PhyschemOfActIngredientsSectionTitle>
+        <Lang xml:lang="ja">〈クロルフェニラミンマレイン酸塩〉</Lang>
+      </PhyschemOfActIngredientsSectionTitle>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">クロルフェニラミンマレイン酸塩（Chlorpheniramine Maleate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">(3<Italic>RS</Italic>)-3-(4-Chlorophenyl)-<Italic>N</Italic>,<Italic>N</Italic>-dimethyl-3-pyridin-2-ylpropylamine monomaleate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>16</Sub>H<Sub>19</Sub>ClN<Sub>2</Sub>・C<Sub>4</Sub>H<Sub>4</Sub>O<Sub>4</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">390.86</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の微細な結晶である。酢酸（100）に極めて溶けやすく、水又はメタノールに溶けやすく、エタノール（99.5）にやや溶けやすい。希塩酸に溶ける。水溶液（1→20）は旋光性を示さない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig03.gif" scale="54" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">130～135℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1瓶［500mL（瓶）×1］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Koren, G. et al.：Lancet 2006；368：704</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Madadi, P. et al.：Clin. Pharmacol. Ther. 2009；85（1）：31-35</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Ciszkowski, C. et al.：N. Engl. J. Med. 2009；361（8）：827-828</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Kelly, L.E. et al.：Pediatrics 2012；129（5）：e1343-1347</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Voronov, P. et al.：Pediatric Anesthesia 2007；17（7）：684-687</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">日本薬局方解説書編集委員会編：第十八改正日本薬局方解説書（廣川書店） 2021；C-2297-2300</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">日本薬局方解説書編集委員会編：第十八改正日本薬局方解説書（廣川書店） 2021；C-5661-5665</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">日本薬局方解説書編集委員会編：第十八改正日本薬局方解説書（廣川書店） 2021；C-1832-1838</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="今回">
+        <Lang xml:lang="ja">LTLファーマ株式会社　コールセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="今回">
+        <Lang xml:lang="ja">〒160-0023　東京都新宿区西新宿6丁目10番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail modified="今回">
+          <Lang xml:lang="ja">フリーダイヤル　0120-303-711</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売</Lang>
+      </TypeOfIndustry>
+      <Name modified="今回">
+        <Lang xml:lang="ja">LTLファーマ株式会社</Lang>
+      </Name>
+      <Address modified="今回">
+        <Lang xml:lang="ja">東京都新宿区西新宿6丁目10番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

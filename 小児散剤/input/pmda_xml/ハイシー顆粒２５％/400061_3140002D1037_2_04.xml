@@ -1,0 +1,410 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3140002-S0001" referenceOfPrecautionsForHandling="3140002-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3140002D1037_2_04</PackageInsertNo>
+  <CompanyIdentifier>400061</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2025-09</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87314</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ビタミンC製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ハイシー顆粒25%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3140002D1037</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>HICEE GRANULES</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>はいしーかりゅう25%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21300AMZ00668</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1978-04</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife modified="今回">
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アスコルビン酸</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中：アスコルビン酸</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">250mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">精製白糖、トウモロコシデンプン</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <IdCode>
+              <Lang xml:lang="ja">
+                <InlineGraphic gfname="400061_3140002D1037_2_02_fig01.gif" /> 3672</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の顆粒剤で、においはなく、酸味がある。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンC欠乏症の予防及び治療（壊血病、メルレル・バロー病）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">ビタミンCの需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時など）</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">下記疾患のうち、ビタミンCの欠乏又は代謝障害が関与すると推定される場合</Lang>
+        </Detail>
+        <SimpleList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">・毛細管出血（鼻出血、歯肉出血、血尿など）<?enter?>・薬物中毒<?enter?>・副腎皮質機能障害<?enter?>・骨折時の骨基質形成・骨癒合促進<?enter?>・肝斑・雀卵斑・炎症後の色素沈着<?enter?>・光線過敏性皮膚炎</Lang>
+            </Detail>
+          </Item>
+        </SimpleList>
+      </Item>
+    </UnorderedList>
+    <Detail>
+      <Lang xml:lang="ja">
+        <?enter?>ビタミンC欠乏症の予防及び治療、ビタミンCの需要が増大し、食事からの摂取が不十分な際の補給以外の効能に対して、効果がないのに月余にわたって漫然と使用すべきでない。</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸として、通常成人1日50～2000mgを1～数回に分けて経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="48.93px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">胃腸</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心、嘔吐、下痢等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues heading="fixing" id="HDR_InfluenceOnLaboratoryValues">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_InfluenceOnLaboratoryValues_20221122174142_1">
+        <Detail>
+          <Lang xml:lang="ja">各種の尿糖検査で、尿糖の検出を妨害することがある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_InfluenceOnLaboratoryValues_20221122174142_2">
+        <Detail>
+          <Lang xml:lang="ja">各種の尿検査（潜血、ビリルビン、亜硝酸塩）・便潜血反応検査で、偽陰性を呈することがある。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfluenceOnLaboratoryValues>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸（AsA）は平面的なγ−ラクトン環をもつアシ-レダクトンの一つであり、この化合物のもつ還元力（抗酸化力）は炭素2位および3位のエンジオール基［-C（OH）＝C（OH）-］に起因している。<?enter?>AsAの生理機能の発現には、AsA、モノデヒドロアスコルビン酸（MDAsA）、およびデヒドロアスコルビン酸（DAsA）からなる酸化還元系が重要な鍵となる。AsAが効率的に機能するために、その酸化生成物を再還元する必要がある<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">結合織に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸は、結合織の主成分であるコラーゲンの生成に関与しており、アスコルビン酸の欠乏は、皮膚、骨、歯、血管等の脆弱化をもたらす。すなわち、アスコルビン酸はコラーゲン中のprolineからhydroxyprolineへの水酸化過程に関与し<ReferenceBookRef ref="DOC_02" />（<Italic>in vitro</Italic>）、アスコルビン酸の投与によりコラーゲンの増加がみられる<ReferenceBookRef ref="DOC_03" />（モルモット）。<?enter?>また、アスコルビン酸は骨形成を進行させ、モルモット実験的骨折の修復機転において治癒的に作用する<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">毛細血管、血液に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸は毛細血管抵抗を増強し<ReferenceBookRef ref="DOC_06" />（マウス）、出血傾向を改善する<ReferenceBookRef ref="DOC_07" />（モルモット）。<?enter?>また、アスコルビン酸の欠乏により血小板の減少と血液凝固時間の延長がみられるが、アスコルビン酸の投与は血液凝固能の上昇をもたらす<ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬物中毒に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">アルコール中毒患者では、血中アスコルビン酸濃度が低値を示すものが多く、アスコルビン酸の欠乏が起こるとされている<ReferenceBookRef ref="DOC_09" />。アルコール中毒患者へのアスコルビン酸投与は、低下した尿中アスコルビン酸排泄量を回復させ<ReferenceBookRef ref="DOC_10" />、血中アルコール濃度の上昇を一時的に抑制する<ReferenceBookRef ref="DOC_11" />。<?enter?>また、ニコチンは副腎皮質を刺激し、副腎皮質ホルモンの分泌を促してアスコルビン酸の消費を増大させる<ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">副腎皮質機能に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸は副腎皮質に多量に存在し、ステロイドホルモンの生合成促進又は異化抑制に関与するとされている<ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_5" heading="free">
+      <Header>
+        <Lang xml:lang="ja">メラニン色素生成に対する作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">アスコルビン酸は、チロシンからのメラニン生成過程の中で、DOPAからDOPAキノンへの酸化過程を阻害し、メラニン色素の生成を抑制する<ReferenceBookRef ref="DOC_13" />（<Italic>in vitro</Italic>）。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アスコルビン酸（Ascorbic Acid）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">
+            <Sub>L</Sub>-<Italic>threo</Italic>-Hex-2-enono-1,4-lactone</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>6</Sub>H<Sub>8</Sub>O<Sub>6</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">176.12</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶又は結晶性の粉末で、においはなく、酸味がある。水に溶けやすく、エタノール（95）にやや溶けにくく、ジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="400061_3140002D1037_2_02_fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20221122174142_3">
+        <Detail>
+          <Lang xml:lang="ja">本剤を牛乳その他の飲料に添加する際は、添加した飲料は加熱しないこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20221122174142_4">
+        <Detail>
+          <Lang xml:lang="ja">開封後、保存条件により着色することがある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_PrecautionsForHandling_20221122174142_5">
+        <Detail>
+          <Lang xml:lang="ja">包装開封後は湿気を避けて保存すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1200g［1g（アルミ分包）×6包×200］、<?enter?>500g［100g（アルミ袋）×5］、1kg［200g（アルミ袋）×5］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">日本ビタミン学会編：ビタミンの事典．朝倉書店；1996：366-367</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Levene C.I. et al.：Biochim.Biophys.Acta. 1972；257：384-388</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Gould B.S. et al.：Ann.New York Acad.Sci. 1960；85：385-398</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Fullmer H.M. et al.：Ann.New York Acad.Sci. 1961；92：286-294</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">梶原　章：最新医学. 1962；17：1429-1446</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">藤田和典 他：日本皮膚科学会雑誌. 1963；73：580-589</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Lee R.E.：J.Nutr. 1960；72：203-209</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">田多井吉之介 他：ビタミンCの生理および薬理. 最新医学社；1964：26-33</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">田多井吉之介：日本医事新報. 1966；No.2190：161-162</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Lester D. et al.：J.Nutr. 1960；70：278-282</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">飯島泰彦：精神神経学雑誌. 1960；62：862-875</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">田多井吉之介 他：ビタミンCの生理および薬理. 最新医学社；1964：14-21</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">竹内　勝 他：ビタミン. 1963；28：501-507</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry modified="前回">
+        <Lang xml:lang="ja">T's製薬株式会社　ティーズDIセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address modified="前回">
+        <Lang xml:lang="ja">〒451-0045　名古屋市西区名駅二丁目27番8号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-923-093<?enter?>受付時間 9：00～17：30（土日祝日・弊社休業日を除く）</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name modified="前回">
+        <Lang xml:lang="ja">T's製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">武田薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市中央区道修町四丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

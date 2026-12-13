@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="3999001-S0001" referenceOfPrecautionsForHandling="3999001-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3999001Q2090_1_02</PackageInsertNo>
+  <CompanyIdentifier>400186</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-10</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872359</SccjNo>
+    <SccjNo>873999</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">高アンモニア血症・腸管機能改善剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ラクツロースシロップ65％「タカタ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3999001Q2090</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Lactulose Syrup 65％ "TAKATA"</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>らくつろーすしろっぷ65％「たかた」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30200AMX00601</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1993-08</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">ラクツロース</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">ガラクトース血症の患者［本剤はガラクトース（1.0%以下）及び乳糖（1.1%以下）を含有する。］</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>純ラクツロース</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">650mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">安息香酸、クエン酸水和物、クエン酸ナトリウム水和物、カラメル</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">シロップ剤</Lang>
+            </Formulation>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">淡黄色～黄色の澄明な濃稠の液で、においはなく、味はわずかに甘い。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">高アンモニア血症に伴う下記症候の改善<?enter?>精神神経障害、手指振戦、脳波異常</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">産婦人科術後の排ガス・排便の促進</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">小児における便秘の改善</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈高アンモニア血症に伴う症候の改善及び産婦人科術後の排ガス・排便の促進〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、成人1日量30～60mLを高アンモニア血症の場合3回、産婦人科術後の排ガス・排便の目的には朝夕2回に分けて経口投与する。<?enter?>年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈小児における便秘の改善〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">小児便秘症の場合、通常1日0.5～2mL/kgを3回に分けて経口投与する。<?enter?>投与量は便性状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20190910165020_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">糖尿病の患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤はラクツロースのほか、ガラクトース（1.0%以下）及び乳糖（1.1%以下）を含有する。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">少量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。一般に生理機能が低下していることが多い。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="50%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">α-グルコシダーゼ阻害剤（アカルボース、ボグリボース、ミグリトール）</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">消化器系副作用が増強される可能性がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">α-グルコシダーゼ阻害剤により増加する未消化多糖類及びラクツロースは、共に腸内細菌で分解されるため、併用により腸内ガスの発生や下痢等が増加する可能性がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="50%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1 ～5%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢<Sup>注2）</Sup></Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪心、嘔吐、腹痛、腹鳴、鼓腸、食欲不振等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）発現頻度は副作用頻度報告を含む。<?enter?>注2）水様便が惹起された場合には減量するか、又は投与を中止すること。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例に30mL（ラクツロースとして19.5g）を経口投与した結果、吸収されたラクツロースは4時間で最高血中濃度（平均56.8μg/mL）となり、12時間後の血中にはほとんど検出されなかった<ReferenceBookRef ref="DOC_01" />。<?enter?>また、7～10歳の健康小児4例に0.5mL/kg（ラクツロースとして325mg/kg）を経口投与した結果、吸収されたラクツロースは4時間で最高血中濃度（平均85.5μg/mL）となった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例に30mL（ラクツロースとして19.5g）を経口投与した結果、ラクツロースの吸収は極めて微量であった<ReferenceBookRef ref="DOC_01" />。<?enter?>また、7～10歳の健康小児4例に0.5mL/kg（ラクツロースとして325mg/kg）を経口投与した結果、成人の場合と同様ラクツロースとしての吸収は極めて微量であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Absorption>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">健康成人5例に30mL（ラクツロースとして19.5g）を経口投与した結果、尿中排泄は0～4時間で最高（93.0±30.6mg/4hr）となり、12時間で投与量の0.65%が未変化のまま排泄された<ReferenceBookRef ref="DOC_01" />。<?enter?>また、7～10歳の健康小児4例に0.5mL/kg（ラクツロースとして325mg/kg）を経口投与した結果、尿中排泄は0～4時間で最高（50.9±26.2mg/4hr）となり、12時間で投与量の1.01%が未変化のまま排泄された<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈高アンモニア血症に伴う精神神経障害、手指振戦、脳波異常の改善〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">肝性脳症患者を対象としたcross over二重盲検試験において有用性が認められた<ReferenceBookRef ref="DOC_03" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">肝性脳症及び高アンモニア血症患者を対象としたcross over二重盲検試験において有用性が認められた<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈産婦人科術後の排ガス・排便の促進〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">産婦人科術後の排ガス・排便の促進効果についての二重盲検試験において、有用性が認められた<ReferenceBookRef ref="DOC_05" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈小児における便秘の改善〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">小児便秘症に対しての二重盲検試験で、有用性が認められた<ReferenceBookRef ref="DOC_06" />。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_MechanismOfAction_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒト消化管粘膜にはラクツロースを単糖類に分解する酵素がないので、経口投与されたラクツロースの大部分は消化吸収されることなく下部消化管に達し、細菌による分解をうけて有機酸（乳酸、酢酸等）を生成しpHを低下させた。その結果、pH値酸性側で十分生育できるLactobacillusは増加し、Bacteroides、E. coli等は減少した<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">下部消化管に達したラクツロースは、その浸透圧作用により緩下作用を発揮するが、さらにウサギ腸管を用いた実験によりラクツロースの分解により生成した有機酸が腸管運動を亢進させることが示された<ReferenceBookRef ref="DOC_09" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒト腸管ではpHが高いほどアンモニアの腸管吸収率の高いことが認められているが、ラクツロースの分解によって生成した有機酸により腸管内pHが低下するため、腸管でのアンモニア産生及びアンモニアの腸管吸収が抑制され、血中のアンモニアが低下すると考えられる<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_MechanismOfAction_4" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">ヒトの高アンモニア血症等の肝障害に対しては、多くの場合食事性蛋白の制限を必要とするがラクツロースの経口投与により蛋白摂取の増量が可能となり、血清アルブミン値の改善が認められた<ReferenceBookRef ref="DOC_12" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">ラクツロース（Lactulose）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">β-<Sub>D</Sub>-Galactopyranosyl-（1→4）-<Sub>D</Sub>-fructose</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>12</Sub>H<Sub>22</Sub>O<Sub>11</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">342.30</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">純ラクツロースは、白色～微黄白色の結晶又は粉末である。 においはなく、味はわずかに甘い。<?enter?>水に溶けやすく、エタノール（95）又はジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="400186_3999001Q2090_1_02_fig01.gif" />
+          </Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_PrecautionsForHandling_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">開封後は密栓し、冷所に保存すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_PrecautionsForHandling_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は保存条件により、多少色調の変化がみられることがあるが、薬効には影響がない。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">500mL［プラスチック瓶］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">日野原好和他：応用薬理 1974；8（4）：417-420</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">小林昭夫他：小児科臨床 1977；30（8）：1419-1423</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">秀村立五他：肝臓 1973；14（12）：753-760</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">小泉岳夫他：新薬と臨牀 1975；24（2）：207-220</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">酒井潔他：産婦人科の実際 1977；26（6）：525-533</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">水原春郎他：小児科臨床 1978；31（2）：365-374</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Dahlgvist A. et al.：Biochem. Biophys. Acta. 1965；100：635-636</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Hoffmann K. et al.：Klin Wochenschr. 1964；42（3）：126-130</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Hoffmann K. et al.：Schweiz Med Wochenschr. 1969；99（16）：608-609</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">柿本守夫他：産婦人科の世界 1978；30（5）：531-539</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Vince A. et al.：Gut. 1973；14（3）：171-177</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Castell DO. et al.：Gastroenterology. 1971；60（1）：33-42</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">満谷夏樹他：肝臓 1973；14（12）：761-771</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日本化薬株式会社　医薬品情報センター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒100-0005　東京都千代田区丸の内二丁目1番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL. 0120-505-282</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">高田製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">さいたま市西区宮前町203番地1</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日本化薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">東京都千代田区丸の内二丁目1番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

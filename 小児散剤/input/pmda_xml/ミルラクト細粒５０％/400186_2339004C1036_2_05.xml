@@ -1,0 +1,506 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="2339004-S0001" referenceOfPrecautionsForHandling="2339004-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2339004C1036_2_05</PackageInsertNo>
+  <CompanyIdentifier>400186</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872339</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">乳糖分解酵素剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">ミルラクト細粒50%</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2339004C1036</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>MILLACT Fine Granules</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>みるらくとさいりゅう50%</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>21900AMX01019</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1986-03</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">β-ガラクトシダーゼ（ペニシリウム）</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中<?enter?>日局　β-ガラクトシダーゼ（ペニシリウム）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">0.5g（5000単位）</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、ヒドロキシプロピルセルロース</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色〜微黄白色の細粒で、わずかに特異なにおいがあり、味は甘く冷感がある。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">乳児の乳糖不耐により生ずる消化不良の改善<?enter?>・一次性乳糖不耐症<?enter?>・二次性乳糖不耐症<?enter?>単一症候性下痢症、急性消化不良症、感冒性下痢症、白色便性下痢症、慢性下痢症、未熟児・新生児の下痢 </Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">経管栄養食、経口流動食など摂取時の乳糖不耐により生ずる下痢などの改善</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈乳児の乳糖不耐により生じる消化不良の改善〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、1回0.25〜0.5gを少量の水又はお湯（50℃以上にならないこと）で溶解し、哺乳時に経口投与する。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈経管栄養食、経口流動食等摂取時の乳糖不耐により生じる下痢等の改善〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">通常、摂取乳糖量10gに対して1gを食餌と共に投与する。症状により増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <Detail>
+      <Lang xml:lang="ja">本剤は50℃以上では酵素力価が低下するため、溶解温度に注意すること。</Lang>
+    </Detail>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230301195217_1">
+        <Detail>
+          <Lang xml:lang="ja">乳糖不耐によると判断される患者に対して使用すること。</Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230301195217_2">
+            <Detail>
+              <Lang xml:lang="ja">乳児の場合は、便のpH及び便中の糖を測定し、原則として次の点を基準として使用すること。</Lang>
+            </Detail>
+            <UnorderedList>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">便のpHが5.5以下</Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">便のpHが5.6～6.5でかつ便中の糖が0.5g/dL以上</Lang>
+                </Detail>
+              </Item>
+              <Item>
+                <Detail>
+                  <Lang xml:lang="ja">便中の糖が0.75g/dL以上</Lang>
+                </Detail>
+              </Item>
+            </UnorderedList>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230301195217_3">
+            <Detail>
+              <Lang xml:lang="ja">1回の食餌中の乳糖量が、原則としておおよそ20g以上の経管栄養食、経口流動食を摂取している患者で、下痢、その他乳糖不耐によると思われる症状を生じた場合</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230301195217_4">
+        <Detail>
+          <Lang xml:lang="ja">便性の改善、便回数の減少がみられない場合には、投与を中止すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230301195217_5">
+          <Detail>
+            <Lang xml:lang="ja">本人又は両親、兄弟に蕁麻疹、気管支喘息、他の薬剤に対する過敏症、食物アレルギー等のみられる患者</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230301195217_6">
+            <Header>
+              <Lang xml:lang="ja">ショック（0.1%未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">ショック症状、四肢冷感、顔面蒼白、チアノーゼ、下痢、腹部膨満、嘔吐等があらわれることがあるので、このような症状があらわれた場合には、直ちに投与を中止すること。なお、症状に応じて輸液、副腎皮質ホルモン剤の投与等適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="20%" />
+            <Col width="40%" />
+            <Col width="40%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">腹部膨満、嘔吐等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">生後5ヵ月以上の乳児の乳糖不耐症患者3例に牛乳と共にβ-ガラクトシダーゼ（ペニシリウム）細粒0.5gを経口投与したが、血漿中には、ラジオイムノアッセイにより、β-ガラクトシダーゼ（ペニシリウム）は検出されなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </BloodLevel>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.２ 製造販売後調査等-->
+    <PostMarketingSurveylancesEtc id="HDR_PostMarketingSurveylancesEtc" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">再審査終了時における乳児の乳糖不耐症及び経管栄養食に伴う下痢の有効性評価対象例は、それぞれ6065例、3984例であり、有効率は81.4%（4937例）、76.5%（3048例）であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+      <TblBlock>
+        <TblCaption align="top">
+          <Lang xml:lang="ja">表17-1　臨床成績</Lang>
+        </TblCaption>
+        <WidthDefinition totalWidth="100%">
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+          <Col width="33.33%" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">疾患名</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">有効例数/有効性評価対象例数</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">有効率（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">乳児の乳糖不耐症<?enter?>　一次性乳糖不耐症<?enter?>　二次性乳糖不耐症<?enter?>　　単一症候性下痢症<?enter?>　　乳児急性消化不良症<?enter?>　　乳児感冒性下痢症<?enter?>　　白色便性下痢症<?enter?>　　乳児慢性下痢症<?enter?>　　未熟児・新生児の下痢</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">4937/6065<?enter?>63/79<?enter?>4874/5986<?enter?>623/754<?enter?>768/923<?enter?>2703/3325<?enter?>682/828<?enter?>27/56<?enter?>71/100</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">81.4<?enter?>79.7<?enter?>81.4<?enter?>82.6<?enter?>83.2<?enter?>81.3<?enter?>82.4<?enter?>48.2<?enter?>71.0</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">経管栄養食下痢<Sup>注）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">3048/3984</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">76.5</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+        <SimpTblFoot align="left">
+          <Detail>
+            <Lang xml:lang="ja">注）1回投与量1gまでの症例を集計した。</Lang>
+          </Detail>
+        </SimpTblFoot>
+      </TblBlock>
+    </PostMarketingSurveylancesEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">消化管内の乳糖に作用し、乳糖のβ-D-ガラクトシド結合を加水分解してブドウ糖とガラクトースを生成する。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">乳糖分解能試験</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">調製ミルク、市販牛乳及び母乳にそれぞれの含有乳糖量の10%量のβ-ガラクトシダーゼ（ペニシリウム）を添加し、乳糖分解率を測定した<ReferenceBookRef ref="DOC_03" />。（<Italic>in vitro</Italic>）<?enter?>a.至適pH4.5における37℃120分後、調製ミルク83.2%、市販牛乳87.3%であった。<?enter?>b.酸性pH域における37℃120分後、調製ミルク、牛乳及び母乳共にpH3.0では80%以上、pH6.0ではそれぞれ66.3%、63.1%、51.1%を示した。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">イヌに牛乳と牛乳中の含有乳糖量の10%量のβ-ガラクトシダーゼ（ペニシリウム）を同時に経口投与し、胃内のpH値、残存酵素活性及び乳糖分解率を測定した。投与後の胃内pHは上昇し、約6.0となり、60分後では5.0以上を示した。60分後、残存酵素活性は90%以上、乳糖分解率は50%以上を示した<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">マウスに10%乳糖1mLとβ-ガラクトシダーゼ（ペニシリウム）0.125g/kg、0.25g/kg、0.5g/kg、1g/kgを同時に経口投与し、投与30、45、60分後に小腸内の残存乳糖量を測定した。投与量の増加と共に明らかな残存乳糖量の減少が認められ、β-ガラクトシダーゼ（ペニシリウム）の用量作用関係が明らかであった<ReferenceBookRef ref="DOC_04" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">乳糖負荷試験</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">胃切除後の成人乳糖不耐症患者17例<ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" />及び生後5ヵ月から26ヵ月の乳児の乳糖不耐症患者5例<ReferenceBookRef ref="DOC_01" />に乳糖とβ-ガラクトシダーゼ（ペニシリウム）を同時に経口投与した乳糖負荷試験において、乳糖の分解・吸収によると考えられる血中ブドウ糖値の有意な上昇が認められた。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">β-ガラクトシダーゼ（ペニシリウム）<?enter?>β-Galactosidase（Penicillium）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">β-<Sup>D</Sup>-Galactosidase</Lang>
+        </Detail>
+      </ChemicalName>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色〜微黄白色の結晶性の粉末又は粉末である。<?enter?>水に混濁して溶け、エタノール（95）にほとんど溶けない。<?enter?>吸湿性である。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">本剤は吸湿しやすいため、湿気を避けて保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">0.5g×240包［分包、乾燥剤入り］<?enter?>1g×300包［分包、乾燥剤入り］<?enter?>100g［プラスチック瓶、バラ、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">戸苅創他：Nagoya Med．J. 1984；29：53-62</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">岩井紳他：基礎と臨床　1990；24（3）：1477-1482</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">江幡光雄他：最新医学　1984；39（11）：2415-2422</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">栩野義博他：最新医学　1984；39（11）：2423-2430</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">福田稔他：最新医学　1984；9（5）：988-995</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">笹井平他：基礎と臨床　1984；18（3）：1103-1108</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">高田製薬株式会社　文献請求窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒336-8666 さいたま市南区沼影1丁目11番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">電話 0120-989-813<?enter?>FAX 048-816-4183</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">高田製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">さいたま市西区宮前町203番地1</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

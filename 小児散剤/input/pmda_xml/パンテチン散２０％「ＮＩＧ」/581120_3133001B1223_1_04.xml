@@ -1,0 +1,555 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" containedLang="ja" referenceOfPrecautionsForUse="3133001-S0001" referenceOfPrecautionsForHandling="3133001-T0003" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>3133001B1223_1_04</PackageInsertNo>
+  <CompanyIdentifier>581120</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2023-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>873133</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">パントテン酸系製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">パンテチン散20%「NIG」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>3133001B1223</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Pantethine Powder</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>ぱんてちんさん20%「NIG」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX01364</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1981-09</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">パンテチン散</Lang>
+    </Detail>
+  </GenericName>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中：パンテチン</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">200mg（脱水物として）</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">トウモロコシデンプン、ケイ酸アルミニウム、乳糖水和物、結晶セルロース、メタケイ酸アルミン酸マグネシウム、タルク</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <IdCode>
+              <Lang xml:lang="ja">分包：TYK87</Lang>
+            </IdCode>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の散剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">（1）パントテン酸欠乏症の予防および治療</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">（2）パントテン酸の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、甲状腺機能亢進症、妊産婦、授乳婦など）</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">（3）下記疾患のうち、パントテン酸の欠乏または代謝障害が関与すると推定される場合</Lang>
+    </Detail>
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">・高脂血症</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">・弛緩性便秘</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">・ストレプトマイシンおよびカナマイシンによる副作用の予防および治療</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">・急・慢性湿疹</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">・血液疾患の血小板数ならびに出血傾向の改善</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+    <Detail>
+      <Lang xml:lang="ja">なお、（3）の適応に対して、効果がないのに月余にわたって漫然と使用すべきでない。</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人にはパンテチンとして1日30～180mg、血液疾患、弛緩性便秘には1日300～600mgを1～3回に分けて経口投与する。<?enter?>高脂血症には1日600mgを3回に分けて経口投与する。<?enter?>なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+            <Col width="25%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢・軟便</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">腹部膨満、嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">食欲不振</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注）発現頻度は文献集計に基づく。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに〔β-Ala-<Sup>14</Sup>C〕パンテチン200mg/kgを単回経口投与した時の最高血中濃度到達時間（T<Sub>max</Sub>）は次のとおりである<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="506.87px">
+          <Col width="44.59px" />
+          <Col width="105.70px" />
+          <Col width="105.70px" />
+          <Col width="66.15px" />
+          <Col width="184.73px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="left" valign="middle" rspan="2" />
+            <SimpTblCell align="center" valign="middle" rspan="2">
+              <Detail>
+                <Lang xml:lang="ja">正常ラット</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle" cspan="3">
+              <Detail>
+                <Lang xml:lang="ja">病態ラット</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">動脈硬化症</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">糖尿病</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">アルコール性脂肪肝</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">T<Sub>max</Sub></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16時間</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16時間</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">8時間</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">24時間</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに〔β-Ala-<Sup>14</Sup>C〕パンテチン200mg/kgを単回経口投与した時の組織内放射能濃度は肝で著しく高く、ほとんどの組織において血液より高い濃度を示し、組織親和性が高いことを示唆している<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラットに〔β-Ala-<Sup>14</Sup>C〕パンテチン200mg/kgを単回経口投与した時、細胞内でパンテチンは、パントテン酸とシステアミンに分解されたが、一部はCoAに合成された<ReferenceBookRef ref="DOC_01" /><Sup>,</Sup><ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">正常ラットに〔β-Ala-<Sup>14</Sup>C〕パンテチン200mg/kgを単回経口投与した時、〔β-Ala-<Sup>14</Sup>C〕パンテチンは主として糞中に排泄され、投与後48時間までに投与放射能の約85%が尿中、糞中及び呼気中へ排泄され、胆汁中にはほとんど排泄されなかった<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </Excretion>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">臨床試験</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">血清脂質の改善作用</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">高脂血症患者200例を対象にパンテチンの用量効果確認のため、パンテチン1日150mg<CommentRef ref="TBLFN_01" />投与群（99例）と1日600mg投与群（101例）とを二重盲検比較試験（国内24施設参加）で検討した結果、中等度改善以上は600mg投与群34.7%（35例）、150mg投与群16.2%（16例）であり、軽度改善以上を含めると600mg投与群77.2%（78例）、150mg投与群43.4%（43例）であり、600mg投与群が150mg投与群に比較して有意に優れ、安全性に関しては、150mg投与群と同等であり、600mg投与群の有用性が確認されている<ReferenceBookRef ref="DOC_03" />。また、低HDL-コレステロール血症（男子45mg/dL以下、女子50mg/dL以下）症例150mg投与群22例、600mg投与群28例、計50例について検討した結果、HDL-コレステロールの上昇は150mg投与群よりも600mg投与群が投与量に応じて著明に上昇しているのが認められている。230例中報告された副作用は、軟便・下痢1.3%（3例）、便秘0.9%（2例）、胃部重圧感、蕁麻疹、顔の皮膚のかさかさ感、眼瞼脂漏性皮膚炎、吐気・頭痛が各0.4%（1例）であった<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">腸管運動促進作用</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">パンテチンとして1日600mg、2週間投与し、各種弛緩性便秘における排便回数、便の性状について二重盲検比較試験（クロスオーバー法、29例）を行った結果、総合判定の有効率は有効以上でパンテチン群72.4%（21例）、プラセボ群41.4%（12例）であり有意に差が認められている。副作用の発現はなかった<ReferenceBookRef ref="DOC_05" />。<?enter?><?enter?></Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">
+                  <Comment id="TBLFN_01">
+                    <Lang xml:lang="ja">本剤の承認された用法及び用量は、「高脂血症には1日600mgを3回に分けて経口投与する。なお、年齢、症状により適宜増減する。」である。</Lang>
+                  </Comment>
+                </Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">パンテチンは、パンテテインのdisulfide型で、CoAの前駆物質である<ReferenceBookRef ref="DOC_06" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">実験的粥状硬化の進展抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">高脂肪食と動脈壁の傷害によって作成した実験的粥状硬化症ウサギへの経口投与で、内膜への脂質沈着の軽減、平滑筋細胞の増殖を主体とした細胞・線維性組織の形成及びアテロームの縮小が認められている<ReferenceBookRef ref="DOC_07" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血清中性脂肪低下作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ビタミンD<Sub>2</Sub>と高脂肪食を負荷した動脈硬化症ラットへの経口投与で血清中性脂肪の有意な低下が認められている<ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血清HDL-コレステロールの増加作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">高コレステロール食飼育ウサギにおいて減少したHDL<Sub>2</Sub>及びHDL<Sub>3</Sub>を増加させる<ReferenceBookRef ref="DOC_09" />。この作用は、アポ蛋白A-Ⅰの合成促進、組織リポ蛋白リパーゼ活性の増加及び血中LCAT活性の増加により、VLDL→HDL経路の促進に基づくことが認められている<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">脂肪酸酸化促進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">自然発症高血圧ラット脳微小血管において脂肪酸β-酸化能を促進し、エネルギー産生能を高めることが認められている。この作用は遊離脂肪酸からミトコンドリアのエネルギー産生に至る経路に関与する酵素の活性亢進にあることが確認されている<ReferenceBookRef ref="DOC_10" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_5" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血管壁コレステロール代謝促進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">高コレステロール食飼育ラットにおける血管壁ライソゾームのコレステロールエステラーゼ活性を有意に高め、血管壁へのコレステロールエステルの沈着を抑制することが認められている<ReferenceBookRef ref="DOC_11" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_6" heading="free">
+      <Header>
+        <Lang xml:lang="ja">血小板数の改善作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">抗ラット血小板ウサギ血清及び乏血小板血輸血による実験的血小板減少症に対して、パンテチンは血小板減少の抑制あるいは回復促進作用を示す。この作用は血小板産生系に直接作用するものと考えられている<ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_7" heading="free">
+      <Header>
+        <Lang xml:lang="ja">腸管運動促進作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">無麻酔マウスにパンテチンを経口投与すると胃腸管輸送能の亢進がみられ、さらに麻酔下ウサギ及びイヌに静脈内投与すると腸管運動の亢進がみられる<ReferenceBookRef ref="DOC_13" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">パンテチン（Pantethine）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Bis（2-{3-［（2<Italic>R</Italic>）-2,4-dihydroxy-3,3-dimethylbutanoylamino］propanoylamino}ethyl）disulfide</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>22</Sub>H<Sub>42</Sub>N<Sub>4</Sub>O<Sub>8</Sub>S<Sub>2</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">554.72</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">無色～微黄色澄明の粘性の液である。水、メタノール又はエタノール（95）と混和する。光によって分解する。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="fig01.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling heading="fixing" id="HDR_PrecautionsForHandling">
+    <Detail>
+      <Lang xml:lang="ja">アルミ袋開封後は、湿気を避けて遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">120包［1g分包×3（ポリエチレン加工セロファン）×40、乾燥剤入り］<?enter?>100g［アルミ袋］、1kg［500g（アルミ袋）×2］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">第十八改正日本薬局方 医薬品情報 JPDI2021. じほう；2021：557</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">立沢晴男　他：第3回パンテチン・シンポジウム. 1979：75-81</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">五島雄一郎　他：老年医学. 1980；18（9）：1275-1282</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">五島雄一郎　他：老年医学. 1980；18（7）：967-978</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">中田不二男　他：診療と新薬. 1976；13（2）：247-256</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書. 廣川書店；2021：C-4206-C-4210</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">福田利夫　他：第4回パンテチン・シンポジウム. 1980：267-275</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">富川宗博　他：第3回パンテチン・シンポジウム. 1979：129-136</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Tomikawa M, et al.：Atherosclerosis. 1982；41（2-3）：267-277</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">斎藤　康　他：第4回パンテチン・シンポジウム. 1980：250-260</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Shinomiya M, et al.：Atherosclerosis. 1980；36（1）：75-80</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">芦田伸一郎　他：Thromb. Diath. Haemorrh. 1975；33（3）：528-539</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">橋爪武司　他：日本薬理学雑誌. 1972；68（3）：255-264</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215<?enter?>FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工岐阜工場株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="今回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

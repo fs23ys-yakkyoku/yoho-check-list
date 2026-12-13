@@ -1,0 +1,3279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="6250019-S0004" referenceOfPrecautionsForHandling="6250019-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6250019D1046_1_09</PackageInsertNo>
+  <CompanyIdentifier>480235</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87625</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗ウイルス化学療法剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">バラシクロビル顆粒50%「トーワ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6250019D1046</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>VALACICLOVIR GRANULES 50% “TOWA”</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX01647</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2013-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">5年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">バラシクロビル塩酸塩顆粒</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分あるいはアシクロビルに対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">バラシクロビル塩酸塩水和物…</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">556.21mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">バラシクロビルとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">500mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール球状顆粒、ポビドン、アミノアルキルメタクリレートコポリマーRS、エチルセルロース、タルク</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">顆粒剤で、においはないか、わずかに特異なにおいがある。また分包品でもある。</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色～微黄白色</Lang>
+            </ColorTone>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <UnorderedList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">単純疱疹</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">帯状疱疹</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">水痘</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">性器ヘルペスの再発抑制</Lang>
+        </Detail>
+      </Item>
+    </UnorderedList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_EfficacyRelatedPrecautions_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤の投与により、セックスパートナーへの感染を抑制することが認められている。ただし、本剤投与中もセックスパートナーへの感染リスクがあるため、コンドームの使用等が推奨される。<HeaderRef ref="HDR_ResultsOfClinicalTrialsEtc" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_EfficacyRelatedPrecautions_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">性器ヘルペスの発症を繰り返す患者（免疫正常患者においては、おおむね年6回以上の頻度で再発する者）に対して投与すること。<HeaderRef ref="HDR_EfficacyAndSafety_8" />,<HeaderRef ref="HDR_EfficacyAndSafety_9" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［成人］</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にはバラシクロビルとして1回500mgを1日2回経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にはバラシクロビルとして1回500mgを1日2回造血幹細胞移植施行7日前より施行後35日まで経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にはバラシクロビルとして1回1000mgを1日3回経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈水痘〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にはバラシクロビルとして1回1000mgを1日3回経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人にはバラシクロビルとして1回500mgを1日1回経口投与する。なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）にはバラシクロビルとして1回500mgを1日2回経口投与する。</Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［小児］</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、体重10kg未満の小児には体重1kg当たりバラシクロビルとして1回25mgを1日3回、体重10kg以上の小児には体重1kg当たりバラシクロビルとして1回25mgを1日2回、経口投与する。ただし、1回最高用量は500mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、体重10kg未満の小児には体重1kg当たりバラシクロビルとして1回25mgを1日3回、体重10kg以上の小児には体重1kg当たりバラシクロビルとして1回25mgを1日2回造血幹細胞移植施行7日前より施行後35日まで経口投与する。ただし、1回最高用量は500mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たりバラシクロビルとして1回25mgを1日3回経口投与する。ただし、1回最高用量は1000mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈水痘〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たりバラシクロビルとして1回25mgを1日3回経口投与する。ただし、1回最高用量は1000mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、体重40kg以上の小児にはバラシクロビルとして1回500mgを1日1回経口投与する。なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）にはバラシクロビルとして1回500mgを1日2回経口投与する。</Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤の投与は、発病初期に近いほど効果が期待できるので、早期に投与を開始することが望ましい。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">腎障害を有する成人患者におけるクレアチニンクリアランスに応じた本剤の投与間隔及び投与量の目安は下表のとおりである。また、血液透析を受けている患者に対しては、患者の腎機能、体重又は臨床症状に応じ、クレアチニンクリアランス10mL/min未満の目安よりさらに減量（250mgを24時間毎等）することを考慮すること。また、血液透析日には透析後に投与すること。なお、腎障害を有する小児患者における本剤の投与間隔及び投与量調節の目安は確立していない。<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="582.19px">
+                <Col width="117.53px" />
+                <Col width="116.06px" />
+                <Col width="116.20px" />
+                <Col width="116.20px" />
+                <Col width="116.20px" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle" rspan="2" />
+                  <SimpTblCell align="center" valign="middle" cspan="4">
+                    <Detail>
+                      <Lang xml:lang="ja">クレアチニンクリアランス（mL/min）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">≧50</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">30～49</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">10～29</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">＜10</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">単純疱疹<?enter?>造血幹細胞移植における単純ヘルペスウイルス感染症(単純疱疹)の発症抑制</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを12時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを12時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">帯状疱疹<?enter?>水痘</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1000mgを8時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1000mgを12時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1000mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">性器ヘルペスの再発抑制</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを24時間毎<?enter?>なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）には、500mgを12時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">500mgを24時間毎<?enter?>なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）には、500mgを12時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">250mgを24時間毎<?enter?>なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）には、500mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="left" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">250mgを24時間毎<?enter?>なお、HIV感染症の患者（CD4リンパ球数100/mm<Sup>3</Sup>以上）には、500mgを24時間毎</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を5日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。ただし、初発型性器ヘルペスは重症化する場合があるため、本剤を10日間まで使用可能とする。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_4" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">目安として、皮疹出現後5日以内に投与を開始することが望ましい。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_5" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を7日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈水痘〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_6" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">目安として、皮疹出現後2日以内に投与を開始することが望ましい。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_7" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">成人においては本剤を5～7日間、小児においては本剤を5日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_8" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">免疫正常患者において、性器ヘルペスの再発抑制に本剤を使用している際に再発が認められた場合には、1回500mg1日1回投与（性器ヘルペスの再発抑制に対する用法及び用量）から1回500mg1日2回投与（単純疱疹の治療に対する用法及び用量）に変更すること。治癒後は必要に応じ1回500mg1日1回投与（性器ヘルペスの再発抑制に対する用法及び用量）の再開を考慮すること。また、再発抑制に対して本剤を投与しているにもかかわらず頻回に再発を繰り返すような患者に対しては、症状に応じて1回250mg1日2回又は1回1000mg1日1回投与に変更することを考慮すること。<HeaderRef ref="HDR_EfficacyAndSafety_8" />,<HeaderRef ref="HDR_EfficacyAndSafety_9" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_9" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を1年間投与後、投与継続の必要性について検討することが推奨される。<HeaderRef ref="HDR_EfficacyAndSafety_8" />,<HeaderRef ref="HDR_EfficacyAndSafety_9" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_ImportantPrecautions_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">各効能又は効果に対し設定された用法及び用量で投与した場合、本剤投与時のアシクロビル曝露は、アシクロビル経口製剤投与時よりも高いことから、副作用の発現に留意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_ImportantPrecautions_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">意識障害等があらわれることがあるので、自動車の運転等、危険を伴う機械の操作に従事する際には注意するよう患者に十分に説明すること。なお、腎機能障害患者では、特に意識障害等があらわれやすいので、患者の状態によっては従事させないよう注意すること。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈水痘〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_ImportantPrecautions_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">治療上の有益性と危険性を勘案して投与すること。本剤の使用経験は少ない。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">免疫機能の低下した患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">水痘の治療において、悪性腫瘍、自己免疫性疾患などの免疫機能の低下した患者に対する有効性及び安全性は確立していない。本剤の使用経験がない。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">脱水症状をおこしやすいと考えられる患者（腎障害のある患者又は腎機能が低下している患者、高齢者、水痘患者等）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">適切な水分補給を行うこと。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎障害のある患者、腎機能が低下している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与間隔及び投与量を調節し、患者の状態を観察しながら慎重に投与すること。本剤の活性代謝物であるアシクロビルの曝露量が増加した場合には、精神神経症状や腎機能障害が発現する危険性が高い。適切な減量投与が行われなかったために過量投与の状態となった腎障害患者において、精神神経症状や腎機能障害が発現した症例が報告されている。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_ImportantPrecautions_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" />,<HeaderRef ref="HDR_OverDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝障害のある患者を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。<?enter?>活性代謝物のアシクロビルにおいて、動物実験（ラット）の妊娠10日目に、母動物に腎障害のあらわれる大量（200mg/kg/day以上）を皮下投与した実験では、胎児に頭部及び尾の異常が認められたと報告されている<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。本剤投与後、活性代謝物のアシクロビルがヒト乳汁中へ移行することが報告されている。<HeaderRef ref="HDR_Distribution_2" /></Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PediatricUse_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">動物実験（ラット）でバラシクロビルを経口投与したときの活性代謝物であるアシクロビルの曝露量は、成熟動物に比べて幼若動物で大きいことが報告されている。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PediatricUse_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">低出生体重児、新生児又は乳児を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">投与間隔及び投与量を調節し、患者の状態を観察しながら慎重に投与すること。本剤は、活性代謝物のアシクロビルに変換された後、主として腎臓から排泄されるが、高齢者では腎機能が低下していることが多いため血中アシクロビル濃度が高濃度で持続し、精神神経症状や腎機能障害が発現する危険性が高い。適切な減量投与が行われなかったために過量投与の状態となった高齢者において、精神神経症状や腎機能障害が発現した症例が報告されている。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" />,<HeaderRef ref="HDR_OverDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_2" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">活性代謝物のアシクロビルは、OAT1、MATE1及びMATE2-Kの基質である。<HeaderRef ref="HDR_DrugAndDrugInteractions_1" /></Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="143.50px" />
+            <Col width="245.07px" />
+            <Col width="193.62px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">プロベネシド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の活性代謝物のアシクロビルの排泄が抑制され、アシクロビルの平均血漿中濃度曲線下面積（AUC）が48%増加するとの報告がある<ReferenceBookRef ref="DOC_02" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロベネシドは尿細管分泌に関わるOAT1及びMATE1を阻害するため、活性代謝物のアシクロビルの腎排泄が抑制されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">シメチジン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の活性代謝物のアシクロビルの排泄が抑制され、アシクロビルのAUCが27%増加するとの報告がある<ReferenceBookRef ref="DOC_02" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">シメチジンは尿細管分泌に関わるOAT1、MATE1及びMATE2-Kを阻害するため、活性代謝物のアシクロビルの腎排泄が抑制されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ミコフェノール酸　モフェチル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の活性代謝物のアシクロビルとの併用により、アシクロビル及びミコフェノール酸　モフェチル代謝物の排泄が抑制され、両方のAUCが増加するとの報告がある<ReferenceBookRef ref="DOC_03" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">活性代謝物のアシクロビルとミコフェノール酸　モフェチル代謝物が尿細管分泌で競合すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の活性代謝物のアシクロビルとの併用により、テオフィリンの中毒症状があらわれることがある<ReferenceBookRef ref="DOC_04" />。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、本剤の活性代謝物のアシクロビルがテオフィリンの代謝を阻害するためテオフィリンの血中濃度が上昇することが考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシーショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">アナフィラキシーショック、アナフィラキシー（呼吸困難、血管性浮腫等）があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">汎血球減少（0.73%）、無顆粒球症（0.24%）、血小板減少（0.36%）、播種性血管内凝固症候群（DIC）（頻度不明）、血小板減少性紫斑病（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害（0.12%）、尿細管間質性腎炎（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">精神神経症状（1.09%）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">意識障害（昏睡）、せん妄、妄想、幻覚、錯乱、痙攣、てんかん発作、麻痺、脳症等があらわれることがある。一般に精神神経症状は本剤の投与中止により回復する。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header modified="今回">
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、急性汎発性発疹性膿疱症、多形紅斑（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">呼吸抑制、無呼吸（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝炎、肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性膵炎（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="126.07px" />
+            <Col width="164.36px" />
+            <Col width="115.71px" />
+            <Col width="176.05px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">腎臓・泌尿器</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.5%以上</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹、瘙痒、光線過敏症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">肝機能検査値の上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腹痛、下痢、腹部不快感、嘔気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">めまい</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">意識低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">腎障害</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">排尿困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">尿閉</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">急性腎障害、精神神経症状（錯乱、幻覚、激越、意識低下、昏睡等）が報告されている。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">血液透析により、アシクロビルを血中より除去することができる。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse id="HDR_InformationBasedOnClinicalUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">海外において、バラシクロビル（錠剤）高用量（8g/日）を用い、重度の免疫不全患者（特に進行性HIV感染症患者）におけるCMV感染症予防に対する臨床試験が実施されている。この試験において、バラシクロビルが長期間にわたり投与された患者で、腎不全、微小血管溶血性貧血及び血小板減少（ときに併発）の発現が認められている。また、これらの症状はバラシクロビルの投与を受けていない同じ基礎疾患、合併症等を有する患者においても発現が認められている。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">Ames試験及びラット骨髄細胞染色体異常試験では陰性であったが、マウス骨髄小核試験では、高用量（経口投与、500mg/kg、アシクロビルのヒト血漿中濃度の26～51倍相当）において小核出現頻度の軽度増加を認めた。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_InformationBasedOnNonclinicalStudies_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">マウスリンフォーマ細胞を用いた遺伝子突然変異試験では、代謝活性化系の存在下で1000μg/mL以上の濃度において弱い遺伝毒性（変異コロニー頻度の増加）を示した。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">6例の健康成人にバラシクロビル500mg又は1000mg（錠剤）を単回経口投与した場合、その活性代謝物であるアシクロビルに主に肝臓において速やかに代謝され、血漿中アシクロビルの薬物動態パラメータは下記のとおりであった。<ReferenceBookRef ref="DOC_05" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="123.48px" />
+              <Col width="39.90px" />
+              <Col width="98.07px" />
+              <Col width="98.14px" />
+              <Col width="124.46px" />
+              <Col width="98.14px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">バラシクロビル</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="4">
+                  <Detail>
+                    <Lang xml:lang="ja">単回経口投与時のアシクロビルの薬物動態パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">500mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.66±0.83</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.50±0.63</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12.74±2.77</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.96±0.41</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1000mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">5.84±1.08</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.17±0.61</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.26±5.73</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.55±0.27</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バラシクロビル500mgを1日2回（12時間毎）又は1000mg（錠剤）を1日3回（8時間毎）6日間反復経口投与した場合、数回の投与で血漿中アシクロビル濃度は定常状態に達し、トラフ濃度の平均はそれぞれ0.22～0.29μg/mL及び0.94～1.18μg/mLであり蓄積性は認められなかった。<ReferenceBookRef ref="DOC_05" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バラシクロビル顆粒50%「トーワ」とバルトレックス顆粒50%を、クロスオーバー法によりそれぞれ1g(バラシクロビルとして500mg)健康成人男子に絶食単回経口投与して活性代謝物であるアシクロビルの血漿中濃度を測定し、得られた薬物動態パラメータ(AUC、Cmax)について90%信頼区間法にて統計解析を行った結果、log(0.80)～log(1.25)の範囲内であり、両剤の生物学的同等性が確認された。<ReferenceBookRef ref="DOC_06" /></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480235_6250019D1046_1_09_fig01.gif" scale="99" />
+          </Graphic>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.19px">
+              <Col width="161.00px" />
+              <Col width="113.75px" />
+              <Col width="113.82px" />
+              <Col width="96.81px" />
+              <Col width="96.81px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">バラシクロビル顆粒</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">50%「トーワ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.84±1.99</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.910±0.900</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.54±0.58</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.93±0.28</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">バルトレックス顆粒50%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11.92±2.12</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">3.930±0.773</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.38±0.48</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.91±0.29</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差、n＝12</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">血漿中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.２ 吸収-->
+    <Absorption id="HDR_Absorption" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Absorption_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">食事の影響</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">食事によりアシクロビルの最高血漿中濃度到達時間は僅かに遅延したが、AUCに有意な差を認めなかった（外国人データ)。<ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Absorption_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">バイオアベイラビリティ</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人にバラシクロビル1000mgを単回経口投与した場合のアシクロビルの生物学的利用率は54.2%であった（外国人データ)。<ReferenceBookRef ref="DOC_09" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Absorption>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">血漿蛋白結合率</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja"><Italic>In vitro</Italic>でのバラシクロビル及びアシクロビル（活性代謝物）の血漿蛋白結合率は、それぞれ13.5～17.9及び22～33%であった。<ReferenceBookRef ref="DOC_10" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">乳汁中濃度</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ヒトにバラシクロビル500mg経口投与後、アシクロビルの乳汁中Cmaxは、母体血清中Cmaxの0.5～2.3倍（中央値：1.4）を示し、アシクロビルの乳汁中AUCは、母体血清中AUCの1.4～2.6倍（中央値：2.2）を示した（外国人データ)。<ReferenceBookRef ref="DOC_11" /><HeaderRef ref="HDR_UseInNursing" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ヒト肝において、バラシクロビルの加水分解活性は高かった。<ReferenceBookRef ref="DOC_12" /></Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">6例の健康成人にバラシクロビル1000mg（錠剤）を単回経口投与した場合、主な排泄経路は尿中であり、24時間以内の尿中に未変化体、アシクロビル及び9-カルボキシメトキシメチルグアニン（既知のアシクロビルの代謝物）がそれぞれ投与量の0.4%、43.1%及び5.0%排泄された。<ReferenceBookRef ref="DOC_05" /></Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">透析患者（クレアチニンクリアランス値 平均0.93mL/min）にバラシクロビル1000mgを単回経口投与した場合の薬物動態パラメータは以下のとおりであった。また、4時間の透析により血漿中のアシクロビルは約70%が除去された。<ReferenceBookRef ref="DOC_13" /><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.12px">
+              <Col width="108.50px" />
+              <Col width="40.11px" />
+              <Col width="110.60px" />
+              <Col width="108.92px" />
+              <Col width="90.37px" />
+              <Col width="123.62px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">被験者</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="4">
+                  <Detail>
+                    <Lang xml:lang="ja">単回経口投与時のアシクロビルの薬物動態パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<Sup>注1)</Sup></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">腎機能障害患者</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">18</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.60±4.22</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.00</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.00-4.00)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">22.2±5.0</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">249.43±105.09</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差、注1）中央値（範囲）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高齢者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">高齢者（平均72歳、クレアチニンクリアランス値 平均57mL/min）にバラシクロビルを経口投与した場合、健康成人に比べ血漿中アシクロビルのCmax及びAUCはそれぞれ15～20%及び30～50%増加した。この変化は高齢者での加齢に伴う腎機能低下によると考えられた（外国人データ)。<ReferenceBookRef ref="DOC_14" /><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">小児等</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">小児水痘患者（1～9歳）にバラシクロビル25mg/kg(顆粒剤50mg/kg)を1日3回5日間反復経口投与した場合の初回投与時の血漿中アシクロビルの薬物動態パラメータは下記のとおりであった。投与5日目の血漿中アシクロビル濃度に反復投与による蓄積性は認められなかった。<ReferenceBookRef ref="DOC_15" /></Lang>
+          </Detail>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.12px">
+              <Col width="72.59px" />
+              <Col width="53.48px" />
+              <Col width="52.50px" />
+              <Col width="99.75px" />
+              <Col width="107.17px" />
+              <Col width="108.01px" />
+              <Col width="88.62px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(mg/kg)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">年齢</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(歳)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="4">
+                  <Detail>
+                    <Lang xml:lang="ja">初回投与時のアシクロビルの薬物動態パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<Sup>注1)</Sup></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-∞</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(μg・hr/mL)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">t<Sub>1/2</Sub></Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(hr)</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">25</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1-9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">11<Sup>注2)</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">6.21±2.46</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.03</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">(1.00-4.08)</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">16.90±6.99</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.34±0.29</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="left">
+              <Detail>
+                <Lang xml:lang="ja">平均値±標準偏差</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">注1）中央値（最小値-最大値）</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">注2）AUC<Sub>0-∞</Sub>及びt<Sub>1/2</Sub>については、9例</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja"><Italic>In vitro</Italic></Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バラシクロビルの活性代謝物であるアシクロビルは、OAT1、OAT2、MATE1及びMATE2-Kの基質であった。<ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><HeaderRef ref="HDR_Interactions" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_DrugAndDrugInteractions_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">吸収過程における相互作用（<Italic>in situ</Italic>）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">ラット小腸にバラシクロビル0.01mMを含む緩衝液を灌流した時、バラシクロビルの小腸透過係数はペプチドトランスポーター（PEPT）1の基質として知られるβ-ラクタム系抗生物質（アモキシシリン、アンピシリン、セファドロキシル、セフラジン；各々5mM）の高濃度の共存下で有意に低下したことから、バラシクロビルの吸収過程にはPEPT1が関与していることが示された。<ReferenceBookRef ref="DOC_20" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">成人単純疱疹患者を対象としたバラシクロビルの用量設定試験（計56施設、152例）の結果は以下のとおりである（錠剤の成績）。<?enter?>バラシクロビルの有効率（1回500mg 1日2回5日間投与）は90.0%（36/40例）であった。<?enter?>バラシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_21" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="581.00px">
+                  <Col width="88.62px" />
+                  <Col width="88.62px" />
+                  <Col width="88.76px" />
+                  <Col width="315.00px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性解析</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">対象症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">発現症例数(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">自他覚症状</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">臨床検査値</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">異常</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">131</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">8(8)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">15(19)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ALT上昇(5)、頭痛(2)、眠気(2)、白血球減少［血液］(2)、好酸球増多(2)、尿蛋白(2)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">成人単純疱疹患者を対象としたバラシクロビルのアシクロビル対照二重盲検比較試験（計59施設、300例、アシクロビル投与群：1回200mg 1日5回5日間投与）の結果は以下のとおりである（錠剤の成績）。<?enter?>バラシクロビルの有効率（1回500mg 1日2回投与）は95.9%（141/147例）であった。<?enter?>バラシクロビル又はアシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_22" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="586.32px">
+                  <Col width="121.03px" />
+                  <Col width="46.69px" />
+                  <Col width="103.60px" />
+                  <Col width="315.00px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性解析</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">対象症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">発現症例数</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">149</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">33(55)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">眠気(7)、頭痛(6)、白血球増多［尿中］(5)、軟便(3)、血小板増多(3)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">アシクロビル</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">148</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">39(50)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">白血球増多［尿中］(4)、不快感［胃］(3)、下痢(3)、嘔気(3)、カリウム上昇［血清］(3)、頭痛(3)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_3" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">成人及び小児造血幹細胞移植患者を対象としたバラシクロビルの非対照非盲検試験（計11施設、40例）の結果（臨床効果）は以下のとおりである（錠剤及び顆粒剤の成績）。<?enter?>成人にはバラシクロビルを1回500mg 1日2回、小児には1回25mg/kg 1日2回（1回最高用量は500mg)<CommentRef ref="TBLFN_01" />、造血幹細胞移植施行7日前より施行後35日までの計43日間投与することにより、投与期間中の単純疱疹の発症を認めなかった。本試験において、副作用はみられなかった。<ReferenceBookRef ref="DOC_23" /></Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja"><Comment id="TBLFN_01"><Lang xml:lang="ja">造血幹細胞移植患者における本剤の承認用量は、通常、体重10kg未満の小児には1回25mg/kgを1日3回、体重10kg以上の小児には1回25mg/kgを1日2回経口投与である。</Lang></Comment></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_4" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅱ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">皮疹出現後72時間以内の成人帯状疱疹患者を対象としたバラシクロビルの用量設定試験（計56施設、183例）の結果は以下のとおりである（錠剤の成績）。<?enter?>バラシクロビルの有効率（1回1000mg 1日3回7日間投与）は89.1%（49/55例）であった。<?enter?>バラシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_24" /><Sup>,</Sup><ReferenceBookRef ref="DOC_25" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="584.22px">
+                  <Col width="88.62px" />
+                  <Col width="89.39px" />
+                  <Col width="88.13px" />
+                  <Col width="318.08px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性解析</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">対象症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">発現症例数(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">自他覚症状</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">臨床検査値</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">異常</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">172</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">12(16)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">23(38)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ALT上昇(9)、AST上昇(7)、腹痛(5)、BUN上昇(4)、白血球増多［血液］(3)、食欲不振(2)、頭痛(2)、単球減少(2)、総コレステロール減少(2)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内第Ⅲ相試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">皮疹出現後72時間以内の成人帯状疱疹患者を対象としたバラシクロビルのアシクロビル対照二重盲検比較試験（計58施設、202例、アシクロビル投与群：1回800mg 1日5回7日間投与）の結果は以下のとおりである（錠剤の成績）。<?enter?>バラシクロビルの有効率（1回1000mg 1日3回投与）は87.3%（89/102例）であった。<?enter?>バラシクロビル又はアシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_26" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.26px">
+                  <Col width="121.03px" />
+                  <Col width="40.04px" />
+                  <Col width="105.07px" />
+                  <Col width="316.12px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" cspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性解析</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">対象症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">発現症例数</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">102</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">26(39)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ALT上昇(5)、BUN上昇(3)、血清クレアチニン上昇(3)、倦怠感(2)、腹痛(2)、不快感［胃］(2)、下痢(2)、尿糖(2)、AST上昇(2)、急性腎障害(1)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">アシクロビル</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">98</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">22(32)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">不快感［胃］(3)、倦怠感(2)、腹部膨満感(2)、ALT上昇(2)、尿蛋白(2)、血小板増多(2)、BUN上昇(1)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_6" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">無作為化二重盲検比較試験において、50歳以上の免疫機能が正常な成人帯状疱疹患者を対象に、バラシクロビル1000mg 1日3回7日間投与（384例）又は14日間投与（381例）、アシクロビル800mg 1日5回7日間投与（376例）した3群間で帯状疱疹に伴う疼痛の消失推移を比較した。その結果、バラシクロビル7日間投与群及び14日間投与群はアシクロビル投与群に比べPHN（帯状疱疹後神経痛、Post Herpetic Neuralgia）を含む帯状疱疹に伴う疼痛消失までの期間を有意に短縮した（p＝0.001及びp＝0.03、Cox比例ハザードモデル）。また、疼痛消失までの日数（中央値）はバラシクロビル7日間投与群で38日、バラシクロビル14日間投与群で44日、アシクロビル7日間投与群で51日であった。なお、バラシクロビル7日間投与群と14日間投与群の間には、有意な差が認められなかった（錠剤の成績)。<ReferenceBookRef ref="DOC_27" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈水痘〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_7" heading="free">
+              <Header>
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">バラシクロビルの非対照非盲検試験（計10施設、43例）の結果は以下のとおりである。<?enter?>小児水痘患者にバラシクロビルを1回25mg/kg 1日3回、5日間投与することにより、前胸部の皮疹数は、顕著な増加を認めることなく、投与2日目以後は減少を続ける推移を示した。なお、本試験の結果とアシクロビルを1回20mg/kg 1日4回、5日間投与した試験における前胸部の皮疹数の推移とを比較した結果は以下のとおりである。<ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_28" /></Lang>
+              </Detail>
+              <Graphic>
+                <GraphicBody gfname="480235_6250019D1046_1_09_fig02.gif" scale="99" />
+              </Graphic>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">バラシクロビル試験</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="581.21px">
+                  <Col width="126.07px" />
+                  <Col width="64.96px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与後日数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">41</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">40</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">平均値</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">30.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">54.6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">57.0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">49.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">40.9</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">35.1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">26.4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+              <TblBlock>
+                <TblCaption align="top">
+                  <Lang xml:lang="ja">アシクロビル試験</Lang>
+                </TblCaption>
+                <WidthDefinition totalWidth="581.21px">
+                  <Col width="126.07px" />
+                  <Col width="64.96px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                  <Col width="64.96px" />
+                  <Col width="65.10px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">投与後日数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">0</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">4</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">51</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">22</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">28</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">38</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">27</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">25</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">19</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">平均値</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">45.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">38.1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">48.1</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">51.5</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">36.7</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">25.3</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">18.2</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">バラシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="114.10px" />
+                  <Col width="115.85px" />
+                  <Col width="352.24px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性解析</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">対象症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">発現症例数</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">種類(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">43</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">2(3)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">ALT増加(1)、AST増加(1)、便秘(1)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_8" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">成人免疫正常患者及びHIVに重複感染し免疫不全状態にある成人患者を対象とした用量設定試験の結果は以下のとおりである（錠剤の成績）。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_2" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_8" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_9" /><?enter?>性器ヘルペスの未再発率、プラセボ群又はアシクロビル投与群と比較した再発リスク低下率は以下のとおりであった。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="57.05px" />
+                  <Col width="58.80px" />
+                  <Col width="132.72px" />
+                  <Col width="157.71px" />
+                  <Col width="55.30px" />
+                  <Col width="120.61px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">未再発率</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">再発リスク<?enter?>低下率</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(95%信頼区間)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">免疫</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">正常</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">52週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">年間6回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日1回投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(266例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">40%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">71%<Sup>注1)</Sup></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(63～78)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(134例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">5%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">HIV</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">感染</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">48週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">1年以内に性器ヘルペスが再発した患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(355例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">82%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">27%<Sup>注2)</Sup></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(-6～50)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">アシクロビル</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1回400mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(349例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">78%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">注1）プラセボ投与群との比較</Lang>
+                  </Detail>
+                  <Detail>
+                    <Lang xml:lang="ja">注2）アシクロビル1回400mg 1日2回投与群との比較</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">なお、年間6回以上性器ヘルペスの再発を繰り返す免疫正常患者に対して、バラシクロビル1000mg 1日1回投与<CommentRef ref="TBLFN_02" />（269例）又はバラシクロビル250mg 1日2回投与（274例）した場合の、52週間投与時の未再発率は、それぞれ48%、50%であり、プラセボ群と比較した再発リスク低下率（95%信頼区間）は、それぞれ78%（71～83）、79%（73～84）であった。</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja"><Comment id="TBLFN_02"><Lang xml:lang="ja">性器ヘルペスの再発抑制における本剤の承認用量は、通常、1回500mgを1日1回経口投与である。</Lang></Comment></Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">バラシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_29" /><Sup>,</Sup><ReferenceBookRef ref="DOC_30" /><Sup>,</Sup><ReferenceBookRef ref="DOC_31" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.19px">
+                  <Col width="46.69px" />
+                  <Col width="55.30px" />
+                  <Col width="94.08px" />
+                  <Col width="130.62px" />
+                  <Col width="76.09px" />
+                  <Col width="60.48px" />
+                  <Col width="118.93px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">解析対象</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">発現</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">症例数</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(発現率)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">免疫</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">正常</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">52週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">年間6回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日1回投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">266</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">88</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(178)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle" rspan="3">
+                      <Detail>
+                        <Lang xml:lang="ja">頭痛(11～14%)、悪心(5～8%)、下痢(2～7%)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル1000mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日1回投与群<Sup>注)</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">269</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">96</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(173)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル250mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群<Sup>注)</Sup></Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">274</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">87</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(173)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">HIV</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">感染</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">48週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">1年以内に性器ヘルペスが再発した患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">355</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">94</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(-)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">悪心(7%)、下痢(6%)、頭痛(5%)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+            <Item id="HDR_EfficacyAndSafety_9" heading="free">
+              <Header>
+                <Lang xml:lang="ja">海外臨床試験</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">成人免疫正常患者及びHIVに重複感染し免疫不全状態にある成人患者を対象としたプラセボ対照二重盲検比較試験の結果は以下のとおりである（錠剤の成績）。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_2" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_8" />,<HeaderRef ref="HDR_InfoPrecautionsDosage_9" /><?enter?>性器ヘルペスの未再発率、プラセボ群と比較した再発リスク低下率は以下のとおりであった。</Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.12px">
+                  <Col width="50.12px" />
+                  <Col width="67.41px" />
+                  <Col width="130.97px" />
+                  <Col width="161.14px" />
+                  <Col width="57.05px" />
+                  <Col width="115.43px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">未再発率</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">再発リスク<?enter?>低下率</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(95%信頼区間)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">免疫</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">正常</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">16週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">年間8回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日1回投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(288例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">69%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">85%<Sup>注1)</Sup></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(79～89)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(94例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">9.5%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">HIV</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">感染</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">6ヵ月間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">年間4回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(194例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">81%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle" rspan="2">
+                      <Detail>
+                        <Lang xml:lang="ja">80%<Sup>注1)</Sup></Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(70～87)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">プラセボ投与群</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(99例)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">37%</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+                <SimpTblFoot align="left">
+                  <Detail>
+                    <Lang xml:lang="ja">注1）プラセボ投与群との比較</Lang>
+                  </Detail>
+                </SimpTblFoot>
+              </TblBlock>
+              <Detail>
+                <Lang xml:lang="ja">バラシクロビルとの関連性が疑われた副作用（臨床検査値異常を含む）の発現状況は以下のとおりである。<ReferenceBookRef ref="DOC_32" /><Sup>,</Sup><ReferenceBookRef ref="DOC_33" /><Sup>,</Sup><ReferenceBookRef ref="DOC_34" /></Lang>
+              </Detail>
+              <TblBlock>
+                <WidthDefinition totalWidth="582.12px">
+                  <Col width="44.94px" />
+                  <Col width="58.80px" />
+                  <Col width="92.33px" />
+                  <Col width="130.62px" />
+                  <Col width="82.95px" />
+                  <Col width="57.05px" />
+                  <Col width="115.43px" />
+                </WidthDefinition>
+                <SimpleTable>
+                  <SimpTblRow>
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="left" valign="middle" />
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">安全性</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">解析対象</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">症例数</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">発現</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">症例数</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(件)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">主な種類</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(発現率)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">免疫</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">正常</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">16週間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">年間8回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日1回投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">288</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">66</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(112)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">頭痛(7%)、悪心(6%)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                  <SimpTblRow>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">HIV</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">感染</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">6ヵ月間</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">投与</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">年間4回以上性器ヘルペスの再発を繰り返す患者</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">バラシクロビル500mg</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">1日2回投与群</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">194</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="center" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">23</Lang>
+                      </Detail>
+                      <Detail>
+                        <Lang xml:lang="ja">(-)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                    <SimpTblCell align="left" valign="middle">
+                      <Detail>
+                        <Lang xml:lang="ja">頭痛(5%)、下痢(3%)</Lang>
+                      </Detail>
+                    </SimpTblCell>
+                  </SimpTblRow>
+                </SimpleTable>
+              </TblBlock>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+    <!--１７.２ 製造販売後調査等-->
+    <PostMarketingSurveylancesEtc id="HDR_PostMarketingSurveylancesEtc" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">国内において実施された特定使用成績調査において、成人帯状疱疹患者にバラシクロビルを投与（平均2944mg/日×7.2日）した316例の帯状疱疹に伴う疼痛の消失推移を検討した。その結果、疼痛消失までの日数（中央値）は35日であり、PHN移行率（皮疹発現90日後の疼痛残存率）は24.7%（78/316例）であった（錠剤の成績)。<ReferenceBookRef ref="DOC_35" /></Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </PostMarketingSurveylancesEtc>
+    <!--１７.３ その他-->
+    <ResultsOfClinicalTrialsEtc id="HDR_ResultsOfClinicalTrialsEtc" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">海外において実施された、性器ヘルペスの年間再発回数が9回以下の成人免疫正常患者を対象としたプラセボ対照無作為化二重盲検比較試験（1484例）の結果は以下のとおりである（錠剤の成績）。<HeaderRef ref="HDR_EfficacyRelatedPrecautions_1" /><?enter?>8ヵ月投与時のセックスパートナーへのHSV-2による性器ヘルペス初感染発症率は、バラシクロビル1回500mg 1日1回投与群で0.5%（4/743例）、プラセボ投与群で2.2%（16/741例）であった。<ReferenceBookRef ref="DOC_36" /></Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">注）性器ヘルペスの再発抑制における本剤の承認用量は、通常、1回500mgを1日1回経口投与である。</Lang>
+      </Detail>
+    </ResultsOfClinicalTrialsEtc>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">バラシクロビルはアシクロビルのL-バリルエステルであり、経口投与後、主に肝初回通過効果によりアシクロビルに変換されて抗ウイルス作用を発現する。アシクロビルは、単純ヘルペスウイルスあるいは水痘・帯状疱疹ウイルスが感染した細胞内に入ると、ウイルス性チミジンキナーゼにより一リン酸化された後、細胞性キナーゼによりリン酸化され、アシクロビル三リン酸（ACV-TP）となる。ACV-TPは正常基質であるdGTPと競合してウイルスDNAポリメラーゼによりウイルスDNAの3'末端に取り込まれると、ウイルスDNA鎖の伸長を停止させ、ウイルスDNAの複製を阻害する。<?enter?>アシクロビルリン酸化の第一段階である一リン酸化は感染細胞内に存在するウイルス性チミジンキナーゼによるため、ウイルス非感染細胞に対する障害性は低いものと考えられる。<ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_37" /><Sup>,</Sup><ReferenceBookRef ref="DOC_38" /><Sup>,</Sup><ReferenceBookRef ref="DOC_39" /><Sup>,</Sup><ReferenceBookRef ref="DOC_40" /><Sup>,</Sup><ReferenceBookRef ref="DOC_41" /><Sup>,</Sup><ReferenceBookRef ref="DOC_42" /></Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗ウイルス作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単純ヘルペスウイルスに対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バラシクロビルの活性代謝物であるアシクロビルは、単純ヘルペスウイルス1型及び2型の<Italic>in vitro</Italic>における増殖を抑制し、IC<Sub>50</Sub>はそれぞれ0.01～1.25μg/mL及び0.01～3.20μg/mLであった。<ReferenceBookRef ref="DOC_43" /><Sup>,</Sup><ReferenceBookRef ref="DOC_44" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">水痘・帯状疱疹ウイルスに対する作用</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">バラシクロビルの活性代謝物であるアシクロビルは、水痘・帯状疱疹ウイルスの<Italic>in vitro</Italic>における増殖を抑制し、IC<Sub>50</Sub>は0.17～7.76μg/mLであった。また、サル水痘ウイルスを気道に接種したサルにバラシクロビル200及び400mg/kg/日を1日3回に分割し連続10日間経口投与したところ、皮疹の発現が抑制され、血中ウイルス価が減少した。<ReferenceBookRef ref="DOC_37" /><Sup>,</Sup><ReferenceBookRef ref="DOC_45" /><Sup>,</Sup><ReferenceBookRef ref="DOC_46" /><Sup>,</Sup><ReferenceBookRef ref="DOC_47" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">バラシクロビル塩酸塩水和物（Valaciclovir Hydrochloride Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-[(2-Amino-1,6-dihydro-6-oxo-9<Italic>H</Italic>-purin-9-yl)methoxy]ethyl L-valinate monohydrochloride hydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>13</Sub>H<Sub>20</Sub>N<Sub>6</Sub>O<Sub>4</Sub>・HCl・<Italic>x</Italic>H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">360.80（無水物）</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の粉末である。水に溶けやすく、メタノールにやや溶けにくく、エタノール（95）に極めて溶けにくい。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480235_6250019D1046_1_09_fig03.gif" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">1g×20包</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">50g［バラ、乾燥剤入り］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Stahlmann R,et al.：Infection．1987；15：261-262</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">De Bony F,et al.：Antimicrob Agents Chemother．2002；46：458-463</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">Bullingham RES,et al.：Clin Pharmacokinet．1998；34：429-455</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Maeda Y,et al.：Biol Pharm Bull．1996；19：1591-1595</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">東　純一ほか：臨床医薬．1998；14：2683-2700</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">高野和彦ほか：医学と薬学．2013；70(3)：615-623</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Obenshain MK,et al.：Pharm Res．1994；11(Suppl.10)：S435</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">食事の影響（バルトレックス錠：2000年7月3日承認、申請資料概要ヘ.3.1.3）</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Soul-Lawton J,et al.：Antimicrob Agents Chemother．1995；39：2759-2764</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Perry CM,et al.：Drugs．1996；52：754-772</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">Sheffield JS,et al.：Am J Obstet Gynecol．2002；186：100-102</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">Burnette TC,et al.：J Biol Chem．1995；270：15827-15831</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">Hara K,et al.：Drug Metab Pharmacokinet．2008；23：306-312</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">Wang LH,et al.：Antimicrob Agents Chemother．1996；40：80-85</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">浅野喜造ほか：臨床医薬．2007；23：183-200</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">Cheng Y,et al.：Drug Metab Dispos．2012；40：617-624</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Takeda M,et al.：J Pharmacol Exp Ther．2002；300：918-924</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">Nies AT,et al.：Expert Opin Drug Metab Toxicol．2012；8：1565-1577</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">Tanihara Y,et al.：Biochem Pharmacol．2007；74：359-371</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">Sinko PJ,et al.：Biopharm Drug Dispos．1998；19：209-217</Lang>
+    </Reference>
+    <Reference id="DOC_21">
+      <Lang xml:lang="ja">新村眞人ほか：臨床医薬．2002；18：1131-1154</Lang>
+    </Reference>
+    <Reference id="DOC_22">
+      <Lang xml:lang="ja">川島　眞ほか：臨床医薬．2002；18：1155-1175</Lang>
+    </Reference>
+    <Reference id="DOC_23">
+      <Lang xml:lang="ja">陶山和明ほか：臨床医薬．2014；30：583-591</Lang>
+    </Reference>
+    <Reference id="DOC_24">
+      <Lang xml:lang="ja">新村眞人ほか：臨床医薬．1998；14：2833-2866</Lang>
+    </Reference>
+    <Reference id="DOC_25">
+      <Lang xml:lang="ja">後期第Ⅱ相試験（バルトレックス錠：2000年7月3日承認、申請資料概要ト.1.4.4）</Lang>
+    </Reference>
+    <Reference id="DOC_26">
+      <Lang xml:lang="ja">新村眞人ほか：臨床医薬．1998；14：2867-2902</Lang>
+    </Reference>
+    <Reference id="DOC_27">
+      <Lang xml:lang="ja">Beutner KR,et al.：Antimicrob Agents Chemother．1995；39：1546-1553</Lang>
+    </Reference>
+    <Reference id="DOC_28">
+      <Lang xml:lang="ja">アシクロビル投与試験との比較と解析（バルトレックス顆粒：2007年4月18日承認、申請資料概要2.7.3.3）</Lang>
+    </Reference>
+    <Reference id="DOC_29">
+      <Lang xml:lang="ja">Reitano M,et al.：J Infect Dis．1998；178：603-610</Lang>
+    </Reference>
+    <Reference id="DOC_30">
+      <Lang xml:lang="ja">Conant MA,et al.：Int J STD AIDS．2002；13：12-21</Lang>
+    </Reference>
+    <Reference id="DOC_31">
+      <Lang xml:lang="ja">臨床に関する資料：用量比較試験（バルトレックス錠/顆粒：2006年9月13日承認、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_32">
+      <Lang xml:lang="ja">Patel R,et al.：Genitourin Med．1997；73：105-109</Lang>
+    </Reference>
+    <Reference id="DOC_33">
+      <Lang xml:lang="ja">DeJesus E,et al.：J Infect Dis．2003；188：1009-1016</Lang>
+    </Reference>
+    <Reference id="DOC_34">
+      <Lang xml:lang="ja">臨床に関する資料：プラセボ対照比較試験（バルトレックス錠/顆粒：2006年9月13日承認、審査報告書）</Lang>
+    </Reference>
+    <Reference id="DOC_35">
+      <Lang xml:lang="ja">村川和重ほか： 臨床医薬．2008；24：321-335</Lang>
+    </Reference>
+    <Reference id="DOC_36">
+      <Lang xml:lang="ja">Corey L,et al.：N Engl J Med．2004；350：11-20</Lang>
+    </Reference>
+    <Reference id="DOC_37">
+      <Lang xml:lang="ja">Biron KK,et al.：Antimicrob Agents Chemother．1980；18：443-447</Lang>
+    </Reference>
+    <Reference id="DOC_38">
+      <Lang xml:lang="ja">Furman PA,et al.：Antimicrob Agents Chemother．1981；20：518-524</Lang>
+    </Reference>
+    <Reference id="DOC_39">
+      <Lang xml:lang="ja">St Clair MH,et al.：Antimicrob Agents Chemother．1980；18：741-745</Lang>
+    </Reference>
+    <Reference id="DOC_40">
+      <Lang xml:lang="ja">Biron KK,et al.：Herpesvirus NY,NY：Alan R Liss,Inc．1984：677-685</Lang>
+    </Reference>
+    <Reference id="DOC_41">
+      <Lang xml:lang="ja">Furman PA,et al.：J Virol．1979；32：72-77</Lang>
+    </Reference>
+    <Reference id="DOC_42">
+      <Lang xml:lang="ja">Miller WH,et al.：J Biol Chem．1980；255：7204-7207</Lang>
+    </Reference>
+    <Reference id="DOC_43">
+      <Lang xml:lang="ja">Al-Hasani AM,et al.：J Antimicrob Chemother．1986；18(Suppl.B)：113-119</Lang>
+    </Reference>
+    <Reference id="DOC_44">
+      <Lang xml:lang="ja">McLaren C,et al.：Am J Med．1982；73(1A)：376-379</Lang>
+    </Reference>
+    <Reference id="DOC_45">
+      <Lang xml:lang="ja">Machida H：Antimicrob Agents Chemother．1986；29：524-526</Lang>
+    </Reference>
+    <Reference id="DOC_46">
+      <Lang xml:lang="ja">武藤茂生ほか：小児科臨床．1983；36：2785-2790</Lang>
+    </Reference>
+    <Reference id="DOC_47">
+      <Lang xml:lang="ja">抗ウイルス作用（バルトレックス錠：2000年7月3日承認、申請資料概要ホ.1.1.2）</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">東和薬品株式会社 学術部DIセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒570-0081 大阪府守口市日吉町2丁目5番15号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-108-932 FAX 06-7177-7379</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東和薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府門真市新橋町2番11号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

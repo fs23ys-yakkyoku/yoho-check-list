@@ -1,0 +1,1441 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" referenceOfPrecautionsForUse="6250002-S0002" referenceOfPrecautionsForHandling="6250002-T0002" containedLang="ja" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6250002D1199_1_09</PackageInsertNo>
+  <CompanyIdentifier>480235</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-06</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第3版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87625</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">抗ウイルス化学療法剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">アシクロビル顆粒40%「トーワ」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6250002D1199</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>ACICLOVIR GRANULES 40% “TOWA”</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22500AMX01126</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2000-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">アシクロビル顆粒</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">アシクロビル顆粒</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分あるいはバラシクロビル塩酸塩に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1g中</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">日局 アシクロビル…</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">400mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">乳糖水和物、トウモロコシデンプン、メチルセルロース、低置換度ヒドロキシプロピルセルロース</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <Formulation>
+              <Lang xml:lang="ja">顆粒剤</Lang>
+            </Formulation>
+            <ColorTone>
+              <Lang xml:lang="ja">白色～微黄白色</Lang>
+            </ColorTone>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">［成人］</Lang>
+        </Detail>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">単純疱疹</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">帯状疱疹</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">［小児］</Lang>
+        </Detail>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">単純疱疹</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">帯状疱疹</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">水痘</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">性器ヘルペスの再発抑制</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_EfficacyRelatedPrecautions_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤は、主として免疫機能の低下を伴わない患者に適応される。悪性腫瘍、自己免疫疾患などの免疫機能の低下した患者には、アシクロビル注射剤の点滴静脈内投与等を考慮すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈水痘〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_EfficacyRelatedPrecautions_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">16歳以上の水痘に対する本剤の使用経験はない。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_EfficacyRelatedPrecautions_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">性器ヘルペスの発症を繰り返す患者（免疫正常患者においては、おおむね年6回以上の頻度で再発する者）に対して投与すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_EfficacyRelatedPrecautions_4" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">体重40kg以上に限り投与すること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［成人］</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人には1回アシクロビルとして200mgを1日5回経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人には1回アシクロビルとして200mgを1日5回造血幹細胞移植施行7日前より施行後35日まで経口投与する。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、成人には1回アシクロビルとして800mgを1日5回経口投与する。</Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+      <SimpleList>
+        <Item>
+          <Header>
+            <Lang xml:lang="ja">［小児］</Lang>
+          </Header>
+          <SimpleList>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回造血幹細胞移植施行7日前より施行後35日まで経口投与する。ただし、1回最高用量は200mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は800mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈水痘〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は800mgとする。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Header>
+                <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+              </Header>
+              <Detail>
+                <Lang xml:lang="ja">通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。</Lang>
+              </Detail>
+            </Item>
+          </SimpleList>
+        </Item>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+          </Detail>
+        </Item>
+      </SimpleList>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage wordingPatternOfInfoPrecautionsDosage="1" id="HDR_InfoPrecautionsDosage" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈効能共通〉</Lang>
+        </Header>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_InfoPrecautionsDosage_1" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤の投与は、発病初期に近いほど効果が期待できるので、早期に投与を開始することが望ましい。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_2" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">腎障害を有する成人患者におけるクレアチニンクリアランスに応じた本剤の投与間隔の目安は下表のとおりである（外国人データ）。なお、腎障害を有する小児患者における本剤の投与間隔及び投与量調節の目安は確立していない。<HeaderRef ref="HDR_ImportantPrecautions" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+            </Detail>
+            <TblBlock>
+              <WidthDefinition totalWidth="582.12px">
+                <Col width="219.52px" />
+                <Col width="181.23px" />
+                <Col width="181.37px" />
+              </WidthDefinition>
+              <SimpleTable>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">クレアチニンクリアランス<?enter?>（mL/min/1.73m<Sup>2</Sup>）</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">単純疱疹</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">帯状疱疹</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">＞25</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回200mgを1日5回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回800mgを1日5回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">10～25</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回200mgを1日5回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回800mgを1日3回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+                <SimpTblRow>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">＜10</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回200mgを1日2回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                  <SimpTblCell align="center" valign="middle">
+                    <Detail>
+                      <Lang xml:lang="ja">1回800mgを1日2回</Lang>
+                    </Detail>
+                  </SimpTblCell>
+                </SimpTblRow>
+              </SimpleTable>
+            </TblBlock>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_3" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を5日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。ただし、初発型性器ヘルペスは重症化する場合があるため、本剤を10日間まで使用可能とする。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_4" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">原則として皮疹出現後5日以内に投与を開始すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_5" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を7日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈水痘〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_6" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">原則として皮疹出現後3日以内に投与を開始すること。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_InfoPrecautionsDosage_7" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を5日間使用し、改善の兆しが見られないか、あるいは悪化する場合には、他の治療に切り替えること。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈性器ヘルペスの再発抑制〉</Lang>
+        </Header>
+        <OrderedList numberContinued="true">
+          <Item id="HDR_InfoPrecautionsDosage_8" heading="free">
+            <Detail>
+              <Lang xml:lang="ja">本剤を1年間投与後、投与継続の必要性について検討することが推奨される。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">意識障害等があらわれることがあるので、自動車の運転等、危険を伴う機械の操作に従事する際には注意するよう患者に十分に説明すること。なお、腎機能障害患者では、特に意識障害等があらわれやすいので、患者の状態によっては従事させないよう注意すること。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+    </Detail>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">脱水症状をおこしやすいと考えられる患者（腎障害のある患者又は腎機能が低下している患者、高齢者等）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">適切な水分補給を行うこと。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎障害のある患者、腎機能が低下している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与間隔を調節し、患者の状態を観察しながら慎重に投与すること。本剤の曝露量が増加した場合には、精神神経症状や腎機能障害が発現する危険性が高い。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_ImportantPrecautions" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" />,<HeaderRef ref="HDR_OverDosage_1" />,<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment id="HDR_PatientsWithHepaticImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithHepaticImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">肝障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">肝障害が増悪するおそれがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。動物実験（ラット）の妊娠10日目に、母動物に腎障害のあらわれる大量（200mg/kg/day以上）を皮下投与した実験では、胎児に頭部及び尾の異常が認められたと報告されている<ReferenceBookRef ref="DOC_01" />。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。アシクロビルは、ヒト母乳中への移行が報告されている。<HeaderRef ref="HDR_Distribution_4" /></Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse id="HDR_PediatricUse" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">低出生体重児及び新生児を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">投与間隔を調節し、患者の状態を観察しながら慎重に投与すること。本剤は、主として腎臓から排泄されるが、高齢者では腎機能が低下していることが多いため高い血中濃度が持続するおそれがある。本剤の曝露量が増加した場合には、精神神経症状や腎機能障害が発現する危険性が高い。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" />,<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">アシクロビルは、OAT1、MATE1及びMATE2-Kの基質である。<HeaderRef ref="HDR_DrugAndDrugInteractions" /></Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="178.57px" />
+            <Col width="210.0px" />
+            <Col width="193.62px" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">プロベネシド</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の排泄が抑制され、本剤の平均血漿中半減期が18%延長し、平均血漿中濃度曲線下面積が40%増加するとの報告がある<ReferenceBookRef ref="DOC_02" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">プロベネシドは尿細管分泌に関わるOAT1及びMATE1を阻害するため、本剤の腎排泄が抑制されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">シメチジン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">アシクロビルの排泄が抑制され、アシクロビルの平均血漿中濃度曲線下面積が27%増加するとの報告がある（バラシクロビル塩酸塩でのデータ）<ReferenceBookRef ref="DOC_03" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">シメチジンは尿細管分泌に関わるOAT1、MATE1及びMATE2-Kを阻害するため、アシクロビルの腎排泄が抑制されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ミコフェノール酸　モフェチル</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤及びミコフェノール酸　モフェチル代謝物の排泄が抑制され、両方の平均血漿中濃度曲線下面積が増加するとの報告がある<ReferenceBookRef ref="DOC_04" />。特に腎機能低下の可能性がある患者（高齢者等）には慎重に投与すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤とミコフェノール酸　モフェチル代謝物が尿細管分泌で競合すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリン</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤との併用によりテオフィリンの中毒症状があらわれることがある<ReferenceBookRef ref="DOC_05" />。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">機序は不明であるが、本剤がテオフィリンの代謝を阻害するためテオフィリンの血中濃度が上昇することが考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverseEvents_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシーショック、アナフィラキシー（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">アナフィラキシーショック、アナフィラキシー（呼吸困難、血管性浮腫等）があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">汎血球減少、無顆粒球症、血小板減少、播種性血管内凝固症候群（DIC）、血小板減少性紫斑病（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害、尿細管間質性腎炎 （いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja"><HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">精神神経症状（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">意識障害（昏睡）、せん妄、妄想、幻覚、錯乱、痙攣、てんかん発作、麻痺、脳症等があらわれることがある。一般に精神神経症状は本剤の投与中止により回復する。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_OverDosage_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_5" heading="free">
+            <Header modified="前回">
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、急性汎発性発疹性膿疱症、多形紅斑（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">呼吸抑制、無呼吸（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝炎、肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverseEvents_9" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性膵炎（頻度不明）</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="582.19px">
+            <Col width="98.56px" />
+            <Col width="142.59px" />
+            <Col width="142.59px" />
+            <Col width="198.45px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">腎臓・泌尿器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">循環器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE9">
+              <Detail>
+                <Lang xml:lang="ja">全身症状</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE10">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1%～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発熱、発疹、水疱、紅斑、蕁麻疹、瘙痒</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">固定薬疹、光線過敏症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">貧血、白血球増多、好酸球増多</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">リンパ球増多、血小板増多、顆粒球減少、血小板減少、好塩基球増多、リンパ球減少</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">出血、紫斑</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">肝腫大、肝機能検査値異常（AST、ALT等の上昇）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">BUN上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">血清クレアチニン値上昇、血尿、尿円柱、蛋白尿、膿尿、排尿困難</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">乏尿、結晶尿、尿閉</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢、軟便、嘔気、嘔吐、腹痛、胃痛、心窩部痛、胃不快感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">消化不良、食欲不振、舌炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">胃炎、口渇、便秘、鼓腸放屁</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">振戦、めまい、感情鈍麻、傾眠、眠気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">意識障害、見当識障害、情動失禁、うつ状態、そう状態、集中力障害、徘徊、離人症、興奮、健忘、多弁、不眠、不安、言語障害、独語、異常感覚、運動失調、歩行異常、不随意運動、れん縮、しびれ感、眼振等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">動悸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻脈、不整脈、胸痛、血圧上昇、血圧低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">関節痛、筋肉痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">悪寒、発熱、全身倦怠感</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE9" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">失神、蒼白、ほてり、浮腫、脱力感、筋力低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">血清トリグリセライド値上昇、尿糖</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">咽頭炎、血清アルブミン低下、血清カリウム値上昇、AG比低下、血清コレステロール値上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE10" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">肺炎、呼吸困難、喘鳴、胸水、疼痛、難聴、結膜炎、視力異常、味覚障害、脱毛、発汗、低ナトリウム血症、血清蛋白低下</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">発現頻度には使用成績調査の結果を含む。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage id="HDR_OverDosage" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_OverDosage_1" heading="free">
+        <Header>
+          <Lang xml:lang="ja">症状</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">アシクロビルを数日間経口過量投与された際には、胃腸管症状（嘔気、嘔吐等）及び精神神経症状（頭痛、錯乱等）の発現が認められている。過量静脈内投与の場合は、血清クレアチニン及びBUNの上昇に続き腎不全の発現が認められている。また、過量静脈内投与後に、精神神経症状（錯乱、幻覚、興奮、てんかん発作、昏睡等）が認められている。<HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" />,<HeaderRef ref="HDR_UseInTheElderly" />,<HeaderRef ref="HDR_SeriousAdverseEvents_3" />,<HeaderRef ref="HDR_SeriousAdverseEvents_4" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_OverDosage_2" heading="free">
+        <Header>
+          <Lang xml:lang="ja">処置</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">血液透析により、アシクロビルを血中より効率的に除去することができる。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </OverDosage>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.２ 非臨床試験に基づく情報-->
+    <InformationBasedOnNonclinicalStudies id="HDR_InformationBasedOnNonclinicalStudies" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">骨髄小核試験において、高用量（マウス腹腔内投与、180mg/kg以上）で染色体異常の誘発性を疑わせる所見が得られている。Ames試験、マウス優性致死試験等では陰性であったが、マウスに180、360、720mg/kgを腹腔内1回投与した骨髄小核試験では、小核出現頻度に用量相関性の有意な増加が認められた。</Lang>
+      </Detail>
+    </InformationBasedOnNonclinicalStudies>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">健康成人にアシクロビル200mg及び800mgを単回経口投与した場合、投与約1.3時間後にそれぞれ最高血漿中濃度0.63μg/mL及び0.94μg/mLに達し、血漿中濃度半減期は約2.5時間であった。<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_2" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">反復投与</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">健康成人にアシクロビル200mgを4時間毎に1日5回、3日間反復経口投与した場合、平均ピーク濃度は0.77～0.85μg/mL、平均トラフ濃度は0.41～0.45μg/mLであった。また、800mgを同様の投与方法で反復経口投与した場合、平均ピーク濃度は2.02～2.31μg/mL、平均トラフ濃度は1.18～1.36μg/mLであった。<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_BloodLevel_3" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">アシクロビル顆粒40%「トーワ」とゾビラックス顆粒40%を、クロスオーバー法によりそれぞれ0.5g（アシクロビルとして200mg）健康成人男子に絶食単回経口投与して血漿中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、Cmax）について90%信頼区間法にて統計解析を行った結果、log(0.80)～log(1.25)の範囲内であり、両剤の生物学的同等性が確認された。<ReferenceBookRef ref="DOC_08" /></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="480235_6250002D1199_1_09_fig01.gif" scale="99" />
+          </Graphic>
+          <TblBlock>
+            <WidthDefinition totalWidth="582.54px">
+              <Col width="178.43px" />
+              <Col width="134.61px" />
+              <Col width="134.68px" />
+              <Col width="134.82px" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2" />
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24</Sub><?enter?>（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">アシクロビル顆粒40%「トーワ」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.38±1.00</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.42±0.16</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.92±0.84</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">ゾビラックス顆粒40%</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.37±0.97</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">0.45±0.17</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.58±0.55</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D.，n＝18）</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">血漿中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">血漿蛋白結合率</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja"><Italic>In vitro</Italic>でのアシクロビルの血漿蛋白結合率は22～33%であった。<ReferenceBookRef ref="DOC_09" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">水疱中アシクロビル濃度</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">アシクロビル200mgの1日4時間毎反復経口投与時、水疱中アシクロビル濃度は血漿中濃度と同程度であった（外国人データ)。<ReferenceBookRef ref="DOC_10" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_3" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">膣分泌物中アシクロビル濃度</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">性器ヘルペス患者へのアシクロビル200mgの1日5回10日間経口投与時、膣分泌物中への移行（投与終了0.5～1時間後：約0.43μg/g）が認められた（外国人データ)。<ReferenceBookRef ref="DOC_11" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_4" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">乳汁中アシクロビル濃度</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">ヒトにアシクロビル200mgを1日5回経口投与した時の乳汁中アシクロビル濃度は血漿中濃度の0.6～4.1倍であり、最高約1.31μg/mL（200mg投与3時間後）であった（外国人データ)。<ReferenceBookRef ref="DOC_12" /><HeaderRef ref="HDR_UseInNursing" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">健康成人にアシクロビル200mg及び800mgを単回経口投与した場合、48時間以内にそれぞれ投与量の25.0%及び12.0%が未変化体として尿中に排泄された。健康成人にアシクロビル400mgを単回経口投与した場合、主な尿中代謝体9-カルボキシメトキシメチルグアニンの未変化体に対する割合は、約7.5%であった。<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /></Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">腎機能障害のある患者では点滴静注時、アシクロビルの生体内半減期の延長及び全身クリアランスの低下が認められた（外国人データ）。これらの結果から、患者の腎機能に対応する本剤の減量の目安を算出した。<ReferenceBookRef ref="DOC_10" /><HeaderRef ref="HDR_InfoPrecautionsDosage_2" />,<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /><?enter?>重症腎機能障害患者へのアシクロビル2.5mg/kg 1時間点滴静注時、6時間の血液透析により血漿中濃度は約60%減少した（外国人データ)。<ReferenceBookRef ref="DOC_13" /><HeaderRef ref="HDR_OverDosage_2" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_SpecificPopulation_2" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">小児等</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">小児患者にアシクロビル200mgを単回経口投与した場合、6歳以上では体内薬物動態は成人とほぼ同等であった。新生児及び月齢の低い乳児では、腎機能が未熟なため、血漿中濃度の上昇、消失半減期の若干の延長が認められた（外国人データ）。小児骨髄移植患者においても他の患者と同等の吸収が認められたが、クレアチニンクリアランス値が40～60mL/min/1.48m<Sup>2</Sup>の一部の患者では2.25μg/mL以上の血清中濃度を示した。<ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja"><Italic>In vitro</Italic>において、アシクロビルは、OAT1、OAT2、MATE1及びMATE2-Kの基質であった。<ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" /><HeaderRef ref="HDR_Interactions" /></Lang>
+      </Detail>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Header modified="今回">
+            <Lang xml:lang="ja">〈単純疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyAndSafety_1" heading="free">
+              <Header modified="今回">
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">成人を対象としたプラセボ対照二重盲検比較試験においてアシクロビルの有用性が認められた。<ReferenceBookRef ref="DOC_21" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header modified="今回">
+            <Lang xml:lang="ja">〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_2" heading="free">
+              <Header modified="今回">
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <OrderedList numberContinued="false">
+                <Item id="HDR_EfficacyAndSafety_3" heading="free">
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">成人及び小児を対象とした同種骨髄移植患者におけるプラセボ対照二重盲検比較試験では、単純ヘルペスウイルス感染症の発症率は、アシクロビル投与群0%（0/28例）、プラセボ投与群24.1%（7/29例）と有意に抑制された。<ReferenceBookRef ref="DOC_22" /></Lang>
+                  </Detail>
+                </Item>
+                <Item id="HDR_EfficacyAndSafety_4" heading="free">
+                  <Detail modified="今回">
+                    <Lang xml:lang="ja">小児における投与量は、1回200mg、1日3～5回であった。<ReferenceBookRef ref="DOC_16" /></Lang>
+                  </Detail>
+                </Item>
+              </OrderedList>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header modified="今回">
+            <Lang xml:lang="ja">〈帯状疱疹〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_5" heading="free">
+              <Header modified="今回">
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">成人を対象としたプラセボ対照二重盲検比較試験においてアシクロビルの有用性が認められ、アシクロビル群での主な副作用は嘔吐4.6%（4/87例）及び嘔気2.3%（2/87例）であった。<ReferenceBookRef ref="DOC_23" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+        <Item>
+          <Header modified="今回">
+            <Lang xml:lang="ja">〈水痘〉</Lang>
+          </Header>
+          <OrderedList numberContinued="true">
+            <Item id="HDR_EfficacyAndSafety_6" heading="free">
+              <Header modified="今回">
+                <Lang xml:lang="ja">国内臨床試験</Lang>
+              </Header>
+              <Detail modified="今回">
+                <Lang xml:lang="ja">第Ⅱ相及び既存療法を対照とした第Ⅲ相試験において、1ヵ月～12歳7ヵ月の水痘患者に対する有効率は、90.8%（69/76例）であり、既存療法に対するアシクロビル顆粒の有用性が認められた。<ReferenceBookRef ref="DOC_24" /></Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </SimpleList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail modified="今回">
+        <Lang xml:lang="ja">アシクロビルは単純ヘルペスウイルスあるいは水痘・帯状疱疹ウイルスが感染した細胞内に入ると、ウイルス性チミジンキナーゼにより一リン酸化された後、細胞性キナーゼによりリン酸化され、アシクロビル三リン酸（ACV-TP）となる。ACV-TPは正常基質であるdGTPと競合してウイルスDNAポリメラーゼによりウイルスDNAの3’末端に取り込まれると、ウイルスDNA鎖の伸長を停止させ、ウイルスDNAの複製を阻害する。<ReferenceBookRef ref="DOC_25" /><Sup>,</Sup><ReferenceBookRef ref="DOC_26" /><Sup>,</Sup><ReferenceBookRef ref="DOC_27" /><Sup>,</Sup><ReferenceBookRef ref="DOC_28" /><Sup>,</Sup><ReferenceBookRef ref="DOC_29" /><Sup>,</Sup><ReferenceBookRef ref="DOC_30" /><?enter?>アシクロビルリン酸化の第一段階である一リン酸化は感染細胞内に存在するウイルス性チミジンキナーゼによるため、ウイルス非感染細胞に対する障害性は低いものと考えられる。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header modified="今回">
+        <Lang xml:lang="ja">抗ウイルス作用</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_1" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">単純ヘルペスウイルスに対する作用</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">アシクロビルは、単純ヘルペスウイルス1型及び2型の<Italic>in vitro</Italic>における増殖を抑制し、IC<Sub>50</Sub>はそれぞれ0.01～1.25μg/mL及び0.01～3.20μg/mLであった。また、モルモットの膣内に単純ヘルペスウイルス2型を接種して性器ヘルペス感染症を発生させ、接種後1ないし2日目から5日間、アシクロビルを経口投与（125mg/kg×2/day）した実験で、病巣スコアは対照群に比し有意に低下した。<ReferenceBookRef ref="DOC_31" /><Sup>,</Sup><ReferenceBookRef ref="DOC_32" /><Sup>,</Sup><ReferenceBookRef ref="DOC_33" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_EfficacyPharmacology_2" heading="free">
+          <Header modified="今回">
+            <Lang xml:lang="ja">水痘・帯状疱疹ウイルスに対する作用</Lang>
+          </Header>
+          <Detail modified="今回">
+            <Lang xml:lang="ja">アシクロビルは、水痘・帯状疱疹ウイルスの<Italic>in vitro</Italic>における増殖を抑制し、IC<Sub>50</Sub>は0.17～7.76μg/mLであった。<ReferenceBookRef ref="DOC_25" /><Sup>,</Sup><ReferenceBookRef ref="DOC_34" /><Sup>,</Sup><ReferenceBookRef ref="DOC_35" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">アシクロビル（Aciclovir）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">2-Amino-9-[(2-hydroxyethoxy)methyl]-1,9-dihydro-6<Italic>H</Italic>-purin-6-one</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>8</Sub>H<Sub>11</Sub>N<Sub>5</Sub>O<Sub>3</Sub></Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">225.20</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の結晶性の粉末である。水に溶けにくく、エタノール(99.5)に極めて溶けにくい。0.1mol/L塩酸試液又は希水酸化ナトリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Detail>
+          <Lang xml:lang="ja"><InlineGraphic gfname="480235_6250002D1199_1_09_fig02.gif" scale="100" /></Lang>
+        </Detail>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">0.5g×50包［分包］</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">2g×35包［分包］</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">100g［バラ］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01" modified="今回">
+      <Lang xml:lang="ja">Stahlmann R,et al.：Infection．1987；15：261-262</Lang>
+    </Reference>
+    <Reference id="DOC_02" modified="今回">
+      <Lang xml:lang="ja">Laskin OL,et al.：Antimicrob Agents Chemother．1982；21：804-807</Lang>
+    </Reference>
+    <Reference id="DOC_03" modified="今回">
+      <Lang xml:lang="ja">De Bony F,et al.：Antimicrob Agents Chemother．2002；46：458-463</Lang>
+    </Reference>
+    <Reference id="DOC_04" modified="今回">
+      <Lang xml:lang="ja">Bullingham RES,et al.：Clin Pharmacokinet．1998；34：429-455</Lang>
+    </Reference>
+    <Reference id="DOC_05" modified="今回">
+      <Lang xml:lang="ja">Maeda Y,et al.：Biol Pharm Bull．1996；19：1591-1595</Lang>
+    </Reference>
+    <Reference id="DOC_06" modified="今回">
+      <Lang xml:lang="ja">笹 征史ほか：臨床医薬．1990；6：427-439</Lang>
+    </Reference>
+    <Reference id="DOC_07" modified="今回">
+      <Lang xml:lang="ja">笹 征史ほか：臨床薬理．1987；18：523-536</Lang>
+    </Reference>
+    <Reference id="DOC_08" modified="今回">
+      <Lang xml:lang="ja">矢ヶ崎喜三郎：診療と新薬．2001；38(7)：628-630</Lang>
+    </Reference>
+    <Reference id="DOC_09" modified="今回">
+      <Lang xml:lang="ja">Perry CM,et al.：Drugs．1996；52：754-772</Lang>
+    </Reference>
+    <Reference id="DOC_10" modified="今回">
+      <Lang xml:lang="ja">de Miranda P,et al.：J Antimicrob Chemother．1983；12(suppl.B)：29-37</Lang>
+    </Reference>
+    <Reference id="DOC_11" modified="今回">
+      <Lang xml:lang="ja">Van Dyke RB,et al.：Am J Med．1982；73(1A)：172-175</Lang>
+    </Reference>
+    <Reference id="DOC_12" modified="今回">
+      <Lang xml:lang="ja">Lau RJ,et al.：Obstet Gynecol．1987；69：468-471</Lang>
+    </Reference>
+    <Reference id="DOC_13" modified="今回">
+      <Lang xml:lang="ja">Laskin OL,et al.：Am J Med．1982；73(1A)：197-201</Lang>
+    </Reference>
+    <Reference id="DOC_14" modified="今回">
+      <Lang xml:lang="ja">南谷幹夫ほか：小児科臨床．1987；40：3153-3162</Lang>
+    </Reference>
+    <Reference id="DOC_15" modified="今回">
+      <Lang xml:lang="ja">Sullender WM,et al.：Antimicrob Agents Chemother．1987；31：1722-1726</Lang>
+    </Reference>
+    <Reference id="DOC_16" modified="今回">
+      <Lang xml:lang="ja">矢部みはるほか：臨床とウイルス．1987；15：397-401</Lang>
+    </Reference>
+    <Reference id="DOC_17" modified="今回">
+      <Lang xml:lang="ja">Cheng Y,et al.：Drug Metab Dispos．2012；40：617-624</Lang>
+    </Reference>
+    <Reference id="DOC_18" modified="今回">
+      <Lang xml:lang="ja">Takeda M,et al.：J Pharmacol Exp Ther．2002；300：918-924</Lang>
+    </Reference>
+    <Reference id="DOC_19" modified="今回">
+      <Lang xml:lang="ja">Nies AT,et al.：Expert Opin Drug Metab Toxicol．2012；8：1565-1577</Lang>
+    </Reference>
+    <Reference id="DOC_20" modified="今回">
+      <Lang xml:lang="ja">Tanihara Y,et al.：Biochem Pharmacol．2007；74：359-371</Lang>
+    </Reference>
+    <Reference id="DOC_21" modified="今回">
+      <Lang xml:lang="ja">新村眞人ほか：臨床とウイルス．1988；16：73-84</Lang>
+    </Reference>
+    <Reference id="DOC_22" modified="今回">
+      <Lang xml:lang="ja">正岡 徹ほか：臨床とウイルス．1987；15：255-264</Lang>
+    </Reference>
+    <Reference id="DOC_23" modified="今回">
+      <Lang xml:lang="ja">新村眞人ほか：臨床とウイルス．1990；18：464-473</Lang>
+    </Reference>
+    <Reference id="DOC_24" modified="今回">
+      <Lang xml:lang="ja">西村昂三ほか：小児科臨床．1993；46：409-424</Lang>
+    </Reference>
+    <Reference id="DOC_25" modified="今回">
+      <Lang xml:lang="ja">Biron KK,et al.：Antimicrob Agents Chemother．1980；18：443-447</Lang>
+    </Reference>
+    <Reference id="DOC_26" modified="今回">
+      <Lang xml:lang="ja">Biron KK,et al.：Herpesvirus NY,NY：Alan R Liss,Inc．1984：677-685</Lang>
+    </Reference>
+    <Reference id="DOC_27" modified="今回">
+      <Lang xml:lang="ja">Furman PA,et al.：J Virol．1979；32：72-77</Lang>
+    </Reference>
+    <Reference id="DOC_28" modified="今回">
+      <Lang xml:lang="ja">Furman PA,et al.：Antimicrob Agents Chemother．1981；20：518-524</Lang>
+    </Reference>
+    <Reference id="DOC_29" modified="今回">
+      <Lang xml:lang="ja">St Clair MH,et al.：Antimicrob Agents Chemother．1980；18：741-745</Lang>
+    </Reference>
+    <Reference id="DOC_30" modified="今回">
+      <Lang xml:lang="ja">Miller WH,et al.：J Biol Chem．1980；255：7204-7207</Lang>
+    </Reference>
+    <Reference id="DOC_31" modified="今回">
+      <Lang xml:lang="ja">Al-Hasani AM,et al.：J Antimicrob Chemother．1986；18(Suppl.B)：113-119</Lang>
+    </Reference>
+    <Reference id="DOC_32" modified="今回">
+      <Lang xml:lang="ja">McLaren C,et al.：Am J Med．1982；73(1A)：376-379</Lang>
+    </Reference>
+    <Reference id="DOC_33" modified="今回">
+      <Lang xml:lang="ja">Kern ER,et al.：Am J Med．1982；73(1A)：100-108</Lang>
+    </Reference>
+    <Reference id="DOC_34" modified="今回">
+      <Lang xml:lang="ja">武藤茂生ほか：小児科臨床．1983；36：2785-2790</Lang>
+    </Reference>
+    <Reference id="DOC_35" modified="今回">
+      <Lang xml:lang="ja">Machida H：Antimicrob Agents Chemother．1986；29：524-526</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">東和薬品株式会社 学術部DIセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒570-0081 大阪府守口市日吉町2丁目5番15号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 0120-108-932 FAX 06-7177-7379</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">東和薬品株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪府門真市新橋町2番11号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

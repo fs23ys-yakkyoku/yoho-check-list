@@ -1,0 +1,1122 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>6132005E1020_3_03</PackageInsertNo>
+  <CompanyIdentifier>672173</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-04</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>876132</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">持続性経口用セフェム系抗生物質製剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">L−ケフラール顆粒</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>6132005E1020</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>L-Kefral Granules</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>16300EMZ02013</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>1988-11</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">2年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">セファクロル複合顆粒</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>12</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">セファクロル</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications id="HDR_ContraIndications" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者<HeaderRef ref="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" /></Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1包（0.75g）中、日局セファクロル375mg（力価）を含有する。<?enter?>　胃溶性粒：セファクロル150mg（力価）<?enter?>　腸溶性粒：セファクロル225mg（力価）</Lang>
+              </ActiveIngredientName>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、トウモロコシデンプン、低置換度ヒドロキシプロピルセルロース、メチルセルロース、β-カロテン、流動パラフィン、アラビアゴム、プロピレングリコール、リン酸、アスコルビン酸、ヒプロメロース酢酸エステルコハク酸エステル、タルク、クエン酸トリエチル、ソルビタンセスキオレイン酸エステル、含水二酸化ケイ素</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">わずかに特異なにおいのある淡黄白色～淡黄褐色の顆粒の混合物である。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応菌種〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">本剤に感性のブドウ球菌属、レンサ球菌属（肺炎球菌を除く）、大腸菌、クレブシエラ属、インフルエンザ菌</Lang>
+        </Detail>
+      </Item>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈適応症〉</Lang>
+        </Header>
+        <UnorderedList>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">咽頭・喉頭炎、扁桃炎、急性気管支炎、慢性呼吸器病変の二次感染</Lang>
+            </Detail>
+          </Item>
+          <Item>
+            <Detail>
+              <Lang xml:lang="ja">中耳炎</Lang>
+            </Detail>
+          </Item>
+        </UnorderedList>
+      </Item>
+    </SimpleList>
+  </IndicationsOrEfficacy>
+  <!--５.効能又は効果に関連する注意-->
+  <EfficacyRelatedPrecautions wordingPatternOfEfficacyRelatedPrecautions="1" id="HDR_EfficacyRelatedPrecautions" heading="fixing">
+    <SimpleList>
+      <Item>
+        <Header>
+          <Lang xml:lang="ja">〈咽頭・喉頭炎、扁桃炎、急性気管支炎、中耳炎〉</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">「抗微生物薬適正使用の手引き」<ReferenceBookRef ref="DOC_01" />を参照し、抗菌薬投与の必要性を判断した上で、本剤の投与が適切と判断される場合に投与すること。</Lang>
+        </Detail>
+      </Item>
+    </SimpleList>
+  </EfficacyRelatedPrecautions>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人及び体重20kg以上の小児には、セファクロルとして1日750mg（力価）（本剤2包）を2回に分割して、朝、夕食後に経口投与する。<?enter?>重症の場合や分離菌の感受性が比較的低い症例には、セファクロルとして1日1500mg（力価）（本剤4包）を2回に分割して、朝、夕食後に経口投与する。<?enter?>なお、年齢、体重、症状等に応じ適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions id="HDR_ImportantPrecautions" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_ImportantPrecautions_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">ショックがあらわれるおそれがあるので、十分な問診を行うこと。<HeaderRef ref="HDR_SeriousAdverse_1" /></Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤の使用にあたっては、耐性菌の発現等を防ぐため、原則として感受性を確認し、疾病の治療上必要な最小限の期間の投与にとどめること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_ImportantPrecautions_3" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">急性腎障害等の重篤な腎障害があらわれることがあるので、定期的に腎機能検査を行うなど観察を十分に行うこと。<HeaderRef ref="HDR_SeriousAdverse_2" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">セフェム系抗生物質に対し過敏症の既往歴のある患者（ただし、本剤に対し過敏症の既往歴のある患者には投与しないこと）</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">治療上やむを得ないと判断される場合を除き、投与しない。<HeaderRef ref="HDR_ContraIndications" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_4" heading="free">
+          <Header>
+            <Lang xml:lang="ja">ペニシリン系抗生物質に対し過敏症の既往歴のある患者</Lang>
+          </Header>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_2" heading="free">
+          <Header>
+            <Lang xml:lang="ja">本人又は両親、兄弟に気管支喘息、発疹、蕁麻疹等のアレルギー症状を起こしやすい体質を有する患者</Lang>
+          </Header>
+        </Item>
+        <Item id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_3" heading="free">
+          <Header>
+            <Lang xml:lang="ja">経口摂取の不良な患者又は非経口栄養の患者、全身状態の悪い患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">観察を十分に行うこと。ビタミンK欠乏症状があらわれることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment id="HDR_PatientsWithRenalImpairment" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PatientsWithRenalImpairment_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">高度の腎障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与量を減らすか、投与間隔をあけて使用すること。血中濃度が持続する。<HeaderRef ref="HDR_SpecificPopulation_1" /></Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant id="HDR_UseInPregnant" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing id="HDR_UseInNursing" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。ヒト母乳中へ移行することが報告されている。<HeaderRef ref="HDR_Distribution_2" /></Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly id="HDR_UseInTheElderly" heading="fixing">
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">次の点に注意し、用量並びに投与間隔に留意するなど患者の状態を観察しながら慎重に投与すること。</Lang>
+          </Detail>
+          <UnorderedList>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">生理機能が低下していることが多く副作用が発現しやすい。</Lang>
+              </Detail>
+            </Item>
+            <Item>
+              <Detail>
+                <Lang xml:lang="ja">ビタミンK欠乏による出血傾向があらわれることがある。</Lang>
+              </Detail>
+            </Item>
+          </UnorderedList>
+        </Item>
+      </SimpleList>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item id="HDR_SeriousAdverse_1" heading="free">
+            <Header>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（いずれも0.1％未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">ショック、アナフィラキシー（呼吸困難、喘鳴、全身潮紅、浮腫等）を起こすことがある。<HeaderRef ref="HDR_ImportantPrecautions_1" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_2" heading="free">
+            <Header>
+              <Lang xml:lang="ja">急性腎障害（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">急性腎障害等の重篤な腎障害があらわれることがある。<HeaderRef ref="HDR_ImportantPrecautions_3" /></Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_3" heading="free">
+            <Header>
+              <Lang xml:lang="ja">汎血球減少、無顆粒球症、血小板減少（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverse_4" heading="free">
+            <Header>
+              <Lang xml:lang="ja">偽膜性大腸炎（0.1％未満）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">偽膜性大腸炎等の血便を伴う重篤な大腸炎があらわれることがある。腹痛、頻回の下痢があらわれた場合には、直ちに投与を中止するなど適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_5" heading="free">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item id="HDR_SeriousAdverse_6" heading="free">
+            <Header>
+              <Lang xml:lang="ja">間質性肺炎、PIE症候群（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">発熱、咳嗽、呼吸困難、胸部X線異常、好酸球増多等を伴う間質性肺炎、PIE症候群等があらわれることがあるので、このような症状があらわれた場合には投与を中止し、副腎皮質ホルモン剤の投与等の適切な処置を行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_7" heading="free">
+            <Header>
+              <Lang xml:lang="ja">肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">AST、ALT、Al-Pの著しい上昇等を伴う肝機能障害、黄疸があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+          <Item id="HDR_SeriousAdverse_8" heading="free">
+            <Header>
+              <Lang xml:lang="ja">溶血性貧血</Lang>
+            </Header>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="17.26%" />
+            <Col width="23.98%" />
+            <Col width="33.4%" />
+            <Col width="25.34%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">血液</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">腎臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">菌交代症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">ビタミン欠乏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE8">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">0.1％未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">発疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹、紅斑、そう痒、発熱等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">リンパ腺腫脹、関節痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">顆粒球減少、貧血（赤血球減少、ヘモグロビン減少、ヘマトクリット減少）、血小板減少、好酸球増多等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">AST上昇、ALT上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">Al-P上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">黄疸</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">BUN上昇、血清クレアチニン上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心、下痢、腹痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">嘔吐、胃不快感、胸やけ、食欲不振等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">口内炎、カンジダ症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ3">
+              <Detail>
+                <Lang xml:lang="ja">ビタミンK欠乏症状（低プロトロンビン血症、出血傾向等）、ビタミンB群欠乏症状（舌炎、口内炎、食欲不振、神経炎等）</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE8" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、めまい等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１２.臨床検査結果に及ぼす影響-->
+  <InfluenceOnLaboratoryValues id="HDR_InfluenceOnLaboratoryValues" heading="fixing">
+    <OrderedList numberContinued="false">
+      <Item id="HDR_InfluenceOnLaboratoryValues_1" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">テステープ反応を除くベネディクト試薬、フェーリング試薬による尿糖検査では偽陽性を呈することがあるので注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item id="HDR_InfluenceOnLaboratoryValues_2" heading="free">
+        <Detail>
+          <Lang xml:lang="ja">直接クームス試験陽性を呈することがあるので注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfluenceOnLaboratoryValues>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤調製時の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">原則としてSP包装のまま調剤すること。SP包装を開封して調剤すると2種類の顆粒が偏析を起こし、混合比率が変化することがあるので注意すること。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_PrecautionsForApplication_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_2_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">かまずに服用するように注意すること。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_PrecautionsForApplication_OtherInformation_2_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">制酸剤を配合したり、同時に服用すると、本剤の腸溶性が損なわれるおそれがあるので避けることが望ましい。やむを得ず併用するときは十分に服用間隔をあけること。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">単回投与</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人に、セファクロル複合顆粒375mg（力価）を食後単回経口投与したときの血漿中濃度及び薬物動態パラメータを図16-1及び表16-1に示す<ReferenceBookRef ref="DOC_02" />。L-ケフラールは、溶出pHの異なる2種のセファクロル顆粒を配合することで、血中セファクロル濃度を速く高めるとともに長く維持することができる持続性製剤である。</Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="672173_6132005E1020_fig01.gif" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">図16-1 経口投与時の血漿中濃度</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表16-1 薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="32.56%" />
+              <Col width="9.21%" />
+              <Col width="18.75%" />
+              <Col width="13.81%" />
+              <Col width="25.65%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">投与量<?enter?>［mg（力価）］</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">n</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-10</Sub><?enter?>（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">375</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">12</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">2.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">10.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（測定法：bioassay）（mean）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </BloodLevel>
+    <!--１６.３ 分布-->
+    <Distribution id="HDR_Distribution" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_Distribution_1" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">経口投与後、喀痰中に移行が認められた<ReferenceBookRef ref="DOC_03" />。</Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_2" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">乳汁中に移行が認められた<ReferenceBookRef ref="DOC_04" />。（セファクロル通常製剤でのデータ）<HeaderRef ref="HDR_UseInNursing" /></Lang>
+          </Detail>
+        </Item>
+        <Item id="HDR_Distribution_3" heading="free">
+          <Detail>
+            <Lang xml:lang="ja">血漿蛋白結合率：限外ろ過法にて測定されたセファクロルの血漿蛋白結合率は23.1％であった<ReferenceBookRef ref="DOC_05" />。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </Distribution>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラット、マウス、ウサギ、イヌにセファクロルを経口投与後、大部分が未変化体のまま尿中に排泄され、主要代謝物は尿中に認められなかった<ReferenceBookRef ref="DOC_05" />。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.５ 排泄-->
+    <Excretion id="HDR_Excretion" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">主として腎より排泄され、健康成人12例に375mg（力価）食後単回経口投与後12時間の尿中回収率は約56％であった<ReferenceBookRef ref="DOC_02" />。</Lang>
+      </Detail>
+    </Excretion>
+    <!--１６.６ 特定の背景を有する患者-->
+    <SpecificPopulation id="HDR_SpecificPopulation" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_SpecificPopulation_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">腎機能障害患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">セファクロル複合顆粒375mg（力価）を食後単回経口投与したとき、障害の程度に応じてCmaxが高値を示した。また、血中からの消失が遅延していた<ReferenceBookRef ref="DOC_06" />。<HeaderRef ref="HDR_PatientsWithRenalImpairment_1" /></Lang>
+          </Detail>
+          <Graphic>
+            <GraphicBody gfname="672173_6132005E1020_fig02.gif" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">図16-2 経口投与時の血中濃度</Lang>
+            </GraphicCaption>
+          </Graphic>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表16-2 薬物動態パラメータ</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="6.38%" />
+              <Col width="14.57%" />
+              <Col width="6.38%" />
+              <Col width="9.56%" />
+              <Col width="12.97%" />
+              <Col width="11.39%" />
+              <Col width="9.78%" />
+              <Col width="19.36%" />
+              <Col width="9.56%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">記号</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">腎機能</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">n</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">年齢<?enter?>（歳）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Ccr<?enter?>（mL/min）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（μg/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-12</Sub><?enter?>（μg・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">〇</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">高度障害</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">6</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">52</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">6.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">10.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">5.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">61.0<Sup>注1</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3.0<Sup>注2</Sup></Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">●</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">中等度障害</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">79</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">29.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">7.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">2.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">36.2</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">2.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">△</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">正常</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">3</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">64</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">74.8</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">4.1</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">1.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">11.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">注1：0～8時間<?enter?>注2：0～6時間<?enter?>（測定法：bioassay）（mean）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </SpecificPopulation>
+  </Pharmacokinetics>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyAndSafety_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">一般臨床試験</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">有効性評価対象例は456例（カプセル<Sup>※</Sup>投与例を含む）であり、有効率は76.5％（349例）であった<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /><Sup>,</Sup><ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" /><Sup>,</Sup><ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" />。（※L-ケフラールカプセルは販売中止）<?enter?>臨床成績を表17-1に示す。</Lang>
+          </Detail>
+          <TblBlock>
+            <TblCaption align="top">
+              <Lang xml:lang="ja">表17-1 臨床成績</Lang>
+            </TblCaption>
+            <WidthDefinition totalWidth="100%">
+              <Col width="39.72%" />
+              <Col width="34.72%" />
+              <Col width="25.55%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">疾患名</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">有効例数/有効性評価対象例数</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">有効率（％）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="left" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">深在性皮膚感染症<?enter?>リンパ管・リンパ節炎<?enter?>慢性膿皮症<?enter?>咽頭・喉頭炎<?enter?>扁桃炎<?enter?>急性気管支炎<?enter?>慢性呼吸器病変の二次感染<?enter?>中耳炎</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">26/36<?enter?>0/1<?enter?>36/42<?enter?>13/17<?enter?>84/88<?enter?>66/82<?enter?>92/121<?enter?>32/69</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="top">
+                  <Detail>
+                    <Lang xml:lang="ja">72.2<?enter?>－<?enter?>85.7<?enter?>76.5<?enter?>95.5<?enter?>80.5<?enter?>76.0<?enter?>46.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+          </TblBlock>
+        </Item>
+      </OrderedList>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">細菌の細胞壁合成を阻害することにより抗菌作用を発揮し、作用は殺菌的である。セファレキシンより低濃度・短時間で殺菌に至らしめる<ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗菌作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">セファクロルは、試験管内で好気性グラム陽性菌のブドウ球菌属、レンサ球菌属（肺炎球菌を除く）、グラム陰性菌の大腸菌、クレブシエラ属、インフルエンザ菌に対して抗菌力を示す。リケッチア属、クラミジア属、マイコプラズマ属、ウイルス、真菌及び原虫には増殖阻止効果を示さない。細菌の産生する不活化酵素セファロスポリナーゼに対して、試験管内で安定性を示す<ReferenceBookRef ref="DOC_18" /><Sup>,</Sup><ReferenceBookRef ref="DOC_19" /><Sup>,</Sup><ReferenceBookRef ref="DOC_20" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">セファクロル（Cefaclor）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">（6<Italic>R</Italic>,7<Italic>R</Italic>）-7-［（2<Italic>R</Italic>）-2-Amino-2-phenylacetylamino］-3-chloro-8-oxo-5-thia-1-azabicyclo［4.2.0］oct-2-ene-2-carboxylic acid</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>15</Sub>H<Sub>14</Sub>ClN<Sub>3</Sub>O<Sub>4</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">367.81</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～黄白色の結晶性の粉末である。<?enter?>水又はメタノールに溶けにくく、<Italic>N</Italic>,<Italic>N</Italic>-ジメチルホルムアミド又はエタノール（99.5）にほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="672173_6132005E1020_fig03.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">約199℃（分解）</Lang>
+        </Detail>
+      </MeltingPoint>
+      <PartitionCoefficient>
+        <Detail>
+          <Lang xml:lang="ja">0.017［pH7.4、1-オクタノール/緩衝液］</Lang>
+        </Detail>
+      </PartitionCoefficient>
+      <OtherInformation heading="free">
+        <Header>
+          <Lang xml:lang="ja">略号</Lang>
+        </Header>
+        <Detail>
+          <Lang xml:lang="ja">CCL</Lang>
+        </Detail>
+      </OtherInformation>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２０.取扱い上の注意-->
+  <PrecautionsForHandling id="HDR_PrecautionsForHandling" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">外箱開封後は遮光して保存すること。</Lang>
+    </Detail>
+  </PrecautionsForHandling>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100包［0.75g（SP）×100］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">厚生労働省健康局結核感染症課編：抗微生物薬適正使用の手引き</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">大友正明, 他：Jpn. J. Antibiot. 1985；38（3）：822-833</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">大泉耕太郎, 他：最新医学. 1985；40（8）：1747-1757</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">高瀬善次郎, 他：Chemotherapy. 1979；27（S-7）：666-672</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">吉田正, 他：Chemotherapy. 1979；27（S-7）：105-115</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">荒川創一, 他：基礎と臨床. 1992. 26（13）：5147-5155</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">小田切繁樹, 他：Jpn. J. Antibiot. 1988；41（9）：1325-1333</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">谷本晋一, 他：Jpn. J. Antibiot. 1988；41（9）：1319-1324</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">平賀洋明, 他：Jpn. J. Antibiot. 1988；41（9）：1304-1308</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">林泉, 他：Jpn. J. Antibiot. 1988；41（9）：1313-1318</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">青沼清一, 他：Jpn. J. Antibiot. 1988；41（9）：1309-1312</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">高木健三, 他：共和薬品工業社内資料（S6472（持続性顆粒製剤）の呼吸器感染症に対する臨床的検討）. 1987</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">藤本幹夫, 他：共和薬品工業社内資料（S6472（持続性L-ケフラール顆粒）の臨床的検討）. 1987</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">藤本幹夫, 他：Jpn. J. Antibiot. 1985；38（3）：849-857</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">由良二郎, 他：Jpn. J. Antibiot. 1985；38（3）：859-868</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">守殿貞夫, 他：Jpn. J. Antibiot. 1985；38（3）：869-904</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">馬場駿吉, 他：Jpn. J. Antibiot. 1985；38（7）：1750-1760</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">吉田正, 他：Chemotherapy. 1979；27（S-7）：71-97</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">加藤博, 他：Chemotherapy. 1979；27（S-7）：150-157</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">五島瑳智子, 他：Chemotherapy. 1979；27（S-7）：1-13</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">共和薬品工業株式会社　お問い合わせ窓口</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒530-0005 大阪市北区中之島3-2-4</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">
+            <InlineGraphic gfname="672173_6132005E1020_fig04.gif" />　0120-041-189<?enter?>FAX 06-6121-2858</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">共和薬品工業株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">大阪市北区中之島3-2-4</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns xmlKind="Packins" version="1.0" drugType="Medicine" referenceOfPrecautionsForUse="1214001-S0001" referenceOfPrecautionsForHandling="1214001-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>1214001S1062_1_02</PackageInsertNo>
+  <CompanyIdentifier>530113</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-12</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>871214</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">経口表面麻酔剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">リドカイン塩酸塩ビスカス2％「日新」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>1214001S1062</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Lidocaine Hydrochloride Viscous 2% “NISSIN”</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>りどかいんえんさんえんびすかす2％「にっしん」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22600AMX00824000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2001-07</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--カ.規制区分-->
+      <RegulatoryClassification>
+        <RegulatoryClassificationCodeAndNote>
+          <RegulatoryClassificationCode>2</RegulatoryClassificationCode>
+        </RegulatoryClassificationCodeAndNote>
+      </RegulatoryClassification>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">リドカイン塩酸塩水和物</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分又はアミド型局所麻酔薬に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty heading="fixing" id="HDR_CompositionAndProperty">
+    <!--３.１ 組成-->
+    <Composition heading="fixing" id="HDR_Composition">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">1mL中<?enter?>リドカイン塩酸塩</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">20mg</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">カルメロースナトリウム、リン酸二水素カリウム、リン酸水素ナトリウム水和物、パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、サッカリンナトリウム水和物、香料、エタノール、グリセリン、pH調節剤</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property heading="fixing" id="HDR_Property">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <pH>
+              <Lang xml:lang="ja">6.2～6.8</Lang>
+            </pH>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">無色～微黄色澄明な粘性の液で、特異な芳香がある。</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">比重</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">約1.02</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">表面麻酔</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin heading="fixing" id="HDR_InfoDoseAdmin" wordingPatternOfDoseAdmin="1">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">リドカイン塩酸塩として、通常成人では1回100～300mgを1日1～3回経口的に投与する。<?enter?>なお、年齢、麻酔領域、部位、組織、体質により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_1">
+        <Detail>
+          <Lang xml:lang="ja">まれにショックあるいは中毒症状を起こすことがあるので、本剤の投与に際しては、十分な問診により患者の全身状態を把握するとともに、異常が認められた場合に直ちに救急処置のとれるよう、常時準備をしておくこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_2">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与に際し、その副作用を完全に防止する方法はないが、ショックあるいは中毒症状をできるだけ避けるために、以下の点に留意すること。</Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_3">
+            <Detail>
+              <Lang xml:lang="ja">患者の全身状態の観察を十分に行うこと。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_4">
+            <Detail>
+              <Lang xml:lang="ja">麻酔部位に応じ、含嗽に留める等できるだけ必要最少量とすること。特に他のリドカイン製剤と併用する場合には、総リドカイン量を考慮し過量投与とならないよう注意すること。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_5">
+            <Detail>
+              <Lang xml:lang="ja">外傷、びらん、潰瘍又は炎症部位への投与は吸収が速いので注意すること。<HeaderRef ref="HDR_OverDosage" /></Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_6">
+            <Detail>
+              <Lang xml:lang="ja">前投薬や術中に投与した鎮静薬、鎮痛薬等による呼吸抑制が発現することがあるので、これらの薬剤を使用する際は少量より投与し、必要に応じて追加投与することが望ましい。なお、高齢者、小児、全身状態が不良な患者、肥満者、呼吸器疾患を有する患者では特に注意し、異常が認められた際には、適切な処置を行うこと。<HeaderRef ref="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230817152619_8" />,<HeaderRef ref="HDR_PediatricUse" />,<HeaderRef ref="HDR_UseInTheElderly" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230817152619_7">
+        <Detail>
+          <Lang xml:lang="ja">本剤の投与により、誤嚥・口腔内咬傷の危険性を増加させるおそれがあるので注意すること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations heading="fixing" id="HDR_UseInSpecificPopulations">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230817152619_8">
+          <Header>
+            <Lang xml:lang="ja">全身状態が不良な患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">生理機能の低下により麻酔に対する忍容性が低下していることがある。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230817152619_6" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230817152619_9">
+          <Header>
+            <Lang xml:lang="ja">心刺激伝導障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">症状を悪化させることがある。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20230817152619_10">
+          <Header>
+            <Lang xml:lang="ja">重篤な腎機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">中毒症状が発現しやすくなる。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.３ 肝機能障害患者-->
+    <PatientsWithHepaticImpairment heading="fixing" id="HDR_PatientsWithHepaticImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithHepaticImpairment_20230817152619_11">
+          <Header>
+            <Lang xml:lang="ja">重篤な肝機能障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">中毒症状が発現しやすくなる。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithHepaticImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">幼児（特に3歳以下）には、低用量から投与を開始する等、患者の状態を観察しながら慎重に投与すること。麻酔効果の把握が困難なため高用量又は頻回投与されやすく、中毒を起こすことがある。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230817152619_6" /></Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">患者の全身状態の観察を十分に行う等、慎重に投与すること。一般に生理機能の低下により麻酔に対する忍容性が低下している。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230817152619_6" /></Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、主として肝代謝酵素CYP1A2及びCYP3A4で代謝される。</Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30%" />
+            <Col width="35%" />
+            <Col width="35%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クラスIII抗不整脈剤</Lang>
+              </Detail>
+              <SimpleList>
+                <Item>
+                  <Detail>
+                    <Lang xml:lang="ja">アミオダロン等</Lang>
+                  </Detail>
+                </Item>
+              </SimpleList>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">心機能抑制作用が増強するおそれがあるので、心電図検査等によるモニタリングを行うこと。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">作用が増強することが考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents heading="fixing" id="HDR_AdverseEvents">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230817152619_12">
+            <Header>
+              <Lang xml:lang="ja">ショック（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">徐脈、不整脈、血圧低下、呼吸抑制、チアノーゼ、意識障害等を生じ、まれに心停止を来すことがある。また、まれにアナフィラキシーショックを起こしたとの報告がある。</Lang>
+            </Detail>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230817151611_14">
+            <Header>
+              <Lang xml:lang="ja">意識障害、振戦、痙攣（いずれも頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">意識障害、振戦、痙攣等の中毒症状があらわれることがあるので、このような症状があらわれた場合には、直ちに投与を中止し、適切な処置を行うこと。<HeaderRef ref="HDR_OverDosage" /></Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents heading="fixing" id="HDR_OtherAdverseEvents">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="100%">
+            <Col width="30%" />
+            <Col width="48.93px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">中枢神経<Sup>注1）</Sup></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">消化器<Sup>注1）</Sup></Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">眠気、不安、興奮、霧視、眩暈等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">悪心・嘔吐等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">蕁麻疹等の皮膚症状、浮腫等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注1）このような症状があらわれた場合は、ショックあるいは中毒へ移行することがある。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１３.過量投与-->
+  <OverDosage heading="fixing" id="HDR_OverDosage">
+    <SimpleList>
+      <Item>
+        <Detail>
+          <Lang xml:lang="ja">局所麻酔剤の血中濃度の上昇に伴い、中毒が発現する。その症状は、主に中枢神経系及び心血管系の症状としてあらわれる。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230817152619_5" />,<HeaderRef ref="HDR_PMDA_SeriousAdverseEvents_20230817151611_14" /></Lang>
+        </Detail>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_OverDosage_20230817152619_14">
+            <Header>
+              <Lang xml:lang="ja">症状：</Lang>
+            </Header>
+            <OrderedList numberContinued="false">
+              <Item heading="free" id="HDR_PMDA_OverDosage_20230817152619_15">
+                <Header>
+                  <Lang xml:lang="ja">中枢神経系の症状</Lang>
+                </Header>
+                <Detail>
+                  <Lang xml:lang="ja">初期症状として不安、興奮、多弁、口周囲の知覚麻痺、舌のしびれ、ふらつき、聴覚過敏、耳鳴、視覚障害、振戦等があらわれる。症状が進行すると意識消失、全身痙攣があらわれ、これらの症状に伴い低酸素血症、高炭酸ガス血症が生じるおそれがある。より重篤な場合には呼吸停止を来すこともある。</Lang>
+                </Detail>
+              </Item>
+              <Item heading="free" id="HDR_PMDA_OverDosage_20230817152619_16">
+                <Header>
+                  <Lang xml:lang="ja">心血管系の症状</Lang>
+                </Header>
+                <Detail>
+                  <Lang xml:lang="ja">血圧低下、徐脈、心筋収縮力低下、心拍出量低下、刺激伝導系の抑制、心室性頻脈及び心室細動等の心室性不整脈、循環虚脱、心停止等があらわれる。</Lang>
+                </Detail>
+              </Item>
+            </OrderedList>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_OverDosage_20230817152619_17">
+            <Header>
+              <Lang xml:lang="ja">処置</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">振戦や痙攣が著明であれば、ジアゼパム又は超短時間作用型バルビツール酸製剤（チオペンタールナトリウム等）を投与する。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </Item>
+    </SimpleList>
+  </OverDosage>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication heading="fixing" id="HDR_PrecautionsForApplication">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230817152619_18">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230817152619_19">
+          <Detail>
+            <Lang xml:lang="ja">本剤は添付の匙又は注射筒に吸引して使用する。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230817152619_20">
+          <Header>
+            <Lang xml:lang="ja">使用方法</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">○内視鏡検査、その他咽喉頭・食道部の麻酔には、本剤を一気に嚥下することなく徐々に飲み込ませる。<?enter?>○口腔内麻酔には、不必要部の麻酔を避ける目的で嚥下させることなく、口腔内に拡げるだけにとどめさせる。<?enter?>○胃部麻酔を目的とする場合（ダンピング症候群、幽門痙攣等）は、速やかに嚥下させ、コップ半分の水で洗い落とさせる。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230817152619_21">
+      <Header>
+        <Lang xml:lang="ja">薬剤投与後の注意</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤は金属を侵す性質があるので、長時間金属器具（匙等）に接触させないことが望ましい。なお、金属器具を使用した場合は、使用後十分に水洗すること。</Lang>
+      </Detail>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions heading="fixing" id="HDR_OtherPrecautions">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">ポルフィリン症の患者に投与した場合、急性腹症、四肢麻痺、意識障害等の急性症状を誘発するおそれがある。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">リドカインは神経細胞膜のNa<Sup>+</Sup>チャネルを抑制することによって神経の活動電位発生を抑制するという局所麻酔薬共通の作用により、知覚神経の求心性伝導を抑制する<ReferenceBookRef ref="DOC_01" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">生物学的同等性試験</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item id="HDR_EfficacyPharmacology_OtherInformation_1_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">局所（表面）麻酔作用</Lang>
+          </Header>
+          <OrderedList numberContinued="false">
+            <Item id="HDR_EfficacyPharmacology_OtherInformation_1_2" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">リドカイン塩酸塩ビスカス2%「日新」とキシロカインビスカス2%について、モルモットの角膜表面にそれぞれ50μL適用し、刺激毛による刺激に対する瞬目反射反応の有無を測定したところ、生理食塩液及びリドカイン塩酸塩ビスカス2%「日新」の基剤と比較して両製剤とも有意に反応回数を減少させ、同様の表面麻酔作用が認められた。また、統計解析を行った結果、両製剤の効果に有意差は認められず、両製剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+              </Detail>
+            </Item>
+            <Item id="HDR_EfficacyPharmacology_OtherInformation_1_3" heading="free">
+              <Detail>
+                <Lang xml:lang="ja">リドカイン塩酸塩ビスカス2%「日新」とキシロカインビスカス2%について、ラットの肛門括約筋部にそれぞれ100μL擦り込み、刺激毛による刺激に対する肛門括約筋の収縮反射反応の有無を測定したところ、生理食塩液及びリドカイン塩酸塩ビスカス2%「日新」の基剤と比較して両製剤とも有意に反応回数を減少させ、同様の表面麻酔作用が認められた。また、統計解析を行った結果、両製剤の効果に有意差は認められず、両製剤の生物学的同等性が確認された<ReferenceBookRef ref="DOC_02" /> 。</Lang>
+              </Detail>
+            </Item>
+          </OrderedList>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients heading="fixing" id="HDR_PhyschemOfActIngredients">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">リドカイン塩酸塩水和物（Lidocaine Hydrochloride Monohydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">acetamide 2-(diethylamino)-<Italic>N</Italic>-(2,6-dimethylphenyl)monohydrochloride monohydrate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>14</Sub>H<Sub>22</Sub>N<Sub>2</Sub>O・HCl・H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">288.82</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の結晶性の粉末である。においはなく、味はわずかに苦く、舌を麻ひする。水又はエタノール（95）に極めて溶けやすく、クロロホルムに溶けやすく、ジエチルエーテルにほとんど溶けない。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530113_1214001S1062_1_02_fig01.gif" />
+        </Graphic>
+      </StructuralFormula>
+      <MeltingPoint>
+        <Detail>
+          <Lang xml:lang="ja">75～79℃</Lang>
+        </Detail>
+      </MeltingPoint>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">100mL×1本（ガラス瓶）</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature heading="fixing" id="HDR_MainLiterature">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書.東京：廣川書店；2021.C6065-6069</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest heading="fixing" id="HDR_AddresseeOfLiteratureRequest">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日新製薬株式会社　安全管理部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒994-0069　山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 023-655-2131　FAX 023-655-3419<?enter?>E-mail：d-info@yg-nissin.co.jp</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact heading="fixing" id="HDR_NameAddressManufact">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日新製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

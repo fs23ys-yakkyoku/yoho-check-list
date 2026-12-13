@@ -1,0 +1,779 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" referenceOfPrecautionsForUse="4490026-S0002" referenceOfPrecautionsForHandling="4490026-T0002" drugType="Medicine" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>4490026C1188_1_04</PackageInsertNo>
+  <CompanyIdentifier>530113</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2023-11</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>87449</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">ロイコトリエン受容体拮抗剤<?enter?>気管支喘息治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">モンテルカスト細粒4mg「日新」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>4490026C1188</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Montelukast Fine Granules 4mg “NISSIN”</TrademarkName>
+      </TrademarkInEnglish>
+      <BrandNameInHiragana>
+        <NameInHiragana>もんてるかすとさいりゅう4mg「にっしん」</NameInHiragana>
+      </BrandNameInHiragana>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>22900AMX00178000</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2017-06</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">3年</Lang>
+        </ShelfLife>
+      </Storage>
+      <!--キ.基準名-->
+      <StandardName>
+        <StandardNameCategory>
+          <StandardNameCategoryCode>1</StandardNameCategoryCode>
+          <StandardNameDetail>
+            <Lang xml:lang="ja">モンテルカストナトリウム細粒</Lang>
+          </StandardNameDetail>
+        </StandardNameCategory>
+      </StandardName>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">モンテルカストナトリウム</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">本剤の成分に対し過敏症の既往歴のある患者</Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">0.5g中<?enter?>日本薬局方モンテルカストナトリウム</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">4.16mg</Lang>
+              </ValueAndUnit>
+              <ActiveIngredientAdditionalInfo>
+                <ActiveIngredientName>
+                  <Lang xml:lang="ja">モンテルカストとして</Lang>
+                </ActiveIngredientName>
+                <ValueAndUnit>
+                  <Lang xml:lang="ja">4mg</Lang>
+                </ValueAndUnit>
+              </ActiveIngredientAdditionalInfo>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">D-マンニトール、ヒプロメロース、ステアリン酸マグネシウム</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">性状</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の細粒剤</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">気管支喘息</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、1歳以上6歳未満の小児にはモンテルカストとして4mg（本剤1包）を1日1回就寝前に経口投与する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--７.用法及び用量に関連する注意-->
+  <InfoPrecautionsDosage heading="fixing" id="HDR_InfoPrecautionsDosage" wordingPatternOfInfoPrecautionsDosage="1">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_InfoPrecautionsDosage_20230329155214_1">
+        <Detail>
+          <Lang xml:lang="ja">体重、年齢、症状等による用量調節をせず、全量を服用すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_InfoPrecautionsDosage_20230928163541_2">
+        <Detail>
+          <Lang xml:lang="ja">6歳以上の小児に対しては、モンテルカストチュアブル錠5mgを1日1回就寝前に投与すること。<HeaderRef ref="HDR_PMDA_PediatricUse_20230329155214_12" /></Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </InfoPrecautionsDosage>
+  <!--８.重要な基本的注意-->
+  <ImportantPrecautions heading="fixing" id="HDR_ImportantPrecautions">
+    <OrderedList numberContinued="false">
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_3">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、喘息の悪化時ばかりでなく、喘息が良好にコントロールされている場合でも継続して服用するよう、患者、保護者又はそれに代わり得る適切な者に十分説明しておくこと。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_4">
+        <Detail>
+          <Lang xml:lang="ja">本剤は気管支拡張剤、ステロイド剤等と異なり、すでに起こっている喘息発作を緩解する薬剤ではないので、このことは患者、保護者又はそれに代わり得る適切な者に十分説明しておく必要がある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_5">
+        <Detail>
+          <Lang xml:lang="ja">本剤を投与中、大発作をみた場合は、気管支拡張剤あるいはステロイド剤を投与する必要がある。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_6">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与によりステロイド維持量を減量し得た患者で、本剤の投与を中止する場合は、原疾患再発のおそれがあるので注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_7">
+        <Detail>
+          <Lang xml:lang="ja">本剤との因果関係は明らかではないが、うつ病、自殺念慮、自殺及び攻撃的行動を含む精神症状が報告されているので、患者の状態を十分に観察すること。<HeaderRef ref="HDR_InformationBasedOnClinicalUse" /></Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_8">
+        <Detail>
+          <Lang xml:lang="ja">本剤を含めロイコトリエン拮抗剤使用時に好酸球性多発血管炎性肉芽腫症様の血管炎を生じたとの報告がある。これらの症状は、おおむね経口ステロイド剤の減量・中止時に生じている。本剤使用時は、特に好酸球数の推移及びしびれ、四肢脱力、発熱、関節痛、肺の浸潤影等の血管炎症状に注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_9">
+        <Detail>
+          <Lang xml:lang="ja">本剤投与により効果が認められない場合には、漫然と長期にわたり投与しないように注意すること。</Lang>
+        </Detail>
+      </Item>
+      <Item heading="free" id="HDR_PMDA_ImportantPrecautions_20230329155214_10">
+        <Detail>
+          <Lang xml:lang="ja">小児では一般に自覚症状を訴える能力が劣るので、本剤の投与に際しては、保護者等に対し、患者の状態を十分に観察し、異常が認められた場合には速やかに主治医に連絡する等の適切な処置をするように注意を与えること。</Lang>
+        </Detail>
+      </Item>
+    </OrderedList>
+  </ImportantPrecautions>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20230329155214_11">
+          <Header>
+            <Lang xml:lang="ja">長期ステロイド療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">本剤投与によりステロイドの減量をはかる場合は十分な管理下で徐々に行うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">妊婦又は妊娠している可能性のある女性には、治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。海外の市販後において、妊娠中に本剤を服用した患者から出生した新生児に先天性四肢奇形がみられたとの報告がある。これらの妊婦のほとんどは妊娠中、他の喘息治療薬も服用していた。本剤とこれらの事象の因果関係は明らかにされていない。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。動物実験（ラット）で乳汁中への移行が報告されている。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20230329155214_12">
+          <Header>
+            <Lang xml:lang="ja">6歳以上の小児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">
+              <HeaderRef ref="HDR_PMDA_InfoPrecautionsDosage_20230928163541_2" />
+            </Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PediatricUse_20230329155214_13">
+          <Header>
+            <Lang xml:lang="ja">低出生体重児、新生児、1歳未満の乳児</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">国内において、低出生体重児、新生児、1歳未満の乳児を対象とした臨床試験は実施していない。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PediatricUse>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <SummaryOfCombination>
+      <Item heading="free">
+        <Detail>
+          <Lang xml:lang="ja">本剤は、主として薬物代謝酵素チトクロームP450（CYP）3A4で代謝される。<HeaderRef ref="HDR_Metabolism" /></Lang>
+        </Detail>
+      </Item>
+    </SummaryOfCombination>
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col width="32%" />
+            <Col width="32%" />
+            <Col width="36%" />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">フェノバルビタール<?enter?><HeaderRef ref="HDR_DrugAndDrugInteractions_1" /></Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">本剤の作用が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">フェノバルビタールがCYP3A4を誘導し、本剤の代謝が促進される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるので、観察を十分に行い、異常が認められた場合には投与を中止するなど適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.１ 重大な副作用-->
+    <SeriousAdverseEvents id="HDR_SeriousAdverseEvents" heading="fixing">
+      <SeriousAdverse>
+        <OrderedList numberContinued="false">
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230329155214_14">
+            <Header>
+              <Lang xml:lang="ja">アナフィラキシー（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230329155214_15">
+            <Header>
+              <Lang xml:lang="ja">血管浮腫（頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230329155214_16">
+            <Header>
+              <Lang xml:lang="ja">劇症肝炎、肝炎、肝機能障害、黄疸（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230329155214_17">
+            <Header>
+              <Lang xml:lang="ja">中毒性表皮壊死融解症（Toxic Epidermal Necrolysis：TEN）、皮膚粘膜眼症候群（Stevens-Johnson症候群）、多形紅斑（いずれも頻度不明）</Lang>
+            </Header>
+          </Item>
+          <Item heading="free" id="HDR_PMDA_SeriousAdverseEvents_20230329155214_18">
+            <Header>
+              <Lang xml:lang="ja">血小板減少（頻度不明）</Lang>
+            </Header>
+            <Detail>
+              <Lang xml:lang="ja">初期症状として、紫斑、鼻出血、歯肉出血等の出血傾向があらわれることがある。</Lang>
+            </Detail>
+          </Item>
+        </OrderedList>
+      </SeriousAdverse>
+    </SeriousAdverseEvents>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition>
+            <Col width="18%" />
+            <Col width="37%" />
+            <Col width="45%" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">精神神経系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">呼吸器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE4">
+              <Detail>
+                <Lang xml:lang="ja">消化器系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE5">
+              <Detail>
+                <Lang xml:lang="ja">肝臓</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE6">
+              <Detail>
+                <Lang xml:lang="ja">筋骨格系</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE7">
+              <Detail>
+                <Lang xml:lang="ja">その他</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満<CommentRef ref="TBLFN_PMDA_01" /></Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">皮疹</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">そう痒、蕁麻疹、肝臓の好酸球浸潤</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">頭痛、傾眠</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">異夢、易刺激性、情緒不安、痙攣、不眠、幻覚、めまい、感覚異常（しびれ等）、激越、振戦、夢遊症、失見当識、集中力低下、記憶障害、せん妄、強迫性症状</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">肺好酸球増多症</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">下痢、腹痛、胃不快感、嘔気、胸やけ、嘔吐、便秘</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE4" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">消化不良、口内炎</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE5" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">肝機能異常、AST上昇、ALT上昇、Al-P上昇、γ-GTP上昇、総ビリルビン上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE6" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">筋痙攣を含む筋痛、関節痛</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">口渇、尿潜血、血尿、尿糖、浮腫、倦怠感、白血球数増加、尿蛋白、トリグリセリド上昇</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE7" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">出血傾向（鼻出血、紫斑等）、挫傷、動悸、頻尿、発熱、脱力、疲労、脱毛、遺尿</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">
+            <Comment id="TBLFN_PMDA_01">
+              <Lang xml:lang="ja">副作用の頻度は、錠剤、チュアブル錠剤、細粒剤での国内臨床試験の結果を合わせて算出した。</Lang>
+            </Comment>
+          </Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１４.適用上の注意-->
+  <PrecautionsForApplication id="HDR_PrecautionsForApplication" heading="fixing">
+    <OtherInformation heading="free" id="HDR_PMDA_PrecautionsForApplication_20230329155214_19">
+      <Header>
+        <Lang xml:lang="ja">薬剤交付時の注意</Lang>
+      </Header>
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230329155214_20">
+          <Detail>
+            <Lang xml:lang="ja">本剤は、食事の有無にかかわらず投与できる。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230329155214_21">
+          <Detail>
+            <Lang xml:lang="ja">本剤は口に直接入れるか、スプーン1杯程度の柔らかい食物（室温以下）と混ぜて服用することができる。またスプーン1杯（約5mL）の調製ミルク又は母乳（室温以下）と混ぜて服用することもできる。本剤服用後は水などの飲み物を摂取してもよい。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230329155214_22">
+          <Detail>
+            <Lang xml:lang="ja">本剤は光に不安定であるため、服用の準備ができるまで開封せず、開封後直ちに（15分以内に）服用すること。柔らかい食物、調製ミルク又は母乳と混ぜた場合も、放置せずに直ちに（15分以内に）服用すること。</Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PrecautionsForApplication_20230329155214_23">
+          <Detail>
+            <Lang xml:lang="ja">本剤は光に不安定であるため、再分包しないこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </OtherInformation>
+  </PrecautionsForApplication>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">プラセボ対照臨床試験41試験を対象に統合解析を行った結果、本剤投与群9,929例中1例において自殺念慮が認められたのに対して、プラセボ群7,780例において自殺念慮は認められなかった<ReferenceBookRef ref="DOC_01" /> 。<?enter?>また、プラセボ対照臨床試験46試験を対象に統合解析を行った結果、行動変化に関連する事象（不眠、易刺激性等）が、本剤投与群11,673例中319例（2.73%）、プラセボ群8,827例中200例（2.27%）において認められたが、統計学的な有意差は認められなかった<ReferenceBookRef ref="DOC_02" /> 。<HeaderRef ref="HDR_PMDA_ImportantPrecautions_20230329155214_7" /></Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１６.薬物動態-->
+  <Pharmacokinetics id="HDR_Pharmacokinetics" heading="fixing">
+    <!--１６.１ 血中濃度-->
+    <BloodLevel id="HDR_BloodLevel" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_BloodLevel_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">生物学的同等性試験</Lang>
+          </Header>
+        </Item>
+      </OrderedList>
+      <SimpleList>
+        <Item>
+          <Detail>
+            <Lang xml:lang="ja">モンテルカスト細粒4mg「日新」とキプレス細粒4mgを、クロスオーバー法によりそれぞれ1包0.5g（モンテルカストとして4mg）健康成人男子に絶食時単回経口投与して血漿中未変化体濃度を測定し、得られた薬物動態パラメータ（AUC、Cmax）について90%信頼区間法にて統計解析を行った結果、log（0.80）～log（1.25）の範囲内であり、両製剤の生物学的同等性が確認された。</Lang>
+          </Detail>
+        </Item>
+        <Item>
+          <TblBlock>
+            <WidthDefinition totalWidth="100%">
+              <Col width="26.05%" />
+              <Col width="18.38%" />
+              <Col width="19.82%" />
+              <Col width="18.32%" />
+              <Col width="17.32%" />
+            </WidthDefinition>
+            <SimpleTable>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle" rspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja" />
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">判定パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle" cspan="2">
+                  <Detail>
+                    <Lang xml:lang="ja">参考パラメータ</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">AUC<Sub>0-24</Sub><?enter?>（ng・hr/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Cmax<?enter?>（ng/mL）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">Tmax<?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">T<Sub>1/2</Sub><?enter?>（hr）</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">モンテルカスト<?enter?>細粒4mg「日新」</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1546.8±314.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">257.0±39.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.6±0.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.5±0.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+              <SimpTblRow>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">キプレス細粒4mg</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1561.2±352.5</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">239.5±43.9</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">1.7±0.4</Lang>
+                  </Detail>
+                </SimpTblCell>
+                <SimpTblCell align="center" valign="middle">
+                  <Detail>
+                    <Lang xml:lang="ja">4.8±0.7</Lang>
+                  </Detail>
+                </SimpTblCell>
+              </SimpTblRow>
+            </SimpleTable>
+            <SimpTblFoot align="right">
+              <Detail>
+                <Lang xml:lang="ja">（Mean±S.D.，n=20）</Lang>
+              </Detail>
+            </SimpTblFoot>
+          </TblBlock>
+        </Item>
+        <Item>
+          <Graphic>
+            <GraphicBody gfname="530113_4490026C1188_1_04_fig01.gif" />
+            <GraphicCaption>
+              <Lang xml:lang="ja">血漿中濃度並びにAUC、Cmax等のパラメータは、被験者の選択、体液の採取回数・時間等の試験条件によって異なる可能性がある。</Lang>
+            </GraphicCaption>
+          </Graphic>
+        </Item>
+      </SimpleList>
+    </BloodLevel>
+    <!--１６.４ 代謝-->
+    <Metabolism id="HDR_Metabolism" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ヒトにおけるモンテルカストの主要代謝物は側鎖メチル基の水酸化体及びベンジル位メチレン基の水酸化体であった。これら代謝物の生成にはそれぞれチトクロームP450（CYP）の分子種であるCYP2C8/2C9及び3A4が関与しており、CYP2C8がモンテルカストの主要代謝酵素であった。<HeaderRef ref="HDR_Interactions" /><?enter?>更に側鎖メチル基の水酸化体はカルボン酸体まで酸化的代謝を受けることが確認されている。<Italic>In vitro</Italic>試験により治療時の血漿中濃度では、モンテルカストはCYP3A4、2C9、1A2、2A6、2C19又は2D6を阻害しないことが示された<ReferenceBookRef ref="DOC_04" /><Sup>,</Sup><ReferenceBookRef ref="DOC_05" /><Sup>,</Sup><ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" /> 。<?enter?>また、<Italic>in vitro</Italic>試験によりモンテルカストはCYP2C8を阻害することが示されたが、<Italic>in vivo</Italic>においてはモンテルカストは主にCYP2C8で代謝される代表的な薬剤であるロシグリタゾンとの臨床薬物相互作用試験で、CYP2C8を阻害しないことが示された<ReferenceBookRef ref="DOC_09" /> （外国人データ）。したがって、モンテルカストはCYP2C8で代謝される薬剤（パクリタキセル等）の代謝に影響を及ぼさないと考えられる。</Lang>
+      </Detail>
+    </Metabolism>
+    <!--１６.７ 薬物相互作用-->
+    <DrugAndDrugInteractions id="HDR_DrugAndDrugInteractions" heading="fixing">
+      <OrderedList numberContinued="false">
+        <Item id="HDR_DrugAndDrugInteractions_1" heading="free">
+          <Header>
+            <Lang xml:lang="ja">フェノバルビタール</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">健康成人にフェノバルビタール100mg（14日間反復）を経口投与したとき、モンテルカストとして10mg<CommentRef ref="TBLFN_01" /> （単回）を経口投与により併用するとモンテルカストのAUC<Sub>0-∞</Sub>は約40%減少した<ReferenceBookRef ref="DOC_10" /> （外国人データ）。<HeaderRef ref="HDR_PrecautionsForCombinations" /></Lang>
+          </Detail>
+          <Detail>
+            <Lang xml:lang="ja">
+              <Comment id="TBLFN_01">
+                <Lang xml:lang="ja">承認された用法及び用量は、1歳以上6歳未満の小児に1回4mgである。</Lang>
+              </Comment>
+            </Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </DrugAndDrugInteractions>
+  </Pharmacokinetics>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">モンテルカストナトリウムは抗アレルギー薬である。アレルギーのメディエーターの1つであるロイコトリエン（LT）の受容体には、CysLT<Sub>1</Sub>受容体とCysLT<Sub>2</Sub>受容体があるが、モンテルカストナトリウムはCysLT<Sub>1</Sub>受容体遮断薬である<ReferenceBookRef ref="DOC_12" /> 。</Lang>
+      </Detail>
+    </MechanismOfAction>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">モンテルカストナトリウム（Montelukast Sodium）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Monosodium{1-[({(1<Italic>R</Italic>)-1-{3-[(1<Italic>E</Italic>)-2-(7-chloroquinolin-2-yl)ethenyl]phenyl}-3-[2-(2-hydroxypropan-2-yl)phenyl]propyl}sulfanyl)methyl]cyclopropyl}acetate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>35</Sub>H<Sub>35</Sub>ClNNaO<Sub>3</Sub>S</Lang>
+        </Detail>
+      </MolecularFormula>
+      <MolecularWeight>
+        <Detail>
+          <Lang xml:lang="ja">608.17</Lang>
+        </Detail>
+      </MolecularWeight>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色～微黄白色の粉末である。メタノール及びエタノール（99.5）に極めて溶けやすく、水に溶けやすい。吸湿性である。光によって黄色に変化する。結晶多形が認められる。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="530113_4490026C1188_1_04_fig02.gif" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">0.5g×14包［7包/袋×2］<?enter?>0.5g×140包［7包/袋×20］</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">Philip G,et al.J Allergy Clin Immunol.2009；124：691-6.</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">Philip G,et al.J Allergy Clin Immunol.2009；124：699-706.</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">社内資料：生物学的同等性試験</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Filppula AM,et al.Drug Metab Dispos.2011；39：904-11.</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">Karonen T,et al.Br J Clin Pharmacol.2012；73：257-67.</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Karonen T,et al.Clin Pharmacol Ther.2010；88：223-30.</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">Chiba M,et al.Drug Metab Dispos.1997；25：1022-31.</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">
+        <Italic>In vitro</Italic>における代謝（シングレア錠・キプレス錠・シングレアチュアブル錠・キプレスチュアブル錠：2001年6月20日承認、申請資料概要ヘ.2.（3）.4））</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">Friedman E,et al.Clin Pharmacol Ther.2006；79：72.</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">Holland S,et al.Clin Pharmacol Ther.1998；63：231.</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">第十八改正日本薬局方解説書.東京：廣川書店；2021.C5867-5877</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日新製薬株式会社　安全管理部</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒994-0069　山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL 023-655-2131　FAX 023-655-3419<?enter?>E-mail：d-info@yg-nissin.co.jp</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日新製薬株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">山形県天童市清池東二丁目3番1号</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>

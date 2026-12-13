@@ -1,0 +1,781 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PackIns version="1.0" xmlKind="Packins" drugType="Medicine" containedLang="ja" referenceOfPrecautionsForUse="2329008-S0002" referenceOfPrecautionsForHandling="2329008-T0001" xmlns="http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0">
+  <PackageInsertNo>2329008S1130_1_04</PackageInsertNo>
+  <CompanyIdentifier>581120</CompanyIdentifier>
+  <!--ア.作成又は改訂年月-->
+  <DateOfPreparationOrRevision>
+    <PreparationOrRevision id="前回">
+      <YearMonth>2024-03</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第1版</Lang>
+      </Version>
+    </PreparationOrRevision>
+    <PreparationOrRevision id="今回">
+      <YearMonth>2026-02</YearMonth>
+      <Version>
+        <Lang xml:lang="ja">第2版</Lang>
+      </Version>
+    </PreparationOrRevision>
+  </DateOfPreparationOrRevision>
+  <!--イ.日本標準商品分類番号-->
+  <Sccj>
+    <SccjNo>872329</SccjNo>
+  </Sccj>
+  <!--オ.薬効分類名-->
+  <TherapeuticClassification>
+    <Detail>
+      <Lang xml:lang="ja">胃炎・消化性潰瘍治療剤</Lang>
+    </Detail>
+  </TherapeuticClassification>
+  <ApprovalEtc>
+    <DetailBrandName id="BRD_Drug1">
+      <ApprovalBrandName>
+        <Lang xml:lang="ja">スクラルファート内用液10%「NIG」</Lang>
+      </ApprovalBrandName>
+      <BrandCode>
+        <YJCode>2329008S1130</YJCode>
+      </BrandCode>
+      <TrademarkInEnglish>
+        <TrademarkName>Sucralfate Oral Solution</TrademarkName>
+      </TrademarkInEnglish>
+      <!--ウ.承認番号-->
+      <ApprovalAndLicenseNo>
+        <ApprovalNo>30300AMX00326</ApprovalNo>
+      </ApprovalAndLicenseNo>
+      <!--ウ.販売開始年月-->
+      <StartingDateOfMarketing>2021-12</StartingDateOfMarketing>
+      <!--エ.貯法、有効期間-->
+      <Storage>
+        <StorageMethod>
+          <Lang xml:lang="ja">室温保存</Lang>
+        </StorageMethod>
+        <ShelfLife>
+          <Lang xml:lang="ja">36箇月</Lang>
+        </ShelfLife>
+      </Storage>
+    </DetailBrandName>
+  </ApprovalEtc>
+  <!--キ.一般的名称-->
+  <GenericName>
+    <Detail>
+      <Lang xml:lang="ja">スクラルファート水和物液</Lang>
+    </Detail>
+  </GenericName>
+  <!--２.禁忌（次の患者には投与しないこと）-->
+  <ContraIndications heading="fixing" id="HDR_ContraIndications">
+    <Detail>
+      <Lang xml:lang="ja">透析療法を受けている患者<HeaderRef ref="HDR_PMDA_PatientsWithRenalImpairment_20240318102656_2" /></Lang>
+    </Detail>
+  </ContraIndications>
+  <!--３.組成・性状-->
+  <CompositionAndProperty id="HDR_CompositionAndProperty" heading="fixing">
+    <!--３.１ 組成-->
+    <Composition id="HDR_Composition" heading="fixing">
+      <CompositionForBrand ref="BRD_Drug1">
+        <CompositionForConstituentUnits>
+          <CompositionTable>
+            <ContainedAmount>
+              <ActiveIngredientName>
+                <Lang xml:lang="ja">10mL中：<?enter?>スクラルファート水和物<?enter?>（ショ糖硫酸エステルアルミニウム塩）</Lang>
+              </ActiveIngredientName>
+              <ValueAndUnit>
+                <Lang xml:lang="ja">1g</Lang>
+              </ValueAndUnit>
+            </ContainedAmount>
+            <Additives>
+              <ListOfAdditives>
+                <Lang xml:lang="ja">ヒドロキシプロピルスターチ、サッカリンナトリウム水和物、パラオキシ安息香酸ブチル、パラオキシ安息香酸プロピル、エタノール、グリセリン、香料</Lang>
+              </ListOfAdditives>
+            </Additives>
+          </CompositionTable>
+        </CompositionForConstituentUnits>
+      </CompositionForBrand>
+    </Composition>
+    <!--３.２ 製剤の性状-->
+    <Property id="HDR_Property" heading="fixing">
+      <PropertyForBrand ref="BRD_Drug1">
+        <PropertyForConstituentUnits>
+          <PropertyTable>
+            <OtherProperty>
+              <CategoryName>
+                <Lang xml:lang="ja">色・剤形</Lang>
+              </CategoryName>
+              <Content>
+                <ContentDetail>
+                  <Lang xml:lang="ja">白色の懸濁液</Lang>
+                </ContentDetail>
+              </Content>
+            </OtherProperty>
+          </PropertyTable>
+        </PropertyForConstituentUnits>
+      </PropertyForBrand>
+    </Property>
+  </CompositionAndProperty>
+  <!--４.効能又は効果-->
+  <IndicationsOrEfficacy wordingPatternOfIndications="1" id="HDR_IndicationsOrEfficacy" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">○胃・十二指腸潰瘍</Lang>
+    </Detail>
+    <Detail>
+      <Lang xml:lang="ja">○下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善<?enter?>急性胃炎、慢性胃炎の急性増悪期</Lang>
+    </Detail>
+  </IndicationsOrEfficacy>
+  <!--６.用法及び用量-->
+  <InfoDoseAdmin wordingPatternOfDoseAdmin="1" id="HDR_InfoDoseAdmin" heading="fixing">
+    <DoseAdmin>
+      <Detail>
+        <Lang xml:lang="ja">通常、成人1回10mLを1日3回経口投与する。</Lang>
+      </Detail>
+      <Detail>
+        <Lang xml:lang="ja">なお、年齢、症状により適宜増減する。</Lang>
+      </Detail>
+    </DoseAdmin>
+  </InfoDoseAdmin>
+  <!--９.特定の背景を有する患者に関する注意-->
+  <UseInSpecificPopulations id="HDR_UseInSpecificPopulations" heading="fixing">
+    <!--９.１ 合併症・既往歴等のある患者-->
+    <UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc heading="fixing" id="HDR_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc_20240318102656_1">
+          <Header>
+            <Lang xml:lang="ja">リン酸塩の欠乏している患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">アルミニウムは消化管内でリン酸塩と結合し、その吸収を阻害する。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc>
+    <!--９.２ 腎機能障害患者-->
+    <PatientsWithRenalImpairment heading="fixing" id="HDR_PatientsWithRenalImpairment">
+      <OrderedList numberContinued="false">
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20240318102656_2">
+          <Header>
+            <Lang xml:lang="ja">透析療法を受けている患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">投与しないこと。長期投与によりアルミニウム脳症、アルミニウム骨症、貧血等があらわれることがある。<HeaderRef ref="HDR_ContraIndications" /></Lang>
+          </Detail>
+        </Item>
+        <Item heading="free" id="HDR_PMDA_PatientsWithRenalImpairment_20240318102656_3">
+          <Header>
+            <Lang xml:lang="ja">腎障害のある患者</Lang>
+          </Header>
+          <Detail>
+            <Lang xml:lang="ja">長期投与によりアルミニウム脳症、アルミニウム骨症、貧血等があらわれるおそれがあるので、定期的に血中アルミニウム、リン、カルシウム、アルカリフォスファターゼ等の測定を行うこと。</Lang>
+          </Detail>
+        </Item>
+      </OrderedList>
+    </PatientsWithRenalImpairment>
+    <!--９.５ 妊婦-->
+    <UseInPregnant heading="fixing" id="HDR_UseInPregnant">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。</Lang>
+      </Detail>
+    </UseInPregnant>
+    <!--９.６ 授乳婦-->
+    <UseInNursing heading="fixing" id="HDR_UseInNursing">
+      <Detail>
+        <Lang xml:lang="ja">治療上の有益性及び母乳栄養の有益性を考慮し、授乳の継続又は中止を検討すること。</Lang>
+      </Detail>
+    </UseInNursing>
+    <!--９.７ 小児等-->
+    <PediatricUse heading="fixing" id="HDR_PediatricUse">
+      <Detail>
+        <Lang xml:lang="ja">小児等を対象とした臨床試験は実施していない。</Lang>
+      </Detail>
+    </PediatricUse>
+    <!--９.８ 高齢者-->
+    <UseInTheElderly heading="fixing" id="HDR_UseInTheElderly">
+      <Detail>
+        <Lang xml:lang="ja">用量に注意すること。一般に生理機能が低下している。</Lang>
+      </Detail>
+    </UseInTheElderly>
+  </UseInSpecificPopulations>
+  <!--１０.相互作用-->
+  <Interactions id="HDR_Interactions" heading="fixing">
+    <!--１０.２ 併用注意（併用に注意すること）-->
+    <PrecautionsForCombinations id="HDR_PrecautionsForCombinations" heading="fixing">
+      <PrecautionsForCombination>
+        <PrecautionsForCombi>
+          <WidthDefinition>
+            <Col />
+            <Col />
+            <Col />
+          </WidthDefinition>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">クエン酸製剤<?enter?>　クエン酸カリウム、クエン酸ナトリウム水和物　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血中アルミニウム濃度が上昇することがあるので、同時に服用させないなど注意すること。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">キレートを形成し、アルミニウムの吸収が促進されると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">血清カリウム抑制イオン交換樹脂<?enter?>　ポリスチレンスルホン酸カルシウム、ポリスチレンスルホン酸ナトリウム</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">血清カリウム抑制イオン交換樹脂の効果が減弱するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルミニウムイオンと非選択的に交換すると考えられる。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ニューキノロン系抗菌剤<?enter?>　ノルフロキサシン、塩酸シプロフロキサシン　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">同時に服用することにより、これら併用薬剤の吸収を遅延又は阻害するおそれがある。この相互作用は併用薬を本剤の2時間以上前に服用することにより、弱まるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">アルミニウムイオンと併用薬剤が不溶性のキレートを形成し、消化管からの吸収を遅延又は阻害する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">ジギタリス製剤<?enter?>　ジゴキシン　等<?enter?>フェニトイン<?enter?>テトラサイクリン系抗生物質<?enter?>スルピリド　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">同時に服用することにより、これら併用薬剤の吸収を遅延又は阻害するおそれがある。この作用は薬剤の服用時間をずらすことにより、弱まるとの報告がある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤が併用薬剤を吸着し、消化管からの吸収を遅延又は阻害する。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">甲状腺ホルモン剤<?enter?>　レボチロキシンナトリウム水和物　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">同時に服用することにより、これら併用薬剤の吸収を遅延又は阻害することがある。これらの作用は薬剤の服用時間をずらすことにより、弱まると考えられる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">消化管内で本剤と吸着することにより、これらの薬剤の吸収が阻害される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">胆汁酸製剤<?enter?>　ウルソデオキシコール酸、ケノデオキシコール酸</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">同時に服用することにより、これら併用薬剤の吸収を遅延又は阻害することがある。これらの作用は薬剤の服用時間をずらすことにより、弱まると考えられる。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">消化管内で本剤と吸着することにより、これらの薬剤の吸収が阻害される。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">テオフィリン徐放性製剤</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">同時に服用することにより、テオフィリン徐放性製剤のAUCが低下するおそれがある。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">本剤がテオフィリン徐放性製剤の吸収を阻害するとの報告がある。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+          <Drug>
+            <DrugName>
+              <Detail>
+                <Lang xml:lang="ja">キニジン　等</Lang>
+              </Detail>
+            </DrugName>
+            <ClinSymptomsAndMeasures>
+              <Detail>
+                <Lang xml:lang="ja">制酸剤（乾燥水酸化アルミニウムゲル等）の投与により、併用薬剤の排泄が遅延することが知られている。</Lang>
+              </Detail>
+            </ClinSymptomsAndMeasures>
+            <MechanismAndRiskFactors>
+              <Detail>
+                <Lang xml:lang="ja">制酸剤による尿のpH上昇による。</Lang>
+              </Detail>
+            </MechanismAndRiskFactors>
+          </Drug>
+        </PrecautionsForCombi>
+      </PrecautionsForCombination>
+    </PrecautionsForCombinations>
+  </Interactions>
+  <!--１１.副作用-->
+  <AdverseEvents id="HDR_AdverseEvents" heading="fixing">
+    <CommonPrecautionsForAdverse>
+      <Lang xml:lang="ja">次の副作用があらわれることがあるため、観察を十分に行い、異常が認められた場合には、減量・休薬又は中止など適切な処置を行うこと。</Lang>
+    </CommonPrecautionsForAdverse>
+    <!--１１.２ その他の副作用-->
+    <OtherAdverseEvents id="HDR_OtherAdverseEvents" heading="fixing">
+      <OtherAdverseEvent>
+        <OtherAdverse>
+          <WidthDefinition totalWidth="362px">
+            <Col width="84.27px" />
+            <Col width="114.92px" />
+            <Col width="140.81px" />
+          </WidthDefinition>
+          <CategoryDefinition>
+            <Category id="OTHER1_TYPE1">
+              <Detail>
+                <Lang xml:lang="ja">消化器</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE2">
+              <Detail>
+                <Lang xml:lang="ja">皮膚</Lang>
+              </Detail>
+            </Category>
+            <Category id="OTHER1_TYPE3">
+              <Detail>
+                <Lang xml:lang="ja">過敏症</Lang>
+              </Detail>
+            </Category>
+          </CategoryDefinition>
+          <FrequencyDefinition>
+            <Frequency id="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">0.1～5%未満</Lang>
+              </Detail>
+            </Frequency>
+            <Frequency id="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">頻度不明</Lang>
+              </Detail>
+            </Frequency>
+          </FrequencyDefinition>
+          <AdverseReactions>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ1">
+              <Detail>
+                <Lang xml:lang="ja">便秘、嘔気</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE1" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">口渇、悪心等 </Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE2" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">発疹、蕁麻疹等</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+            <AdverseReactionDescription categoryRef="OTHER1_TYPE3" frequencyRef="OTHER1_FRQ2">
+              <Detail>
+                <Lang xml:lang="ja">アナフィラキシー反応</Lang>
+              </Detail>
+            </AdverseReactionDescription>
+          </AdverseReactions>
+        </OtherAdverse>
+        <ExplanatoryNotesForOtherAdverse>
+          <Lang xml:lang="ja">注：長期投与によりアルミニウム脳症、アルミニウム骨症、貧血等があらわれるおそれがある。</Lang>
+        </ExplanatoryNotesForOtherAdverse>
+      </OtherAdverseEvent>
+    </OtherAdverseEvents>
+  </AdverseEvents>
+  <!--１５.その他の注意-->
+  <OtherPrecautions id="HDR_OtherPrecautions" heading="fixing">
+    <!--１５.１ 臨床使用に基づく情報-->
+    <InformationBasedOnClinicalUse heading="fixing" id="HDR_InformationBasedOnClinicalUse">
+      <Detail>
+        <Lang xml:lang="ja">経管栄養処置を受けている成人患者、低出生体重児及び新生児発育不全において、胃石・食道結石がみられたとの報告があるので、観察を十分に行い、これらが疑われた場合には本剤の投与を中止し、適切な処置を行うこと。</Lang>
+      </Detail>
+    </InformationBasedOnClinicalUse>
+  </OtherPrecautions>
+  <!--１７.臨床成績-->
+  <ResultsOfClinicalTrials id="HDR_ResultsOfClinicalTrials" heading="fixing">
+    <!--１７.１ 有効性及び安全性に関する試験-->
+    <EfficacyAndSafety id="HDR_EfficacyAndSafety" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">国内のべ58施設、250例で実施した胃潰瘍<ReferenceBookRef ref="DOC_01" />、十二指腸潰瘍<ReferenceBookRef ref="DOC_02" />及び急性胃炎・慢性胃炎の急性増悪期<ReferenceBookRef ref="DOC_03" />の一般臨床試験成績は次の通りである。</Lang>
+      </Detail>
+      <TblBlock>
+        <WidthDefinition totalWidth="577.64px">
+          <Col width="144.34px" />
+          <Col width="144.48px" />
+          <Col width="144.34px" />
+          <Col width="144.48px" />
+        </WidthDefinition>
+        <SimpleTable>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">対象</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">胃潰瘍</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">十二指腸潰瘍</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">急性胃炎・慢性胃炎<?enter?>の急性増悪期</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">施設数・総症例数</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">23施設・75例</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">16施設・70例</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">19施設・105例</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">自他覚症状改善例数</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">中等度改善以上（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">62/62例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（100）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">60/62例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（96.8）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">86/92例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（93.5）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">内視鏡改善例数</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">治癒<Sup>a）</Sup>又は中等度<?enter?>改善以上<Sup>b）</Sup>（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">50/64例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（78.1）<Sup>a）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">46/63例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（73.0）<Sup>a）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">78/92例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（84.8）<Sup>b）</Sup></Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+          <SimpTblRow>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">有効例数</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">有効以上（%）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">59/64例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（92.2）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">56/63例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（88.9）</Lang>
+              </Detail>
+            </SimpTblCell>
+            <SimpTblCell align="center" valign="middle">
+              <Detail>
+                <Lang xml:lang="ja">79/93例</Lang>
+              </Detail>
+              <Detail>
+                <Lang xml:lang="ja">（84.9）</Lang>
+              </Detail>
+            </SimpTblCell>
+          </SimpTblRow>
+        </SimpleTable>
+      </TblBlock>
+    </EfficacyAndSafety>
+  </ResultsOfClinicalTrials>
+  <!--１８.薬効薬理-->
+  <EfficacyPharmacology id="HDR_EfficacyPharmacology" heading="fixing">
+    <!--１８.１ 作用機序-->
+    <MechanismOfAction id="HDR_MechanismOfAction" heading="fixing">
+      <Detail>
+        <Lang xml:lang="ja">ラット酢酸胃潰瘍及び十二指腸潰瘍実験において経口投与した<Sup>14</Sup>C-スクラルファート水和物は、正常胃粘膜部位に比較して胃及び十二指腸潰瘍部位に選択的に結合し、かつ保護層を形成することによって治癒を促進させた<ReferenceBookRef ref="DOC_04" />。同様に、エタノール及びアスピリン胃炎ラットにおいても<Sup>14</Sup>C-スクラルファート水和物の胃炎病巣への選択的結合・付着が確かめられた<ReferenceBookRef ref="DOC_05" />。消化性潰瘍及び胃炎患者に本剤を経口投与した際にも、本剤が潰瘍部位ないし胃炎病巣へ強固に結合していることが確認されており、本剤は炎症部位ないし潰瘍底の白苔中の蛋白成分と強力に結合し、保護層を形成することによって胃液の消化力から病変部を化学的に保護し、治癒を促進するものと考えられる<ReferenceBookRef ref="DOC_06" /><Sup>,</Sup><ReferenceBookRef ref="DOC_07" /><Sup>,</Sup><ReferenceBookRef ref="DOC_08" />。</Lang>
+      </Detail>
+    </MechanismOfAction>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_1" heading="free">
+      <Header>
+        <Lang xml:lang="ja">胃液ペプシン活性抑制作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットの実験により、攻撃因子である胃液中のペプシン活性を抑制することが認められている<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_2" heading="free">
+      <Header>
+        <Lang xml:lang="ja">制酸作用</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットの実験により、制酸作用を有することが認められている<ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_12" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_3" heading="free">
+      <Header>
+        <Lang xml:lang="ja">再生粘膜の発育促進及び血管増生</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">ラットのクランピング コルチゾン潰瘍実験の結果、再生粘膜の発育や血管増生が認められ、潰瘍の治癒が促進された<ReferenceBookRef ref="DOC_13" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_4" heading="free">
+      <Header>
+        <Lang xml:lang="ja">抗潰瘍及び潰瘍治癒効果</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">モルモットあるいはラットのストレス、ヒスタミン、ステロイド、レセルピン、アスピリン等の実験潰瘍において抗潰瘍効果が、またクランピング コルチゾン潰瘍、焼灼潰瘍、酢酸潰瘍等の実験潰瘍において潰瘍治癒効果が認められている<ReferenceBookRef ref="DOC_09" /><Sup>,</Sup><ReferenceBookRef ref="DOC_10" /><Sup>,</Sup><ReferenceBookRef ref="DOC_11" /><Sup>,</Sup><ReferenceBookRef ref="DOC_14" /><Sup>,</Sup><ReferenceBookRef ref="DOC_15" /><Sup>,</Sup><ReferenceBookRef ref="DOC_16" /><Sup>,</Sup><ReferenceBookRef ref="DOC_17" /><Sup>,</Sup><ReferenceBookRef ref="DOC_18" />。</Lang>
+      </Detail>
+    </OtherInformation>
+    <OtherInformation id="HDR_EfficacyPharmacology_OtherInformation_5" heading="free">
+      <Header>
+        <Lang xml:lang="ja">胃炎モデルへの効果</Lang>
+      </Header>
+      <Detail>
+        <Lang xml:lang="ja">本剤の前投与により、ラットのアスピリン及びエタノール胃炎の発生を有意に抑制した<ReferenceBookRef ref="DOC_19" />。また、タウロコール酸による実験びらん性胃炎に対する治療効果が認められている<ReferenceBookRef ref="DOC_20" />。</Lang>
+      </Detail>
+    </OtherInformation>
+  </EfficacyPharmacology>
+  <!--１９.有効成分に関する理化学的知見-->
+  <PhyschemOfActIngredients id="HDR_PhyschemOfActIngredients" heading="fixing">
+    <PhyschemOfActIngredientsSection>
+      <GeneralName>
+        <Detail>
+          <Lang xml:lang="ja">スクラルファート水和物（Sucralfate Hydrate）</Lang>
+        </Detail>
+      </GeneralName>
+      <ChemicalName>
+        <Detail>
+          <Lang xml:lang="ja">Basic aluminum sucrose sulfate</Lang>
+        </Detail>
+      </ChemicalName>
+      <MolecularFormula>
+        <Detail>
+          <Lang xml:lang="ja">C<Sub>12</Sub>H<Sub>30</Sub>Al<Sub>8</Sub>O<Sub>51</Sub>S<Sub>8</Sub>・<Italic>x</Italic>Al(OH)<Sub>3</Sub>・<Italic>y</Italic>H<Sub>2</Sub>O</Lang>
+        </Detail>
+      </MolecularFormula>
+      <DescriptionOfActiveIngredients>
+        <Detail>
+          <Lang xml:lang="ja">白色の粉末で、におい及び味はない。水、熱湯、エタノール（95）又はジエチルエーテルにほとんど溶けない。希塩酸又は硫酸・水酸化ナトリウム試液に溶ける。</Lang>
+        </Detail>
+      </DescriptionOfActiveIngredients>
+      <StructuralFormula>
+        <Graphic>
+          <GraphicBody gfname="581120_2329008S1130_1_fig01.gif" scale="100" />
+        </Graphic>
+      </StructuralFormula>
+    </PhyschemOfActIngredientsSection>
+  </PhyschemOfActIngredients>
+  <!--２２.包装-->
+  <Package id="HDR_Package" heading="fixing">
+    <Detail>
+      <Lang xml:lang="ja">10mL分包×210</Lang>
+    </Detail>
+  </Package>
+  <!--２３.主要文献-->
+  <MainLiterature id="HDR_MainLiterature" heading="fixing">
+    <Reference id="DOC_01">
+      <Lang xml:lang="ja">松尾 裕，他：Prog. Med., 1994；14(7)：1977-1983</Lang>
+    </Reference>
+    <Reference id="DOC_02">
+      <Lang xml:lang="ja">松尾 裕，他：Prog. Med., 1994；14(7)：1984-1990</Lang>
+    </Reference>
+    <Reference id="DOC_03">
+      <Lang xml:lang="ja">松尾 裕，他：Prog. Med., 1994；14(7)：1991-1998</Lang>
+    </Reference>
+    <Reference id="DOC_04">
+      <Lang xml:lang="ja">Nagashima, R. et al.：Arzneim. Forsch., Drug Res., 1980；30(1)(S-I)：84-88</Lang>
+    </Reference>
+    <Reference id="DOC_05">
+      <Lang xml:lang="ja">日野原好和，他：薬理と治療, 1982；10(5)：2493-2498</Lang>
+    </Reference>
+    <Reference id="DOC_06">
+      <Lang xml:lang="ja">Nakazawa, S. et al.：Dig. Dis. Sci., 1981；26(4)：297-300</Lang>
+    </Reference>
+    <Reference id="DOC_07">
+      <Lang xml:lang="ja">石森 章，他：医学と薬学, 1983；9(1)：25-31</Lang>
+    </Reference>
+    <Reference id="DOC_08">
+      <Lang xml:lang="ja">Sasaki, H. et al.：Scand. J. Gastroenterol., 1983；18(S-83)：13-14</Lang>
+    </Reference>
+    <Reference id="DOC_09">
+      <Lang xml:lang="ja">行方正也，他：薬学雑誌, 1967；87(4)：376-380</Lang>
+    </Reference>
+    <Reference id="DOC_10">
+      <Lang xml:lang="ja">行方正也，他：薬学雑誌, 1967；87(7)：778-780</Lang>
+    </Reference>
+    <Reference id="DOC_11">
+      <Lang xml:lang="ja">行方正也，他：薬学雑誌, 1967；87(8)：889-893</Lang>
+    </Reference>
+    <Reference id="DOC_12">
+      <Lang xml:lang="ja">清水正洋，他：基礎と臨床, 1968；2(5)：365-373</Lang>
+    </Reference>
+    <Reference id="DOC_13">
+      <Lang xml:lang="ja">川崎久徳：日本消化器病学会雑誌, 1970；67(11)：940-951</Lang>
+    </Reference>
+    <Reference id="DOC_14">
+      <Lang xml:lang="ja">清水正洋，他：基礎と臨床, 1968；2(5)：383-391</Lang>
+    </Reference>
+    <Reference id="DOC_15">
+      <Lang xml:lang="ja">三好秋馬，他：内科宝函, 1968；15(12)：419-425</Lang>
+    </Reference>
+    <Reference id="DOC_16">
+      <Lang xml:lang="ja">平野武明，他：基礎と臨床, 1974；8(4)：1075-1079</Lang>
+    </Reference>
+    <Reference id="DOC_17">
+      <Lang xml:lang="ja">Okabe, S. et al.：Dig. Dis. Sci., 1983；28(11)：1034-1042</Lang>
+    </Reference>
+    <Reference id="DOC_18">
+      <Lang xml:lang="ja">松尾 裕，他：医学のあゆみ, 1970；74(13)：681-685</Lang>
+    </Reference>
+    <Reference id="DOC_19">
+      <Lang xml:lang="ja">星野英一，他：薬理と治療, 1982；10(5)：2479-2486</Lang>
+    </Reference>
+    <Reference id="DOC_20">
+      <Lang xml:lang="ja">岸本真也，他：内科宝函, 1986；33(4)：107-113</Lang>
+    </Reference>
+  </MainLiterature>
+  <!--２４.文献請求先及び問い合わせ先-->
+  <AddresseeOfLiteratureRequest id="HDR_AddresseeOfLiteratureRequest" heading="fixing">
+    <AddresseeInfo>
+      <AddresseeOfInquiry>
+        <Lang xml:lang="ja">日医工株式会社　お客様サポートセンター</Lang>
+      </AddresseeOfInquiry>
+      <Address>
+        <Lang xml:lang="ja">〒930-8583　富山市総曲輪1丁目6番21</Lang>
+      </Address>
+      <ContactInformation>
+        <Detail>
+          <Lang xml:lang="ja">TEL（0120）517-215<?enter?>FAX（076）442-8948</Lang>
+        </Detail>
+      </ContactInformation>
+    </AddresseeInfo>
+  </AddresseeOfLiteratureRequest>
+  <!--２６.製造販売業者等-->
+  <NameAddressManufact id="HDR_NameAddressManufact" heading="fixing">
+    <Manufacturer>
+      <TypeOfIndustry>
+        <Lang xml:lang="ja">製造販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工岐阜工場株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+    <Manufacturer>
+      <TypeOfIndustry modified="今回">
+        <Lang xml:lang="ja">販売元</Lang>
+      </TypeOfIndustry>
+      <Name>
+        <Lang xml:lang="ja">日医工株式会社</Lang>
+      </Name>
+      <Address>
+        <Lang xml:lang="ja">富山市総曲輪1丁目6番21</Lang>
+      </Address>
+    </Manufacturer>
+  </NameAddressManufact>
+</PackIns>
