@@ -179,7 +179,7 @@
     const inp = inputs();
     let h = `<header class="shp"><h3>${esc(p.product_name)}</h3><p>${esc(p.ingredient || '')}　${esc(strengthText(p.strength))}${p.adopted ? '　<span class="k" style="border-color:currentColor">採用薬</span>' : ''}</p>`;
     if (p.transitional) h += `<div class="shw w">経過措置：${esc(p.transitional)}</div>`;
-    h += `<p class="shmut">添付文書の改訂：${ymd(p.revision)}　承認日：${ymd(p.approved_date)}　YJコード ${esc(p.yj_code)}</p></header>`;
+    h += `</header>`;
     const dn = intOrBlank(S.d);
     const derr = dn != null && !(Number.isInteger(dn) && dn >= 1 && dn <= 365) ? ['日数は1〜365の整数で入れてください。'] : [];
     h += inp.err.concat(derr).map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
