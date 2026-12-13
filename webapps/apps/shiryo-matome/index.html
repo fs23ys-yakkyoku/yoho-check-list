@@ -25,6 +25,10 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .kdf{display:inline-flex;align-items:center;gap:6px;margin:0 0 8px;padding:4px 6px 4px 12px;border-radius:18px;background:var(--sel);font-weight:700;font-size:14px}
 .kdf button{border:0;background:var(--pane);border-radius:50%;width:28px;height:28px;cursor:pointer}
 .ch{display:block;padding:6px 14px 4px;font-size:12px;font-weight:700;color:var(--mut);background:var(--zeb);border-bottom:1px solid var(--line)}.b{color:var(--blue);font-weight:700}
+.gt{display:inline-block;flex:none;color:#fff;font-size:11px;font-weight:700;line-height:1.5;padding:0 6px;border-radius:4px;white-space:nowrap}
+.cl{display:flex;align-items:baseline;gap:6px;margin:2px 0}
+.gl{display:block;margin-top:6px}
+.gl .gt{margin-right:2px}
 </style></head><body>
 
 <style>
@@ -202,6 +206,11 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const kata=s=>String(s??"").replace(/[ぁ-ゖ]/g,c=>String.fromCharCode(c.charCodeAt(0)+96));
 const nz=s=>kata(String(s??"").normalize("NFKC").toLowerCase()).replace(/[\s・\-ー－「」()（）［］\[\]〔〕]/g,"");
 const KC={"食直前":["#f6c8c8","#6b1010"],"食前":["#fbd9b0","#6a3a00"],"空腹時":["#fff0a0","#5a4a00"],"起床時":["#c9e8c0","#1d4d12"],"就寝前":["#c6d8f5","#10306b"],"時間帯":["#dccdf2","#3d1f6b"],"食直後・食後必須":["#f5cbe3","#6b1046"],"飲み方":["#cdeaea","#0f4d4d"],"時間・間隔":["#c6d8f5","#10306b"],"部位":["#c9e8c0","#1d4d12"],"量の上限":["#f6c8c8","#6b1010"],"使い方":["#cdeaea","#0f4d4d"]};
+/* 吸入薬の成分ジャンル（掲示用の早見表と同じ4色。ほかは灰色） */
+const GEN=[["吸入ステロイド","#D9480F"],["β2刺激薬・長時間","#1F5C99"],["抗コリン薬・長時間","#2B7A47"],["β2刺激薬・短時間（発作時）","#C92A2A"],["抗インフルエンザ薬","#5B6672"]];
+const gtag=(g,c)=>`<span class="gt" style="background:${c}">${esc(g)}</span>`;
+const cmpH=t=>String(t||"").split("\n").filter(Boolean).map(l=>{const g=GEN.find(([k])=>l.endsWith("（"+k+"）"));return `<span class="cl">${g?gtag(g[0],g[1]):""}<span>${esc(g?l.slice(0,-(g[0].length+2)):l)}</span></span>`}).join("");
+const genLegend=()=>GEN.slice(0,4).map(([k,c])=>gtag(k,c)).join(" ");
 const IHC={"1日1回":"#1e8449","1日2回":"#1f618d","用量が変わる":"#d35400","頓用・単回":"#c0392b"};
 const IHT={"1日1回":["#dcf1e3","#0f4a26","#1e8449","#173a26","#d3f5df","#5fcf8a"],"1日2回":["#dce8f4","#0d3554","#1f618d","#1d3044","#d6e8fa","#79b4e0"],"用量が変わる":["#fbe5d3","#5a2600","#d35400","#43291a","#ffe0c8","#f0a060"],"頓用・単回":["#f9dedb","#6b1410","#c0392b","#46201d","#ffd9d4","#ff8a7a"]};
 const ihs=g=>{const c=IHT[g]||["#e4e4df","#1a1a1a","#1a1a1a","#2a2f31","#ececea","#ececea"];return `style="--gb:light-dark(${c[0]},${c[3]});--gf:light-dark(${c[1]},${c[4]});--gl:light-dark(${c[2]},${c[5]})"`};
@@ -258,7 +267,7 @@ function show(p){
  (p.hk||[]).forEach(i=>{const r=D.HAI[i];const n1=r.sec==="内服"&&!(r["1日量"]==="1錠"&&r["1日回数"]==="1回");u+=`<div class="box"><h4>配合剤（${esc(r.sec)}・${esc(r.g)}）</h4><p style="margin:0">${esc(r["主成分"])}</p><p class="us" style="font-size:18px"><span class="${n1?"r":""}">1日量 ${esc(r["1日量"])}</span>　<span class="b">${esc(r["1日回数"])}</span></p>${r["タイミング・注意"]?`<p class="pt">${esc(r["タイミング・注意"])}</p>`:""}<p class="src">先発 ${esc(r["先発"])}／後発 ${esc(r["後発"])}</p></div>`});
  if(p.dm!=null){const r=D.DM[p.dm];const n1=r["1日量（最大）"]!=="1錠";const dups=D.DUP.filter(d=>(d.b||"").split(/[・／]/).some(x=>x&&nz(p.n).includes(nz(x))));
   u+=`<div class="box"><h4>糖尿病の配合剤（${esc(r.g)}）</h4><p style="margin:0">${esc(r["主成分（1錠中）"])}</p><p class="us" style="font-size:18px"><span class="${n1?"r":""}">1日 ${esc(r["1日量（最大）"])}</span>　<span class="b">${esc(r["1日回数"])}</span>　${esc(r["タイミング"])}</p>${r["注意"]?`<p class="pt">${esc(r["注意"])}</p>`:""}${dups.length?`<details><summary>成分の重複チェック（${dups.length}）</summary>${dups.map(d=>`<p><b>${esc(d.a)}</b>：${esc(d.c)}</p>`).join("")}</details>`:""}</div>`}
- if(ih){u+=`<div class="box"><h4>吸入薬の標準用法（成人）</h4>${plain(ih.g,IHC[ih.g])}<p class="us" style="white-space:pre-line">${esc(ih.u)}</p><dl class="kv"><dt>主成分</dt><dd style="white-space:pre-line">${esc(ih.cmp)}</dd><dt>適応</dt><dd>${esc(ih.ind)}</dd><dt>1日吸入数</dt><dd>${esc(ih.day)}</dd><dt>1本の吸入数</dt><dd>${esc(ih.per)}</dd></dl>${ih.pt?`<p class="pt">${esc(ih.pt)}</p>`:""}</div>`}
+ if(ih){u+=`<div class="box"><h4>吸入薬の標準用法（成人）</h4>${plain(ih.g,IHC[ih.g])}<p class="us" style="white-space:pre-line">${esc(ih.u)}</p><dl class="kv"><dt>主成分</dt><dd>${cmpH(ih.cmp)}</dd><dt>適応</dt><dd>${esc(ih.ind)}</dd><dt>1日吸入数</dt><dd>${esc(ih.day)}</dd><dt>1本の吸入数</dt><dd>${esc(ih.per)}</dd></dl>${ih.pt?`<p class="pt">${esc(ih.pt)}</p>`:""}</div>`}
  if(!u)u='<p class="none">用法早見表の対象外です（漢方・注射など）。</p>';
  s+=`<section class="sec" id="s1"><h3><span class="no">1</span>用法</h3>${u}</section>`;
  /* ② 特殊条件 */
@@ -313,7 +322,7 @@ haigou:{rows:()=>D.HAI.map((r,i)=>[r,i]).filter(([r])=>hit(r["先発"],r["後発
  view(rs){const f=F.haigou;rs=rs.filter(([r])=>r.sec===f.s);let last,gi=0;
   return head("店舗採用の配合剤","●＝自局採用。主成分の（ ）は単剤の商品名＝重複チェック用。赤＝1日1回1錠ではない薬。","2026年11月確認")+chips("s",[["内服","内服"],["目薬","目薬"],["外用","外用"]],f.s)+tbl(["後発","先発","主成分","1日量","1日回数","タイミング・注意"],rs.slice(0,lim).map(([r,i])=>{const n1=r.sec==="内服"&&!(r["1日量"]==="1錠"&&r["1日回数"]==="1回");return (r.g!==last?`<tr class="g" ${gsty(gi++)}><td colspan="6">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-hk="${i}"><td class="nm">${adopt(r["後発"])}</td><td class="nm">${adopt(r["先発"])}</td><td style="min-width:340px">${esc(r["主成分"])}</td><td class="${n1?"r":""}" style="min-width:90px;max-width:200px">${esc(r["1日量"])}</td><td class="b" style="white-space:nowrap;width:1%">${esc(r["1日回数"])}</td><td style="min-width:240px">${esc(r["タイミング・注意"])}</td></tr>`}).join(""),rs.length)}},
 kyunyu:{rows:()=>D.INH.map((r,i)=>[r,i]).filter(([r])=>hit(r.n,r.cmp,r.cls,r.ind)),f:()=>({}),
- view(rs){let last;return head("吸入薬 用法早見表（成人）","★＝過去に用法誤りの見逃しがあった薬。処方日数と本数が合うかは毎回計算して確認。","2026年11月確認")+tbl(["区分","採用名","主成分（薬効）","標準用法（成人）","適応","監査ポイント"],rs.map(([r,i])=>(r.g!==last?`<tr class="g" ${ihs(r.g)}><td colspan="6">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-ih="${i}"><td>${plain(r.g,IHC[r.g])}</td><td class="nm">${r.star?'<span class="r">★ </span>':""}${esc(r.n)}</td><td style="white-space:pre-line;font-size:13px;min-width:280px">${esc(r.cmp)}</td><td style="white-space:pre-line"><b>${esc(r.u)}</b></td><td>${esc(r.ind)}</td><td style="white-space:pre-line;font-size:13px">${esc(r.pt)}</td></tr>`).join(""),rs.length)}},
+ view(rs){let last;return head("吸入薬 用法早見表（成人）","★＝過去に用法誤りの見逃しがあった薬。処方日数と本数が合うかは毎回計算して確認。<span class=\"gl\">成分のジャンル：${genLegend()}</span>","2026年11月確認")+tbl(["区分","採用名","主成分（薬効）","標準用法（成人）","適応","監査ポイント"],rs.map(([r,i])=>(r.g!==last?`<tr class="g" ${ihs(r.g)}><td colspan="6">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-ih="${i}"><td>${plain(r.g,IHC[r.g])}</td><td class="nm">${r.star?'<span class="r">★ </span>':""}${esc(r.n)}</td><td style="font-size:13px;min-width:300px">${cmpH(r.cmp)}</td><td style="white-space:pre-line"><b>${esc(r.u)}</b></td><td>${esc(r.ind)}</td><td style="white-space:pre-line;font-size:13px">${esc(r.pt)}</td></tr>`).join(""),rs.length)}},
 dm:{rows:()=>D.DM.map((r,i)=>[r,i]).filter(([r])=>hit(r["先発"],r["後発（自局採用）"],r["主成分（1錠中）"])),f:()=>({}),
  view(rs){let last,gi=0;return head("糖尿病の配合剤（自局採用）","●＝自局採用（先発・後発とも）。赤＝1日1回1錠でないもの。いずれも1日量＝最大量。","2026年11月確認")+tbl(["後発","先発","主成分（1錠中）","1日量（最大）","1日回数","タイミング","注意"],rs.map(([r,i])=>{const n1=r["1日量（最大）"]!=="1錠";return (r.g!==last?`<tr class="g" ${gsty(gi++)}><td colspan="7">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-dm="${i}"><td class="nm">${adopt(r["後発（自局採用）"])}</td><td class="nm">${adopt(r["先発"])}</td><td>${esc(r["主成分（1錠中）"])}</td><td class="${n1?"r":""}">${esc(r["1日量（最大）"])}</td><td class="b">${esc(r["1日回数"])}</td><td>${esc(r["タイミング"])}</td><td>${esc(r["注意"])}</td></tr>`}).join(""),rs.length)+
   `<h2 style="font-size:18px;margin:22px 0 8px">成分の重複・併用チェック</h2><div class="tblw"><table class="t"><thead><tr><th>採用している単剤</th><th>この成分を含む配合剤</th><th>確認すること</th></tr></thead><tbody>${D.DUP.map(d=>`<tr><td class="nm">${esc(d.a)}</td><td>${esc(d.b)}</td><td>${esc(d.c)}</td></tr>`).join("")}</tbody></table></div>`}},
