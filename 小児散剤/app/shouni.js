@@ -306,7 +306,7 @@
     const st = p.strength, ar = p.adult_reference;
     let h = '<div class="shnone"><b>小児用量の記載なし</b><span>添付文書に小児の用量は書かれていません。</span></div>';
     if (!Array.isArray(ar)) return h;
-    h += '<section class="shadult"><h4 class="shadh">成人量（参考）<small>小児の量ではありません。小児の量に直していません。</small></h4>';
+    h += '<section class="shadult"><h4 class="shadh">成人量<small>小児の量ではありません。</small></h4>';
     if (S.rxv !== '') h += '<div class="shw i">処方量の判定はしません（小児用量の記載がないため。成人量とも比べません）。</div>';
     if (!ar.length) h += '<p class="shna">成人量も、添付文書に数値の記載がありません（下の根拠を見てください）。</p>';
     for (const e of ar) {
