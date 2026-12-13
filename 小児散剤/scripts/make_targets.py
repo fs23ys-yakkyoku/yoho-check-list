@@ -20,6 +20,12 @@ FORMS = [  # 長い語を先に
     ('シロップ', 'シロップ', 'QS'), ('内用液', '内用液', 'QS'),
 ]
 POWDER_LETTERS = 'BCDR'
+# 判定保留のうち、ユーザーが対象に含めると決めたもの（2026-12-13）
+USER_INCLUDE = {
+    '6132002E2030': '顆粒', '8114005S1024': '内用液', '2190016S1027': '内用液',
+    '2359110B1037': '散剤', '2359110B2025': '散剤', '3259103B1036': '散剤',
+    '2316014B1030': '散剤', '2115003X1170': '原末', '2312001X1260': '原末', '7111001X1302': '原末',
+}
 
 def form_of(name):
     body = re.sub(r'「[^」]*」|〈[^〉]*〉', '', name)  # メーカー略号などを除く
@@ -35,8 +41,12 @@ def main():
     for r in rows:
         name, maker, yj = str(r[0]).strip(), str(r[1] or '').strip(), str(r[3] or '').strip()
         letter = yj[7] if len(yj) == 12 else ''
+        if yj.startswith('52'):  # 漢方エキス製剤は対象外（CLAUDE.md 第2章の決定9）
+            continue
         fm = form_of(name)
-        if fm and letter and letter in fm[2]:
+        if yj in USER_INCLUDE:
+            targets.append({'YJコード': yj, '品名': name, 'メーカー': maker, '剤形': USER_INCLUDE[yj], '採用薬': '○'})
+        elif fm and letter and letter in fm[2]:
             targets.append({'YJコード': yj, '品名': name, 'メーカー': maker, '剤形': fm[1], '採用薬': '○'})
         elif fm:
             hold.append({'YJコード': yj, '品名': name, '理由': f'品名に「{fm[0]}」があるが、YJコード8文字目が「{letter}」で剤形と合わない'})
