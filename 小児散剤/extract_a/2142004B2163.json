@@ -1,0 +1,41 @@
+{
+  "yj_code": "2142004B2163",
+  "product_name": "10%アプレゾリン散「SUN」",
+  "ingredient": "ヒドララジン塩酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ヒドララジン塩酸塩 100mg"
+  },
+  "strength_basis": "ヒドララジン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "本態性高血圧症、妊娠高血圧症候群による高血圧"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヒドララジン塩酸塩として、最初は、通常成人1日30～40mgを3～4回に分割経口投与し、血圧値をみながら漸次増量する。維持量は各個人により異なるが通常成人1回20～50mg、1日30～200mgである。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/480866_2142004B2163_1_10.pdf",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "この商品にはXMLがないため、ユーザーが送った添付文書PDF（480866_2142004B2163_1_10.pdf）だけを根拠にした。XMLではない。PDFの文字は pdftotext で読み、組成・用法及び用量・小児等はページの画像でも確かめた。",
+    "このPDFはアプレゾリン錠10mg・錠25mgと本剤の共通の添付文書。組成は10%アプレゾリン散「SUN」の行を使った。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。原文の量は source_quotes に残した。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
