@@ -42,4 +42,5 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | `特殊条件/` | 特殊条件の注意一覧（正本Excel・在庫比較・新しい薬の行追加） | `特殊条件/CLAUDE.md`、`特殊条件/rules/` |
 | `疾患禁忌/` | 疾患禁忌マトリクス（8疾患） | `疾患禁忌/CLAUDE.md` |
 | `配合剤・吸入薬一覧/` | 配合剤（1日2錠以上・糖尿病・店舗採用）と吸入薬の用法一覧 | `配合剤・吸入薬一覧/README.md` |
+| `小児散剤/` | 小児用散剤の用量計算（添付文書XMLから抽出・承認したものだけを「鑑査用 資料まとめ」の最後のタブに出す。作業中） | `小児散剤/CLAUDE.md` |
 | `checker/` | 特殊条件チェッカー（処方鑑査用Webページ、Firebase） | `checker/README.md`、`checker/CLAUDE.md`、`checker/手順書.md` |
