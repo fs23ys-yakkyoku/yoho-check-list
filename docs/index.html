@@ -97,7 +97,7 @@ details p{margin:4px 0;line-height:1.7}
 .kc{border:1px solid var(--line);border-radius:5px;padding:8px 6px;text-align:center;font-size:13px;line-height:1.3}
 .kc b{display:block;font-size:20px;font-weight:900;margin-bottom:2px}
 .kc.禁{background:#c0392b;border-color:#c0392b;color:#fff}
-.kc.慎{border:2px solid #888;color:var(--mut)}.kc.慎 b{color:#777}
+.kc.慎{background:light-dark(#fff3c4,#3d3412);color:light-dark(#6b4300,#f1d58a);border:1.5px solid light-dark(#d9b84a,#8a7426)}.kc.慎 b{color:light-dark(#6b4300,#f1d58a)}
 .kc.注{border:1.5px dashed #aaa;color:var(--mut)}
 .kc.o{color:var(--line)}.kc.o b{color:var(--line)}
 .bk{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;padding:0 22px;border:0;border-bottom:1px solid var(--line);background:var(--zeb);color:var(--blue);font-weight:700;font-size:15px;cursor:pointer;text-align:left;border-radius:8px 8px 0 0}
@@ -140,7 +140,7 @@ table.t tbody tr.gs:first-child td,table.t tr.g+tr.gs td{border-top:0}
 table.t td.gy span{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#4f9a78;color:#fff;font-weight:900;font-size:15px;position:sticky;top:44px}
 table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .mk{display:inline-grid;place-items:center;width:28px;height:26px;border-radius:3px;font-weight:900;font-size:13px}
-.mk.禁{background:#c0392b;color:#fff}.mk.慎{border:1.5px solid #888;color:#777;font-weight:500}.mk.注{border:1px dashed #aaa;color:#999;font-weight:400}
+.mk.禁{background:#c0392b;color:#fff}.mk.慎{background:light-dark(#fff3c4,#3d3412);color:light-dark(#6b4300,#f1d58a);border:1.5px solid light-dark(#d9b84a,#8a7426);font-weight:700}.mk.注{border:1px dashed #aaa;color:#999;font-weight:400}
 .rx{background:var(--pane);border:2px solid var(--ink);border-radius:8px;padding:14px 16px;margin:4px 0 18px}
 .rx h3{margin:0 0 4px;font-size:18px;font-weight:900}.rxh{margin:0 0 4px;font-size:13.5px;color:var(--mut)}
 .rxin{position:relative;max-width:620px}.rxin input{width:100%;min-height:46px;font-size:16px;padding:6px 12px;border:1.5px solid var(--ink);border-radius:6px;background:var(--pane)}
@@ -150,7 +150,7 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .rxr{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr) auto;gap:8px;align-items:center;border-top:1px solid var(--line);padding:7px 0}
 .rxo{text-align:left;border:0;background:none;font-weight:700;cursor:pointer;color:var(--ink);padding:0;font-size:15px;text-decoration:underline;text-decoration-color:var(--line)}
 .rxb{display:inline-block;margin:2px 6px 2px 0;padding:2px 9px;border-radius:4px;font-size:13.5px;font-weight:700}
-.rxb.禁{background:#c0392b;color:#fff}.rxb.慎{border:2px solid #888;color:var(--mut)}.rxb.注{border:1.5px dashed #aaa;color:var(--mut)}.rxb.ok{color:var(--mut);font-weight:400;border:1px solid var(--line)}
+.rxb.禁{background:#c0392b;color:#fff}.rxb.慎{background:light-dark(#fff3c4,#3d3412);color:light-dark(#6b4300,#f1d58a);border:1.5px solid light-dark(#d9b84a,#8a7426)}.rxb.注{border:1.5px dashed #aaa;color:var(--mut)}.rxb.ok{color:var(--mut);font-weight:400;border:1px solid var(--line)}
 .rxn{color:var(--mut);font-size:13.5px}.rxd{border:1px solid var(--line);background:var(--pane);border-radius:50%;width:32px;height:32px;cursor:pointer;color:var(--mut)}
 .rxc{margin-top:8px;border:1px solid var(--line);background:none;border-radius:5px;min-height:36px;padding:0 12px;cursor:pointer;color:var(--mut)}
 .rxsub{display:block;font-size:13px;color:#8a5a00;background:light-dark(#fff4d6,#3a2f12);border-radius:4px;padding:2px 8px;margin:2px 0 4px;width:fit-content}
@@ -189,7 +189,7 @@ const ihs=g=>{const c=IHT[g]||["#e4e4df","#1a1a1a","#1a1a1a","#2a2f31","#ececea"
 const kchip=k=>{const c=KC[k]||["#e5e7ea","#333"];return `<span class="k" style="background:${c[0]};color:${c[1]};border-color:${c[1]}">${esc(k)}</span>`};
 const plain=(t,col)=>`<span class="k" style="color:${col||"inherit"};border-color:currentColor">${esc(t)}</span>`;
 let back=null;let D,P,mode="drug",tab="naifuku",q="",qraw="",cands=[],ci=0,sel=null,lim=200;const F={};
-let recent=[];try{recent=JSON.parse(localStorage.getItem("kansa-recent")||"[]")}catch(e){}
+try{localStorage.removeItem("kansa-recent")}catch(e){}
 
 /* ---------- 読み込み ---------- */
 (async()=>{try{
@@ -207,18 +207,18 @@ let recent=[];try{recent=JSON.parse(localStorage.getItem("kansa-recent")||"[]")}
 
 /* ---------- 薬から引く ---------- */
 function search(){
- if(!q){cands=recent.map(n=>P.find(p=>p.n===n)).filter(Boolean);return}
+ if(!q){cands=[];return}
  const out=[];for(const p of P){const k=p.key;const i=k.indexOf(q);if(i<0)continue;const nm=k.split("|")[0];
   out.push([nm.startsWith(q)?0:nm.includes(q)?1:2,-(p.use||0),p])}
  out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);cands=out.slice(0,80).map(x=>x[2]);
 }
 function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
 function drawCand(){
- const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):(cands.length?"最近見た薬":"薬の名前を入れてください");
+ const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${esc(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
 }
 function welcome(){
- return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p>${recent.length?`<p style="margin:16px 0 0">最近見た薬</p><div class="rc">${recent.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join("")}</div>`:""}</div>`
+ return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
 }
 function show(p){
  sel=p;if(!p){$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+welcome();return}
@@ -256,7 +256,7 @@ function drug(){search();ci=sel?cands.indexOf(sel):-1;
  else if(q&&!cands.length){sel=null;$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<div class="welcome"><h2>「${esc(qraw)}」に当たる薬はありません</h2><p>名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p></div>`}
  else if(!q&&!sel)show(null);
  drawCand()}
-function pick(i){const p=P[i];if(!p)return;ci=-2;try{recent=[p.n,...recent.filter(n=>n!==p.n)].slice(0,12);localStorage.setItem("kansa-recent",JSON.stringify(recent))}catch(e){}show(p);ci=cands.indexOf(p);drawCand();if(innerWidth<=860)$("#det").scrollIntoView({block:"start"});else window.scrollTo({top:0})}
+function pick(i){const p=P[i];if(!p)return;ci=-2;show(p);ci=cands.indexOf(p);drawCand();if(innerWidth<=860)$("#det").scrollIntoView({block:"start"});else window.scrollTo({top:0})}
 $("#cand").addEventListener("click",e=>{const b=e.target.closest(".ci");if(b)pick(+b.dataset.i)});
 $("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();return}const j=e.target.closest("[data-jump]");if(j){const t=document.getElementById(j.dataset.jump);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-$("#top").offsetHeight-8,behavior:"smooth"});return}
  const r=e.target.closest("[data-n]");if(r){const p=P.find(x=>x.n===r.dataset.n);if(p)pick(p.i)}});
