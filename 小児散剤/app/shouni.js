@@ -194,7 +194,24 @@
       if (!g) groups.push((g = { k, es: [] }));
       g.es.push(e);
     }
-    h += groups.map((g) => g.es.map((e) => entryHtml(p, e, inp)).join('')).join('');
+    // 入れた体重・年齢に当てはまらない用量の欄は隠す（ユーザーの指示）。
+    // 表の区切りが重なるなどデータの問題は隠さない。投与しない条件は隠した欄のぶんも上に出す。
+    const hidden = new Set();
+    if (inp.filled && !inp.err.length) {
+      for (const e of p.entries) {
+        if (e.dose_type === 'none' || !e.dose) continue;
+        const r = C.calcEntry(e, p.strength, inp.w, inp.age);
+        if (r && r.status === 'out_of_scope' && !r.warnings.some((w) => /重なって/.test(w.text))) hidden.add(e);
+      }
+    }
+    if (hidden.size) {
+      const shownContra = new Set(p.entries.filter((e) => !hidden.has(e)).flatMap((e) => e.contraindications_peds || []));
+      const extra = [...new Set([...hidden].flatMap((e) => e.contraindications_peds || []))].filter((c) => !shownContra.has(c));
+      h += extra.map((c) => `<div class="shw x">投与しない条件：${esc(c)}</div>`).join('');
+      if (p.entries.every((e) => hidden.has(e))) h += '<p class="shout">入れた体重・年齢に当てはまる用量は、添付文書にありません。</p>';
+    }
+    h += groups.map((g) => g.es.filter((e) => !hidden.has(e)).map((e) => entryHtml(p, e, inp)).join('')).join('');
+    if (hidden.size) h += `<details class="shhid"><summary>この体重・年齢に当てはまらない用量（${hidden.size}件）</summary>${p.entries.filter((e) => hidden.has(e)).map((e) => entryHtml(p, e, inp)).join('')}</details>`;
     return h;
   }
 
