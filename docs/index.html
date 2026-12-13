@@ -52,6 +52,8 @@ button,input{font:inherit;color:inherit}
 <style>
 .drug{display:none;max-width:1500px;margin:0 auto;padding:14px 16px 40px;grid-template-columns:340px minmax(0,1fr);gap:16px;align-items:start}
 .drug-mode .drug{display:grid}
+.drug.noc{grid-template-columns:minmax(0,1fr)}
+.cand[hidden]{display:none}
 .cand{position:sticky;top:84px;background:var(--pane);border:1px solid var(--line);border-radius:8px;max-height:calc(100vh - 100px);overflow:auto}
 .cand h2{margin:0;padding:10px 14px 8px;font-size:13px;color:var(--mut);font-weight:500;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--pane)}
 .ci{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;padding:9px 14px;cursor:pointer}
@@ -213,7 +215,7 @@ function search(){
  out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);cands=out.slice(0,80).map(x=>x[2]);
 }
 function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
-function drawCand(){
+function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.toggle("noc",!on);if(!on)return;
  const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${esc(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
 }
