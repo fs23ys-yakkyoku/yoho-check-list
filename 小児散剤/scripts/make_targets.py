@@ -11,7 +11,7 @@
 - 漢方エキス製剤（YJコードが 52 で始まる）は対象外（CLAUDE.md 第2章の決定9）。
 - 片方だけ合うもの・迷うものは 判定保留.csv に理由付きで出す。
 """
-import collections, csv, glob, os, re, unicodedata, xml.etree.ElementTree as ET
+import collections, csv, datetime, glob, os, re, sys, unicodedata, xml.etree.ElementTree as ET
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -175,6 +175,15 @@ def spec_check(spec, brand, body):
         return '一致（本文で確認）' if any(abs(float(x) - mg) < 1e-9 for x in re.findall(r'(?:1g|1mL)中[^\d]{0,30}?([\d.]+)mg', body)) else '確認できない'
     return '一致' if any(abs(x - mg) < 1e-9 for x in vals) else '不一致'
 
+def parse_limit(x):
+    """「経過措置による使用期限」（例：R9.3.31まで）→ date。空なら None、読めなければ False。"""
+    if x in (None, ''):
+        return None
+    m = re.fullmatch(r'\s*R(\d+)\.(\d+)\.(\d+)まで\s*', str(x))
+    if not m:
+        return False
+    return datetime.date(2018 + int(m.group(1)), int(m.group(2)), int(m.group(3)))
+
 def pick_xml(hits, yj=None):
     """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
     中身が同じなら1つにまとめる。違うなら改訂年月の新しいほう。新しいものが複数あって中身も違えば、区別できない（選ばない）。
@@ -223,6 +232,8 @@ def main():
     assert hdr[1] == '薬価基準収載医薬品コード' and hdr[7] == '品名', hdr
     yakka = [r for r in rows if r[1]]
     codes = {str(r[1]).strip() for r in yakka}
+    assert hdr[13] == '経過措置による使用期限', hdr
+    yrow = {str(r[1]).strip(): r for r in yakka}
 
     aw = openpyxl.load_workbook(ADOPT, read_only=True, data_only=True).worksheets[0]
     ah, *arows = list(aw.iter_rows(values_only=True))
@@ -309,7 +320,34 @@ def main():
             if header: wr.writeheader()
             wr.writerows(data)
     key = lambda x: (x['採用薬'] != '○', x['YJコード'])
-    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方'])
+    # 販売中止の薬を消す（第9章の4。2026-12-13 ユーザー指示）。判定は薬価基準のエクセルだけで行う。
+    # 統一名収載の銘柄と採用薬リストだけのコードは、自分のコードが薬価基準にないので、統一名収載のコード（先頭9文字が同じでメーカー名なし）で見る。
+    uni9 = {c[:9]: c for c, r in yrow.items() if not r[8]}
+    today = datetime.date.today()
+    kept, deleted = [], []
+    for t in targets:
+        c = t['YJコード']
+        m = re.search(r'薬価基準 (\w{12})', t['収載'])
+        lc = c if c in yrow else (m.group(1) if m else uni9.get(c[:9]))
+        if lc not in yrow:
+            deleted.append({**t, '削除の理由': '削除（販売中止）：薬価基準に載っていない'}); continue
+        lim = parse_limit(yrow[lc][13])
+        if lim is False:
+            sys.exit(f'経過措置の書き方が読めない：{c} {yrow[lc][13]!r}')
+        if lim and lim < today:
+            deleted.append({**t, '削除の理由': f'削除（販売中止）：経過措置の期限（{lim}）が過ぎた'}); continue
+        t['経過措置'] = f'{lim.year}年{lim.month}月{lim.day}日まで（{yrow[lc][13]}{"、統一名収載 " + lc if lc != c else ""}）' if lim else ''
+        kept.append(t)
+    targets[:] = kept
+    w('販売中止_削除.csv', sorted(deleted, key=key), ['YJコード', '品名', '採用薬', '収載', '削除の理由'])
+    if deleted:  # 更新履歴（第9章の5）
+        os.makedirs(os.path.join(ROOT, '小児散剤', 'review'), exist_ok=True)
+        with open(os.path.join(ROOT, '小児散剤', 'review', f'更新履歴_{today:%Y%m%d}.csv'), 'a', newline='', encoding='utf-8-sig') as fp:
+            wr = csv.writer(fp)
+            for d in deleted:
+                wr.writerow([today.isoformat(), d['YJコード'], d['品名'], d['削除の理由']])
+    print(f'販売中止で消した {len(deleted)} / 経過措置で残した {sum(1 for t in targets if t["経過措置"])}（期限 {sorted({t["経過措置"][:11] for t in targets if t["経過措置"]})}）')
+    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方', '経過措置'])
     w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
     with open(os.path.join(OUT, '対象外_件数.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
         wr = csv.writer(fp); wr.writerow(['区分', '件数']); wr.writerows(out.most_common())
