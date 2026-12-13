@@ -1,0 +1,41 @@
+{
+  "yj_code": "3160001B1069",
+  "product_name": "カチーフN散10mg/g",
+  "ingredient": "フィトナジオン",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 フィトナジオン 10mg"
+  },
+  "strength_basis": "フィトナジオンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "ビタミンK欠乏症の予防及び治療 ／ ・各種薬剤（クマリン系抗凝血薬、サリチル酸、抗生物質など）投与中におこる低プロトロンビン血症 ／ ・胆道及び胃腸障害に伴うビタミンKの吸収障害 ／ ・新生児の低プロトロンビン血症 ／ ・肝障害に伴う低プロトロンビン血症 ／ ビタミンK欠乏が推定される出血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "フィトナジオンとして、通常成人1日5～15mg、新生児出血の予防には母体に対し10mg、薬剤投与中におこる低プロトロンビン血症等には20～50mgを分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カチーフＮ散１０ｍｇ／ｇ/400256_3160001B1069_2_02.xml",
+    "revision": "2023-01"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに錠5mgと散10mg/gが入っている。含量は CompositionForBrand の ref（BRD_Drug2＝散10mg/g）の記載を使った。",
+    "効能に「新生児の低プロトロンビン血症」があるが、用法及び用量は成人の量と「新生児出血の予防には母体に対し10mg」のみで、新生児・小児に投与する量は書かれていない。"
+  ]
+}

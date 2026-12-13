@@ -1,0 +1,70 @@
+{
+  "yj_code": "2233002R2045",
+  "product_name": "カルボシステインDS50%「ツルハラ」",
+  "ingredient": "L-カルボシステイン",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1.0g 中 L-カルボシステイン500mg"
+  },
+  "strength_basis": "カルボシステインとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰、慢性副鼻腔炎の排膿、滲出性中耳炎の排液",
+        "original_text": "〈小児〉 ○下記疾患の去痰 上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核 ○慢性副鼻腔炎の排膿 ○滲出性中耳炎の排液"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 10,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼・小児",
+          "text": "通常、幼・小児にカルボシステインとして体重kg当たり1回10mg（本剤0.02g）を"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。 用時懸濁して投与する。",
+      "source_quotes": [
+        "〈小児〉 ／ 通常、幼・小児にカルボシステインとして体重kg当たり1回10mg（本剤0.02g）を用時懸濁し、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "〈成人〉 ／ 通常、成人にカルボシステインとして1回500mg（本剤1.0g）を用時懸濁し、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カルボシステインＤＳ５０％「ツルハラ」/460028_2233002R2045_1_05.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "対象「幼・小児」に年齢の数値の境界がないため min/max は null。乳児が含まれるかも原文に書かれていない。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない（成人の用量は1回500mg・1日3回）。",
+    "用量の「カルボシステインとして」と組成の「L-カルボシステイン」は呼び方が違うが、用法及び用量で「カルボシステインとして1回500mg（本剤1.0g）」「体重kg当たり1回10mg（本剤0.02g）」と書いており、組成の1.0g中500mgと合うため、同じ基準として含量500mg/gを入れた。"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "yj_code": "2241003S1020",
+  "product_name": "サリパラ液",
+  "ingredient": "オウヒエキス",
+  "strength": {
+    "value": 33.0,
+    "unit": "mg_per_mL",
+    "source_text": "12mL中 オウヒエキス 396mg"
+  },
+  "strength_basis": "オウヒエキスとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患に伴う咳嗽及び喀痰喀出困難 急性気管支炎、肺炎、肺結核"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1回2～4mL（オウヒエキスとして66～132mg）を、1日3回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/サリパラ液/730119_2241003S1020_1_12.xml",
+    "revision": "2024-01"
+  },
+  "unclear": [
+    "含量の value は、組成「12mL中 オウヒエキス 396mg」から 396÷12 で計算した1mLあたりの値（33mg/mL）。原文に1mLあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
+    "小児の量の記載がない。用法及び用量は成人（1回2～4mL、1日3回）のみのため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

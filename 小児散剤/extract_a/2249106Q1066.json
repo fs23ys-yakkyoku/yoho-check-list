@@ -1,0 +1,100 @@
+{
+  "yj_code": "2249106Q1066",
+  "product_name": "メジコン配合シロップ",
+  "ingredient": "デキストロメトルファン臭化水素酸塩水和物、クレゾールスルホン酸カリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 デキストロメトルファン臭化水素酸塩水和物 2.5mg、クレゾールスルホン酸カリウム 15mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽及び喀痰喀出困難",
+        "original_text": "下記疾患に伴う咳嗽及び喀痰喀出困難 急性気管支炎、慢性気管支炎、感冒・上気道炎、肺結核、百日咳"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 3,
+              "min_inclusive": true,
+              "max": 96,
+              "max_inclusive": false,
+              "label": "3ヵ月～7歳"
+            },
+            "per": "day",
+            "min": 3,
+            "max": 8,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "8～14歳"
+            },
+            "per": "day",
+            "min": 9,
+            "max": 16,
+            "basis": "製剤量",
+            "unit": "mL"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 3,
+          "min_inclusive": true,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "8～14歳、3ヵ月～7歳",
+          "text": "8～14歳1日9～16mL、3ヵ月～7歳1日3～8mLを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：眠気を催すことがあるので、自動車の運転等危険を伴う機械の操作に従事させないように注意すること。",
+      "source_quotes": [
+        "通常、成人には1日18～24mL、8～14歳1日9～16mL、3ヵ月～7歳1日3～8mLを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/メジコン配合シロップ/343018_2249106Q1066_2_05.xml",
+    "revision": "2022-10"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用量は製剤量（mL）の記載のため basis を「製剤量」、unit を「mL」にした（1日量）。",
+    "要判断：年齢区分「3ヵ月～7歳」「8～14歳」を、満年齢として3か月以上8歳未満（3～96か月未満）、8歳以上15歳未満（96～180か月未満）と月に直した。原文は「～」の書き方で、以上・未満の書き分けはない。「7歳」「14歳」を7歳0か月・14歳0か月までと読むと区切りが変わる。この読み方でよいかの確認が必要。",
+    "3か月未満の用量は書かれていない。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

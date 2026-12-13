@@ -1,0 +1,41 @@
+{
+  "yj_code": "3190001B1041",
+  "product_name": "ビオチン散0.2%「フソー」",
+  "ingredient": "ビオチン",
+  "strength": {
+    "value": 2,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局　ビオチン 2mg"
+  },
+  "strength_basis": "ビオチンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "急・慢性湿疹、小児湿疹、接触皮膚炎、脂漏性湿疹、尋常性痤瘡。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "ビオチンとして、通常成人1日0.5～2mgを1～3回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "1日あたりの製剤量（表）：散0.2%｜1日投与量 0.25～1.0g"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビオチン散０．２％「フソー」/670156_3190001B1041_1_08.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "効能に「小児湿疹」があるが、用法及び用量は成人の量のみで小児の量は書かれていない。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "yj_code": "2359102X1072",
+  "product_name": "アローゼン顆粒",
+  "ingredient": "センナ、センナジツ",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 センナ 577.9mg、センナジツ 385.3mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "便秘（ただし、痙攣性便秘は除く） ／ 駆虫剤投与後の下剤"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。授乳婦の項に「乳児に下痢がみられたとの報告がある」（授乳中の投与についての記載）。",
+      "source_quotes": [
+        "通常成人1回0.5～1.0gを1日1～2回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アローゼン顆粒/480866_2359102X1072_2_05.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "含量：有効成分がセンナとセンナジツの2つで、1つの値に決められないため value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌（過敏症、急性腹症・痙攣性便秘、重症の硬結便、電解質失調への大量投与）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "yj_code": "2339226D1034",
+  "product_name": "ケイラーゼSA配合顆粒",
+  "ingredient": "ビオヂアスターゼ2000、ニューラーゼ、セルラーゼAP3、膵臓性消化酵素8AP、プロザイム6",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "本剤240mg中に次の成分・分量を含有する。ビオヂアスターゼ2000 5mg（胃溶性顆粒（類白色））、ニューラーゼ 15mg（胃溶性顆粒（類白色））、セルラーゼAP3 5mg（胃溶性顆粒（類白色））、膵臓性消化酵素8AP 40mg（腸溶性顆粒（褐色））、プロザイム6 15mg（腸溶性顆粒（褐色））"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "消化異常症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。適用上の注意：顆粒の腸溶性皮膜を破損せぬように注意すること。",
+      "source_quotes": [
+        "通常成人は、1回240mgを1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ケイラーゼＳＡ配合顆粒/300185_2339226D1034_1_04.xml",
+    "revision": "2023-06"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌（本剤の成分・ウシ又はブタたん白質に対する過敏症）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

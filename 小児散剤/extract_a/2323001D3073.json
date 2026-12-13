@@ -1,0 +1,39 @@
+{
+  "yj_code": "2323001D3073",
+  "product_name": "アズレン顆粒1%「ツルハラ」",
+  "ingredient": "アズレンスルホン酸ナトリウム水和物",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g 中 アズレンスルホン酸ナトリウム水和物 10mg"
+  },
+  "strength_basis": "アズレンスルホン酸ナトリウム水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 　胃炎、胃潰瘍"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "アズレンスルホン酸ナトリウム水和物として、通常成人1回2mg（アズレン顆粒1%「ツルハラ」として0.2g）を1日3回食前に経口投与する。この際、1回量を約100mLの水又は微温湯に溶解して経口投与することが望ましい。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アズレン顆粒１％「ツルハラ」/460028_2323001D3073_1_02.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

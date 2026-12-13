@@ -1,0 +1,41 @@
+{
+  "yj_code": "2316003B1066",
+  "product_name": "レベニンS配合散",
+  "ingredient": "ラクトミン、ビフィズス菌",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中ラクトミン（ストレプトコッカス・フェカリス菌散、ラクトバチルス・アシドフィルス菌散）2mg及びビフィズス菌（ビフィドバクテリウム・ロンガム菌散）4mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈レベニンS配合散〉通常成人1日3～6gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レベニンＳ配合散/890016_2316003B1066_1_03.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "配合剤（2種類の菌）のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "1つのXMLにレベニンS配合散とレベニンS配合錠が入っている。組成は CompositionForBrand ref=BRD_Drug1（レベニンS配合散）、用法及び用量は〈レベニンS配合散〉の記載を使った。"
+  ]
+}

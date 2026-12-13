@@ -1,0 +1,40 @@
+{
+  "yj_code": "2316018B1038",
+  "product_name": "ビフィスゲン散",
+  "ingredient": "ビフィズス菌",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中ビフィズス菌末 20mg"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日3～6gを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビフィスゲン散/530143_2316018B1038_1_03.xml",
+    "revision": "2022-04"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "用量は製剤量（g）で書かれ、「○○として」の記載はない。含量は組成の1g中の菌の量をそのまま書いた（strength_basis は「記載どおり」）。組成の成分名は「ビフィズス菌末」。"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "yj_code": "2339106B1127",
+  "product_name": "センブリ・重曹散「東海」",
+  "ingredient": "センブリ末、炭酸水素ナトリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "100g中 ／ 日局センブリ末 3g ／ 日局炭酸水素ナトリウム 70g"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1回0.5g～1.0g、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/センブリ・重曹散「東海」/480034_2339106B1127_1_05.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "組成は100g中の記載。配合剤のため1gあたりの計算はしていない。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌（ナトリウム摂取制限を必要とする患者、ヘキサミン投与中の患者）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

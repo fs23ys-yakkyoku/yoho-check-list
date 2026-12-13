@@ -1,0 +1,98 @@
+{
+  "yj_code": "2190028R1028",
+  "product_name": "レバチオ懸濁用ドライシロップ900mg",
+  "ingredient": "シルデナフィルクエン酸塩",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_mL",
+    "source_text": "1瓶中 シルデナフィルクエン酸塩 1.264g（シルデナフィルとして 900mg）"
+  },
+  "strength_basis": "シルデナフィルとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "肺動脈性肺高血圧症",
+        "original_text": "肺動脈性肺高血圧症"
+      },
+      "dose_type": "weight_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "weight": {
+              "min": 8,
+              "min_inclusive": true,
+              "max": 20,
+              "max_inclusive": true
+            },
+            "per": "dose",
+            "min": 10,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 20,
+              "min_inclusive": false,
+              "max": null,
+              "max_inclusive": null
+            },
+            "per": "dose",
+            "min": 20,
+            "max": 20,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 12,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "1歳以上の小児",
+          "text": "1歳以上の小児"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "効能又は効果に関連する注意：小児では、特発性又は遺伝性肺動脈性肺高血圧症及び先天性心疾患に伴う肺動脈性肺高血圧症以外の肺動脈性肺高血圧症における有効性・安全性は確立されていない。小児では、小児の肺動脈性肺高血圧症の治療に十分な知識及び経験を有する医師のもとで、本剤の投与が適切と判断される患者に対して適用を考慮すること。小児等：低出生体重児、新生児、乳児又は体重8kg未満の幼児及び小児を対象とした臨床試験は実施していない。その他の注意：小児を対象とした長期投与試験において、承認用量を超えた高用量投与時の死亡率は、承認用量投与時に比べ高かった。適用上の注意：ドライシロップの状態で分包して交付しないこと。懸濁せずにドライシロップのまま服用しないよう指導すること。",
+      "source_quotes": [
+        "〈レバチオ懸濁用ドライシロップ〉成人 ／ 通常、シルデナフィルとして1回20mgを1日3回経口投与する。 ／ 1歳以上の小児 ／ 体重8kg以上20kg以下の場合：通常、シルデナフィルとして1回10mgを1日3回経口投与する。 ／ 体重20kg超の場合：通常、シルデナフィルとして1回20mgを1日3回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レバチオ懸濁用ドライシロップ９００ｍｇ/671450_2190028F1021_4_08.xml",
+    "revision": "2026-02"
+  },
+  "unclear": [
+    "組成は「1瓶中 シルデナフィルとして900mg」で、1瓶の重さ・液量が組成に書かれていないため、1gあたり・1mLあたりの含量を組成から計算できない。strength.value は null。なお適用上の注意（調製方法）に「1瓶について90mLの水を加えて懸濁するとシルデナフィルとして10mg/mLの溶液112mLとなる」とあるが、組成の記載ではないため使っていない（使うかはユーザーの判断）。",
+    "1つのXMLに錠20mg・ODフィルム20mg・懸濁用ドライシロップ900mgが入っている。含量と用量は〈レバチオ懸濁用ドライシロップ〉（BRD_Drug3＝2190028R1028）の記載を使った。",
+    "体重8kg未満の小児の量の記載はない（体重の表は8kg以上から）。",
+    "体重20kg超の band は上限なし（原文に上限の記載なし。成人との境界の記載なし）。",
+    "「適宜増減」の記載はないため adjust は null。1回量・1日量の上限の記載はない。"
+  ]
+}

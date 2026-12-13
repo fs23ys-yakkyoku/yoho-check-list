@@ -1,0 +1,41 @@
+{
+  "yj_code": "2171010B1067",
+  "product_name": "ジピリダモール散12.5%「JG」",
+  "ingredient": "ジピリダモール",
+  "strength": {
+    "value": 125,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ジピリダモール 125mg"
+  },
+  "strength_basis": "ジピリダモールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "狭心症、心筋梗塞（急性期を除く）、その他の虚血性心疾患、うっ血性心不全"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "ジピリダモールとして、通常成人1回25mgを1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ジピリダモール散１２．５％「ＪＧ」/450064_2171010B1067_1_05.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "1つのXMLに錠12.5mgと散12.5%が入っている。含量は CompositionForBrand（BRD_Drug225495＝ジピリダモール散12.5%「JG」／2171010B1067）の記載を使った。",
+    "「小児等」の項はXMLにない。"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "yj_code": "2149019B1059",
+  "product_name": "ペルジピン散10%",
+  "ingredient": "ニカルジピン塩酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ニカルジピン塩酸塩 100mg"
+  },
+  "strength_basis": "ニカルジピン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "本態性高血圧症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人には1回ニカルジピン塩酸塩として10～20mgを1日3回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ペルジピン錠１０ｍｇ/171911_2149019B1059_2_04.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量に「適宜増減」の記載はない。",
+    "1つのXMLに錠10mg・錠20mg・散10%が入っている。含量は CompositionForBrand（BRD_Drug3＝ペルジピン散10%／2149019B1059）の「1g中 日局 ニカルジピン塩酸塩 100mg」を使った。"
+  ]
+}

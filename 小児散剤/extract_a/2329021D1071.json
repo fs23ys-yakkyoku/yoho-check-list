@@ -1,0 +1,42 @@
+{
+  "yj_code": "2329021D1071",
+  "product_name": "レバミピド顆粒20%「タカタ」",
+  "ingredient": "レバミピド",
+  "strength": {
+    "value": 200,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 レバミピド 200mg"
+  },
+  "strength_basis": "レバミピドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "胃潰瘍 ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈胃潰瘍〉通常、成人には1回レバミピドとして100mg（顆粒：0.5g、錠：1錠）を1日3回、朝、夕及び就寝前に経口投与する。",
+        "〈下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期〉通常、成人には1回レバミピドとして100mg（顆粒：0.5g、錠：1錠）を1日3回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レバミピド顆粒２０％「タカタ」/400186_2329021D1071_1_05.xml",
+    "revision": "2023-06"
+  },
+  "unclear": [
+    "小児の量の記載がない（2つの効能とも用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "「適宜増減」の記載はない。",
+    "1つのXMLに顆粒20%と錠100mgが入っている。含量は CompositionForBrand ref=\"BRD_Drug1\"（顆粒20%、YJ 2329021D1071）の記載を使った。",
+    "禁忌（過敏症）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "yj_code": "2190029D1025",
+  "product_name": "ホスレノール顆粒分包250mg",
+  "ingredient": "炭酸ランタン水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中 ランタン 250mg 含有（炭酸ランタン水和物として 477mg）"
+  },
+  "strength_basis": "ランタンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "慢性腎臓病患者における高リン血症の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "小児等：投与しないことが望ましい。"
+      ],
+      "adjust": null,
+      "peds_notes": "小児等：投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ホスレノール顆粒分包２５０ｍｇ/630004_2190029D1025_1_11.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "組成は「1包中」の記載で1包の重さが書かれていないため、1gあたりの含量を計算できない。strength.value は null。",
+    "1つのXMLに顆粒分包250mgと500mgが入っている。含量は CompositionForBrand（BRD_Drug1＝ホスレノール顆粒分包250mg／2190029D1025）の記載を使った。",
+    "小児等の「投与しないことが望ましい」は、ユーザー確認（2026-12-13、CLAUDE.md 第12章）に従い contraindications_peds に原文で入れた。"
+  ]
+}

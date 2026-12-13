@@ -1,0 +1,42 @@
+{
+  "yj_code": "2229002D1030",
+  "product_name": "コルドリン顆粒4.17%",
+  "ingredient": "クロフェダノール塩酸塩",
+  "strength": {
+    "value": 41.66666666666667,
+    "unit": "mg_per_g",
+    "source_text": "0.6g中クロフェダノール塩酸塩 25.0mg"
+  },
+  "strength_basis": "クロフェダノール塩酸塩（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患に伴う咳嗽 急性気管支炎、急性上気道炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈コルドリン顆粒4.17%〉成人1回0.6g1日3回経口投与する。年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コルドリン顆粒４．１７％/530263_2229002D1030_1_06.xml",
+    "revision": "2022-07"
+  },
+  "unclear": [
+    "1つのXMLにコルドリン錠12.5mgとコルドリン顆粒4.17%が入っている。含量・用法及び用量は顆粒（CompositionForBrand ref=BRD_Drug2、〈コルドリン顆粒4.17%〉）の記載を使った。",
+    "strength.value は組成「0.6g中クロフェダノール塩酸塩 25.0mg」から 25.0÷0.6 で計算した1gあたりの量（丸めていない）。原文に1gあたりの記載はない。製品名の「4.17%」は使っていない。",
+    "用法及び用量は製剤量（成人1回0.6g）のみで「○○として」の記載がないため、strength_basis は組成の記載どおりとした。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

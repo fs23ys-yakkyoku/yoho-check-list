@@ -1,0 +1,68 @@
+{
+  "yj_code": "2233002Q1108",
+  "product_name": "カルボシステインシロップ5％「タカタ」",
+  "ingredient": "L-カルボシステイン",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_mL",
+    "source_text": "1 mL中 日局 L-カルボシステイン 50㎎"
+  },
+  "strength_basis": "L-カルボシステインとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰、慢性副鼻腔炎の排膿、滲出性中耳炎の排液",
+        "original_text": "〇下記疾患の去痰 上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核 ／ 〇慢性副鼻腔炎の排膿 ／ 〇滲出性中耳炎の排液"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 30,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼・小児",
+          "text": "通常、幼・小児に、体重kg当り、L-カルボシステインとして1日30mgを"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、体重、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、幼・小児に、体重kg当り、L-カルボシステインとして1日30mgを3回に分割して経口投与する。 ／ なお、年齢、体重、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カルボシステインシロップ５％「タカタ」/400186_2233002Q1108_1_07.xml",
+    "revision": "2023-06"
+  },
+  "unclear": [
+    "対象「幼・小児」に年齢の数値の境界がないため min/max は null。乳児が含まれるかも原文に書かれていない。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。"
+  ]
+}

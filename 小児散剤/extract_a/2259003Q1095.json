@@ -1,0 +1,112 @@
+{
+  "yj_code": "2259003Q1095",
+  "product_name": "イノリンシロップ0.1%",
+  "ingredient": "トリメトキノール塩酸塩水和物",
+  "strength": {
+    "value": 1.0,
+    "unit": "mg_per_mL",
+    "source_text": "100mL中 日本薬局方 トリメトキノール塩酸塩水和物 100mg"
+  },
+  "strength_basis": "トリメトキノール塩酸塩水和物として（組成の表示どおり。用法及び用量は製剤量のみ）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の気道閉塞性障害に基づく諸症状の緩解",
+        "original_text": "下記疾患の気道閉塞性障害に基づく諸症状の緩解 気管支炎、喘息様気管支炎、気管支喘息"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 12,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 1,
+            "max": 2,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 2,
+            "max": 4,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 4,
+            "max": 6,
+            "basis": "製剤量",
+            "unit": "mL"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 60,
+          "max_inclusive": false,
+          "label": "1歳未満／1歳～3歳未満／3歳～5歳未満",
+          "text": "通常下記量を1日量とし、1日3～4回に分けて経口投与する。1歳未満 1～2mL 1歳～3歳未満 2～4mL 3歳～5歳未満 4～6mL"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：用法及び用量どおり正しく使用しても効果が認められない場合は、本剤が適当でないと考えられるので、投与を中止すること。過度に使用を続けた場合、不整脈、場合により心停止を起こすおそれがあるので、使用が過度にならないように注意すること。",
+      "source_quotes": [
+        "通常下記量を1日量とし、1日3～4回に分けて経口投与する。（表）1歳未満｜1～2mL、1歳～3歳未満｜2～4mL、3歳～5歳未満｜4～6mL"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/イノリンシロップ０．１％/530100_2259003Q1095_3_02.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "含量の value は、組成「100mL中 日本薬局方 トリメトキノール塩酸塩水和物 100mg」から 100÷100 で計算した1mLあたりの値（1mg/mL）。原文に1mLあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
+    "用量は製剤量（mL）だけで書かれているため basis を「製剤量」、unit を「mL」にした（1日量）。",
+    "用法及び用量は年齢別の表だけで、「小児」「成人」の語はない。表の「1歳～3歳未満」を12か月以上36か月未満、「3歳～5歳未満」を36か月以上60か月未満とした。",
+    "5歳以上の用量は書かれていない（成人の用量の記載もない）。",
+    "用法及び用量に「適宜増減」の記載はないため adjust は null。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

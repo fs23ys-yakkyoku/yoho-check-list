@@ -1,0 +1,40 @@
+{
+  "yj_code": "2329122D1414",
+  "product_name": "マーズレンS配合顆粒",
+  "ingredient": "アズレンスルホン酸ナトリウム水和物、L-グルタミン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中アズレンスルホン酸ナトリウム水和物（水溶性アズレン）3mg ／ 日局L-グルタミン990mg"
+  },
+  "strength_basis": null,
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人1日1.5～2.0gを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/マーズレンＳ配合顆粒/270139_2329122D1414_1_05.xml",
+    "revision": "2024-04"
+  },
+  "unclear": [
+    "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

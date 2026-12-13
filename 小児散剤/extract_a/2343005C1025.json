@@ -1,0 +1,41 @@
+{
+  "yj_code": "2343005C1025",
+  "product_name": "乾燥水酸化アルミニウムゲル細粒「ケンエー」",
+  "ingredient": "乾燥水酸化アルミニウムゲル",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 乾燥水酸化アルミニウムゲル細粒 1g"
+  },
+  "strength_basis": "乾燥水酸化アルミニウムゲルとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患における制酸作用と症状の改善 胃・十二指腸潰瘍、胃炎（急・慢性胃炎、薬剤性胃炎を含む）、上部消化管機能異常（神経性食思不振、いわゆる胃下垂症、胃酸過多症を含む） ／ 尿中燐排泄増加に伴う尿路結石の発生予防"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "乾燥水酸化アルミニウムゲルとして、通常成人1日1～3gを数回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/乾燥水酸化アルミニウムゲル細粒「ケンエー」/260024_2343005C1025_1_05.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "含量：組成は「1g中 日局 乾燥水酸化アルミニウムゲル細粒 1g」で、用量の基準（乾燥水酸化アルミニウムゲルとして）の量が書かれていないため value は null にした（細粒1gを乾燥水酸化アルミニウムゲル1gとみなす換算はしていない）。",
+    "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "禁忌「透析療法を受けている患者」は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

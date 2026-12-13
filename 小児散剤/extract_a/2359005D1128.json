@@ -1,0 +1,140 @@
+{
+  "yj_code": "2359005D1128",
+  "product_name": "ピコスルファートナトリウム顆粒1％「ゼリア」",
+  "ingredient": "ピコスルファートナトリウム水和物",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局ピコスルファートナトリウム水和物 10mg"
+  },
+  "strength_basis": "ピコスルファートナトリウム水和物（組成「日局ピコスルファートナトリウム水和物 10mg」の記載どおり。用量は製剤量（g）で書かれている）",
+  "entries": [
+    {
+      "indication": {
+        "name": "各種便秘症",
+        "original_text": "各種便秘症"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 6,
+              "max_inclusive": true
+            },
+            "per": "day",
+            "min": 0.1,
+            "max": 0.1,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 7,
+              "min_inclusive": true,
+              "max": 12,
+              "max_inclusive": true
+            },
+            "per": "day",
+            "min": 0.15,
+            "max": 0.15,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": true
+            },
+            "per": "day",
+            "min": 0.3,
+            "max": 0.3,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 72,
+              "max_inclusive": true
+            },
+            "per": "day",
+            "min": 0.35,
+            "max": 0.35,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": true
+            },
+            "per": "day",
+            "min": 0.5,
+            "max": 0.5,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 180,
+          "max_inclusive": true,
+          "label": "小児（6箇月以下／7～12箇月／1～3歳／4～6歳／7～15歳）",
+          "text": "小児に対しては1日1回、次の基準で経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。小児は1日1回、年齢別の基準（製剤量）で投与。大腸検査前処置などの重要な基本的注意は成人の量しかない効能についての記載。",
+      "source_quotes": [
+        "〈各種便秘症の場合〉通常、成人に対して1日1回0.5～0.75gを経口投与する。 ／ 小児に対しては1日1回、次の基準で経口投与する。（表）年齢｜6箇月以下｜7～12箇月｜1～3歳｜4～6歳｜7～15歳 ／ 用量｜0.1g｜0.15g｜0.3g｜0.35g｜0.5g",
+        "（用法及び用量の最後）なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ピコスルファートナトリウム顆粒１％「ゼリア」/530113_2359005D1128_1_02.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "小児の用量は各種便秘症だけに書かれている。術後排便補助、造影剤（硫酸バリウム）投与後の排便促進、手術前・大腸検査前処置における腸管内容物の排除は成人の量のみのため entry にしていない。",
+    "要判断：年齢を1歳＝12か月で原文どおりに置き換えた（6箇月以下→6か月以下、7～12箇月→7か月以上12か月以下、1～3歳→12か月以上36か月以下、4～6歳→48か月以上72か月以下、7～15歳→84か月以上180か月以下）。この置き換えでは12か月が「7～12箇月」と「1～3歳」の両方に入り、37～47か月・73～83か月・181か月以上（満年齢で3歳・6歳・15歳の途中）や6か月と7か月の間はどの区分にも入らない。区切りの扱いはユーザーの判断が必要。",
+    "用量は製剤量（g）で書かれているため basis は「製剤量」、unit は「g」にした（成分量への換算はしていない）。",
+    "16歳以上の小児の量は書かれていない（表は7～15歳まで）。",
+    "1回量・1日量の上限の記載はない。",
+    "「なお、年齢、症状により適宜増減する。」は用法及び用量の最後（大腸検査前処置の成人の用量の後）に1回だけ書かれていて、各種便秘症の小児の表の直後ではない。全効能にかかる記載と読んで adjust に入れたが、確認が必要。",
+    "禁忌（急性腹症が疑われる患者、本剤の成分に対する過敏症、大腸検査前処置での腸管閉塞）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

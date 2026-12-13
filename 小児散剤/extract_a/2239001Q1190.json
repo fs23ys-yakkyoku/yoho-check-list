@@ -1,0 +1,69 @@
+{
+  "yj_code": "2239001Q1190",
+  "product_name": "アンブロキソール塩酸塩シロップ小児用0.3％「TCK」",
+  "ingredient": "アンブロキソール塩酸塩",
+  "strength": {
+    "value": 3,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 アンブロキソール塩酸塩 3mg"
+  },
+  "strength_basis": "アンブロキソール塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰（急性気管支炎、気管支喘息）",
+        "original_text": "下記疾患の去痰 急性気管支炎、気管支喘息"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.9,
+        "max": 0.9,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼・小児",
+          "text": "通常、幼・小児に1日0.3mL/kg（アンブロキソール塩酸塩として0.9mg/kg）を"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：低出生体重児及び新生児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、幼・小児に1日0.3mL/kg（アンブロキソール塩酸塩として0.9mg/kg）を3回に分けて経口投与する。 ／ なお、年齢・症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アンブロキソール塩酸塩シロップ小児用０．３％「ＴＣＫ」/400278_2239001Q1190_1_03.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "対象「幼・小児」に年齢の数値の境界がないため min/max は null。乳児が含まれるかも原文に書かれていない。",
+    "用量は製剤量（0.3mL/kg）と成分量（アンブロキソール塩酸塩として0.9mg/kg）の併記のため、成分量を書いた。",
+    "1回量・1日量の上限、「成人の用量を超えない」の記載はない。"
+  ]
+}

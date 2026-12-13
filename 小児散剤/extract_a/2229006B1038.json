@@ -1,0 +1,110 @@
+{
+  "yj_code": "2229006B1038",
+  "product_name": "フスタゾール散10%",
+  "ingredient": "クロペラスチンフェンジゾ酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "100g中日本薬局方　クロペラスチンフェンジゾ酸塩 17.7g クロペラスチン塩酸塩として 10g"
+  },
+  "strength_basis": "クロペラスチン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽",
+        "original_text": "下記疾患に伴う咳嗽 感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺結核、肺癌"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 24,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 7.5,
+            "max": 7.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 7.5,
+            "max": 15,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 15,
+            "max": 30,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 84,
+          "max_inclusive": false,
+          "label": "小児（2歳未満／2歳以上4歳未満／4歳以上7歳未満）",
+          "text": "小児にはクロペラスチン塩酸塩として、1日2歳未満7.5mg、2歳以上4歳未満7.5〜15mg、4歳以上7歳未満15〜30mgを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "XMLに「小児等」の項はない。用法及び用量に関連する注意に散10%の1日量製剤量（2歳未満0.075g、2歳以上4歳未満0.075〜0.15g、4歳以上7歳未満0.15〜0.3g）がある。",
+      "source_quotes": [
+        "クロペラスチン塩酸塩として、通常成人1日30〜60mg（クロペラスチンフェンジゾ酸塩として53.1〜106.2mg）を3回に分割経口投与する。小児にはクロペラスチン塩酸塩として、1日2歳未満7.5mg、2歳以上4歳未満7.5〜15mg、4歳以上7歳未満15〜30mgを3回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "1日あたりの製剤量（表）｜散10%としての1日投与量：成人｜0.3～0.6g、小児　2歳未満｜0.075g、小児　2歳以上4歳未満｜0.075〜0.15g、小児　4歳以上7歳未満｜0.15〜0.3g"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/フスタゾール散１０％/530100_2229006B1038_4_02.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "strength.value は組成「100g中 … クロペラスチン塩酸塩として 10g」から 10g÷100g で計算した1gあたりの量（100mg/g）。原文は100g中の記載で、1gあたりの記載はない。",
+    "7歳以上の小児の用量は書かれていない（小児の記載は7歳未満まで、ほかは成人量のみ）。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

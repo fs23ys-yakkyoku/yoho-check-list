@@ -1,0 +1,85 @@
+{
+  "yj_code": "2229001B1051",
+  "product_name": "アストミン散10%",
+  "ingredient": "ジメモルファンリン酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中日局 ジメモルファンリン酸塩 100mg"
+  },
+  "strength_basis": "ジメモルファンリン酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う鎮咳",
+        "original_text": "下記疾患に伴う鎮咳 上気道炎、肺炎、急性気管支炎、肺結核、珪肺及び珪肺結核、肺癌、慢性気管支炎"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "8〜14才"
+            },
+            "per": "dose",
+            "min": 10,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 96,
+          "min_inclusive": true,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "小児（8〜14才）",
+          "text": "小児（8〜14才）には1回0.1g（ジメモルファンリン酸塩として10mg）を1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "XMLに「小児等」の項はない。成人は「15才以上」と書かれている。",
+      "source_quotes": [
+        "通常、成人（15才以上）には1回0.1〜0.2g（ジメモルファンリン酸塩として10〜20mg）を1日3回経口投与する。小児（8〜14才）には1回0.1g（ジメモルファンリン酸塩として10mg）を1日3回経口投与する。但し、年齢・症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アストミン散１０％/181251_2229001B1051_2_03.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "年齢区分「8〜14才」を、各歳を満年齢で含むものとして8歳以上15歳未満（96～180か月未満）と書いた。原文は「〜」のみで以上・未満の記載はない（成人が「15才以上」と書かれていることとは合う）。境界の扱いの確認が必要。",
+    "8歳未満の小児の用量は書かれていない（投与しない条件としても書かれていない）。",
+    "用量は製剤量（1回0.1g）と成分量（ジメモルファンリン酸塩として10mg）の併記のため、成分量を書いた。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

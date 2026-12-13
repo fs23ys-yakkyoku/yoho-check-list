@@ -1,0 +1,158 @@
+{
+  "yj_code": "2254001Q1073",
+  "product_name": "ベネトリンシロップ0.04%",
+  "ingredient": "サルブタモール硫酸塩",
+  "strength": {
+    "value": 0.4,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日局サルブタモール硫酸塩 0.48mg（サルブタモールとして 0.4mg）"
+  },
+  "strength_basis": "サルブタモールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患にもとづく気管支痙攣の緩解",
+        "original_text": "下記疾患にもとづく気管支痙攣の緩解 気管支喘息、気管支炎、喘息様気管支炎"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.3,
+        "max": 0.3,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "乳幼児",
+          "text": "通常、乳幼児に対し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：用法及び用量どおり正しく使用しても効果が認められない場合は、本剤が適当でないと考えられるので、投与を中止すること。なお、小児に投与する場合には、使用法を正しく指導し、経過の観察を十分に行うこと。過度に使用を続けた場合、不整脈、場合により心停止を起こすおそれがあるので、使用が過度にならないよう注意すること。",
+      "source_quotes": [
+        "通常、乳幼児に対し、1日0.75mL（サルブタモールとして0.3mg）/kgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減するが、標準投与量は、通常、 ／ 1歳未満 3～6mL（サルブタモールとして1.2～2.4mg） ／ 1～3歳未満 6～9mL（サルブタモールとして2.4～3.6mg） ／ 3～5歳未満 9～15mL（サルブタモールとして3.6～6mg） ／ を1日量とし、1日3回に分けて経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "下記疾患にもとづく気管支痙攣の緩解",
+        "original_text": "下記疾患にもとづく気管支痙攣の緩解 気管支喘息、気管支炎、喘息様気管支炎"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 12,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 1.2,
+            "max": 2.4,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 2.4,
+            "max": 3.6,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 3.6,
+            "max": 6,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 60,
+          "max_inclusive": false,
+          "label": "1歳未満／1～3歳未満／3～5歳未満",
+          "text": "標準投与量は、通常、1歳未満 3～6mL（サルブタモールとして1.2～2.4mg） 1～3歳未満 6～9mL（サルブタモールとして2.4～3.6mg） 3～5歳未満 9～15mL（サルブタモールとして3.6～6mg）を1日量とし"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "標準投与量（用法及び用量の記載）。「小児等」の項はXMLにない。重要な基本的注意：用法及び用量どおり正しく使用しても効果が認められない場合は、本剤が適当でないと考えられるので、投与を中止すること。なお、小児に投与する場合には、使用法を正しく指導し、経過の観察を十分に行うこと。過度に使用を続けた場合、不整脈、場合により心停止を起こすおそれがあるので、使用が過度にならないよう注意すること。",
+      "source_quotes": [
+        "通常、乳幼児に対し、1日0.75mL（サルブタモールとして0.3mg）/kgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減するが、標準投与量は、通常、 ／ 1歳未満 3～6mL（サルブタモールとして1.2～2.4mg） ／ 1～3歳未満 6～9mL（サルブタモールとして2.4～3.6mg） ／ 3～5歳未満 9～15mL（サルブタモールとして3.6～6mg） ／ を1日量とし、1日3回に分けて経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ベネトリンシロップ０．０４％/340278_2254001Q1073_1_06.xml",
+    "revision": "2025-08"
+  },
+  "unclear": [
+    "対象「乳幼児」に年齢の数値の境界がないため、体重あたりの entry の min/max は null。",
+    "用量は製剤量（mL）と成分量（サルブタモールとして）の併記のため成分量を書いた。含量も同じ基準（サルブタモールとして0.4mg/mL）にした。",
+    "標準投与量の表の「1～3歳未満」を12か月以上36か月未満、「3～5歳未満」を36か月以上60か月未満とした（「～」の下限は以上として読んだ）。",
+    "標準投与量の表には5歳以上の記載はない。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}

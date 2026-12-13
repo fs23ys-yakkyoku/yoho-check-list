@@ -1,0 +1,130 @@
+{
+  "yj_code": "2229001Q1070",
+  "product_name": "ジメモルファンリン酸塩シロップ小児用0.25％「TCK」",
+  "ingredient": "ジメモルファンリン酸塩",
+  "strength": {
+    "value": 2.5,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　ジメモルファンリン酸塩 2.5mg"
+  },
+  "strength_basis": "ジメモルファンリン酸塩（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う鎮咳",
+        "original_text": "下記疾患に伴う鎮咳 上気道炎、急性気管支炎、肺炎"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 24,
+              "max_inclusive": false,
+              "label": "2才未満"
+            },
+            "per": "day",
+            "min": 3.0,
+            "max": 4.5,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "2〜3才"
+            },
+            "per": "day",
+            "min": 5.0,
+            "max": 8.0,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4〜6才"
+            },
+            "per": "day",
+            "min": 8.0,
+            "max": 11.0,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "7〜14才"
+            },
+            "per": "day",
+            "min": 12.0,
+            "max": 14.0,
+            "basis": "製剤量",
+            "unit": "mL"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日量を3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "2才未満／2〜3才／4〜6才／7〜14才",
+          "text": "通常、下記1日量を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "XMLに「小児等」の項はない。薬物動態の項の注釈に「本剤の承認された用量は、14才以下の小児に対して1日最大14.0mL（ジメモルファンリン酸塩として35.0mg）である。」とある。",
+      "source_quotes": [
+        "通常、下記1日量を3回に分けて経口投与する。（表）2才未満｜3.0〜4.5mL、2〜3才｜5.0〜8.0mL、4〜6才｜8.0〜11.0mL、7〜14才｜12.0〜14.0mL 但し、年齢、症状により適宜増減する。",
+        "本剤の承認された用量は、14才以下の小児に対して1日最大14.0mL（ジメモルファンリン酸塩として35.0mg）である。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ジメモルファンリン酸塩シロップ小児用０．２５％「ＴＣＫ」/400278_2229001Q1070_1_02.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "年齢区分「2才未満」「2〜3才」「4〜6才」「7〜14才」を、各歳を満年齢で含むものとして24か月未満、24～48か月未満、48～84か月未満、84～180か月未満と書いた。原文は「〜」のみで以上・未満の記載はない。境界の扱いの確認が必要。",
+    "用法及び用量は製剤量（mL）のみの記載のため basis を「製剤量」、unit を「mL」にし、原文の数値をそのまま書いた（成分量に直していない）。",
+    "用法及び用量に「○○として」の記載がないため、strength_basis は組成の記載どおりとした。",
+    "15才以上の用量は書かれていない。",
+    "用法及び用量の表は年齢だけで、「小児」の語はない。",
+    "1回量・1日量の上限は用法及び用量には書かれていない。薬物動態の項の注釈に「本剤の承認された用量は、14才以下の小児に対して1日最大14.0mL（ジメモルファンリン酸塩として35.0mg）である。」とある。薬物動態の項の注釈のため max_dose には入れていない。"
+  ]
+}

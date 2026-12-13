@@ -1,0 +1,39 @@
+{
+  "yj_code": "2329027D1028",
+  "product_name": "プロマック顆粒15%",
+  "ingredient": "ポラプレジンク",
+  "strength": {
+    "value": 150,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局ポラプレジンク 150mg"
+  },
+  "strength_basis": "ポラプレジンクとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "胃潰瘍"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはポラプレジンクとして1回75mgを1日2回朝食後及び就寝前に経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/プロマック顆粒１５％/380077_2329027D1028_1_15.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
