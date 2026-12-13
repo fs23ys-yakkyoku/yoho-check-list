@@ -107,16 +107,19 @@
       } else {
         const dv = e.divisions || {};
         const divs = dv.min ? `${dv.min === dv.max ? dv.min : dv.min + '〜' + dv.max}回に分けて` : '';
-        const line = (lab, r) => {
-          if (!r) return `<tr><th>${lab}</th><td colspan="2" class="shmut">添付文書の記載からは出せません${lab === '1回' ? '（分割回数の記載がないなど）' : ''}</td></tr>`;
+        // 製剤量を主役にしたカード（成分量は下に小さく）
+        const card = (lab, r, sub) => {
+          if (!r) return `<div class="shcd none"><span class="shcl">${lab}</span><b class="shcv">—</b><span class="shcs">添付文書の記載からは出せません${lab === '1回量' ? '（分割回数の記載がないなど）' : ''}</span></div>`;
           const pr = { min: C.toProduct(r.min, st), max: C.toProduct(r.max, st) };
-          const prod = pr.min && pr.max ? `${rng({ min: pr.min.value, max: pr.max.value }, (x) => C.fmt(x, 2))} ${pr.min.unit}` : '（濃度なし）';
-          return `<tr><th>${lab}</th><td>成分 <b>${rng(r, num)} mg</b></td><td>＝ 製剤 <b>${prod}</b></td></tr>`;
+          const mg = `成分 ${rng(r, num)} mg`;
+          const big = pr.min && pr.max ? `${rng({ min: pr.min.value, max: pr.max.value }, (x) => C.fmt(x, 2))} ${pr.min.unit}` : `${rng(r, num)} mg`;
+          const small = pr.min && pr.max ? mg : '製剤の濃度の登録なし（成分量）';
+          return `<div class="shcd${sub ? ' sub' : ''}"><span class="shcl">${lab}${pr.min && pr.max ? '（製剤）' : ''}</span><b class="shcv">${big}</b><span class="shcs">${small}</span></div>`;
         };
         const days = intOrBlank(S.d);
         const dOk = days != null && Number.isInteger(days) && days >= 1 && days <= 365;
-        const tot = dOk && res.perDay ? line(`${days}日分`, { min: res.perDay.min * days, max: res.perDay.max * days }) : '';
-        body += `<table class="shr"><tbody>${line('1日', res.perDay)}${line('1回', res.perDose)}${tot}</tbody></table>`;
+        const tot = dOk && res.perDay ? card(`${days}日分`, { min: res.perDay.min * days, max: res.perDay.max * days }, true) : '';
+        body += `<div class="shcds">${card('1回量', res.perDose)}${card('1日量', res.perDay)}${tot}</div>`;
         if (divs || dv.text) body += `<p class="shdv">${esc(divs)}${dv.text ? `<span class="shmut">（原文：${esc(dv.text)}）</span>` : ''}</p>`;
         if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; body += `<p class="shn">表の区分：${esc(bandLabel(b[k], k))}</p>`; }
         if ((res.caps || []).length) body += `<p class="shn">添付文書の上限：${res.caps.map((c) => `${esc(c.label)}（＝${num(c.mg)}mg）`).join('、')}</p>`;
