@@ -160,6 +160,16 @@ def main():
         shutil.copy(os.path.join(APPS, 'shared', 'common.js'), os.path.join(out, 'common.js'))
         with open(os.path.join(out, 'data.json'), 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+        # 古いファイルが残って食い違わないよう、読み込むファイルに版を付ける
+        v = (commit or built).replace(' ', '').replace(':', '')
+        for fn in ('index.html', 'app.js'):
+            fp = os.path.join(out, fn)
+            if not os.path.exists(fp): continue
+            t = open(fp, encoding='utf-8').read()
+            for a in ('common.css', 'common.js', 'app.js'):
+                t = t.replace(f'"{a}"', f'"{a}?v={v}"')
+            t = t.replace('fetch("data.json")', f'fetch("data.json?v={v}")')
+            open(fp, 'w', encoding='utf-8').write(t)
         if app == 'shiryo-matome':
             calc = os.path.join(ROOT, '小児散剤', 'app', 'calc.js')
             if peds and os.path.exists(calc): shutil.copy(calc, os.path.join(out, 'peds-calc.js'))
