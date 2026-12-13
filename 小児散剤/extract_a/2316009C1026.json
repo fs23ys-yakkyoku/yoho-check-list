@@ -1,0 +1,40 @@
+{
+  "yj_code": "2316009C1026",
+  "product_name": "ミヤBM細粒",
+  "ingredient": "酪酸菌（宮入菌末）",
+  "strength": {
+    "value": 40,
+    "unit": "mg_per_g",
+    "source_text": "1g中に宮入菌末 40mgを含有する。"
+  },
+  "strength_basis": "宮入菌末（記載どおり。用量は製剤量（g）で書かれている）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈細粒〉通常、成人1日1.5～3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ミヤＢＭ細粒/750144_2316009C1026_1_07.xml",
+    "revision": "2022-11"
+  },
+  "unclear": [
+    "用法及び用量は成人（細粒1日1.5～3g）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLに細粒と錠が入っている。細粒の記載（〈細粒〉、組成の1g中の記載）を使った。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}

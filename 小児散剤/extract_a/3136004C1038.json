@@ -1,0 +1,40 @@
+{
+  "yj_code": "3136004C1038",
+  "product_name": "メチコバール細粒0.1%",
+  "ingredient": "メコバラミン",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_g",
+    "source_text": "1g中 メコバラミン 1,000μg（1mg）"
+  },
+  "strength_basis": "メコバラミンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "末梢性神経障害"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈細粒0.1%〉通常、成人は1日3包（メコバラミンとして1日1,500μg）を3回に分けて経口投与する。ただし、年齢及び症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/メチコバール細粒０．１％/170033_3136004C1038_1_05.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "用法及び用量は成人（1日3包、メコバラミンとして1日1,500μg）のみで、小児用量の記載はないため dose_type は none にした。",
+    "1つのXMLに錠250μg・錠500μg・細粒0.1%が入っている。〈細粒0.1%〉と細粒の組成（1g中）を使った。含量は原文の「（1mg）」の記載を value に使った。",
+    "用法及び用量の「ただし、年齢及び症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
