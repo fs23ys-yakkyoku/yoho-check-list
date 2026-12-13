@@ -112,7 +112,7 @@ def xml_index():
                 bad.append((rel, str(e))); continue
             rev = t.findtext(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]/{NS}YearMonth') or ''
             no = t.findtext(f'{NS}PackageInsertNo') or ''
-            h = hashlib.sha256(data).hexdigest()
+            h = hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest()  # 改行コード（CRLF/LF）だけの違いは同じ中身とみなす
             for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
                 idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'hash': h})
     return idx, other, bad
