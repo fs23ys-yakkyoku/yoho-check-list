@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鑑査用 処方チェック</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="common.css">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--c-bg);color:var(--c-ink);font:14px/1.6 "Noto Sans JP","Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal)}a:hover{color:var(--teal-d)}
+button,input,select,textarea{font:inherit;color:inherit}
+textarea:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.wrap{max-width:1360px;margin:0 auto;padding:24px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+aside{flex:1 1 320px;max-width:420px;min-width:0;display:flex;flex-direction:column;gap:16px;position:sticky;top:16px}
+main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}
+@media (max-width:900px){aside{position:static;max-width:none}.wrap{padding:14px}}
+.pane{background:var(--c-pane);border:1px solid var(--c-line);border-radius:14px;padding:18px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:var(--none-bg);border-radius:10px;padding:4px}
+.seg button{min-height:40px;border:0;border-radius:8px;background:transparent;color:var(--c-mut);font-weight:500;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--c-ink);font-weight:700;box-shadow:0 1px 2px rgba(23,33,43,.12)}
+.fl{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.fl label.h{font-weight:500}
+textarea#rx{width:100%;border:1px solid var(--c-field);border-radius:10px;padding:12px;font-size:14px;line-height:1.6;resize:vertical;min-height:260px;background:#fff}
+input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius:10px;padding:0 12px;font-size:15px;background:#fff}
+.note{margin:0;font-size:12px;color:var(--c-mut)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.b2{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--c-field);background:#fff;font-size:13px;cursor:pointer}
+.b2:hover{border-color:var(--teal)}
+.b3{min-height:40px;padding:0 10px;border:0;background:transparent;color:var(--c-mut);font-size:13px;cursor:pointer;text-decoration:underline}
+.cands{display:flex;flex-direction:column;gap:4px;max-height:52vh;overflow:auto;margin:0 -6px;padding:0 6px}
+.cand{display:flex;flex-direction:column;align-items:flex-start;gap:0;text-align:left;width:100%;min-height:44px;padding:7px 10px;border:1px solid var(--c-line2);border-radius:10px;background:#fff;cursor:pointer}
+.cand small{color:var(--c-mut);font-size:12px}
+.cand[aria-pressed=true]{border-color:var(--teal);background:var(--teal-l)}
+.legend{font-size:13px;color:var(--c-ink2)}
+.legend h2{margin:0 0 8px;font-size:14px;color:var(--c-ink)}
+.legend div{display:flex;gap:10px;align-items:baseline;margin-top:8px}
+.legend .lg{flex:none;width:72px;text-align:center}
+/* 状態・印 */
+.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:700;line-height:1.6;white-space:nowrap}
+.p-ok{background:var(--ok-bg);color:var(--ok)}.p-warn{background:var(--warn-bg);color:var(--warn)}.p-info{background:var(--info-bg);color:var(--info)}
+.p-ng{background:var(--ng);color:#fff}.p-none{background:var(--none-bg);color:var(--none)}.p-hit{background:var(--hit-bg);color:#5C3A00;border:1px solid var(--hit-line)}
+.big{font-size:13px;padding:3px 12px;border-radius:999px}
+/* 患者さんの状態 */
+.cond{display:flex;flex-direction:column;gap:12px;padding:16px 18px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.ttl{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.ttl h2{margin:0;font-size:16px}
+.ttl span{font-size:12px;color:var(--c-mut)}
+.cb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--c-field);border-radius:999px;background:#fff;font-size:13px;cursor:pointer;user-select:none}
+.cb input{margin:0;width:16px;height:16px;accent-color:var(--teal)}
+.cb.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
+select#renal{min-height:36px;border:1px solid var(--c-field);border-radius:8px;padding:0 10px;background:#fff;font-size:13px}
+select#renal.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
+.vsep{width:1px;height:24px;background:var(--c-line);margin:0 4px}
+.lab{font-size:12px;color:var(--c-mut);min-width:40px}
+/* まとめ */
+.sum{display:flex;flex-direction:column;gap:12px;padding:16px 18px}
+.sum h2{margin:0;font-size:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 12px;border:1px solid var(--c-line);border-radius:10px;text-decoration:none;color:var(--c-ink);background:#FBFCFD}
+.chips a:hover{border-color:var(--teal)}
+.chips em{font-style:normal;font-size:11px;font-weight:700;color:var(--ng)}
+.empty{background:#fff;border:1px dashed var(--c-field);border-radius:14px;padding:32px;text-align:center;color:var(--c-mut)}
+/* カード */
+.card{background:#fff;border:1px solid var(--c-line);border-radius:14px;overflow:hidden;scroll-margin-top:12px}
+.card.ng{border-color:#E7A39B;box-shadow:0 0 0 1px #E7A39B}
+.ch{padding:14px 18px;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px}
+.ch h3{margin:0;font-size:18px;font-weight:700;line-height:1.4}
+.ch h3 .mk{color:var(--c-mut);font-weight:500}
+.meta{margin:2px 0 0;font-size:12px;color:var(--c-mut)}
+.meta a{margin-right:10px}
+.cr{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.spb{min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--info-line);background:var(--info-bg);color:var(--info);font-size:12px;font-weight:700;cursor:pointer}
+.reason{margin:0;padding:0 18px 12px;font-size:13px}
+.reason.w{color:var(--warn)}.reason.n{color:var(--ng);font-weight:700}.reason.m{color:var(--c-mut)}
+.band{padding:10px 18px;display:flex;flex-direction:column;gap:6px}
+.band .bh{font-size:12px;font-weight:700}
+.band .it{display:flex;gap:10px;align-items:baseline}
+.band .it .pill{flex:none;min-width:64px}
+.band .gl{font-size:12px;font-weight:700;margin-top:2px}
+.hits{background:var(--hit-bg);border-top:1px solid var(--hit-line);color:var(--hit-ink)}
+.hits .bh{color:#5C3A00}
+.alerts{background:var(--ng-bg);border-top:1px solid var(--ng-line);border-bottom:1px solid var(--ng-line);color:var(--ng-ink)}
+.alerts .gl{color:#8F1D13}
+.lnk{align-self:flex-start;min-height:30px;border:0;background:transparent;font-size:12px;font-weight:700;padding:0;cursor:pointer;text-decoration:underline}
+.alerts .lnk{color:#8F1D13}
+.rxz{padding:14px 18px 6px;display:flex;flex-direction:column;gap:10px}
+.inds{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.inds>span{font-size:12px;color:var(--c-mut);margin-right:4px}
+.ib{min-height:32px;max-width:100%;padding:2px 12px;border-radius:999px;border:1px solid var(--c-field);background:#fff;font-size:12px;cursor:pointer;text-align:left}
+.ib[aria-pressed=true]{border-color:var(--teal);background:var(--teal);color:#fff;font-weight:700}
+.ib .d{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.ib .d.ok{background:#2E9E5B}.ib .d.warn{background:#E0A030}.ib .d.none{background:#AEB8C4}
+.hint{margin:0;font-size:12px;color:var(--info)}
+.tw{border:1px solid var(--c-line2);border-radius:10px;overflow-x:auto}
+table.rx{width:100%;min-width:560px;border-collapse:separate;border-spacing:0}
+.rx th,.rx td{border-bottom:1px solid var(--c-line2);padding:9px 12px;text-align:left;vertical-align:top}
+.rx thead th{background:var(--c-soft);font-size:12px;font-weight:500;color:var(--c-mut)}
+.rx tbody tr:last-child th,.rx tbody tr:last-child td{border-bottom:0}
+.rx tbody th{font-weight:500;color:var(--c-ink2);width:14%}
+.rx td.v{font-weight:700;width:26%}
+.rx td.r{color:var(--c-ink2);width:38%}
+.rx td.j div{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.rx td.j small{font-size:12px;color:var(--c-mut);line-height:1.5}
+.src{margin:0;font-size:12px;color:var(--c-mut)}
+.lbl{padding:14px 18px 6px;display:flex;flex-direction:column;gap:8px}
+.lbl h4{margin:0;font-size:13px;color:var(--c-mut);font-weight:500}
+.lb{padding:10px 12px;border:1px solid var(--c-line2);border-radius:10px}
+.lb b{display:block;margin-bottom:2px}
+.lb p{margin:0;white-space:pre-line;color:var(--c-ink2)}
+.fold{border-top:1px solid var(--c-line2)}
+.fold>button{width:100%;min-height:44px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:0;background:transparent;font-weight:700;cursor:pointer;text-align:left}
+.fold.sp>button{color:var(--info)}
+.fold>button small{font-weight:400;font-size:12px;color:var(--c-mut)}
+.fold>button::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 4px 0 0}
+.fold>button[aria-expanded=true]::after{transform:rotate(-135deg);margin-top:4px}
+.fb{padding:0 18px 14px;display:flex;flex-direction:column;gap:6px}
+.gi{display:grid;grid-template-columns:120px minmax(0,1fr);gap:10px;padding:8px 10px;border-radius:8px;background:var(--c-soft)}
+.fold.sp .gi{background:#F4F7FC}
+.gi>b{font-size:12px;color:var(--c-ink2)}.fold.sp .gi>b{color:var(--info)}
+.gi p{margin:0}.gi p+p{margin-top:2px}
+.gi .s{color:var(--c-ink2);font-size:13px}
+.gi details summary{cursor:pointer;font-size:12px;color:var(--c-mut)}
+.gi details p{font-size:12px;color:var(--c-ink2)}
+.gi .i1{padding-left:1em}.gi .i2{padding-left:2em}.gi .i3{padding-left:3em}
+table.lt{border-collapse:collapse;margin:4px 0;font-size:12px}
+table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
+@media (max-width:640px){.gi{grid-template-columns:1fr;gap:2px}}
+.later{border:1.5px dashed #AEB8C4;border-radius:14px;padding:18px;background:#F8FAFB}
+.later h2{margin:0;font-size:16px;display:flex;align-items:center;gap:10px}
+.later p{margin:8px 0 0;color:var(--c-ink2)}
+#load{padding:40px;text-align:center;color:var(--c-mut)}
+</style></head><body>
+<header class="app-head" id="head"></header>
+<div class="wrap">
+<aside>
+<section class="pane" aria-label="入力">
+<div class="seg" role="group" aria-label="使い方">
+<button type="button" id="mRx" aria-pressed="true">処方を貼る</button>
+<button type="button" id="mLk" aria-pressed="false">1剤を調べる</button>
+</div>
+<div class="fl" id="fRx">
+<label class="h" for="rx">処方をそのまま貼り付け</label>
+<textarea id="rx" spellcheck="false" placeholder="例：&#10;カロナール錠200&#10;1日3錠　1日3回　毎食後　7日分"></textarea>
+<p class="note" id="plog">薬の名前の行と、用法の行（1日○錠　1日○回　毎食後　○日分）を読み取ります。</p>
+<div class="btns">
+<button type="button" class="b2" data-ex="a">例1：2剤</button>
+<button type="button" class="b2" data-ex="b">例2：3剤（腎機能の条件つき）</button>
+<button type="button" class="b3" id="clr">消す</button>
+</div>
+</div>
+<div class="fl" id="fLk" hidden>
+<label class="h" for="q">薬の名前（一部でも可・成分名でも可・ひらがなでも可）</label>
+<input id="q" type="search" autocomplete="off" placeholder="例：カロナール、あせとあみの">
+<div class="cands" id="cands" role="list"></div>
+<p class="note">新しい薬を確かめるとき用。処方との照合は出さず、添付文書の用法・用量をそのまま並べます。</p>
+</div>
+</section>
+<section class="pane legend" aria-label="カードの見方">
+<h2>カードの見方</h2>
+<div><span class="pill p-ng lg">警告・禁忌</span><span>添付文書の警告と禁忌。あるときだけ赤い帯で出します（過敏症の禁忌は「その他の注意」へ）。</span></div>
+<div><span class="pill p-hit lg">当てはまる</span><span>「患者さんの状態」で選んだことに関係する記載。禁忌に当たるとカードが赤くなります。</span></div>
+<div><span class="pill p-warn lg">要確認</span><span>処方が添付文書の用量・回数・タイミングと合わない、またはその可能性がある。</span></div>
+<div><span class="pill p-ok lg">OK</span><span>添付文書の範囲に収まっている。</span></div>
+<div><span class="pill p-none lg">照合なし</span><span>添付文書の用量を機械で読み切れなかった薬。用量の文をそのまま出すので目で確かめてください。</span></div>
+<div><span class="pill p-info lg">特殊条件</span><span>その薬の特殊条件（腎機能・漸増・休薬など）。押すと開きます。</span></div>
+</section>
+</aside>
+<main id="main">
+<p id="load">データを読み込んでいます…</p>
+</main>
+</div>
+<footer class="app-foot" id="foot"></footer>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body></html>
