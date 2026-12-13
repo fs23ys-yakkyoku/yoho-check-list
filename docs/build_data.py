@@ -1,6 +1,6 @@
 """鑑査用 資料まとめ（docs/）のデータ data.json を作る。
 各資料を直したら、リポジトリの直下で  python docs/build_data.py  を実行して、docs/ をコミットする。
-公開ページなので、採用薬リストの使用量は入れない（候補の並び順にも使わない）。"""
+公開ページなので、採用薬リストの使用量は入れない（作業用の採用薬リストには「使用あり」の○だけがある）。"""
 import csv, json, re, os, glob, unicodedata, openpyxl
 from html.parser import HTMLParser
 
@@ -22,13 +22,16 @@ def prod(name):
         P[k] = {'n': c(name), 'use': 0}
     return P[k]
 
-# 採用薬リスト（品名と使用量だけ。使用量は候補の並び順にだけ使う）
-f = glob.glob(f'{SRC}/用法早見表/input/採用薬リスト*.xlsx')[0]
-for r in list(openpyxl.load_workbook(f, read_only=True, data_only=True).worksheets[0].iter_rows(values_only=True))[1:]:
-    if r[0]:
-        p = prod(r[0]); p['yj'] = c(r[3])
-        try: p['use'] = int(r[2] or 0)
-        except: pass
+# 採用薬リスト（作業用：品名・メーカー名・使用あり・YJコード。店舗の情報の列は除いてある）
+# 「使用あり（○）」は、同じ成分の名前をまとめるときにどれを残すかにだけ使う（画面には出さない）
+f = f'{SRC}/用法早見表/input/採用薬リスト_2026-11-08_作業用.xlsx'
+_h, *_rows = list(openpyxl.load_workbook(f, read_only=True, data_only=True).worksheets[0].iter_rows(values_only=True))
+_h = [c(x) for x in _h]
+_ni, _ui, _yi = _h.index('薬品名'), _h.index('使用あり'), _h.index('YJコード')
+for r in _rows:
+    if r[_ni]:
+        p = prod(r[_ni]); p['yj'] = c(r[_yi])
+        p['use'] = 1 if c(r[_ui]) == '○' else 0
 
 # ---- 用法早見表：判定結果（全件）と、早見表HTMLの表示用の行
 class TP(HTMLParser):

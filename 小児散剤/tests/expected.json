@@ -1,0 +1,93 @@
+{
+  "_説明": "境界値テストの期待値。計算ロジックや抽出結果とは別に、添付文書の原文（小児散剤/xml_text/）から手で作ったもの。mg は成分量。entry は indication（効能名の一部）と dose_type で選ぶ。同じ条件の entry が複数ある（体重で分けてある等）ときは、out_of_scope にならないものが1つだけのはず。perDay/perDose が null のものは「出せない」ことを期待する。",
+  "_根拠": {
+    "1141007C1075": "用法及び用量〈小児科領域〉1回10～15mg/kg、投与間隔4～6時間以上、1日総量60mg/kg限度、成人の用量を超えない。注意：1回最大500mg、1日最大1500mg。1g中200mg。",
+    "2249003B1037": "小児はチペピジンクエン酸塩として1日1歳未満5～20mg、1歳以上3歳未満10～25mg、3歳以上6歳未満15～40mgを3回に分割。散10％は1g中チペピジンクエン酸塩として100mg（ヒベンズ酸塩110.7mg）。",
+    "4490017R1033": "1日量7mg/kg を2回に分け。1日最高10mg/kg、成人の通常量450mg/日を超えない。体重別1回量：12以上18未満50mg、18以上25未満70mg、25以上35未満100mg、35以上45未満140mg、1日2回。1g中100mg。",
+    "4490023R2035": "1回：12歳以上60mg、7歳以上12歳未満30mg、2歳以上7歳未満30mg、6ヵ月以上2歳未満15mg、1日2回。1g中50mg。",
+    "6250019D1020": "〈単純疱疹〉体重10kg未満 1回25mg/kgを1日3回、10kg以上 1回25mg/kgを1日2回、1回最高500mg。〈帯状疱疹〉〈水痘〉1回25mg/kgを1日3回、1回最高1000mg。1g中バラシクロビルとして500mg（塩酸塩556mg）。",
+    "6131001C2100": "小児：1日20～40mg(力価)/kgを3～4回に分割、1日量として最大90mg(力価)/kgを超えない。1g中200mg（力価）。",
+    "6132002E2030": "成人及び体重20kg以上の小児に1日1g（力価）を2回に分割。重症等は1日2g（力価）。1包（1g）中500mg（力価）。",
+    "2233002R2061": "幼・小児に体重kg当たり1回10mg、1日3回。1g中500mg。",
+    "2233002R2037": "幼・小児に体重kg当たり1回10mg、1日3回。1g中500mg。",
+    "1139010R1080": "4歳以上の小児に1日20mg/kgを1日2回に分け。1日60mg/kgを超えない範囲で適宜増減。体重50kg以上の小児は成人と同じ用法・用量。1g中500mg。",
+    "1129004Q1031": "20～80mg/kgを標準とし総量2gを超えない（1回量・就寝前又は検査前）。1mL中100mg。",
+    "2329012C1271": "成人の用量のみ（小児用量の記載なし）。"
+  },
+  "strength": {
+    "1141007C1075": {"value": 200, "unit": "mg_per_g"},
+    "2249003B1037": {"value": 100, "unit": "mg_per_g"},
+    "4490017R1033": {"value": 100, "unit": "mg_per_g"},
+    "4490023R2035": {"value": 50, "unit": "mg_per_g"},
+    "6250019D1020": {"value": 500, "unit": "mg_per_g"},
+    "6131001C2100": {"value": 200, "unit": "mg_per_g"},
+    "6132002E2030": {"value": 500, "unit": "mg_per_g"},
+    "2233002R2061": {"value": 500, "unit": "mg_per_g"},
+    "2233002R2037": {"value": 500, "unit": "mg_per_g"},
+    "1139010R1080": {"value": 500, "unit": "mg_per_g"},
+    "1129004Q1031": {"value": 100, "unit": "mg_per_mL"}
+  },
+  "cases": [
+    {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 10, "age": 36, "status": "ok", "perDose": [100, 150], "perDay": null, "warn": ["adult"], "noWarn": ["cap"],
+     "rx": [[0.5, "g", "dose", "in"], [0.49, "g", "dose", "below"], [0.75, "g", "dose", "in"], [0.76, "g", "dose", "above"], [0.5, "mg", "dose", "below"], [150, "mg", "dose", "in"], [1.0, "g", "day", "unable"], [0.5, "mL", "dose", "error"], [0.5, null, "dose", "need_unit"]]},
+    {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 33.3, "age": 120, "status": "ok", "perDose": [333, 499.5], "noWarn": ["cap"]},
+    {"yj": "1141007C1075", "ind": "小児科", "type": "mg_per_kg_dose", "w": 33.4, "age": 120, "status": "ok", "perDose": [334, 501], "warn": ["cap"]},
+
+    {"yj": "2249003B1037", "type": "age_table", "w": 8, "age": 11, "status": "ok", "perDay": [5, 20], "perDose": [1.6666667, 6.6666667],
+     "rx": [[0.2, "g", "day", "in"], [0.21, "g", "day", "above"], [0.04, "g", "day", "below"], [20, "mg", "day", "in"], [20, "g", "day", "above"]]},
+    {"yj": "2249003B1037", "type": "age_table", "w": 9, "age": 12, "status": "ok", "perDay": [10, 25]},
+    {"yj": "2249003B1037", "type": "age_table", "w": 12, "age": 35, "status": "ok", "perDay": [10, 25]},
+    {"yj": "2249003B1037", "type": "age_table", "w": 13, "age": 36, "status": "ok", "perDay": [15, 40]},
+    {"yj": "2249003B1037", "type": "age_table", "w": 18, "age": 71, "status": "ok", "perDay": [15, 40]},
+    {"yj": "2249003B1037", "type": "age_table", "w": 19, "age": 72, "status": "out_of_scope"},
+
+    {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 10, "age": 24, "status": "ok", "perDay": [70, 70], "perDose": [35, 35], "noWarn": ["cap"],
+     "rx": [[0.7, "g", "day", "in"], [0.71, "g", "day", "above"], [0.69, "g", "day", "below"], [0.35, "g", "dose", "in"]]},
+    {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 64, "age": 144, "status": "ok", "perDay": [448, 448], "noWarn": ["cap"]},
+    {"yj": "4490017R1033", "type": "mg_per_kg_day", "w": 65, "age": 144, "status": "ok", "perDay": [455, 455], "warn": ["cap"]},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 11.9, "age": 36, "status": "out_of_scope"},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 12, "age": 36, "status": "ok", "perDose": [50, 50], "perDay": [100, 100]},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 17.9, "age": 48, "status": "ok", "perDose": [50, 50]},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 18, "age": 48, "status": "ok", "perDose": [70, 70]},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 44.9, "age": 144, "status": "ok", "perDose": [140, 140]},
+    {"yj": "4490017R1033", "type": "weight_table", "w": 45, "age": 144, "status": "out_of_scope"},
+
+    {"yj": "4490023R2035", "type": "age_table", "w": 7, "age": 5, "status": "out_of_scope"},
+    {"yj": "4490023R2035", "type": "age_table", "w": 7, "age": 6, "status": "ok", "perDose": [15, 15], "perDay": [30, 30]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 11, "age": 23, "status": "ok", "perDose": [15, 15]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 12, "age": 24, "status": "ok", "perDose": [30, 30], "rx": [[0.6, "g", "dose", "in"], [0.3, "g", "dose", "below"], [1.2, "g", "dose", "above"]]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 20, "age": 83, "status": "ok", "perDose": [30, 30]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 21, "age": 84, "status": "ok", "perDose": [30, 30]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 35, "age": 143, "status": "ok", "perDose": [30, 30]},
+    {"yj": "4490023R2035", "type": "age_table", "w": 36, "age": 144, "status": "ok", "perDose": [60, 60]},
+
+    {"yj": "6250019D1020", "ind": "単純疱疹", "type": "mg_per_kg_dose", "w": 9.9, "age": 12, "status": "ok", "perDose": [247.5, 247.5], "perDay": [742.5, 742.5], "noWarn": ["cap"]},
+    {"yj": "6250019D1020", "ind": "単純疱疹", "type": "mg_per_kg_dose", "w": 10, "age": 12, "status": "ok", "perDose": [250, 250], "perDay": [500, 500]},
+    {"yj": "6250019D1020", "ind": "単純疱疹", "type": "mg_per_kg_dose", "w": 20, "age": 60, "status": "ok", "perDose": [500, 500], "noWarn": ["cap"]},
+    {"yj": "6250019D1020", "ind": "単純疱疹", "type": "mg_per_kg_dose", "w": 20.1, "age": 60, "status": "ok", "perDose": [502.5, 502.5], "warn": ["cap"]},
+    {"yj": "6250019D1020", "ind": "帯状疱疹", "type": "mg_per_kg_dose", "w": 40, "age": 120, "status": "ok", "perDose": [1000, 1000], "perDay": [3000, 3000], "noWarn": ["cap"]},
+    {"yj": "6250019D1020", "ind": "帯状疱疹", "type": "mg_per_kg_dose", "w": 40.1, "age": 120, "status": "ok", "perDose": [1002.5, 1002.5], "warn": ["cap"]},
+    {"yj": "6250019D1020", "ind": "水痘", "type": "mg_per_kg_dose", "w": 15, "age": 48, "status": "ok", "perDose": [375, 375], "perDay": [1125, 1125], "rx": [[2.25, "g", "day", "in"], [2.26, "g", "day", "above"]]},
+
+    {"yj": "6131001C2100", "ind": "ピロリ感染を除く", "type": "mg_per_kg_day", "w": 10, "age": 24, "status": "ok", "perDay": [200, 400], "perDose": [50, 133.3333333], "noWarn": ["cap"],
+     "rx": [[2.0, "g", "day", "in"], [2.01, "g", "day", "above"], [1.0, "g", "day", "in"], [0.99, "g", "day", "below"]]},
+
+    {"yj": "6132002E2030", "type": "fixed", "w": 20, "age": 72, "status": "ok", "perDay": [1000, 1000], "perDose": [500, 500], "rx": [[2, "g", "day", "in"], [1, "g", "dose", "in"]]},
+    {"yj": "6132002E2030", "type": "fixed", "w": 19.9, "age": 72, "status": "out_of_scope"},
+
+    {"yj": "2233002R2061", "type": "mg_per_kg_dose", "w": 10, "age": 24, "status": "ok", "perDose": [100, 100], "perDay": [300, 300], "rx": [[0.6, "g", "day", "in"], [0.2, "g", "dose", "in"], [0.3, "g", "dose", "above"]]},
+    {"yj": "2233002R2037", "type": "mg_per_kg_dose", "w": 10, "age": 24, "status": "ok", "perDose": [100, 100], "perDay": [300, 300]},
+
+    {"yj": "1139010R1080", "type": "mg_per_kg_day", "w": 16, "age": 47, "status": "out_of_scope"},
+    {"yj": "1139010R1080", "type": "mg_per_kg_day", "w": 16, "age": 48, "status": "ok", "perDay": [320, 320], "perDose": [160, 160], "noWarn": ["cap"], "rx": [[0.64, "g", "day", "in"], [0.65, "g", "day", "above"]]},
+    {"yj": "1139010R1080", "type": "mg_per_kg_day", "w": 49.9, "age": 144, "status": "ok", "perDay": [998, 998]},
+    {"yj": "1139010R1080", "type": "mg_per_kg_day", "w": 50, "age": 144, "status": "out_of_scope"},
+
+    {"yj": "1129004Q1031", "type": "mg_per_kg_dose", "w": 10, "age": 24, "status": "ok", "perDose": [200, 800], "noWarn": ["cap"], "rx": [[8, "mL", "dose", "in"], [8.1, "mL", "dose", "above"], [1.9, "mL", "dose", "below"], [8, "g", "dose", "error"]]},
+    {"yj": "1129004Q1031", "type": "mg_per_kg_dose", "w": 25, "age": 96, "status": "ok", "perDose": [500, 2000], "noWarn": ["cap"]},
+    {"yj": "1129004Q1031", "type": "mg_per_kg_dose", "w": 25.1, "age": 96, "status": "ok", "perDose": [502, 2008], "warn": ["cap"]},
+
+    {"yj": "2329012C1271", "type": "none", "w": 10, "age": 24, "status": "not_applicable"}
+  ],
+  "invalid_inputs": [[0, 24], [-1, 24], [151, 24], [null, 24], [10, -1], [10, 241], [10, 1.5], [10, null]]
+}

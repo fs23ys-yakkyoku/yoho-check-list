@@ -30,7 +30,7 @@ import special_master as sm  # noqa: E402
 
 TRACK = ROOT / "work" / "在庫" / "最終掲載日.csv"
 STOCK_DIR = ROOT / "input" / "在庫一覧"
-FIRST_LIST = ROOT / "input" / "採用薬リスト.xlsx"
+FIRST_LIST = ROOT / "input" / "採用薬リスト_作業用.xlsx"  # 店舗の情報の列を除いたもの（2026-12-13）
 FIRST_DATE = "2026-11-22"  # 採用薬リスト（最初の在庫一覧）の日付
 TH = ["YJコード", "薬品名", "最初に載った日", "最後に載っていた日", "特殊条件"]
 STORE_COLS = ("自店舗コード", "店舗コード", "店舗名")
