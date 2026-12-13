@@ -1,0 +1,109 @@
+{
+  "yj_code": "2249003B1037",
+  "product_name": "アスベリン散10％",
+  "ingredient": "チペピジンヒベンズ酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日本薬局方 チペピジンヒベンズ酸塩 110.7mg（チペピジンクエン酸塩として 100mg）"
+  },
+  "strength_basis": "チペピジンクエン酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽及び喀痰喀出困難",
+        "original_text": "下記疾患に伴う咳嗽及び喀痰喀出困難 感冒、急性気管支炎、慢性気管支炎、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル）、気管支拡張症"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 12,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 5,
+            "max": 20,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 10,
+            "max": 25,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 72,
+              "max_inclusive": false
+            },
+            "per": "day",
+            "min": 15,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 72,
+          "max_inclusive": false,
+          "label": "小児（1歳未満／1歳以上3歳未満／3歳以上6歳未満）",
+          "text": "小児はチペピジンクエン酸塩として、1日1歳未満5～20mg、1歳以上3歳未満10～25mg、3歳以上6歳未満15～40mgを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。用法及び用量に関連する注意に散10％の1日量剤形換算（1歳未満0.05～0.2g、1歳以上3歳未満0.1～0.25g、3歳以上6歳未満0.15～0.4g）がある。",
+      "source_quotes": [
+        "チペピジンクエン酸塩として、通常成人1日60～120mg（チペピジンヒベンズ酸塩として、66.5～132.9mg）を3回に分割経口投与する。小児はチペピジンクエン酸塩として、1日1歳未満5～20mg、1歳以上3歳未満10～25mg、3歳以上6歳未満15～40mgを3回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "1日量剤形換算（表）剤形｜1歳未満｜1歳以上3歳未満｜3歳以上6歳未満｜成人：散10％｜0.05～0.2g｜0.1～0.25g｜0.15～0.4g｜0.6～1.2g"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/アスベリン散１０％/530100_2249003B1037_3_01.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "6歳以上の小児の用量は書かれていない（小児の記載は6歳未満まで、ほかは成人量のみ）。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}
