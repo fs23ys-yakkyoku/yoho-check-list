@@ -21,7 +21,7 @@ import requests
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
-INPUT = ROOT / "input" / "採用薬リスト_2026-11-08.xlsx"
+INPUT = ROOT / "input" / "採用薬リスト_2026-11-08_作業用.xlsx"  # 店舗の情報の列を除いたもの（2026-12-13）
 CACHE = ROOT / "cache"
 OUT = ROOT / "work"
 BASE = "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/"
