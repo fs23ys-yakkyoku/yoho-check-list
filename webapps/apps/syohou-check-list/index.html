@@ -24,6 +24,8 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}
 [hidden]{display:none!important}
 .fl{display:flex;flex-direction:column;gap:10px;margin-top:14px}
 .fl label.h{font-weight:500}
+.lh{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.b2.clr{min-height:34px;padding:0 12px;font-size:13px;color:var(--c-ink2)}
 textarea#rx{width:100%;border:1px solid var(--c-field);border-radius:10px;padding:12px;font-size:14px;line-height:1.6;resize:vertical;min-height:260px;background:#fff}
 input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius:10px;padding:0 12px;font-size:15px;background:#fff}
 .note{margin:0;font-size:12px;color:var(--c-mut)}
@@ -152,12 +154,9 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <button type="button" id="mLk" aria-pressed="false">1剤を調べる</button>
 </div>
 <div class="fl" id="fRx">
-<label class="h" for="rx">処方をそのまま貼り付け</label>
+<div class="lh"><label class="h" for="rx">処方をそのまま貼り付け</label><button type="button" class="b2 clr" id="clr" title="貼った処方を消す">✕ 消す</button></div>
 <textarea id="rx" spellcheck="false" placeholder="例：&#10;カロナール錠200&#10;1日3錠　1日3回　毎食後　7日分"></textarea>
 <p class="note" id="plog">薬の名前の行と、用法の行（1日○錠　1日○回　毎食後　○日分）を読み取ります。</p>
-<div class="btns">
-<button type="button" class="b3" id="clr">消す</button>
-</div>
 </div>
 <div class="fl" id="fLk" hidden>
 <label class="h" for="q">薬の名前（一部でも可・成分名でも可・ひらがなでも可）</label>
