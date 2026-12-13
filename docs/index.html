@@ -152,6 +152,10 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .rxsub{display:block;font-size:13px;color:#8a5a00;background:light-dark(#fff4d6,#3a2f12);border-radius:4px;padding:2px 8px;margin:2px 0 4px;width:fit-content}
 .pm{display:inline-block;margin-left:8px;font-size:13px;color:var(--blue)}
 .lk{border:0;background:none;color:var(--blue);text-decoration:underline;cursor:pointer;padding:0;font:inherit}
+.zero{background:light-dark(#fff4d6,#3a2f12);border:1.5px solid #d9a400;border-radius:6px;padding:10px 14px;margin:0 0 10px;font-weight:700}
+.zero button{margin-left:10px;min-height:36px;padding:0 14px;border:1.5px solid var(--ink);background:var(--pane);border-radius:18px;cursor:pointer;font-weight:700}
+.zero small{display:block;font-weight:400;color:var(--mut);margin-top:4px}
+.rxb.no{border:2px dashed #d9a400;color:#8a5a00;margin-right:8px}
 .kh{margin:6px 0 2px;font-size:17px;font-weight:900}
 table.t td.n1{white-space:nowrap;max-width:520px;overflow:hidden;text-overflow:ellipsis}table.t td.n1 b{margin-right:6px}table.t td.n1 small{color:var(--mut);font-size:12px;margin-left:4px}
 table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{white-space:normal;min-width:320px}table.t td.oc summary{min-height:24px;line-height:24px}
@@ -243,8 +247,12 @@ function show(p){
  s+=`<section class="sec" id="s3"><h3><span class="no">3</span>疾患禁忌<small>8疾患の 禁・慎</small></h3>${k}</section>`;
  $("#det").innerHTML=s;
 }
-function drug(){search();ci=0;drawCand();if(!q&&!sel)show(null)}
-function pick(i){const p=P[i];if(!p)return;try{recent=[p.n,...recent.filter(n=>n!==p.n)].slice(0,12);localStorage.setItem("kansa-recent",JSON.stringify(recent))}catch(e){}ci=Math.max(0,cands.indexOf(p));drawCand();show(p);if(innerWidth<=860)$("#det").scrollIntoView({block:"start"});else window.scrollTo({top:0})}
+function drug(){search();ci=sel?cands.indexOf(sel):-1;
+ if(q&&cands.length&&ci<0){ci=0;show(cands[0])}
+ else if(q&&!cands.length){sel=null;$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<div class="welcome"><h2>「${esc(qraw)}」に当たる薬はありません</h2><p>名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p></div>`}
+ else if(!q&&!sel)show(null);
+ drawCand()}
+function pick(i){const p=P[i];if(!p)return;ci=-2;try{recent=[p.n,...recent.filter(n=>n!==p.n)].slice(0,12);localStorage.setItem("kansa-recent",JSON.stringify(recent))}catch(e){}show(p);ci=cands.indexOf(p);drawCand();if(innerWidth<=860)$("#det").scrollIntoView({block:"start"});else window.scrollTo({top:0})}
 $("#cand").addEventListener("click",e=>{const b=e.target.closest(".ci");if(b)pick(+b.dataset.i)});
 $("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();return}const j=e.target.closest("[data-jump]");if(j){const t=document.getElementById(j.dataset.jump);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-$("#top").offsetHeight-8,behavior:"smooth"});return}
  const r=e.target.closest("[data-n]");if(r){const p=P.find(x=>x.n===r.dataset.n);if(p)pick(p.i)}});
@@ -265,7 +273,7 @@ gaiyo:{rows:()=>P.filter(p=>p.y&&p.f==="外用"&&hit(p.n,p.gn,p.y.u)),f:()=>({g:
 tokushu:{rows:()=>D.TOK.map((r,i)=>[r,i]).filter(([r])=>hit(r.p,r.g,r.c,r.sm,r.k)),f:()=>({t:"all"}),
  view(rs){const f=F.tokushu,ts=[...new Set(D.TOK.map(r=>r.t))];rs=rs.filter(([r])=>f.t==="all"||r.t===f.t||(f.t==="手術"&&r.op)||(f.t==="効果"&&r.ef));
   return head("特殊条件の注意","添付文書の特殊な条件の注意（状態が「採用中」の行）。行を押すとその薬の1枚を開きます。","2026年12月12日更新")+chips("t",[["all","すべて"],...ts.map(t=>[t,t]),["手術","手術・検査関連"],["効果","効果判定"]],f.t)+tbl(["対象の採用品／成分名","種類","条件","注意の要約","添付文書の原文"],rs.slice(0,lim).map(([r,i])=>`<tr class="go" data-tk="${i}"><td class="nm">${esc(r.p)}<small>${esc(r.g)}</small></td><td>${plain(r.t)}${r.st?`<br><small>${esc(r.st)}</small>`:""}</td><td>${esc(r.c)}</td><td><b>${esc(r.sm)}</b></td><td style="min-width:200px"><details><summary>${esc(r.f)||"原文"}</summary><p>${esc(r.o)}</p></details></td></tr>`).join(""),rs.length)}},
-kinki:{rows:()=>P.filter(p=>p.kc&&hit(p.n,p.gn,p.cls)),f:()=>({d:new Set(),r:"all",k:"all",rx:[]}),
+kinki:{rows:()=>P.filter(p=>p.kc&&hit(p.n,p.gn,p.cls)),f:()=>({d:new Set(),r:"all",k:"all",rx:[],rxx:[]}),
  view(rs){const f=F.kinki,H=D.H;
   rs=rs.filter(p=>(f.r==="all"||(f.r==="内服"?p.rt==="内服":p.rt!=="内服"))&&(!f.d.size||[...f.d].some(i=>p.kc[i]))&&(f.k==="all"||gyo(p.n)===f.k)).sort((a,b)=>kn(a.n).localeCompare(kn(b.n),"ja"));
   return head("疾患禁忌（8疾患）","禁＝禁忌、慎＝慎重投与。在庫品の全品目。","2026年12月12日作成")+
@@ -289,14 +297,14 @@ function stemN(n){let t=String(n).normalize("NFKC").replace(/「[^」]*」/g,"")
 const subOf=p=>p.kc?null:D.stemK[stemN(p.n)]||null;
 const gnOf=p=>p.kc||!p.gn?null:(D.gnK[nz(p.gn)]||null);
 const pmda=(p,s)=>{const u=p.url||(s&&s.url);return u?`<a class="pm" href="${esc(u)}" target="_blank" rel="noopener">添付文書を開く${p.url?"":`（${esc(s.n)}）`}</a>`:""};
-function rxList(){const f=F.kinki,H=D.H,sel=[...f.d].sort((a,b)=>a-b);if(!f.rx.length)return '<p class="rxe">まだ薬が入っていません。</p>';
+function rxList(){const f=F.kinki,H=D.H,sel=[...f.d].sort((a,b)=>a-b);if(!f.rx.length&&!f.rxx.length)return '<p class="rxe">まだ薬が入っていません。</p>';
  let nx=0,ns=0;const rows=f.rx.map(i=>{const p=P[i];let cells;
   const sb=subOf(p),kc=p.kc||(sb&&sb.kc);
   if(!kc){const g=gnOf(p);cells=`<span class="rxn">疾患禁忌の表にない薬です（在庫品のみ収録）。${g?`同じ成分の <button type="button" class="lk" data-open="${g.i}">${esc(g.n)}</button> は表にありますが、効能が違うことがあるため判定には使っていません。`:"「薬から引く」や添付文書で確認してください。"}</span>${pmda(p)}`}
   else{const use=sel.length?sel:H.map((h,k)=>k).filter(k=>kc[k]);
    cells=(sb?`<span class="rxsub">※ ${esc(sb.n)} の情報で判定（同じ薬の別規格）</span>`:"")+(use.length?use.map(k=>{const c=kc[k];if(c){c.lv==="禁"?nx++:c.lv==="慎"?ns++:0;return `<span class="rxb ${c.lv}">${c.lv} ${esc(H[k][0])}</span>`}return `<span class="rxb ok">該当なし ${esc(H[k][0])}</span>`}).join(""):`<span class="rxb ok">8疾患とも該当なし</span>`)+(sb?pmda(p,sb):"")}
-  return `<div class="rxr"><button type="button" class="rxo" data-open="${p.i}">${esc(p.n)}</button><div>${cells}</div><button type="button" class="rxd" data-del="${p.i}" aria-label="${esc(p.n)}を外す">×</button></div>`}).join("");
- const sum=sel.length?`<p class="rxs">${nx?`<span class="r">禁 ${nx} 件</span>　`:""}${ns?`慎 ${ns} 件　`:""}${!nx&&!ns?"選んだ病気には、どの薬も当たりません。":""}</p>`:'<p class="rxs" style="color:var(--mut)">病気を選ぶと、その病気だけで判定します（いまは各薬の禁・慎を全部表示）。</p>';
+  return `<div class="rxr"><button type="button" class="rxo" data-open="${p.i}">${esc(p.n)}</button><div>${cells}</div><button type="button" class="rxd" data-del="${p.i}" aria-label="${esc(p.n)}を外す">×</button></div>`}).join("")+f.rxx.map((n,k)=>`<div class="rxr"><span class="rxo" style="text-decoration:none;cursor:default">${esc(n)}</span><div><span class="rxb no">判定していません</span><span class="rxn">「${esc(n)}」は採用薬リストにない名前です。名前を確かめるか、添付文書で確認してください。</span></div><button type="button" class="rxd" data-delx="${k}" aria-label="${esc(n)}を外す">×</button></div>`).join("");
+ const sum=sel.length?`<p class="rxs">${nx?`<span class="r">禁 ${nx} 件</span>　`:""}${ns?`慎 ${ns} 件　`:""}${!nx&&!ns?(f.rx.length?"選んだ病気には、判定した薬はどれも当たりません。":""):""}${f.rxx.length?`<span style="color:var(--mut)">（判定していない薬 ${f.rxx.length} 件）</span>`:""}</p>`:'<p class="rxs" style="color:var(--mut)">病気を選ぶと、その病気だけで判定します（いまは各薬の禁・慎を全部表示）。</p>';
  return sum+rows+`<button type="button" class="rxc" id="rxclr">薬を全部外す</button>`}
 function rxSug(v){const qq=nz(v);if(!qq)return [];return P.filter(p=>p.key.includes(qq)).sort((a,b)=>(!!b.kc-!!a.kc)||(nz(a.n).startsWith(qq)?0:1)-(nz(b.n).startsWith(qq)?0:1)||(b.use||0)-(a.use||0)).slice(0,8)}
 const GP=[["#dce8f7","#0c2d5e","#1f4e9e","#22334d","#dbe8ff","#8fb3ff"],["#d9f0ea","#0b4a3c","#138a6c","#173d35","#d2f5ea","#5fd1b1"],["#fdebd2","#5c3500","#c77700","#433016","#ffe6c2","#f3b14d"],["#ece3f8","#3b1f6b","#6f43b5","#33264a","#eadcff","#b99af0"],["#fbe0ea","#6b1238","#b8336a","#45202f","#ffd6e6","#f08bb3"],["#e3efd5","#2c4a0c","#5b8a1f","#2c3a1d","#e1f2c8","#a4d36a"],["#dff1f7","#0d4256","#1d84a8","#1b3540","#d4f0fb","#6cc6e6"],["#f2e6da","#4a2f14","#8a5a2b","#3d3024","#f6e4d0","#cfa27a"]];
@@ -305,20 +313,29 @@ const GYO=["ア","カ","サ","タ","ナ","ハ","マ","ヤ","ラ","ワ","他"];
 const kn=n=>kata(String(n).normalize("NFKC")).replace(/^[〔\[][^〕\]]*[〕\]]/,"");
 function gyo(n){const c=kn(n).charAt(0);const R=[["ア","ァアィイゥウェエォオヴ"],["カ","カガキギクグケゲコゴ"],["サ","サザシジスズセゼソゾ"],["タ","タダチヂッツヅテデトド"],["ナ","ナニヌネノ"],["ハ","ハバパヒビピフブプヘベペホボポ"],["マ","マミムメモ"],["ヤ","ャヤュユョヨ"],["ラ","ラリルレロ"],["ワ","ヮワヰヱヲン"]];for(const [g,cs] of R)if(cs.includes(c))return g;return "他"}
 function adopt(t){t=String(t??"");return t.startsWith("●")?`<span class="r">●</span> ${esc(t.slice(1).trim())}`:t==="—"?'<span style="color:var(--mut)">—</span>':`<span style="color:var(--mut);font-weight:400">${esc(t)}</span>`}
-function drawTabs(){$("#tabs").innerHTML=TABS.map(([k,l])=>{const n=q&&k!=="shouni"?L[k].rows().length:null;return `<button class="tab" role="tab" type="button" data-t="${k}" aria-selected="${k===tab}">${l}${n!=null?`<span class="n${n?"":" z"}">${n}</span>`:""}</button>`}).join("")}
-function list(){drawTabs();F[tab]??=L[tab].f();$("#list").innerHTML=L[tab].view(L[tab].rows())+'<p class="foot">出典：yoho-check-list の各資料（添付文書に基づく）。行を押すと「薬から引く」でその薬の1枚を開きます。</p>';
+const FL={naifuku:(rs,f)=>rs.filter(p=>f.k==="all"||gyo(p.n)===f.k),gaiyo:(rs,f)=>rs.filter(p=>f.g==="all"||p.y.g===f.g),tokushu:(rs,f)=>rs.filter(([r])=>f.t==="all"||r.t===f.t||(f.t==="手術"&&r.op)||(f.t==="効果"&&r.ef)),kinki:(rs,f)=>rs.filter(p=>(f.r==="all"||(f.r==="内服"?p.rt==="内服":p.rt!=="内服"))&&(!f.d.size||[...f.d].some(i=>p.kc[i]))&&(f.k==="all"||gyo(p.n)===f.k)),haigou:(rs,f)=>rs.filter(([r])=>r.sec===f.s)};
+const FD={naifuku:f=>f.k!=="all"?[`「${f.k}」行`]:[],gaiyo:f=>f.g!=="all"?[f.g.replace(/（.*）/,"")]:[],tokushu:f=>f.t!=="all"?[f.t==="手術"?"手術・検査関連":f.t==="効果"?"効果判定":f.t]:[],kinki:f=>[...[...f.d].map(i=>D.H[i][0]),...(f.r!=="all"?[f.r==="内服"?"内服":"内服以外"]:[]),...(f.k!=="all"?[`「${f.k}」行`]:[])],haigou:f=>[f.s]};
+function cnt(k){F[k]??=L[k].f();const rs=L[k].rows();return FL[k]?FL[k](rs,F[k]).length:rs.length}
+function zeroMsg(){const all=L[tab].rows();if(!FL[tab]||!all.length)return "";const f=F[tab];if(FL[tab](all,f).length)return "";
+ if(tab==="haigou"){const o=["内服","目薬","外用"].filter(x=>x!==f.s).map(x=>[x,all.filter(([r])=>r.sec===x).length]).filter(x=>x[1]);return `<div class="zero">「${esc(f.s)}」の区分には0件です。${o.map(([x,n])=>`<button type="button" data-sec="${x}">${x} ${n}件を見る</button>`).join("")}</div>`}
+ return `<div class="zero">${q?"検索語には当たる薬がありますが、":""}絞り込み（${FD[tab](f).map(esc).join("・")}）のため0件です。<button type="button" data-clrf="1">絞り込みを解除</button>${tab==="kinki"?"<small>処方チェックに入れた薬はそのまま残ります（病気の選択は外れます）。</small>":""}</div>`}
+function drawTabs(){$("#tabs").innerHTML=TABS.map(([k,l])=>{const n=q&&k!=="shouni"?cnt(k):null;return `<button class="tab" role="tab" type="button" data-t="${k}" aria-selected="${k===tab}">${l}${n!=null?`<span class="n${n?"":" z"}">${n}</span>`:""}</button>`}).join("")}
+function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();$("#list").innerHTML=L[tab].view(L[tab].rows()).replace('<p class="cnt"><b>0</b> 件</p>','<p class="cnt"><b>0</b> 件</p>'+z)+'<p class="foot">出典：yoho-check-list の各資料（添付文書に基づく）。行を押すと「薬から引く」でその薬の1枚を開きます。</p>';
  if(tab==="kinki"){const x=$("#rxq"),sg=$("#rxs");let cur=[];
   const drawS=()=>{cur=rxSug(x.value);sg.innerHTML=cur.map((p,k)=>`<button type="button" data-add="${p.i}"${k===0?' class="on"':""}>${esc(p.n)}${p.kc?"":'<small>表にない</small>'}</button>`).join("")};
-  x.addEventListener("input",drawS);x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(cur[0])rxAdd(cur[0].i)}else if(e.key==="Escape"){x.value="";drawS()}});
+  x.addEventListener("input",drawS);x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(cur[0])rxAdd(cur[0].i);else if(x.value.trim()){F.kinki.rxx.push(x.value.trim());x.value="";drawS();$("#rxl").innerHTML=rxList()}}else if(e.key==="Escape"){x.value="";drawS()}});
   if(F.kinki._focus){x.focus();F.kinki._focus=0}}
  if(tab==="shouni"){const x=$("#list");x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
 $("#list").addEventListener("click",e=>{
  if(e.target.id==="more"){lim+=400;list();return}
+ if(e.target.closest("[data-clrf]")){const f=F[tab];if(tab==="kinki"){f.d=new Set();f.r="all";f.k="all"}else F[tab]={...L[tab].f()};list();return}
+ const sc=e.target.closest("[data-sec]");if(sc){F.haigou.s=sc.dataset.sec;list();return}
+ const dx=e.target.closest("[data-delx]");if(dx){F.kinki.rxx.splice(+dx.dataset.delx,1);$("#rxl").innerHTML=rxList();return}
  const ad=e.target.closest("[data-add]");if(ad){rxAdd(+ad.dataset.add);return}
  const dl=e.target.closest("[data-del]");if(dl){F.kinki.rx=F.kinki.rx.filter(i=>i!==+dl.dataset.del);$("#rxl").innerHTML=rxList();return}
- if(e.target.id==="rxclr"){F.kinki.rx=[];$("#rxl").innerHTML=rxList();return}
+ if(e.target.id==="rxclr"){F.kinki.rx=[];F.kinki.rxx=[];$("#rxl").innerHTML=rxList();return}
  const op=e.target.closest("[data-open]");if(op){back={tab,lim,y:scrollY,label:"疾患禁忌"};setMode("drug");pick(+op.dataset.open);return}
  const c=e.target.closest(".chip");if(c){const k=c.parentElement.dataset.f,v=c.dataset.v,f=F[tab];if(f[k] instanceof Set){const i=+v;f[k].has(i)?f[k].delete(i):f[k].add(i)}else f[k]=v;lim=200;list();return}
  if(e.target.closest("details,a,summary"))return;
@@ -334,10 +351,10 @@ function setHash(){try{history.replaceState(null,"",mode==="list"?"#list-"+tab:l
 function route(){const h=location.hash.slice(1);if(h.startsWith("list-")&&L[h.slice(5)]){tab=h.slice(5);setMode("list")}else{setMode("drug");show(null)}}
 $("#mDrug").addEventListener("click",()=>{setMode("drug");if(!sel)show(null)});
 $("#mList").addEventListener("click",()=>{if(back){goBack();return}setMode("list")});
-let tm;$("#q").addEventListener("input",e=>{clearTimeout(tm);tm=setTimeout(()=>{qraw=e.target.value;q=nz(qraw);if(!D)return;if(mode==="drug"){drug();if(q&&cands[0]&&innerWidth>860)show(cands[0])}else{lim=200;list()}},120)});
+let tm;$("#q").addEventListener("input",e=>{clearTimeout(tm);tm=setTimeout(()=>{qraw=e.target.value;q=nz(qraw);if(!D)return;if(mode==="drug"){drug()}else{lim=200;list()}},120)});
 $("#q").addEventListener("keydown",e=>{if(mode!=="drug"||!D)return;
  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();if(!cands.length)return;ci=(ci+(e.key==="ArrowDown"?1:-1)+cands.length)%cands.length;drawCand();const b=$(`.ci[aria-selected=true]`);if(b)b.scrollIntoView({block:"nearest"});show(cands[ci])}
- else if(e.key==="Enter"){e.preventDefault();if(cands[ci])pick(cands[ci].i)}
+ else if(e.key==="Enter"){e.preventDefault();const c=cands[ci<0?0:ci];if(c)pick(c.i)}
  else if(e.key==="Escape"){e.preventDefault();if(back){goBack();return}if(!e.target.value)return;e.target.value="";qraw="";q="";drug()}});
 document.addEventListener("keydown",e=>{if(mode==="drug"&&back&&e.key==="Escape"&&document.activeElement!==$("#q")){e.preventDefault();goBack();return}if(e.key==="/"&&document.activeElement!==$("#q")&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$("#q").focus();$("#q").select()}});
 window.addEventListener("hashchange",()=>D&&route());
