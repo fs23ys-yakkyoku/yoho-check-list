@@ -59,8 +59,12 @@ input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius
 .cb b{font-weight:700}
 .cb small{font-size:11px;color:var(--c-mut);font-weight:400}
 .cb.on small{color:var(--teal-ink)}
-.ic{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;font-size:16px;line-height:1;font-weight:400}
-.pill .ic{font-size:12px;margin-right:4px}
+.ic{display:inline-flex;flex:none;color:#4F8FCB}
+.ic svg{width:18px;height:18px;display:block}
+.cb.on .ic{color:var(--teal)}
+.pill .ic{color:inherit;margin-right:4px;vertical-align:-2px}
+.pill .ic svg{width:13px;height:13px}
+.pill .ic+.ic{margin-left:-2px}
 .rl{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700}
 .cb.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
 select#renal{min-height:36px;border:1px solid var(--c-field);border-radius:8px;padding:0 10px;background:#fff;font-size:13px}
