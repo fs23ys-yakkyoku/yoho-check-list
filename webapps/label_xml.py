@@ -302,7 +302,8 @@ def factor(rule, s, name):
 SEC = [('w', 'Warnings'), ('ci', 'ContraIndications'), ('ind', 'IndicationsOrEfficacy'), ('dose', 'InfoDoseAdmin'),
        ('p7', 'InfoPrecautionsDosage'), ('p91', 'UseInSpecificPopulations/UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc'),
        ('p92', 'UseInSpecificPopulations/PatientsWithRenalImpairment'), ('p93', 'UseInSpecificPopulations/PatientsWithHepaticImpairment'),
-       ('p95', 'UseInSpecificPopulations/UseInPregnant'), ('p96', 'UseInSpecificPopulations/UseInNursing')]
+       ('p95', 'UseInSpecificPopulations/UseInPregnant'), ('p96', 'UseInSpecificPopulations/UseInNursing'),
+       ('p14', 'PrecautionsForApplication')]
 
 
 def read_all():

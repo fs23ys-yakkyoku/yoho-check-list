@@ -66,7 +66,7 @@ def main():
     for p in base['P']:
         stats['products'] += 1
         q = {k: p[k] for k in ('n', 'yj', 'gn', 'cls', 'f', 'form', 'url', 'tk', 'kc', 'hk', 'ih', 'dm') if k in p}
-        if 'y' in p: q['y'] = {'k': p['y'].get('k', []), 'u': p['y'].get('u', ''), 'w': p['y'].get('w', ''), 'src': p['y'].get('src', '')}
+        if 'y' in p: q['y'] = {kk: p['y'][kk] for kk in ('k', 'u', 'w', 'src', 'std') if p['y'].get(kk)}
         L = LXR.get(p.get('yj', ''))
         if L:
             stats['xml'] += 1
@@ -101,6 +101,8 @@ def main():
             q['inds'] = inds
             for key in ('w', 'ci', 'p7', 'p91', 'p92', 'p93', 'p95', 'p96'):
                 if L.get(key): q[key] = compact_lines(L[key])
+            # 外用だけ：適用上の注意（部位の照合に使う）
+            if p.get('f') != '内服' and L.get('p14'): q['p14'] = compact_lines(L['p14'])
         SP.append(q)
 
     syohou = {'built': built, 'commit': commit, 'H': base['H'], 'TOK': base['TOK'], 'P': SP,
