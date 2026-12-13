@@ -302,7 +302,26 @@ def factor(rule, s, name):
 SEC = [('w', 'Warnings'), ('ci', 'ContraIndications'), ('ind', 'IndicationsOrEfficacy'), ('dose', 'InfoDoseAdmin'),
        ('p7', 'InfoPrecautionsDosage'), ('p91', 'UseInSpecificPopulations/UseInPatientsWithComplicationsOrHistoryOfDiseasesEtc'),
        ('p92', 'UseInSpecificPopulations/PatientsWithRenalImpairment'), ('p93', 'UseInSpecificPopulations/PatientsWithHepaticImpairment'),
-       ('p95', 'UseInSpecificPopulations/UseInPregnant'), ('p96', 'UseInSpecificPopulations/UseInNursing')]
+       ('p95', 'UseInSpecificPopulations/UseInPregnant'), ('p96', 'UseInSpecificPopulations/UseInNursing'),
+       ('p14', 'PrecautionsForApplication')]
+
+
+def combos(r):
+    """併用禁忌（10.1）の表：[{n: 薬剤名等, s: 臨床症状・措置方法, m: 機序・危険因子}]"""
+    out = []
+    sec = r.find(f'.//{NS}ContraIndicatedCombinations')
+    if sec is None: return out
+    def tx(e):
+        if e is None: return ''
+        ls = [text(x).strip() for x in e.iter(NS + 'Lang') if x.get(XL, 'ja') == 'ja']
+        t = '\n'.join(x for x in ls if x)
+        t = re.sub(r'[ \t\u3000]+', ' ', t)
+        return re.sub(r'\n{2,}', '\n', t).strip()
+    for d in sec.iter(NS + 'Drug'):
+        n = tx(d.find(NS + 'DrugName'))
+        if not n: continue
+        out.append({'n': n[:1500], 's': tx(d.find(NS + 'ClinSymptomsAndMeasures'))[:400], 'm': tx(d.find(NS + 'MechanismAndRiskFactors'))[:300]})
+    return out
 
 
 def read_all():
@@ -315,6 +334,8 @@ def read_all():
         dose_blocks = blocks(sec['dose'], sec['ind'])
         inds = [{'n': n, 't': t, 'r': dose_rule(t)} for n, t in dose_blocks]
         common = {k: v for k, v in sec.items() if k not in ('dose', 'ind') and v}
+        cc = combos(r)
+        if cc: common['cc'] = cc
         rel = os.path.relpath(f, ROOT)
         for b in r.iter(NS + 'DetailBrandName'):
             yj = b.findtext(f'{NS}BrandCode/{NS}YJCode')

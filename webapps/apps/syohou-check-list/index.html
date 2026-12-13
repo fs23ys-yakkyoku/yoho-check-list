@@ -145,6 +145,18 @@ table.lt{border-collapse:collapse;margin:4px 0;font-size:12px}
 table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 @media (max-width:640px){.gi{grid-template-columns:1fr;gap:2px}}
 .later{border:1.5px dashed #AEB8C4;border-radius:14px;padding:18px;background:#F8FAFB}
+.combo .cbn{margin:10px 0 0;display:flex;align-items:center;gap:8px;color:var(--c-ink2)}
+.cbx{margin-top:12px;border:1px solid var(--c-line);border-radius:10px;padding:12px 14px;background:#FBFCFD}
+.cbx.ng{border-color:#E8B4B4;background:#FFF6F6}
+.cbh{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700}
+.cbh a{color:var(--c-ink);text-decoration:none}.cbh a:hover{text-decoration:underline}
+.cbh .x{color:var(--c-mut);font-weight:400}
+.cbm{margin-top:8px;padding-top:8px;border-top:1px dashed var(--c-line)}
+.cbm:first-of-type{border-top:0;padding-top:0}
+.cbm p{margin:4px 0;font-size:13px;line-height:1.6}
+.cbr{color:#8A5A00}.cbs{color:var(--c-ink2)}
+.cbm details{font-size:12px;color:var(--c-mut)}.cbm summary{cursor:pointer}
+.combo .note{margin:12px 0 0;font-size:12px;color:var(--c-mut)}
 .later h2{margin:0;font-size:16px;display:flex;align-items:center;gap:10px}
 .later p{margin:8px 0 0;color:var(--c-ink2)}
 #load{padding:40px;text-align:center;color:var(--c-mut)}
@@ -175,7 +187,8 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <div><span class="pill p-hit lg">当てはまる</span><span>「患者さんの状態」で選んだことに関係する記載。禁忌に当たるとカードが赤くなります。</span></div>
 <div><span class="pill p-warn lg">要確認</span><span>処方が添付文書の用量・回数・タイミングと合わない、またはその可能性がある。</span></div>
 <div><span class="pill p-ok lg">OK</span><span>添付文書の範囲に収まっている。</span></div>
-<div><span class="pill p-none lg">照合なし</span><span>添付文書の用量を機械で読み切れなかった薬。用量の文をそのまま出すので目で確かめてください。</span></div>
+<div><span class="pill p-none lg">照合なし</span><span>添付文書の用量を読み切れなかった薬や、回数などの決まりがない外用薬。理由と添付文書の文を出すので目で確かめてください。</span></div>
+<div><span class="pill p-ng lg">併用禁忌</span><span>貼った薬どうしが添付文書の併用禁忌に当たる組み合わせ。「併用チェック」にまとめて出します。</span></div>
 <div><span class="pill p-info lg">特殊条件</span><span>その薬の特殊条件（腎機能・漸増・休薬など）。押すと開きます。</span></div>
 <p class="exs">使い方の例：<button type="button" class="b3" data-ex="a">2剤</button><button type="button" class="b3" data-ex="b">3剤（腎機能の条件つき）</button></p>
 </section>

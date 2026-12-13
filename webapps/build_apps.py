@@ -23,6 +23,34 @@ DIST = os.path.join(HERE, 'dist')
 APPS = os.path.join(HERE, 'apps')
 
 
+SALT = r'(塩酸塩|硫酸塩|フマル酸塩|マレイン酸塩|酒石酸塩|メシル酸塩|ベシル酸塩|クエン酸塩|リン酸塩|臭化水素酸塩|臭化物|コハク酸塩|乳酸塩|酢酸塩|トシル酸塩|シュウ酸塩|ナトリウム|カリウム|カルシウム|マグネシウム|水和物|エステル)$'
+LONE = {'ナトリウム', 'カリウム', 'カルシウム', 'マグネシウム', '水和物', 'エステル'}
+FORMW = r'(OD錠|口腔内崩壊錠|錠|カプセル|散|細粒|顆粒|ドライシロップ|シロップ|内用液|液|テープ|パップ|軟膏|クリーム|ゲル|ローション|点眼|点鼻|吸入|坐剤|注|エアゾール|ディスカス|エリプタ|パッチ|配合|\d)'
+
+
+def combo_keys(p, s):
+    """併用禁忌の照合に使う名前：成分名（塩・水和物を外した形も）と商品名の頭"""
+    names = set()
+    for x in ([p.get('gn')] + [a.get('n') for a in (s or {}).get('a', [])]):
+        x = nfkc(x or '').replace('【般】', '')
+        x = re.sub(r'[（(][^）)]*[）)]', '', x).strip()
+        for part in re.split(r'[・、/／]', x):
+            part = part.strip()
+            if not part: continue
+            names.add(part)
+            b = part
+            for _ in range(3):
+                b2 = re.sub(SALT, '', b).strip()
+                if b2 == b or len(b2) < 3: break
+                b = b2
+                names.add(b)
+    n = nfkc(p['n'])
+    n = re.sub(r'「[^」]*」', '', n)
+    m = re.match(r'^(.+?)' + FORMW, n)
+    stem = (m.group(1) if m else n).strip()
+    if len(stem) >= 3: names.add(stem)
+    return sorted(k for k in names if len(k) >= 3 and k not in LONE)
+
 def nfkc(s): return unicodedata.normalize('NFKC', s or '')
 
 
@@ -66,7 +94,7 @@ def main():
     for p in base['P']:
         stats['products'] += 1
         q = {k: p[k] for k in ('n', 'yj', 'gn', 'cls', 'f', 'form', 'url', 'tk', 'kc', 'hk', 'ih', 'dm') if k in p}
-        if 'y' in p: q['y'] = {'k': p['y'].get('k', []), 'u': p['y'].get('u', ''), 'w': p['y'].get('w', ''), 'src': p['y'].get('src', '')}
+        if 'y' in p: q['y'] = {kk: p['y'][kk] for kk in ('k', 'u', 'w', 'src', 'std') if p['y'].get(kk)}
         L = LXR.get(p.get('yj', ''))
         if L:
             stats['xml'] += 1
@@ -101,6 +129,11 @@ def main():
             q['inds'] = inds
             for key in ('w', 'ci', 'p7', 'p91', 'p92', 'p93', 'p95', 'p96'):
                 if L.get(key): q[key] = compact_lines(L[key])
+            if L.get('cc'): q['cc'] = L['cc']
+            ks = combo_keys(p, L.get('s'))
+            if ks: q['ck'] = ks
+            # 外用だけ：適用上の注意（部位の照合に使う）
+            if p.get('f') != '内服' and L.get('p14'): q['p14'] = compact_lines(L['p14'])
         SP.append(q)
 
     syohou = {'built': built, 'commit': commit, 'H': base['H'], 'TOK': base['TOK'], 'P': SP,
@@ -127,6 +160,16 @@ def main():
         shutil.copy(os.path.join(APPS, 'shared', 'common.js'), os.path.join(out, 'common.js'))
         with open(os.path.join(out, 'data.json'), 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+        # 古いファイルが残って食い違わないよう、読み込むファイルに版を付ける
+        v = (commit or built).replace(' ', '').replace(':', '')
+        for fn in ('index.html', 'app.js'):
+            fp = os.path.join(out, fn)
+            if not os.path.exists(fp): continue
+            t = open(fp, encoding='utf-8').read()
+            for a in ('common.css', 'common.js', 'app.js'):
+                t = t.replace(f'"{a}"', f'"{a}?v={v}"')
+            t = t.replace('fetch("data.json")', f'fetch("data.json?v={v}")')
+            open(fp, 'w', encoding='utf-8').write(t)
         if app == 'shiryo-matome':
             calc = os.path.join(ROOT, '小児散剤', 'app', 'calc.js')
             if peds and os.path.exists(calc): shutil.copy(calc, os.path.join(out, 'peds-calc.js'))

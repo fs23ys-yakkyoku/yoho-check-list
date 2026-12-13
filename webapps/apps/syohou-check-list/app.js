@@ -33,14 +33,14 @@ EX.b=EX.a+"\n"+["- メトホルミン塩酸塩錠２５０ｍｇＭＴ「ＴＥ�
 
 function foot(){
  const nIn=P.filter(p=>p.f==="内服").length;
- $("#foot").innerHTML=`データ：${esc(D.built)} 作成（${esc(D.commit)}）。収録 ${P.length} 品目、うち内服 ${nIn} 品目。内服のうち ${nCheck} 品目は、電子添文の用法・用量を機械で読み取って処方と照らし合わせます。読み取れない薬は「照合なし」として文をそのまま出します。<br>`+
+ $("#foot").innerHTML=`データ：${esc(D.built)} 作成（${esc(D.commit)}）。収録 ${P.length} 品目、うち内服 ${nIn} 品目。内服のうち ${nCheck} 品目は、電子添文の用法・用量を機械で読み取って処方と照らし合わせます。外用は回数・1回の滴数や枚数・部位を添付文書の用法と比べ、上限とタイミングは並べて出します。読み取れない薬は「照合なし」として文をそのまま出します。<br>`+
  `腎機能・肝障害・妊娠・授乳の判定は、添付文書の禁忌と 9.2〜9.6、用法関連注意の表、特殊条件から拾っています。eGFR と CLcr は同じ目安として扱います。最終的な判断は添付文書と薬歴で行ってください。`;
 }
 
 /* ================= 処方の読み取り ================= */
 const NOISE=/^(open_in_new|open_in_browser|content_copy|more_vert|more_horiz|expand_more|expand_less|launch|edit|delete|close|check|search|info|arrow_\w+|chevron_\w+)$/i;
 const UN="(錠|カプセル|cap|C|包|g|mg|μg|µg|mL|ml|個|枚|本|丸|滴|単位)";
-const DOSE=new RegExp("(1日|1回|分\\s?\\d|\\d+日分|\\d+回分|頓用|頓服|疼痛時|発熱時|不眠時|便秘時|発作時|必要時|毎食|朝夕|朝昼|朝食|昼食|夕食|食後|食前|食間|食直|就寝前|寝る前|起床時|(?:^|\\s)\\d+(?:\\.\\d+)?\\s*"+UN+"(?![a-zA-Z0-9ァ-ヶ]))","i");
+const DOSE=new RegExp("(1日|1回|\\d*週(?:間)?(?:に)?\\s?\\d+回|隔日|\\d+日(?:に|毎|ごと)\\s?1回|【部位】|部位[:：]|分\\s?\\d|\\d+日分|\\d+回分|頓用|頓服|疼痛時|発熱時|不眠時|便秘時|発作時|必要時|毎食|朝夕|朝昼|朝食|昼食|夕食|食後|食前|食間|食直|就寝前|寝る前|起床時|(?:^|\\s)\\d+(?:\\.\\d+)?\\s*"+UN+"(?![a-zA-Z0-9ァ-ヶ]))","i");
 const DRUGISH=/錠|カプセル|散|顆粒|細粒|液|シロップ|DS|テープ|パップ|軟膏|クリーム|ゲル|ローション|点眼|点鼻|吸入|坐剤|注|【般】|mg|μg|%/;
 const unitN=u=>{u=N(u);if(/^(cap|C|カプセル)$/i.test(u))return "カプセル";if(/^ml$/i.test(u))return "mL";if(u==="µg")return "μg";return u};
 
@@ -214,6 +214,167 @@ function checkInd(p,ind,rx){
  return {rows,st,dayL,r};
 }
 
+/* ================= 外用の照合（回数・1回量・部位・上限・タイミング） =================
+   添付文書の用法の文から、回数・1回の滴数や枚数・部位・使用量の上限を読み、処方と並べる。
+   読めないものは比べずに、その理由を出す。 */
+const TN=s=>N(s).replace(/[〜～]/g,"~").replace(/\s+/g,"");
+const CNT="(滴|枚|噴霧|吸入|プッシュ|個|錠|カプセル|本)";
+/* [添付文書での名前, 処方の書き方, 添付文書の書き方] */
+const SITES=[["背部",/背/,/背部/],["上腕部",/上腕|二の腕|腕/,/上腕/],["下腹部",/下腹/,/下腹部/],["腹部",/腹|おなか/,/(?:^|[^下])腹部/],["胸部",/胸/,/胸部/],["臀部",/臀|尻/,/臀部/],["腰部",/腰/,/腰部/],["腋窩",/腋|脇|わき/,/腋窩/],["手掌",/手掌|手のひら|てのひら/,/手掌/],["足底",/足底|足の裏/,/足底/],["眼瞼",/眼瞼|まぶた/,/眼瞼/],["頭部",/頭/,/頭部|頭皮/],["顔面",/顔/,/顔面/],["爪",/爪/,/爪/],["大腿部",/大腿|太もも|ふともも/,/大腿/]];
+const EXW=[["顔",/顔/],["眼",/眼|目/],["口唇",/口唇|唇|くちびる/],["鼻",/鼻/],["口",/口/],["陰部",/陰部|外陰/],["頭",/頭/],["粘膜",/粘膜/]];
+function topLabel(t){
+ t=TN(t);const o={};let m;
+ /* 回数 */
+ let lo=Infinity,hi=0,any=false;
+ const add=(a,b)=>{lo=Math.min(lo,a);hi=Math.max(hi,b);any=true};
+ for(const x of t.matchAll(/1日\s*(\d+)\s*(?:~\s*(\d+|数)\s*)?回/g))add(+x[1],x[2]==="数"?Infinity:+(x[2]||x[1]));
+ if(/1日\s*数回|1日に?数回/.test(t))add(1,Infinity);
+ for(const x of t.matchAll(/(\d+)\s*~\s*(\d+)\s*回に分(?:割|け)/g))add(+x[1],+x[2]);
+ const hh=[...t.matchAll(/(\d+)時間(?:又は|もしくは|または)?(?:(\d+)時間)?(?:毎|ごと)に(?:貼り?(?:替|か)え|交換)/g)];
+ for(const x of hh)[x[1],x[2]].filter(Boolean).forEach(v=>{v=+v;if(v===24)add(1,1);else if(v===12)add(2,2)});
+ if(/1日\(約24時間\)(?:毎|ごと)/.test(t))add(1,1);
+ /* 何日かに1回（2日ごとの貼り替え・週1回の注射など） */
+ if((m=t.match(/(\d+)日(?:毎|ごと)に(?:貼り?(?:替|か)え|取り?(?:替|か)え)/))&&+m[1]>1)o.every=+m[1];
+ else if(/隔日/.test(t))o.every=2;
+ else if((m=t.match(/(\d*)週(?:間)?(?:に)?1回/)))o.every=7*(+m[1]||1);
+ if(any)o.times=[lo,hi];
+ o.ton=/発現時|発作時|疼痛時|必要時|頓用/.test(t)&&!/1日\s*\d+\s*回(?!を超え)/.test(t.replace(/1日\s*\d+\s*回を?超え/g,""));
+ /* 1回量（数で数えるもの） */
+ if((m=t.match(new RegExp("1回\\s*(\\d+)\\s*(?:~\\s*(\\d+)\\s*)?"+CNT))))o.per=[+m[1],+(m[2]||m[1]),m[3]];
+ o.adj=/適宜増減|増量|減量/.test(t);
+ /* 部位（添付文書が場所を決めているとき） */
+ const st=SITES.filter(([,,re])=>re.test(t)).map(([k])=>k);
+ if(st.length)o.sites=st;
+ /* タイミング */
+ if((m=t.match(/[^、。]*?(洗顔後|入浴後|入浴前|就寝前|就寝時|起床時|排便後|夜間のみ)/)))o.tm=m[1],o.tmc=m[0].replace(/^(通常|なお)、?/,"").trim();
+ /* 上限 */
+ const lim=[];
+ for(const x of t.matchAll(/[^。]*?(?:1日|1週間?|1回|同時に)[^。]*?\d+(?:\.\d+)?\s*(?:g|枚|mg|mL|本|個)[^。]*?(?:まで|を超え|以内|以下|を限度)[^。]*。?/g))lim.push(x[0].replace(/^[ 、]+/,"").trim());
+ if(lim.length)o.lim=[...new Set(lim)];
+ if((m=t.match(/1日\s*(\d+)\s*枚\s*(?:まで|を超え|以内|以下)/))||(m=t.match(/同時に\s*(\d+)\s*枚\s*(?:まで|を超え|以内|以下)/)))o.maxSheets=+m[1];
+ return o;
+}
+function topRx(src){
+ const t=TN(src),o={};let m;
+ if((m=t.match(/1日\s*(\d+)\s*~\s*(\d+)\s*回/)))o.times=[+m[1],+m[2]];
+ else if((m=t.match(/1日\s*(\d+)\s*回/)))o.times=[+m[1],+m[1]];
+ else if(/1日\s*数回/.test(t))o.times=[1,Infinity];
+ if((m=t.match(/(\d+)日(?:に|毎|ごと)1回/))&&+m[1]>1)o.every=+m[1];else if(/隔日/.test(t))o.every=2;else if((m=t.match(/(\d*)週(?:間)?(?:に)?1回/)))o.every=7*(+m[1]||1);
+ if((m=t.match(new RegExp("1回\\s*(?:各)?\\s*(\\d+)\\s*(?:~\\s*(\\d+)\\s*)?"+CNT))))o.per=[+m[1],+(m[2]||m[1]),m[3]];
+ if((m=t.match(/(?:【部位】|部位\s*[:：]?|〔部位〕|\[部位\])\s*([^\s　【\[]+)/)))o.site=m[1];
+ else if((m=t.match(/([^\s0-9]{1,6})に(?:塗布|貼付|塗擦)/))&&!/患部/.test(m[1]))o.site=m[1];
+ if((m=t.match(/(洗顔後|入浴後|入浴前|就寝前|寝る前|起床時|排便後|朝|昼|夕|夜)/)))o.tm=m[1];
+ const tot=[...t.matchAll(/(?<!1[回日]\s*(?:各)?\s*)(?<![\d.])(\d+(?:\.\d+)?)\s*(g|mL|枚|本|個|瓶)(?![a-zA-Z])/g)];
+ if(tot.length)o.total=tot[tot.length-1][1]+tot[tot.length-1][2];
+ o.ton=/頓用|頓服|疼痛時|発作時|発現時|必要時|かゆい時|痒い時/.test(t);
+ return o;
+}
+const rngT=a=>a[1]===Infinity?(a[0]===1?"数回":`${a[0]}〜数回`):a[0]===a[1]?`${a[0]}回`:`${a[0]}〜${a[1]}回`;
+function checkTop(p,ind,rxp){
+ const L=topLabel(ind?ind.t:""),R=topRx(rxp.src||""),rows=[];
+ /* 回数 */
+ if(R.times&&L.times&&!(R.ton&&L.ton)){
+  const ok=R.times[0]>=L.times[0]&&R.times[1]<=L.times[1];
+  rows.push({label:"回数",rx:`1日${rngT(R.times)}`,ref:`1日${rngT(L.times)}`+(L.adj?"（適宜増減の記載あり）":""),mk:ok?"ok":"warn",mt:ok?"OK":"要確認",note:ok?"":"添付文書の回数と違う"});
+ }else if(L.every&&(R.times||R.every)){
+  const ok=R.every===L.every;const ev=d=>d%7===0?(d===7?"週1回":`${d/7}週に1回`):`${d}日に1回`;
+  rows.push({label:"回数",rx:R.every?ev(R.every):`1日${rngT(R.times)}`,ref:ev(L.every),mk:ok?"ok":"warn",mt:ok?"OK":"要確認",note:ok?"":`添付文書は${ev(L.every)}`});
+ }else if(R.times&&!L.times&&!L.every)rows.push({label:"回数",rx:`1日${rngT(R.times)}`,ref:"回数の決まりなし",mk:"none",mt:"—"});
+ /* 1回量 */
+ if(R.per&&L.per&&R.per[2]===L.per[2]){
+  const ok=R.per[0]>=L.per[0]&&R.per[1]<=L.per[1];
+  rows.push({label:"1回量",rx:`1回${R.per[0]===R.per[1]?R.per[0]:R.per[0]+"〜"+R.per[1]}${R.per[2]}`,ref:`1回${L.per[0]===L.per[1]?L.per[0]:L.per[0]+"〜"+L.per[1]}${L.per[2]}`+(L.adj?"（適宜増減の記載あり）":""),mk:ok?"ok":"warn",mt:ok?"OK":"要確認",note:ok?"":"添付文書の1回量と違う"});
+ }
+ /* 部位 */
+ if(R.site){
+  const rs=SITES.filter(([,re])=>re.test(R.site)).map(([k])=>k);
+  const ex=[];
+  for(const l of p.p14||[]){if(typeof l!=="string")continue;for(const s of tx(l).split(/(?<=。)/)){if(!/使用しない|塗布しない|貼付しない|避け|入れない/.test(s))continue;for(const [w,re] of EXW)if(re.test(R.site)&&re.test(s.replace(/洗顔|顔料/g,"")))ex.push(s.trim())}}
+  if(L.sites){
+   const ok=rs.some(k=>L.sites.includes(k)||(k==="腹部"&&L.sites.includes("下腹部"))||(k==="下腹部"&&L.sites.includes("腹部")));
+   rows.push({label:"部位",rx:R.site,ref:L.sites.join("・"),mk:ok?"ok":rs.length?"warn":"none",mt:ok?"OK":rs.length?"要確認":"—",note:ok?"":rs.length?"添付文書の部位と違う":"処方の部位を読み取れない"});
+  }else if(ex.length)rows.push({label:"部位",rx:R.site,ref:[...new Set(ex)].join(" "),mk:"warn",mt:"要確認",note:"適用上の注意に使わない部位として書かれている"});
+  else rows.push({label:"部位",rx:R.site,ref:"部位の決まりなし（患部）",mk:"none",mt:"—"});
+ }
+ /* 使用量の上限 */
+ if(L.lim){
+  let mk="info",mt="参考",note="";
+  if(L.maxSheets&&R.per&&R.per[2]==="枚"&&R.times&&R.times[1]!==Infinity&&R.per[1]*R.times[1]>L.maxSheets){mk="warn";mt="要確認";note=`1日${R.per[1]*R.times[1]}枚になり上限を超える`}
+  rows.push({label:"上限",rx:R.total?`全量 ${R.total}`:"—",ref:cut(L.lim.join(" "),120),mk,mt,note});
+ }
+ /* タイミング（参考） */
+ if(L.tm||R.tm){
+  const same=L.tm&&R.tm&&(L.tm===R.tm||(/就寝|寝る/.test(L.tm)&&/就寝|寝る/.test(R.tm)));
+  rows.push({label:"タイミング",rx:R.tm||"（指定なし）",ref:L.tm?L.tmc:"指定なし",mk:same?"ok":"info",mt:same?"OK":"参考",note:""});
+ }
+ const main=rows.filter(x=>x.label!=="タイミング"&&x.label!=="上限");
+ let st;
+ if(rows.some(x=>x.mk==="warn"))st="warn";
+ else if(main.some(x=>x.mk==="ok"))st="ok";
+ else st="none";
+ let why="";
+ if(st==="none")why=!ind?"電子添文のデータがない":(!L.times&&!L.per&&!L.sites&&!L.every)?"添付文書に回数や量の決まりがない":(!R.times&&!R.per&&!R.site)?"処方から回数や量を読み取れない":"比べられる項目がない";
+ return {rows,st,r:null,top:true,why};
+}
+
+
+/* ================= 併用チェック（添付文書 10.1 併用禁忌） =================
+   A の併用禁忌の表に、B の成分名・商品名が出てくるかを見る（逆も）。
+   ・名前の左がカタカナで続くとき（レレバクタム の中の バクタ など）は別の語とみなす
+   ・「エルゴタミン・無水カフェイン・…」のような配合剤やパックの成分の一部だけが合うときは数えない
+   ・「（注射剤、経口剤、吸入剤…）」と剤形を限っているときは、剤形が違えば参考にとどめる */
+const KATA=/[ァ-ヶー]/;
+const ROUTEW=/(注射剤|経口剤|内服剤|吸入剤|注腸剤|坐剤|外用剤|点眼剤|点鼻剤|貼付剤)/g;
+function routeOf(p){const n=N(p.n);if(/吸入|エアゾール|タービュヘイラー|エリプタ|ディスカス|インヘラー|エアロスフィア|ブリーズヘラー/.test(n))return ["吸入剤"];if(/坐剤/.test(n))return ["坐剤"];if(/注/.test(n))return ["注射剤"];if(/点鼻/.test(n))return ["点鼻剤"];if(/点眼|眼軟膏|眼科/.test(n))return ["点眼剤"];if(/テープ|パップ|パッチ|プラスター/.test(n))return ["貼付剤","外用剤"];if(p.f==="内服")return ["経口剤","内服剤"];return ["外用剤"]}
+function ccMatch(A,B){
+ const out=[],keys=(B.ck||[]).slice().sort((a,b)=>b.length-a.length);
+ (A.cc||[]).forEach((e,ei)=>{
+  const T=N(e.n);let got=null;
+  for(const k of keys){
+   let i=-1;
+   while((i=T.indexOf(k,i+1))>=0){
+    if(i>0&&KATA.test(T[i-1]))continue;
+    const a=Math.max(T.lastIndexOf("\n",i),T.lastIndexOf("、",i),T.lastIndexOf("(",i),T.lastIndexOf(")",i),T.lastIndexOf("/",i))+1;
+    let b=T.slice(i).search(/[\n、()/]/);b=b<0?T.length:i+b;
+    const seg=T.slice(a,b);
+    if(seg.includes("・")&&seg.split("・").some(x=>x.trim()&&!keys.some(kk=>x.includes(kk))))continue;
+    const la=T.lastIndexOf("\n",i)+1;let lb=T.indexOf("\n",i);lb=lb<0?T.length:lb;
+    const nx=T.slice(lb+1).split("\n")[0]||"";
+    const wa=Math.max(la,i-40),wb=Math.min(lb,i+k.length+60);
+    got={k,line:(wa>la?"…":"")+T.slice(wa,wb)+(wb<lb?"…":(/^[(（]/.test(nx)||nx.length<=20)&&nx?" "+nx:"")};break;
+   }
+   if(got)break;
+  }
+  if(!got)return;
+  const rw=[...new Set(T.match(ROUTEW)||[])];
+  let lv="ng",rn="";
+  if(rw.length>=2){const r=routeOf(B);if(!r.some(x=>rw.includes(x)||(x==="経口剤"&&rw.includes("内服剤"))||(x==="内服剤"&&rw.includes("経口剤")))){lv="chk";rn=`添付文書は${rw.join("・")}が対象で、この薬は${r[0]}`}}
+  out.push({ei,e,k:got.k,line:got.line.trim(),lv,rn});
+ });
+ return out;
+}
+function comboHits(cards){
+ const cs=cards.filter(c=>c.p),res=[];
+ for(let x=0;x<cs.length;x++)for(let y=x+1;y<cs.length;y++){
+  const A=cs[x],B=cs[y];if(A.p===B.p)continue;
+  const ab=ccMatch(A.p,B.p).map(m=>({...m,from:A,to:B})),ba=ccMatch(B.p,A.p).map(m=>({...m,from:B,to:A}));
+  const ms=[...ab,...ba];if(!ms.length)continue;
+  res.push({A,B,ms,lv:ms.some(m=>m.lv==="ng")?"ng":"chk"});
+ }
+ return res;
+}
+function comboHTML(cards,CH){
+ const cs=cards.filter(c=>c.p);
+ let h=`<section class="pane combo" aria-label="併用チェック"><div class="ttl"><h2>併用チェック</h2><span>貼った薬どうしを、添付文書の併用禁忌（10.1）で照らし合わせます</span></div>`;
+ if(cs.length<2)h+=`<p class="cbn">2剤以上を貼ると照らし合わせます。</p>`;
+ else if(!CH.length)h+=`<p class="cbn ok"><span class="pill p-ok">なし</span>貼った ${cs.length} 剤のあいだに、併用禁忌に当たる組み合わせは見つかりませんでした。</p>`;
+ else h+=CH.map(r=>`<div class="cbx${r.lv==="ng"?" ng":""}"><div class="cbh"><span class="pill ${r.lv==="ng"?"p-ng":"p-warn"}">${r.lv==="ng"?"併用禁忌":"要確認"}</span><a href="#${r.A.id}">${nmh(r.A.p.n)}</a><span class="x">×</span><a href="#${r.B.id}">${nmh(r.B.p.n)}</a></div>`+
+  r.ms.map(m=>`<div class="cbm"><p class="cbl"><b>${esc(short(m.from.p.n))}の添付文書：</b>${esc(cut(m.line,160))}</p>${m.rn?`<p class="cbr">${esc(m.rn)}。剤形が違うので参考です。</p>`:""}${m.e.s?`<p class="cbs">${esc(m.e.s)}</p>`:""}${m.e.m?`<details><summary>機序・危険因子</summary><p>${esc(m.e.m)}</p></details>`:""}</div>`).join("")+`</div>`).join("");
+ const nod=cs.filter(c=>!c.p.rev).map(c=>short(c.p.n));
+ h+=`<p class="note">薬の名前と成分名で照らしています。「CYP3Aを強く阻害する薬剤」のような分類の書き方は、例として挙がった薬名でしか拾えません。併用注意は入れていません。${nod.length?`電子添文のデータがない薬：${esc(nod.join("・"))}。`:""}</p></section>`;
+ return h;
+}
+
 /* ================= 患者さんの状態 ================= */
 const BAND={"45-60":[45,60],"30-45":[30,45],"lt30":[0,30],"low":[0,60]};
 const BANDL={"45-60":"eGFR 45〜60未満","30-45":"eGFR 30〜45未満","lt30":"eGFR 30未満・透析","low":"腎機能低下（eGFR不明）"};
@@ -336,7 +497,12 @@ function buildCards(){
  if(S.mode==="rx"){
   const {items}=parseRx(S.text);
   items.forEach((it,i)=>cards.push(card(it,i)));
- }else if(S.sel!=null){cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
+  S.combo=comboHits(cards);
+  for(const r of S.combo)for(const [me,ot] of [[r.A,r.B],[r.B,r.A]]){
+   me.hits.push({lv:r.lv,kind:"併用禁忌",text:`${short(ot.p.n)}と併用禁忌`+(r.lv==="chk"?"（剤形が違うので参考）":""),src:"添付文書 10.1"});
+   if(r.lv==="ng"&&me.st!=="ng"){me.st0=me.st;me.st="ng"}else if(r.lv==="chk"&&!["ng","look"].includes(me.st))me.st="warn";
+  }
+ }else{S.combo=[];if(S.sel!=null)cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
  return cards;
 }
 function card(it,i){
@@ -347,14 +513,18 @@ function card(it,i){
  const rx=it.look?null:it.rx;
  c.alerts=alertsOf(p);
  c.tok=(p.tk||[]).map(i=>TOK[i]).filter(Boolean);
+ const topical=p.f!=="内服";
  if(rx&&inds.length){
-  c.chk=inds.map(ind=>checkInd(p,ind,rx));
-  let k=S.ind[c.key];if(k==null||k>=inds.length)k=0;c.k=k;
+  c.chk=inds.map(ind=>topical?checkTop(p,ind,rx):checkInd(p,ind,rx));
+  let k=S.ind[c.key];
+  if(k==null){const pn=N(p.n);k=inds.findIndex(x=>x.n&&x.n.length<=6&&pn.includes(N(x.n)));if(k<0)k=0}
+  if(k>=inds.length)k=0;c.k=k;
   const cur=c.chk[k];c.rows=cur.rows;c.st=cur.st;
-  if(!cur.r)c.why=inds[k].why||"添付文書の用量の文を機械で読み切れなかった";
+  if(topical){if(cur.st==="none")c.why=cur.why}
+  else if(!cur.r)c.why=inds[k].why||"添付文書の用量の文を機械で読み切れなかった";
   const alt=c.chk.findIndex((x,j)=>j!==k&&x.st==="ok");
   if(cur.st==="warn"&&alt>=0)c.hint=`「${inds[alt].n}」の用量なら合っています。`;
- }else if(rx){c.st="none";c.why=p.f!=="内服"?"内服薬だけを照合します":"電子添文のデータがない";c.rows=[];const tr=timingRow(p,rx);if(tr)c.rows.push(tr)}
+ }else if(rx){c.st="none";c.why="電子添文のデータがない";c.rows=[];const tr=timingRow(p,rx);if(tr)c.rows.push(tr)}
  else c.st="look";
  c.hits=condHits(p,c.chk?c.chk[c.k]:null);
  if(c.hits.some(h=>h.lv==="ng"))c.st0=c.st,c.st="ng";
@@ -386,7 +556,7 @@ function others(p,c){
  if(hyp.length)o.push({t:"禁忌（過敏症）",h:linesHTML(hyp)});
  if(p.y)o.push({t:"用法早見表",h:`<p>${esc(p.y.k.join("・"))}：<b>${esc(p.y.u)}</b></p>${p.y.w?`<p class="s">理由：${esc(p.y.w)}</p>`:""}<p class="s">${esc(p.y.src)}</p>`});
  if(!c.it.look&&p.inds&&p.inds.length)o.push({t:"用法・用量（全文）",h:p.inds.map(x=>`<p><b>${esc(x.n)}</b></p><p class="s" style="white-space:pre-line">${esc(x.t)}</p>`).join("")});
- [["用法関連注意（7）","p7"],["合併症・既往歴等（9.1）","p91"],["腎機能障害（9.2）","p92"],["肝機能障害（9.3）","p93"],["妊婦（9.5）","p95"],["授乳婦（9.6）","p96"]].forEach(([t,k])=>{const s=sect(t,p[k]);if(s)o.push(s)});
+ [["用法関連注意（7）","p7"],["合併症・既往歴等（9.1）","p91"],["腎機能障害（9.2）","p92"],["肝機能障害（9.3）","p93"],["妊婦（9.5）","p95"],["授乳婦（9.6）","p96"],["適用上の注意（14）","p14"]].forEach(([t,k])=>{const s=sect(t,p[k]);if(s)o.push(s)});
  (p.hk||[]).forEach(i=>{const r=D.HAI[i];if(r)o.push({t:"配合剤",h:`<p>${esc(r["主成分"])}</p><p><b>1日量 ${esc(r["1日量"])}　${esc(r["1日回数"])}</b></p>${r["タイミング・注意"]?`<p class="s">${esc(r["タイミング・注意"])}</p>`:""}`})});
  if(p.ih!=null&&D.INH[p.ih]){const r=D.INH[p.ih];o.push({t:"吸入薬の標準用法",h:`<p style="white-space:pre-line"><b>${esc(r.u)}</b></p><p class="s">1日吸入数 ${esc(r.day)}　1本 ${esc(r.per)}</p>${r.pt?`<p class="s">${esc(r.pt)}</p>`:""}`})}
  if(p.dm!=null&&D.DM[p.dm]){const r=D.DM[p.dm];o.push({t:"糖尿病の配合剤",h:`<p>${esc(r["主成分（1錠中）"])}</p><p><b>1日 ${esc(r["1日量（最大）"])}　${esc(r["1日回数"])}　${esc(r["タイミング"])}</b></p>${r["注意"]?`<p class="s">${esc(r["注意"])}</p>`:""}`})}
@@ -405,10 +575,13 @@ function cardHTML(c){
  /* ひとこと */
  const rs=[];
  if(it.note)rs.push(["m",it.note]);
- if(c.st==="ng")rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${[...new Set(c.hits.filter(x=>x.lv==="ng").map(x=>x.kind))].join("・")}）。`]);
+ if(c.st==="ng"){const ks=[...new Set(c.hits.filter(x=>x.lv==="ng").map(x=>x.kind))];const kc=ks.filter(k=>k!=="併用禁忌");
+  if(kc.length)rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${kc.join("・")}）。`]);
+  if(ks.includes("併用禁忌"))rs.push(["n","一緒に貼った薬と併用禁忌です。上の併用チェックで確認してください。"])}
  if(c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
- if(c.hits.some(x=>x.lv==="chk"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
- if(c.why&&!it.look)rs.push(["m",`照合なし：${c.why}。添付文書の用量の文を下に出しています。`]);
+ if(c.hits.some(x=>x.lv==="chk"&&x.kind!=="併用禁忌"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
+ if(c.hits.some(x=>x.lv==="chk"&&x.kind==="併用禁忌"))rs.push(["w","一緒に貼った薬が併用禁忌の欄に出てきます（剤形が違うので参考）。上の併用チェックで確認してください。"]);
+ if(c.why&&!it.look)rs.push(["m",`照合なし：${c.why}。添付文書の用法の文を下に出しています。`]);
  rs.forEach(([k,t])=>h+=`<p class="reason ${k}">${esc(t)}</p>`);
  /* 当てはまる */
  if(c.hits.length){
@@ -430,7 +603,7 @@ function cardHTML(c){
   if(c.hint)h+=`<p class="hint">${esc(c.hint)}</p>`;
   if(c.rows&&c.rows.length)h+=`<div class="tw"><table class="rx"><thead><tr><th scope="col">項目</th><th scope="col">処方</th><th scope="col">添付文書</th><th scope="col">判定</th></tr></thead><tbody>`+c.rows.map(r=>`<tr><th scope="row">${esc(r.label)}</th><td class="v">${esc(r.rx)}</td><td class="r">${esc(r.ref)}</td><td class="j"><div><span class="pill p-${r.mk}">${esc(r.mt)}</span>${r.note?`<small>${esc(r.note)}</small>`:""}</div></td></tr>`).join("")+`</tbody></table></div>`;
   const ind=inds[c.k||0];
-  if(ind)h+=`<p class="src">${c.chk&&c.chk[c.k].r?"照合に使った文":"添付文書の用量"}（${esc(ind.n)}）：${esc(cut(ind.t,c.chk&&c.chk[c.k].r?220:600))}</p>`;
+  if(ind){const used=c.chk&&(c.chk[c.k].r||c.chk[c.k].top&&c.chk[c.k].st!=="none");h+=`<p class="src">${used?"照合に使った文":"添付文書の用法・用量"}（${esc(ind.n)}）：${esc(cut(ind.t,used?300:600))}</p>`}
   if(c.chk&&c.chk[c.k].r)h+=`<p class="src">読み取った値：${esc(labelText(c.chk[c.k].r))}。1${esc(p.ru||"")} = ${esc(fmt(c.chk[c.k].r.k))}${esc(c.chk[c.k].r.u)} として計算（${esc(p.comp||"")}）。</p>`;
   h+=`</div>`;
  }
@@ -459,7 +632,7 @@ function cardHTML(c){
 
 /* ================= 画面 ================= */
 /* 見つけやすくするための印（Lucide のアイコン・ISCライセンス。どのPCでも同じ形で出る） */
-const ICP={"腎機能": "<path d=\"M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402\"/><path d=\"M5.341 10.62a4 4 0 1 0 5.279-5.28\"/>", "肝障害": "<path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"/><path d=\"M6.453 15h11.094\"/><path d=\"M8.5 2h7\"/>", "妊娠": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>", "授乳": "<path d=\"M8 2h8\"/><path d=\"M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2\"/><path d=\"M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0\"/>", "緑内障": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "前立腺肥大": "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\"/><path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"/>", "喘息・COPD": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "パーキンソン病": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><path d=\"M4 13h4\"/>", "QT延長": "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>", "心不全": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>", "てんかん": "<path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\"/>", "消化性潰瘍": "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\"/>"};
+const ICP={"併用禁忌": "<path d=\"M9 17H7A5 5 0 0 1 7 7\"/><path d=\"M15 7h2a5 5 0 0 1 4 8\"/><line x1=\"8\" x2=\"12\" y1=\"12\" y2=\"12\"/><line x1=\"2\" x2=\"22\" y1=\"2\" y2=\"22\"/>", "腎機能": "<path d=\"M10.165 6.598C9.954 7.478 9.64 8.36 9 9s-1.521.954-2.402 1.165A6 6 0 0 0 8 22c7.732 0 14-6.268 14-14a6 6 0 0 0-11.835-1.402\"/><path d=\"M5.341 10.62a4 4 0 1 0 5.279-5.28\"/>", "肝障害": "<path d=\"M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2\"/><path d=\"M6.453 15h11.094\"/><path d=\"M8.5 2h7\"/>", "妊娠": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>", "授乳": "<path d=\"M8 2h8\"/><path d=\"M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2\"/><path d=\"M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0\"/>", "緑内障": "<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "前立腺肥大": "<path d=\"M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05\"/><path d=\"M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97\"/>", "喘息・COPD": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "パーキンソン病": "<path d=\"M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0\"/><path d=\"M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0\"/><path d=\"M16 17h4\"/><path d=\"M4 13h4\"/>", "QT延長": "<path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"/>", "心不全": "<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/>", "てんかん": "<path d=\"M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z\"/>", "消化性潰瘍": "<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2zm0 0v7\"/>"};
 const ICON=Object.fromEntries(Object.entries(ICP).map(([k,v])=>[k,`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">${v}</svg>`]));
 const kindIc=k=>k.split("・").map(x=>ICON[x]||ICON[k]||"").filter((v,i,a)=>v&&a.indexOf(v)===i).join("");
 function drawCond(){
@@ -487,9 +660,9 @@ function render(){
   h+=`<section class="pane sum" aria-label="まとめ"><div class="ttl"><h2>${esc(parts.join("・"))}</h2><span>${cards.length} 剤。カードを押すとその薬へ移ります</span></div><div class="chips">`+
    cards.map(c=>{const [sc,st]=ST[c.st];const ak=c.alerts?[...new Set(c.alerts.filter(x=>!x.gl).map(x=>x.kind))].join("・"):"";return `<a href="#${c.id}"><span class="pill ${sc}">${st}</span><span style="font-weight:500">${esc(short(c.p?c.p.n:c.it.name))}</span>${ak?`<em>${esc(ak)}</em>`:""}</a>`}).join("")+`</div></section>`;
  }
+ if(S.mode==="rx"&&cards.length)h+=comboHTML(cards,S.combo||[]);
  if(cards.length)h+=cards.map(cardHTML).join("");
  else h+=`<div class="empty">${S.mode==="rx"?(S.text.trim()?"薬の名前が読み取れませんでした。1行に1剤の名前、その下に用法の行がある形で貼ってください。":"左の欄に処方を貼り付けると、薬ごとのカードがここに並びます。"):"左の欄に薬の名前を入れて、候補から選んでください。"}</div>`;
- if(S.mode==="rx")h+=`<section class="later" aria-label="併用チェック（次の段階）"><h2>併用チェック <span class="pill" style="background:var(--c-ink);color:#fff">次の段階で追加</span></h2><p>貼った薬どうしを、添付文書の「併用禁忌」から照らし合わせてここに出す予定です。</p></section>`;
  $("#main").innerHTML=h;
  if(fk){const el=$("#main").querySelector(fk);if(el)el.focus({preventScroll:true})}
  if(S.mode==="lk")drawCands();
