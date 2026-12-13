@@ -134,6 +134,14 @@ USE_FIRST_DOC = {'1139010R1080', '2242001B2327', '2359110B1037', '2359110B2025',
 # 2回目のダウンロードで区別できなかった12品目（2026-12-13 ユーザー決定）：_1_ を使う。ただし版（第N版）が違うものは新しい版を使う。
 # マグミット細粒83%は _4_、クラリチンドライシロップ1%は _3_（_1_ の文書がないため。2026-12-13 ユーザー決定）
 USE_DOC = {'2344009C1055': '2344009C1055_4_04', '4490027R1029': '4490027R1029_3_04'}
+# ユーザーが添付文書PDFを送った7品目（2026-12-13 ユーザー決定。CLAUDE.md 第12章）。
+# XMLが複数あって選べなかった4品目は、送られたPDFと同じ名前のXMLを使う。
+PDF_SAME_NAME = {'1249351B1192': '530090_1249351B1192_1_07.pdf', '2242002B2291': '480199_2242002B2291_1_01.pdf',
+                 '2339106B1097': '270108_2339106B1097_1_10.pdf', '4490026C1080': '530213_4490026C1080_1_04.pdf'}
+# XMLがない3品目は、PDFだけを根拠にする（XMLではない）。値は（PDFのパス、PDFの改訂年月）。
+PDF_ONLY = {'3229003S1039': ('小児散剤/input/pdf/340053_3229003S1039_1_01.pdf', '2009-05'),
+            '4490002R1193': ('小児散剤/input/pdf/450064_4490002M1439_2_07.pdf', '2024-09'),
+            '6132015C1049': ('小児散剤/input/pdf/450064_6132015C1049_2_11.pdf', '2024-09')}
 USE_FIRST_OR_NEWER_ED = {'1139015R1066', '1180107D1115', '1180107D1158', '2190029D1041', '2190029D2048', '2221003B2199',
                          '2242001B2343', '2242002B2305', '2344009C1055', '4490003Q1176', '4490027R1029', '6132002R2032'}
 
@@ -229,11 +237,20 @@ def main():
             hold.append({**rec, '理由': v}); return
         hits = idx.get(code, [])
         ch, why = pick_xml(hits, code)
-        if not hits:
+        status = None
+        if code in PDF_SAME_NAME:
+            pdf = PDF_SAME_NAME[code]
+            same = [h for h in hits if os.path.basename(h['path']) == pdf[:-4] + '.xml']
+            if len(same) == 1:
+                ch, why, status = same[0], f'ユーザーが送った添付文書PDF（{pdf}、2026-12-13）と同じ名前のXMLを使う', 'PDFで決定'
+        if code in PDF_ONLY and not hits:
+            path, rev = PDF_ONLY[code]
+            ch, why, status = {'path': path, 'rev': rev}, 'XMLなし。ユーザーが送った添付文書PDF（2026-12-13）を根拠にする（XMLではない）', 'PDF'
+        if not hits and not status:
             why = ('XMLなし → 要確認（統一名収載）。アプリの対象から外す（2026-12-13 ユーザー決定）' if src == '統一名収載（メーカー名なし）'
                    else 'XMLなし → ユーザーがPMDAで探して追加する。見つからなければ外す（2026-12-13 ユーザー決定）')
         rec.update({'剤形': v, '添付文書XML': ch['path'] if ch else '', '改訂年月': ch['rev'] if ch else '',
-                    'XML': 'あり' if ch else ('なし' if not hits else '区別できない'), 'XMLの選び方': why})
+                    'XML': status or ('あり' if ch else ('なし' if not hits else '区別できない')), 'XMLの選び方': why})
         if len(hits) > 1:
             dup.append({'YJコード': code, '品名': name, '採用薬': rec['採用薬'], 'XMLの数': len(hits),
                         '候補': ' / '.join(f"{h['path']}（{h['rev']}・{h['no']}）" for h in hits),
