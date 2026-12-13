@@ -31,3 +31,8 @@ node scripts/gaiyo_pdf.js              # HTML → PDF
 - XMLの置き場は `特殊条件/input/pmda_xml/`（リポジトリ全体で共通）。
 - `python3 scripts/check_with_xml.py ../特殊条件/input/pmda_xml` で、抜き出した6・7・14項をXMLと照らし合わせる（結果は `work/XML照合結果.tsv`）。
 - XMLが無い品目の一覧：`output/XMLが無い品目.csv`（メディナビ取り込み用：`output/XML取得用_*.csv`）。
+
+## 画面版の公開（2026-12-13 ユーザー決定）
+- 公開先：公開リポジトリ `fs23ys-yakkyoku/yoho-hayamihyo`（GitHub Pages、main・/(root)）→ https://fs23ys-yakkyoku.github.io/yoho-hayamihyo/
+- 正本はこのフォルダの `output/早見表.html`。直したら、公開リポジトリの `index.html` にそのまま上書きコピーして push する（公開リポジトリを直接直さない）。
+- 公開リポジトリには `index.html`・`README.md`・`.nojekyll` だけを置く。判定結果のExcel/CSV、採用薬リスト、添付文書XMLは置かない。
