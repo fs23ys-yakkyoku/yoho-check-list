@@ -41,6 +41,24 @@ USER_INCLUDE = {
     '2316014B1030': '散剤', '2115003X1170': '原末', '2312001X1260': '原末', '7111001X1302': '原末',
 }
 NOT_IN_YAKKA = '採用薬リストのみ（薬価基準では統一名収載）'
+# 判定保留をユーザーが品目ごとに決めた結果（2026-12-13）。生薬の末（51で始まる）はまとめて外す（①）。
+DECIDED = os.path.join(OUT, '判定保留_品目別.csv')
+def decided():
+    d = {}
+    if os.path.exists(DECIDED):
+        for r in csv.DictReader(open(DECIDED, encoding='utf-8-sig')):
+            if r['決定'].startswith('入れる'): d[r['YJコード']] = ('target', None)
+            elif r['決定'].startswith('外す'): d[r['YJコード']] = ('out', '判定保留→外す：' + r['提案の理由'])
+    return d
+DECISIONS = decided()
+
+def form_by_name(code, name):
+    """判定保留から「入れる」になった品目の剤形の表示名（品名から）。"""
+    b = body(name)
+    for pat, f in [(r'エリキシル|ビスカス|滴|チンキ|リキッド|エンシュア', '内用液'), (r'ＤＳ', 'ドライシロップ'),
+                   (r'顆粒|粉末|ミニ', '顆粒'), (r'原末', '原末'), (r'散|末|内用剤|ノスカピン', '散剤')]:
+        if re.search(pat, b): return f
+    return LETTER.get(code[7], ('その他',))[0]
 
 def body(name):
     return re.sub(r'「[^」]*」|〈[^〉]*〉', '', name or '')
@@ -51,6 +69,11 @@ def classify(code, name):
         return 'target', USER_INCLUDE[code]
     if code.startswith('52'):
         return 'out', '漢方エキス製剤（決定9）'
+    if code in DECISIONS:
+        k, v = DECISIONS[code]
+        return (k, form_by_name(code, name)) if k == 'target' else (k, v)
+    if code[7] == 'A' and code.startswith('51'):
+        return 'out', '生薬の末（判定保留①→外す）'
     letter, b = code[7], body(name)
     if letter in LETTER:
         form, pat = LETTER[letter]
