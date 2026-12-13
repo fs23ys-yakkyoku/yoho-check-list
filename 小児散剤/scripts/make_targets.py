@@ -1,60 +1,74 @@
-"""採用薬リストから小児散剤アプリの対象品目を選び、添付文書XMLと照合する（フェーズ0）。
+"""小児散剤アプリの対象薬リストを作る（フェーズ0 ステップ0-2）。外部サイトにはアクセスしない。
 使い方（リポジトリの直下で）:  python 小児散剤/scripts/make_targets.py
-出力: 小児散剤/targets/targets.csv, 判定保留.csv, xml照合.csv
-判定は「YJコード8文字目（剤形）」と「品名の剤形語」の両方が合うときだけ対象にする。
-品名の「」内（メーカー略号。例：ＤＳＥＰ）は剤形語の判定に使わない。
-薬価基準（採用していない薬）はまだ置かれていないため、採用薬だけを扱う。"""
-import csv, glob, os, re, unicodedata, xml.etree.ElementTree as ET
+入力: 小児散剤/input/薬価基準_内用薬.xlsx（ユーザー配置）、用法早見表/input/採用薬リスト_2026-11-08.xlsx、特殊条件/input/pmda_xml/
+出力: 小児散剤/targets/ の targets.csv、判定保留.csv、対象外_件数.csv、mylist_import.csv、xml照合.csv
+
+判定のしかた
+- YJコード（薬価基準収載医薬品コード）8文字目の剤形と、品名の剤形語の「両方」が合うものだけを対象にする。
+  文字と剤形語の組み合わせは、薬価基準（内用薬7175品目）を集計して確かめたもの。
+- 品名の「」〈〉内（メーカー略号。例：ＤＳＥＰ）は剤形語の判定に使わない。
+- 漢方エキス製剤（YJコードが 52 で始まる）は対象外（CLAUDE.md 第2章の決定9）。
+- 片方だけ合うもの・迷うものは 判定保留.csv に理由付きで出す。
+"""
+import collections, csv, glob, os, re, xml.etree.ElementTree as ET
 import openpyxl
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, '小児散剤', 'targets')
+W = os.path.join(ROOT, '小児散剤')
+OUT = os.path.join(W, 'targets')
+YAKKA = os.path.join(W, 'input', '薬価基準_内用薬.xlsx')
 ADOPT = os.path.join(ROOT, '用法早見表', 'input', '採用薬リスト_2026-11-08.xlsx')
 XMLDIR = os.path.join(ROOT, '特殊条件', 'input', 'pmda_xml')
 NS = '{http://info.pmda.go.jp/namespace/prescription_drugs/package_insert/1.0}'
 
-# 品名の剤形語 → 剤形名と、合うYJコード8文字目（採用薬リストの実データで確認した組み合わせ）
-FORMS = [  # 長い語を先に
-    ('ドライシロップ', 'ドライシロップ', 'R'), ('ＤＳ', 'ドライシロップ', 'R'),
-    ('細粒', '細粒', 'C'), ('顆粒', '顆粒', 'D'), ('散', '散剤', 'B'),
-    ('シロップ', 'シロップ', 'QS'), ('内用液', '内用液', 'QS'),
-]
-POWDER_LETTERS = 'BCDR'
-# 判定保留のうち、ユーザーが対象に含めると決めたもの（2026-12-13）
+# 8文字目 → (剤形名, 品名にあるべき剤形語の正規表現)
+LETTER = {
+    'B': ('散剤', r'散'),
+    'C': ('細粒', r'細粒'),
+    'D': ('顆粒', r'顆粒'),
+    'E': ('顆粒', r'顆粒'),
+    'R': ('ドライシロップ', r'ドライシロップ|ＤＳ|シロップ用'),
+    'Q': ('シロップ・内用液', r'シロップ|内用液|液'),
+    'S': ('内用液', r'内用液|内服液|経口液|シロップ|液'),
+}
+OUT_OF_SCOPE_WORDS = r'ゼリー'  # 対象の剤形ではない（Q・Sの中にある）
+POWDER_WORDS = r'散|細粒|顆粒|ドライシロップ|ＤＳ|シロップ|内用液|内服液|経口液|原末|微粒|内用剤'
+
+# 判定保留のうち、ユーザーが対象に含めると決めたもの（2026-12-13。採用薬）
 USER_INCLUDE = {
     '6132002E2030': '顆粒', '8114005S1024': '内用液', '2190016S1027': '内用液',
     '2359110B1037': '散剤', '2359110B2025': '散剤', '3259103B1036': '散剤',
     '2316014B1030': '散剤', '2115003X1170': '原末', '2312001X1260': '原末', '7111001X1302': '原末',
 }
+NOT_IN_YAKKA = '採用薬リストのみ（薬価基準では統一名収載）'
 
-def form_of(name):
-    body = re.sub(r'「[^」]*」|〈[^〉]*〉', '', name)  # メーカー略号などを除く
-    for w, f, letters in FORMS:
-        if w in body:
-            return w, f, letters
-    return None
+def body(name):
+    return re.sub(r'「[^」]*」|〈[^〉]*〉', '', name or '')
 
-def main():
-    ws = openpyxl.load_workbook(ADOPT, read_only=True, data_only=True).worksheets[0]
-    rows = [r for r in list(ws.iter_rows(values_only=True))[1:] if r[0]]
-    targets, hold = [], []
-    for r in rows:
-        name, maker, yj = str(r[0]).strip(), str(r[1] or '').strip(), str(r[3] or '').strip()
-        letter = yj[7] if len(yj) == 12 else ''
-        if yj.startswith('52'):  # 漢方エキス製剤は対象外（CLAUDE.md 第2章の決定9）
-            continue
-        fm = form_of(name)
-        if yj in USER_INCLUDE:
-            targets.append({'YJコード': yj, '品名': name, 'メーカー': maker, '剤形': USER_INCLUDE[yj], '採用薬': '○'})
-        elif fm and letter and letter in fm[2]:
-            targets.append({'YJコード': yj, '品名': name, 'メーカー': maker, '剤形': fm[1], '採用薬': '○'})
-        elif fm:
-            hold.append({'YJコード': yj, '品名': name, '理由': f'品名に「{fm[0]}」があるが、YJコード8文字目が「{letter}」で剤形と合わない'})
-        elif letter in POWDER_LETTERS:
-            hold.append({'YJコード': yj, '品名': name, '理由': f'YJコード8文字目「{letter}」は散剤・顆粒系だが、品名に剤形語がない'})
-        elif re.search(r'原末|微粒|内服液|経口液|内用剤', name):
-            hold.append({'YJコード': yj, '品名': name, '理由': '原末・微粒・内服液・経口液・内用剤のどれか。対象に含めるか確認が必要'})
-    # XML照合（YJCode要素の位置は実ファイルで確認済み：ApprovalEtc/DetailBrandName/BrandCode/YJCode）
+def classify(code, name):
+    """('target', 剤形) / ('hold', 理由) / ('out', 区分)"""
+    if code in USER_INCLUDE:
+        return 'target', USER_INCLUDE[code]
+    if code.startswith('52'):
+        return 'out', '漢方エキス製剤（決定9）'
+    letter, b = code[7], body(name)
+    if letter in LETTER:
+        form, pat = LETTER[letter]
+        if re.search(OUT_OF_SCOPE_WORDS, b):
+            return 'out', 'ゼリー剤'
+        if re.search(pat, b):
+            return 'target', form
+        return 'hold', f'YJコード8文字目「{letter}」（{form}）だが、品名に剤形語がない'
+    if letter == 'A' and code.startswith('51'):
+        return 'hold', 'YJコード8文字目「A」（末剤）で、生薬の末（51で始まる）。対象に含めるか確認が必要'
+    if letter == 'A':
+        return 'hold', 'YJコード8文字目「A」（末剤）。対象の剤形に含めるか確認が必要'
+    if re.search(POWDER_WORDS, b):
+        return 'hold', f'品名に散剤・液剤などの語があるが、YJコード8文字目が「{letter}」'
+    return 'out', {'F': '錠剤', 'G': '錠剤', 'H': '錠剤', 'K': '錠剤', 'M': 'カプセル', 'N': 'カプセル', 'P': 'カプセル',
+                   'L': '丸剤', 'X': 'その他（原末・一般名など）', 'T': 'その他'}.get(letter, f'その他（{letter}）')
+
+def xml_index():
     idx = {}
     for f in glob.glob(os.path.join(XMLDIR, '*', '*.xml')):
         try:
@@ -62,25 +76,73 @@ def main():
         except ET.ParseError as e:
             print('XML読み込み失敗', f, e); continue
         rev = t.findtext(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]/{NS}YearMonth') or ''
-        for y in t.iter(f'{NS}YJCode'):
+        for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
             idx.setdefault((y.text or '').strip(), []).append((os.path.relpath(f, ROOT), rev))
-    match = []
-    for t in targets:
-        hits = idx.get(t['YJコード'], [])
-        t['添付文書XML'] = hits[0][0] if len(hits) == 1 else ''
-        t['改訂年月'] = hits[0][1] if len(hits) == 1 else ''
-        if len(hits) != 1:
-            match.append({'YJコード': t['YJコード'], '品名': t['品名'],
-                          '結果': 'XMLなし' if not hits else '複数のXMLが一致',
-                          '候補': ' / '.join(h[0] for h in hits)})
+    return idx
+
+def main():
+    ws = openpyxl.load_workbook(YAKKA, read_only=True, data_only=True).worksheets[0]
+    hdr, *rows = list(ws.iter_rows(values_only=True))
+    assert hdr[1] == '薬価基準収載医薬品コード' and hdr[7] == '品名', hdr
+    yakka = [r for r in rows if r[1]]
+    codes = {str(r[1]).strip() for r in yakka}
+
+    aw = openpyxl.load_workbook(ADOPT, read_only=True, data_only=True).worksheets[0]
+    adopt = {str(r[3]).strip(): str(r[0]).strip() for r in list(aw.iter_rows(values_only=True))[1:] if r[0] and r[3]}
+
+    idx = xml_index()
+    targets, hold, out = [], [], collections.Counter()
+
+    def add(code, name, ingr, spec, maker, src):
+        k, v = classify(code, name)
+        if k == 'out':
+            out[v] += 1; return
+        rec = {'YJコード': code, '品名': name, '成分名': ingr, '規格': spec, 'メーカー': maker,
+               '採用薬': '○' if code in adopt else '', '収載': src}
+        if k == 'hold':
+            hold.append({**rec, '理由': v}); return
+        hits = idx.get(code, [])
+        rec.update({'剤形': v, '添付文書XML': hits[0][0] if len(hits) == 1 else '', '改訂年月': hits[0][1] if len(hits) == 1 else '',
+                    'XML': 'あり' if len(hits) == 1 else ('なし' if not hits else f'複数{len(hits)}件')})
+        targets.append(rec)
+
+    for r in yakka:
+        code, name = str(r[1]).strip(), str(r[7] or r[2] or '').strip()
+        add(code, name, r[2] or '', r[3] or '', r[8] or '', '統一名収載（メーカー名なし）' if not r[8] else '銘柄別')
+    # 薬価基準にコードがない採用薬（統一名収載の銘柄）は、採用薬リストのYJコードで加える。
+    # 採用薬リストには外用・注射も入っているので、先頭8文字（成分＋剤形）が内用薬の薬価基準にあるものだけ。
+    oral8 = {c[:8] for c in codes}
+    for code, name in adopt.items():
+        if code not in codes and len(code) == 12 and code[:7].isdigit() and code[:8] in oral8:
+            add(code, name, '', '', '', NOT_IN_YAKKA)
+
+    match = [{'YJコード': t['YJコード'], '品名': t['品名'], '採用薬': t['採用薬'], '結果': t['XML']} for t in targets if t['XML'] != 'あり']
+
     os.makedirs(OUT, exist_ok=True)
-    def w(fn, data, cols):
+    def w(fn, data, cols, header=True):
         with open(os.path.join(OUT, fn), 'w', newline='', encoding='utf-8-sig') as fp:
-            wr = csv.DictWriter(fp, cols); wr.writeheader(); wr.writerows(data)
-    w('targets.csv', sorted(targets, key=lambda x: x['YJコード']), ['YJコード', '品名', 'メーカー', '剤形', '採用薬', '添付文書XML', '改訂年月'])
-    w('判定保留.csv', sorted(hold, key=lambda x: x['YJコード']), ['YJコード', '品名', '理由'])
-    w('xml照合.csv', match, ['YJコード', '品名', '結果', '候補'])
-    print(f'対象 {len(targets)} / 判定保留 {len(hold)} / XML照合の問題 {len(match)}')
+            wr = csv.DictWriter(fp, cols, extrasaction='ignore')
+            if header: wr.writeheader()
+            wr.writerows(data)
+    key = lambda x: (x['採用薬'] != '○', x['YJコード'])
+    w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月'])
+    w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
+    with open(os.path.join(OUT, '対象外_件数.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
+        wr = csv.writer(fp); wr.writerow(['区分', '件数']); wr.writerows(out.most_common())
+    # マイ医薬品集用：採用していない対象品目の薬価基準収載医薬品コード（形式はユーザー確認待ち。仮に1行1コード・見出しなし）
+    # まだXMLがない品目だけ。文字コードの印（BOM）は付けない。
+    with open(os.path.join(OUT, 'mylist_import.csv'), 'w', newline='', encoding='ascii') as fp:
+        for t in sorted(targets, key=key):
+            if t['XML'] != 'あり' and t['収載'] != NOT_IN_YAKKA:
+                fp.write(t['YJコード'] + '\r\n')
+    w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果'])
+
+    n_ad = sum(1 for t in targets if t['採用薬'] == '○')
+    print(f'対象 {len(targets)}（採用薬 {n_ad} / 採用外 {len(targets) - n_ad}） 判定保留 {len(hold)}（うち採用薬 {sum(1 for h in hold if h["採用薬"])}）')
+    print('剤形別', collections.Counter(t['剤形'] for t in targets).most_common())
+    print('収載別', collections.Counter(t['収載'] for t in targets).most_common())
+    print('保留の理由別', collections.Counter(re.sub(r'「.」', '「?」', h['理由']) for h in hold).most_common())
+    print('対象外', out.most_common())
 
 if __name__ == '__main__':
     main()
