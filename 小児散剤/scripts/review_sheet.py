@@ -12,7 +12,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 W = os.path.join(ROOT, '小児散剤')
 sys.path.insert(0, os.path.join(W, 'scripts'))
-from diff_report import compare, entry_key  # noqa: E402
+from diff_report import compare, keyed, entry_title  # noqa: E402
 
 SECTIONS = ['用法及び用量', '用法及び用量に関連する注意', '禁忌', '小児等']
 
@@ -68,12 +68,14 @@ def dose_text(e):
         parts.append(f"量：{d.get('min')}～{d.get('max')} {d.get('unit') or ''}／{'1日' if d.get('per') == 'day' else '1回' if d.get('per') == 'dose' else d.get('per')}（{d.get('basis')}）")
     dv = e.get('divisions') or {}
     if dv.get('min') or dv.get('text'):
-        parts.append(f"回数：{dv.get('min')}～{dv.get('max')} {dv.get('text') or ''}")
+        n = f"{dv.get('min')}～{dv.get('max')}回 " if dv.get('min') or dv.get('max') else ''
+        parts.append(f"回数：{n}{dv.get('text') or ''}")
     m = {k: v for k, v in (e.get('max_dose') or {}).items() if v not in (None, False, '') and k != 'text'}
     if m:
         parts.append('上限：' + json.dumps(m, ensure_ascii=False))
     for c in e.get('age_weight_conditions') or []:
-        parts.append(f"条件：{c.get('kind')} {c.get('min')}{'(含む)' if c.get('min_inclusive') else ''}～{c.get('max')}{'(含む)' if c.get('max_inclusive') else ''} {c.get('label') or ''}")
+        rng = f"{c.get('min') if c.get('min') is not None else ''}{'(含む)' if c.get('min_inclusive') else ''}～{c.get('max') if c.get('max') is not None else ''}{'(含む)' if c.get('max_inclusive') else ''}" if c.get('min') is not None or c.get('max') is not None else '区切りの数値なし'
+        parts.append(f"条件：{ {'age': '年齢（か月）', 'weight': '体重（kg）', 'bsa': '体表面積（m2）'}.get(c.get('kind'), c.get('kind'))} {rng} {c.get('label') or ''}")
     for c in e.get('contraindications_peds') or []:
         parts.append(f"投与しない条件：{c}")
     if e.get('adjust'):
@@ -97,14 +99,13 @@ def main():
         a, b = load('extract_a', yj), load('extract_b', yj)
         nm = (a or b or {}).get('product_name', '')
         diffs = compare(a, b) if a and b else [('', 'AかBの片方しかない', '', '')]
-        ea = {entry_key(e): e for e in (a or {}).get('entries') or []}
-        eb = {entry_key(e): e for e in (b or {}).get('entries') or []}
+        ea, eb = keyed((a or {}).get('entries')), keyed((b or {}).get('entries'))
         keys = sorted(set(ea) | set(eb), key=str) or [('', '', '', '')]
         st = lambda x: json.dumps((x or {}).get('strength'), ensure_ascii=False)
         tx = lambda t: ('合格' if t['ok'] else '失敗') + f"（合格{t['pass']}・失敗{t['fail']}）" + ''.join('\n- ' + m for m in t['msgs']) if t else '（テストなし）'
         src = section_text(yj)
         for i, k in enumerate(keys):
-            name = ' / '.join(x for x in k if x)
+            name = entry_title(ea.get(k) or eb.get(k), k) if (ea.get(k) or eb.get(k)) else ''
             dk = [f"{f}：A={json.dumps(va, ensure_ascii=False)} B={json.dumps(vb, ensure_ascii=False)}" for ent, f, va, vb in diffs if ent in (name, '商品', 'entries')]
             ws.append([yj, nm, st(a), st(b), (ea.get(k) or eb.get(k) or {}).get('indication', {}).get('name', ''),
                        dose_text(ea.get(k)), dose_text(eb.get(k)), '\n'.join(dk) or '一致',

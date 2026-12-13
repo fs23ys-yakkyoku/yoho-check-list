@@ -1,5 +1,5 @@
 """2つの独立した抽出（extract_a/ と extract_b/）を項目ごとに突き合わせる（第8章①）。
-使い方（リポジトリの直下で）: python 小児散剤/scripts/diff_report.py
+使い方（リポジトリの直下で）: python 小児散剤/scripts/diff_report.py [YJコード ...]（省くと extract_b にある全商品）
 出力: 小児散剤/review/diff_report.xlsx（不一致の一覧と、商品ごとの件数）
 - 数値・区分の項目（含量、用量の型、用量、分割回数、上限、年齢・体重の条件の数値、禁忌の有無など）は、1つでも違えば「要確認」。
 - 文章の項目（原文の引用、注意の要約、unclear）は書き方が違って当然なので比べない（承認用の表に両方出す）。
@@ -12,13 +12,38 @@ from openpyxl.styles import Alignment, Font, PatternFill
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 W = os.path.join(ROOT, '小児散剤')
 TEXT_KEYS = {'source_quotes', 'peds_notes', 'unclear', 'text', 'original_text', 'source_text', 'adult_dose_text',
-             'source', 'adjust', 'product_name', 'name', 'strength_basis', 'contraindications_peds'}
+             'source', 'adjust', 'product_name', 'name', 'strength_basis', 'contraindications_peds', 'label'}
+# label（「乳、幼児」「5kg」などの書き方）と効能名は文章として扱い、比べない。entry は中身（型・段階・条件の数値・量）で組にする。
 
 
 def entry_key(e):
-    conds = sorted(f"{c.get('kind')}:{c.get('min')}-{c.get('max')}:{c.get('label') or ''}" for c in e.get('age_weight_conditions') or [])
-    ind = ((e.get('indication') or {}).get('name') or '').replace(' ', '').replace('　', '')
-    return (ind, e.get('dose_type') or '', e.get('dose_stage') or '', '|'.join(conds))
+    """entry を組にするための見出し：型・段階・条件の数値・量。効能名は書き方が違うので使わない。"""
+    conds = sorted(f"{c.get('kind')}:{c.get('min')}-{c.get('max')}" for c in e.get('age_weight_conditions') or [])
+    d = e.get('dose') or {}
+    if d.get('bands'):
+        amt = ';'.join(f"{b.get('min')}-{b.get('max')}{b.get('unit') or ''}" for b in d['bands'])
+    else:
+        amt = f"{d.get('min')}-{d.get('max')}{d.get('unit') or ''}/{d.get('per') or ''}"
+    dv = e.get('divisions') or {}
+    div = f"{dv.get('min')}-{dv.get('max')}回" if dv.get('min') or dv.get('max') else ''
+    return (e.get('dose_type') or '', e.get('dose_stage') or '', '|'.join(conds), amt, div)
+
+
+def keyed(entries):
+    """{見出し: entry}。中身が同じ entry が2つ以上ある（効能だけが違う）ときは、出てきた順に #2, #3 を付ける。"""
+    out = {}
+    for e in entries or []:
+        k = entry_key(e)
+        n = 1
+        while (k + (f'#{n}',) if n > 1 else k) in out:
+            n += 1
+        out[k + (f'#{n}',) if n > 1 else k] = e
+    return out
+
+
+def entry_title(e, k):
+    ind = ((e.get('indication') or {}).get('name') or '')[:30]
+    return ' / '.join(x for x in (ind,) + k if x)
 
 
 def flat(x, pre=''):
@@ -38,6 +63,8 @@ def flat(x, pre=''):
 
 
 def same(a, b):
+    if a in (None, False) and b in (None, False):  # 「書いていない」と「なし」は同じとみなす
+        return True
     if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool) and not isinstance(b, bool):
         return abs(a - b) <= 1e-9 * max(1, abs(b))
     return a == b
@@ -46,15 +73,12 @@ def same(a, b):
 def compare(a, b):
     rows = []
     fa, fb = flat({k: v for k, v in a.items() if k != 'entries'}), flat({k: v for k, v in b.items() if k != 'entries'})
-    ea = {entry_key(e): e for e in a.get('entries') or []}
-    eb = {entry_key(e): e for e in b.get('entries') or []}
-    if len(ea) != len(a.get('entries') or []) or len(eb) != len(b.get('entries') or []):
-        rows.append(('entries', '同じ見出しの entry が2つ以上ある', len(a.get('entries') or []), len(b.get('entries') or [])))
+    ea, eb = keyed(a.get('entries')), keyed(b.get('entries'))
     for k in sorted(set(fa) | set(fb)):
         if not same(fa.get(k), fb.get(k)):
             rows.append(('商品', k, fa.get(k), fb.get(k)))
     for k in sorted(set(ea) | set(eb), key=str):
-        name = ' / '.join(x for x in k if x)
+        name = entry_title(ea.get(k) or eb.get(k), k)
         if k not in ea or k not in eb:
             rows.append((name, 'entry がAかBの片方にしかない', 'あり' if k in ea else 'なし', 'あり' if k in eb else 'なし'))
             continue
@@ -69,8 +93,12 @@ def compare(a, b):
 
 
 def main():
+    import sys
     A = {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(W, 'extract_a', '*.json'))}
     B = {os.path.basename(p)[:-5]: p for p in glob.glob(os.path.join(W, 'extract_b', '*.json'))}
+    want = set(sys.argv[1:]) or set(B)
+    A = {k: v for k, v in A.items() if k in want}
+    B = {k: v for k, v in B.items() if k in want}
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = '不一致'
