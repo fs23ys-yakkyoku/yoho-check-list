@@ -142,12 +142,16 @@ PDF_SAME_NAME = {'1249351B1192': '530090_1249351B1192_1_07.pdf', '2242002B2291':
 PDF_ONLY = {'3229003S1039': ('小児散剤/input/pdf/340053_3229003S1039_1_01.pdf', '2009-05'),
             '4490002R1193': ('小児散剤/input/pdf/450064_4490002M1439_2_07.pdf', '2024-09'),
             '6132015C1049': ('小児散剤/input/pdf/450064_6132015C1049_2_11.pdf', '2024-09'),
-            '2142004B2163': ('小児散剤/input/pdf/480866_2142004B2163_1_10.pdf', '2024-07')}
+            '2142004B2163': ('小児散剤/input/pdf/480866_2142004B2163_1_10.pdf', '2024-07'),
+            '2333005B1104': ('小児散剤/input/pdf/730869_2333005B1104_3_05.pdf', '2025-07')}
 # 統一名収載で、手元のXMLに銘柄がなく、ユーザーがPDFを送った銘柄（2026-12-13）。
 # 薬価基準コード → [(YJコード, 販売名, 製造販売元)]。YJコードはPDFのファイル名、販売名・含量はPDFの本文で確認。
 # 統一名収載で銘柄が見つからず、ユーザーが外すと決めたもの（2026-12-13）。
 UNIFIED_EXCLUDE = {'2333004Q1013': '外す：トウヒチンキと同じ矯味剤の扱い（2026-12-13 ユーザー指示）'}
-UNIFIED_PDF = {'2142004B2015': [('2142004B2163', '10%アプレゾリン散「SUN」', 'サンファーマ株式会社')]}
+UNIFIED_PDF = {'2142004B2015': [('2142004B2163', '10%アプレゾリン散「SUN」', 'サンファーマ株式会社')],
+               '2333005B1015': [('2333005B1104', 'ホミカエキス散「ホエイ」', 'ヴィアトリス製薬合同会社')]}
+# 統一名収載の銘柄で、薬価基準では判定できないが、ユーザーが確かめたメーカーの販売中止の情報で消すもの（第9章の4。2026-12-13）。
+USER_DISCONTINUED = {'2142004B2163': 'メーカー（サンファーマ）の販売中止の通知。経過措置は2025年3月末まで（2026-12-13 ユーザー確認）'}
 USE_FIRST_OR_NEWER_ED = {'1139015R1066', '1180107D1115', '1180107D1158', '2190029D1041', '2190029D2048', '2221003B2199',
                          '2242001B2343', '2242002B2305', '2344009C1055', '4490003Q1176', '4490027R1029', '6132002R2032'}
 
@@ -329,6 +333,8 @@ def main():
         c = t['YJコード']
         m = re.search(r'薬価基準 (\w{12})', t['収載'])
         lc = c if c in yrow else (m.group(1) if m else uni9.get(c[:9]))
+        if c in USER_DISCONTINUED:
+            deleted.append({**t, '削除の理由': '削除（販売中止）：' + USER_DISCONTINUED[c]}); continue
         if lc not in yrow:
             deleted.append({**t, '削除の理由': '削除（販売中止）：薬価基準に載っていない'}); continue
         lim = parse_limit(yrow[lc][13])
@@ -340,12 +346,14 @@ def main():
         kept.append(t)
     targets[:] = kept
     w('販売中止_削除.csv', sorted(deleted, key=key), ['YJコード', '品名', '採用薬', '収載', '削除の理由'])
-    if deleted:  # 更新履歴（第9章の5）
-        os.makedirs(os.path.join(ROOT, '小児散剤', 'review'), exist_ok=True)
-        with open(os.path.join(ROOT, '小児散剤', 'review', f'更新履歴_{today:%Y%m%d}.csv'), 'a', newline='', encoding='utf-8-sig') as fp:
-            wr = csv.writer(fp)
-            for d in deleted:
-                wr.writerow([today.isoformat(), d['YJコード'], d['品名'], d['削除の理由']])
+    if deleted:  # 更新履歴（第9章の5）。すでに記録した削除は書かない（回し直しても重複しない）
+        hist = os.path.join(ROOT, '小児散剤', 'review', f'更新履歴_{today:%Y%m%d}.csv')
+        os.makedirs(os.path.dirname(hist), exist_ok=True)
+        old = list(csv.reader(open(hist, encoding='utf-8-sig'))) if os.path.exists(hist) else [['日付', 'YJコード', '品名', '変更']]
+        done = {(r[1], r[3]) for r in old[1:]}
+        new = [[today.isoformat(), d['YJコード'], d['品名'], d['削除の理由']] for d in deleted if (d['YJコード'], d['削除の理由']) not in done]
+        with open(hist, 'w', newline='', encoding='utf-8-sig') as fp:
+            csv.writer(fp).writerows(old + new)
     print(f'販売中止で消した {len(deleted)} / 経過措置で残した {sum(1 for t in targets if t["経過措置"])}（期限 {sorted({t["経過措置"][:11] for t in targets if t["経過措置"]})}）')
     w('targets.csv', sorted(targets, key=key), ['YJコード', '品名', '成分名', '規格', '剤形', '採用薬', 'メーカー', '収載', '添付文書XML', '改訂年月', 'XMLの選び方', '経過措置'])
     w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
