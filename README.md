@@ -28,6 +28,8 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | 用法早見表（内服・画面版、公開） | https://fs23ys-yakkyoku.github.io/yoho-hayamihyo/ | PC・スマホ | 2026-12-13 |
 | 特殊条件チェッカー（Webページ） | https://fs23ys-yakkyoku.github.io/tokushu-checker/ | 処方鑑査 | ― |
 | 鑑査用 資料まとめ（薬から引く・処方チェック。Webページ） | https://fs23ys-yakkyoku.github.io/yoho-check-list/ （元は `docs/`。資料を直したら `python docs/build_data.py` で作り直す） | 鑑査台のPC | 2026-12-13 |
+| 鑑査用 処方チェック（新しいWebアプリ・作成中） | https://fs23ys-yakkyoku.github.io/syohou-check-list/ （元は `webapps/`。`python webapps/build_apps.py`） | 鑑査台のPC | 2026-12-13 |
+| 鑑査用 資料まとめ（新しいWebアプリ・作成中） | https://fs23ys-yakkyoku.github.io/shiryo-matome/ （元は `webapps/`。上と同じビルドで作る） | 鑑査台のPC | 2026-12-13 |
 
 ## 元データ・確認用（あとで見直すもの）
 
@@ -49,4 +51,5 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | `疾患禁忌/` | 疾患禁忌マトリクス（8疾患） | `疾患禁忌/CLAUDE.md` |
 | `配合剤・吸入薬一覧/` | 配合剤（1日2錠以上・糖尿病・店舗採用）と吸入薬の用法一覧 | `配合剤・吸入薬一覧/README.md` |
 | `小児散剤/` | 小児用散剤の用量計算（添付文書XMLから抽出・承認したものだけを「鑑査用 資料まとめ」の最後のタブに出す。作業中） | `小児散剤/CLAUDE.md` |
+| `webapps/` | 処方チェックと資料まとめの2つのWebアプリ（1回のビルドで両方を作る） | `webapps/README.md` |
 | `checker/` | 特殊条件チェッカー（処方鑑査用Webページ、Firebase） | `checker/README.md`、`checker/CLAUDE.md`、`checker/手順書.md` |

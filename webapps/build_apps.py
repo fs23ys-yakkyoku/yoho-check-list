@@ -1,0 +1,139 @@
+"""2つのWebアプリ（処方チェック・資料まとめ）を1回のビルドで作る。データは同じ元から出すので、2つの中身はずれない。
+
+使い方（リポジトリの直下で）:
+    python webapps/build_apps.py
+出力:
+    webapps/dist/syohou-check-list/   … https://fs23ys-yakkyoku.github.io/syohou-check-list/ に出すもの一式
+    webapps/dist/shiryo-matome/       … https://fs23ys-yakkyoku.github.io/shiryo-matome/ に出すもの一式
+出力したフォルダの中身を、それぞれ同じ名前のリポジトリにそのまま入れて push する（webapps/README.md）。
+
+元にするもの：
+- base_data.py：用法早見表・特殊条件・疾患禁忌・配合剤・吸入薬・糖尿病（docs/build_data.py と同じ）
+- label_xml.py：電子添文XML（特殊条件/input/pmda_xml/）の警告・禁忌・用法及び用量・9.1〜9.6
+- 小児散剤/approved/approved.json と 小児散剤/app/calc.js：ユーザーが承認した小児散剤だけ（なければ外部サイトの案内のまま）
+"""
+import datetime, json, os, re, shutil, subprocess, sys, unicodedata
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import base_data, label_xml as LX
+
+DIST = os.path.join(HERE, 'dist')
+APPS = os.path.join(HERE, 'apps')
+
+
+def nfkc(s): return unicodedata.normalize('NFKC', s or '')
+
+
+def name_strength(n):
+    m = re.findall(r'(\d+(?:\.\d+)?)\s*(mg|μg|µg|g)(?![/a-zA-Z])', nfkc(n))
+    return m
+
+
+def per_qty(comp, ru):
+    """組成の「1g中」「100mL中」「1包（1g）中」から、含量が製剤の何g（何mL）あたりかを返す。読めなければ None。"""
+    t = nfkc(comp).replace(',', '')
+    m = re.search(r'(\d+(?:\.\d+)?)\s*(g|mg|mL)\s*\)?\s*中', t)
+    if not m: return None
+    v, u = float(m.group(1)), m.group(2)
+    if u == 'mg': v, u = v / 1000, 'g'
+    if u != ru or v <= 0: return None
+    return v
+
+
+def compact_lines(ls, limit=None):
+    """[[深さ, 文] / [深さ, '|', セル]] を JSON 用に短くする：文は '  '*深さ+文、表の行は ['|', セル...]"""
+    out = []
+    for l in ls:
+        if l[1] == '|': out.append(['|'] + [c for c in l[2]])
+        else: out.append(('　' * min(l[0], 3)) + l[1])
+    return out[:limit] if limit else out
+
+
+def main():
+    base, unmatched = base_data.build()
+    LXR = LX.read_all()
+    built = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d %H:%M')
+    try:
+        commit = subprocess.check_output(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'], text=True).strip()
+    except Exception:
+        commit = ''
+
+    # ---------- 処方チェック用：薬ごとの添付文書
+    SP = []
+    stats = {'products': 0, 'xml': 0, 'rule': 0, 'checkable': 0}
+    for p in base['P']:
+        stats['products'] += 1
+        q = {k: p[k] for k in ('n', 'yj', 'gn', 'cls', 'f', 'form', 'url', 'tk', 'kc', 'hk', 'ih', 'dm') if k in p}
+        if 'y' in p: q['y'] = {'k': p['y'].get('k', []), 'u': p['y'].get('u', ''), 'w': p['y'].get('w', ''), 'src': p['y'].get('src', '')}
+        L = LXR.get(p.get('yj', ''))
+        if L:
+            stats['xml'] += 1
+            q['rev'] = L['rev']
+            if L.get('s'): q['comp'] = L['s'].get('t', '')
+            ru = LX.rx_unit(p['n'], L.get('s'))
+            if ru: q['ru'] = ru
+            inds = []
+            for ind in L['inds']:
+                o = {'n': ind['n'], 't': ind['t']}
+                r = ind['r']
+                if r and 'unread' not in r:
+                    stats['rule'] += 1
+                    k, why = LX.factor(r, L.get('s'), p['n'])
+                    # 薬品名の含量と、組成から読んだ含量が食い違うときは照合しない（読み違いを避ける）
+                    ns = name_strength(p['n'])
+                    if k is not None and r['base'] == 'ing' and len(ns) == 1 and LX._unit(ns[0][1]) == r['u'] and abs(float(ns[0][0]) - k) > 1e-9:
+                        k, why = None, f'薬品名の含量（{ns[0][0]}{ns[0][1]}）と組成の含量が違う'
+                    if '分包' in nfkc(p['n']) and ru == 'mL': k, why = None, '分包の液剤'
+                    if k is not None and r['base'] == 'ing' and ru in ('g', 'mL'):
+                        pq = per_qty(L.get('s', {}).get('t', ''), ru)
+                        if pq is None: k, why = None, f'製剤{ru}あたりの含量が読めない'
+                        else: k = round(k / pq, 6)
+                    if k is not None and p.get('f') != '内服': k, why = None, '内服薬だけを照合する'
+                    if k is not None:
+                        o['r'] = {kk: v for kk, v in r.items() if v not in (None, False, '', [])}
+                        o['r']['k'] = k
+                        stats['checkable'] += 1 if ind is L['inds'][0] else 0
+                    else:
+                        o['why'] = why
+                inds.append(o)
+            q['inds'] = inds
+            for key in ('w', 'ci', 'p7', 'p91', 'p92', 'p93', 'p95', 'p96'):
+                if L.get(key): q[key] = compact_lines(L[key])
+        SP.append(q)
+
+    syohou = {'built': built, 'commit': commit, 'H': base['H'], 'TOK': base['TOK'], 'P': SP,
+              'HAI': base['HAI'], 'INH': base['INH'], 'DM': base['DM']}
+
+    # ---------- 資料まとめ用：今の docs/data.json と同じ形＋小児散剤の承認データ
+    shiryo = dict(base)
+    shiryo['built'] = built; shiryo['commit'] = commit
+    ap = os.path.join(ROOT, '小児散剤', 'approved', 'approved.json')
+    peds = None
+    if os.path.exists(ap):
+        try:
+            peds = json.load(open(ap, encoding='utf-8'))
+        except Exception as e:
+            print('小児散剤 approved.json を読めない：', e)
+    shiryo['PEDS'] = peds if peds else None
+
+    # ---------- 出力
+    for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
+        out = os.path.join(DIST, app)
+        if os.path.isdir(out): shutil.rmtree(out)
+        shutil.copytree(os.path.join(APPS, app), out)
+        shutil.copy(os.path.join(APPS, 'shared', 'common.css'), os.path.join(out, 'common.css'))
+        shutil.copy(os.path.join(APPS, 'shared', 'common.js'), os.path.join(out, 'common.js'))
+        with open(os.path.join(out, 'data.json'), 'w', encoding='utf-8') as f:
+            json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+        if app == 'shiryo-matome':
+            calc = os.path.join(ROOT, '小児散剤', 'app', 'calc.js')
+            if peds and os.path.exists(calc): shutil.copy(calc, os.path.join(out, 'peds-calc.js'))
+        open(os.path.join(out, '.nojekyll'), 'w').close()
+        print(app, 'data.json', round(os.path.getsize(os.path.join(out, 'data.json')) / 1e6, 2), 'MB')
+    print('stats', stats, 'unmatched', unmatched, '小児散剤', len(peds) if peds else 'なし')
+
+
+if __name__ == '__main__':
+    main()
