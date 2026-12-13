@@ -187,8 +187,29 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .btn.f{background:var(--ink);color:var(--pane)}
 .foot{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.7}
 mark{background:var(--hl);color:inherit;padding:0 1px}
+.shb{background:light-dark(#fff4d6,#3a2f12);border:2px solid #d9a400;border-radius:6px;padding:8px 14px;margin:0 0 12px;font-weight:900}
+.shg{display:grid;grid-template-columns:minmax(280px,400px) minmax(0,1fr);gap:16px;align-items:start}@media (max-width:860px){.shg{grid-template-columns:1fr}}
+.shin,.shout2{background:var(--pane);border:1px solid var(--line);border-radius:8px;padding:16px}.shin h2{margin:0 0 4px;font-size:19px}
+.shl{display:block;font-weight:700;font-size:14px;margin:10px 0 0}.shl>input{display:block;width:100%;min-height:44px;font-size:16px;padding:4px 10px;border:1.5px solid var(--ink);border-radius:6px;background:var(--pane);margin-top:4px}
+.shu{display:flex;align-items:center;gap:6px;margin-top:4px;font-weight:400;flex-wrap:wrap}.shu input{width:6.5em;min-height:44px;font-size:16px;padding:4px 8px;border:1.5px solid var(--ink);border-radius:6px;background:var(--pane)}.shu select{min-height:44px;font-size:15px;border:1.5px solid var(--ink);border-radius:6px;background:var(--pane);color:var(--ink);padding:0 6px}
+.shrow{display:flex;gap:16px;flex-wrap:wrap}.shrx{border:1px solid var(--line);border-radius:6px;margin:14px 0 12px;padding:6px 10px 8px}.shrx legend{font-weight:700;font-size:14px}
+.shlist{display:flex;flex-direction:column;max-height:260px;overflow:auto;border:1px solid var(--line);border-radius:6px;margin-top:6px}.shlist:empty{display:none}
+.shlist button{text-align:left;border:0;border-bottom:1px solid var(--line);background:var(--pane);min-height:40px;padding:4px 10px;cursor:pointer}.shlist button[aria-selected=true]{background:var(--sel);font-weight:700}.shlist small{margin-left:8px;color:var(--mut);font-size:12px}.shlist p{margin:6px 10px}
+.shmut{color:var(--mut);font-size:13px}.shwait{color:var(--mut)}
+.shp h3{margin:0;font-size:20px;font-weight:900}.shp p{margin:2px 0}
+.she{border-top:2px solid var(--line);padding:12px 0 4px;margin-top:10px}.she h4{margin:0 0 6px;font-size:15.5px}.she h4 small{margin-left:8px;font-weight:400;color:var(--mut);font-size:12.5px}.shst{display:inline-block;margin-left:8px;font-size:12.5px;border:1px solid currentColor;border-radius:3px;padding:0 5px}
+.she.out{opacity:.75}.she.na .shna{font-weight:700;font-size:16px}
+.shw{border-radius:5px;padding:6px 10px;margin:4px 0;font-weight:700;font-size:14px}.shw.x{background:var(--redbg);color:var(--red);border:1.5px solid var(--red)}.shw.w{background:light-dark(#fff4d6,#3a2f12);color:light-dark(#6b4300,#f1d58a);border:1.5px solid #d9a400}.shw.i{background:var(--zeb);border:1.5px dashed var(--mut);font-weight:500}
+.shr{border-collapse:collapse;margin:6px 0;font-size:16px}.shr th{text-align:left;padding:4px 12px 4px 0;white-space:nowrap}.shr td{padding:4px 12px 4px 0}.shr b{font-size:18px}
+.shdv{margin:2px 0;font-weight:700}.shn{margin:4px 0;font-size:13.5px}.shout{font-weight:700;color:var(--mut)}.sho{margin:4px 0}
+.sht{border-collapse:collapse;margin:6px 0;font-size:13.5px}.sht th,.sht td{border:1px solid var(--line);padding:3px 8px;text-align:left}
+.shj{border-radius:5px;padding:8px 12px;margin:8px 0 4px;font-size:15px}.shj.ok{background:light-dark(#dcf1e3,#173a26);border:1.5px solid #1e8449}.shj.ng{background:var(--redbg);border:1.5px solid var(--red);color:var(--red)}.shj.nj{background:var(--zeb);border:1.5px dashed var(--mut)}
+.shsrc{margin:6px 0 4px;font-size:13.5px}.shsrc p{margin:4px 0}
+.shext{margin-top:18px}.shext summary{cursor:pointer;font-weight:700;margin-bottom:8px}
 </style>
 <main class="list" id="list"></main>
+<script src="shouni_calc.js"></script>
+<script src="shouni.js"></script>
 
 <script>
 {
@@ -280,7 +301,7 @@ $("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();retu
  const r=e.target.closest("[data-n]");if(r){const p=P.find(x=>x.n===r.dataset.n);if(p)pick(p.i)}});
 
 /* ---------- 資料の一覧 ---------- */
-const TABS=[["naifuku","用法（内服）"],["gaiyo","用法（外用）"],["tokushu","特殊条件"],["kinki","疾患禁忌"],["haigou","配合剤"],["kyunyu","吸入薬"],["dm","糖尿病"],["shouni","小児用量（外部）"]];
+const TABS=[["naifuku","用法（内服）"],["gaiyo","用法（外用）"],["tokushu","特殊条件"],["kinki","疾患禁忌"],["haigou","配合剤"],["kyunyu","吸入薬"],["dm","糖尿病"],["shouni","小児用量"]];
 const hit=(...xs)=>!q||xs.some(x=>nz(x).includes(q));
 const chips=(id,opts,cur,multi)=>`<div class="chips" data-f="${id}">`+opts.map(([v,l])=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="${multi?cur.has(v):cur===v}">${esc(l)}</button>`).join("")+"</div>";
 const tbl=(hd,body,n,all)=>`<p class="cnt"><b>${n}</b> 件${!all&&n>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="tblw"><table class="t"><thead><tr>${hd.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>`+(!all&&n>lim?`<button class="more" id="more" type="button">さらに表示（残り ${n-lim} 件）</button>`:"");
@@ -313,7 +334,7 @@ dm:{rows:()=>D.DM.map((r,i)=>[r,i]).filter(([r])=>hit(r["先発"],r["後発（�
  view(rs){let last,gi=0;return head("糖尿病の配合剤（自局採用）","●＝自局採用（先発・後発とも）。赤＝1日1回1錠でないもの。いずれも1日量＝最大量。","2026年11月確認")+tbl(["後発","先発","主成分（1錠中）","1日量（最大）","1日回数","タイミング","注意"],rs.map(([r,i])=>{const n1=r["1日量（最大）"]!=="1錠";return (r.g!==last?`<tr class="g" ${gsty(gi++)}><td colspan="7">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-dm="${i}"><td class="nm">${adopt(r["後発（自局採用）"])}</td><td class="nm">${adopt(r["先発"])}</td><td>${esc(r["主成分（1錠中）"])}</td><td class="${n1?"r":""}">${esc(r["1日量（最大）"])}</td><td class="b">${esc(r["1日回数"])}</td><td>${esc(r["タイミング"])}</td><td>${esc(r["注意"])}</td></tr>`}).join(""),rs.length)+
   `<h2 style="font-size:18px;margin:22px 0 8px">成分の重複・併用チェック</h2><div class="tblw"><table class="t"><thead><tr><th>採用している単剤</th><th>この成分を含む配合剤</th><th>確認すること</th></tr></thead><tbody>${D.DUP.map(d=>`<tr><td class="nm">${esc(d.a)}</td><td>${esc(d.b)}</td><td>${esc(d.c)}</td></tr>`).join("")}</tbody></table></div>`}},
 shouni:{rows:()=>[],f:()=>({}),
- view(){return `<div class="ext"><h2 style="margin:0 0 6px">小児の散剤 用量換算（外部サイト）</h2><p>ほかの人が作ったサイトです。このページには埋め込めないので、ボタンで別画面に開きます。そのサイトは薬品名をカタカナで入れないと候補が出ません。ここにひらがなで入れて、カタカナをコピーして貼り付けてください。</p><input id="kin" type="text" placeholder="ひらがなで入力（例：かろなーる）" autocomplete="off" aria-label="ひらがなで入力"><div class="ko" id="kout" aria-live="polite"></div><button class="btn" id="kcp" type="button">カタカナをコピー</button><a class="btn f" href="https://aocap-yaku.github.io/shouni-sanzai/" target="_blank" rel="noopener">サイトを開く</a><p id="kmsg"></p><p class="foot">計算結果は、必ず最新の添付文書で確かめてください。採用薬の小児用量は、添付文書XMLから自前の換算表を作る予定です。</p></div>`}}
+ view(){return Shouni.view()+`<details class="shext"><summary>承認済みの薬にない場合：外部サイト（ほかの人が作った用量換算）</summary><div class="ext"><h2 style="margin:0 0 6px">小児の散剤 用量換算（外部サイト）</h2><p>ほかの人が作ったサイトです。このページには埋め込めないので、ボタンで別画面に開きます。そのサイトは薬品名をカタカナで入れないと候補が出ません。ここにひらがなで入れて、カタカナをコピーして貼り付けてください。</p><input id="kin" type="text" placeholder="ひらがなで入力（例：かろなーる）" autocomplete="off" aria-label="ひらがなで入力"><div class="ko" id="kout" aria-live="polite"></div><button class="btn" id="kcp" type="button">カタカナをコピー</button><a class="btn f" href="https://aocap-yaku.github.io/shouni-sanzai/" target="_blank" rel="noopener">サイトを開く</a><p id="kmsg"></p><p class="foot">計算結果は、必ず最新の添付文書で確かめてください。上の計算に出ていない薬に使ってください。</p></div></details>`}}
 };
 function stemN(n){let t=String(n).normalize("NFKC").replace(/「[^」]*」/g,"").replace(/\s/g,"");t=t.replace(/(\d[\d.,]*(mg|μg|g|%|mL|ml|単位|万単位)?(\/\w+)?)+$/,"");t=t.replace(/(LD|HD|ULD|AP|BP|EX|L\d+|\d+番)$/,"");t=t.replace(/\d[\d.]*(mg|μg|g|%)?$/,"");return t}
 const subOf=p=>p.kc?null:D.stemK[stemN(p.n)]||null;
@@ -349,7 +370,7 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
   const drawS=()=>{cur=rxSug(x.value);sg.innerHTML=cur.map((p,k)=>`<button type="button" data-add="${p.i}"${k===0?' class="on"':""}>${esc(p.n)}${p.kc?"":'<small>表にない</small>'}</button>`).join("")};
   x.addEventListener("input",drawS);x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(cur[0])rxAdd(cur[0].i);else if(x.value.trim()){F.kinki.rxx.push(x.value.trim());x.value="";drawS();$("#rxl").innerHTML=rxList()}}else if(e.key==="Escape"){x.value="";drawS()}});
   if(F.kinki._focus){x.focus();F.kinki._focus=0}}
- if(tab==="shouni"){const x=$("#list");x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
+ if(tab==="shouni"){const x=$("#list");Shouni.bind(x);x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
 $("#list").addEventListener("click",e=>{
