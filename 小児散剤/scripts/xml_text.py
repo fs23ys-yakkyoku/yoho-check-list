@@ -78,5 +78,7 @@ if __name__ == '__main__':
     rows = list(csv.DictReader(open(os.path.join(W, 'targets', 'targets.csv'), encoding='utf-8-sig')))
     want = set(sys.argv[1:])
     for r in rows:
+        if not r['添付文書XML'].endswith('.xml'):  # XMLなし（PDFが根拠の商品など）は作らない
+            continue
         if not want or r['YJコード'] in want:
             one(r['YJコード'], r['添付文書XML'])
