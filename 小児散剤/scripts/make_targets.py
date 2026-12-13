@@ -112,14 +112,20 @@ def xml_index():
                 bad.append((rel, str(e))); continue
             rev = t.findtext(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]/{NS}YearMonth') or ''
             no = t.findtext(f'{NS}PackageInsertNo') or ''
+            cur = t.find(f'{NS}DateOfPreparationOrRevision/{NS}PreparationOrRevision[@id="今回"]')
+            m = re.search(r'第\s*(\d+)\s*版', ''.join(cur.itertext()) if cur is not None else '')
+            ed = int(m.group(1)) if m else None  # 今回の版（第N版）。書いていなければ None
             h = hashlib.sha256(data.replace(b'\r\n', b'\n')).hexdigest()  # 改行コード（CRLF/LF）だけの違いは同じ中身とみなす
             for y in t.iter(f'{NS}YJCode'):  # 位置：ApprovalEtc/DetailBrandName/BrandCode/YJCode（実ファイルで確認）
-                idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'hash': h})
+                idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'ed': ed, 'hash': h})
     return idx, other, bad
 
 # 改訂年月が同じで中身の違うXMLがあり、YJコードで区別できなかった品目のうち、ユーザーが「_1_（添付文書番号の2つ目が1）を使う」と
 # 決めたもの（2026-12-13）。どれも用量に関わる節（組成・効能・用法用量・注意・禁忌・小児等）は同じだった。
 USE_FIRST_DOC = {'1139010R1080', '2242001B2327', '2359110B1037', '2359110B2025', '1139006C1030'}
+# 2回目のダウンロードで区別できなかった12品目（2026-12-13 ユーザー決定）：_1_ を使う。ただし版（第N版）が違うものは新しい版を使う。
+USE_FIRST_OR_NEWER_ED = {'1139015R1066', '1180107D1115', '1180107D1158', '2190029D1041', '2190029D2048', '2221003B2199',
+                         '2242001B2343', '2242002B2305', '2344009C1055', '4490003Q1176', '4490027R1029', '6132002R2032'}
 
 def pick_xml(hits, yj=None):
     """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
@@ -139,6 +145,18 @@ def pick_xml(hits, yj=None):
     newest = [h for h in u if h['rev'] == top]
     if len(newest) == 1:
         return newest[0], f'中身の違うXMLが{len(u)}つ。改訂年月の新しいもの（{top}）を使う'
+    if yj in USE_FIRST_OR_NEWER_ED:
+        eds = [h['ed'] for h in newest]
+        if None not in eds and len(set(eds)) > 1:
+            best = [h for h in newest if h['ed'] == max(eds)]
+            if len(best) == 1:
+                return best[0], (f'区別できない（改訂年月が同じ{top}で中身の違うXMLが{len(newest)}つ）→ '
+                                 f'ユーザー決定（2026-12-13）で版の新しい第{best[0]["ed"]}版の {best[0]["no"]} を使う')
+        else:
+            first = [h for h in newest if h['no'].split('_')[1:2] == ['1']]
+            if len(first) == 1:
+                return first[0], (f'区別できない（改訂年月が同じ{top}で中身の違うXMLが{len(newest)}つ、版も同じ）→ '
+                                  f'ユーザー決定（2026-12-13）で _1_ の {first[0]["no"]} を使う')
     if yj in USE_FIRST_DOC:
         first = [h for h in newest if h['no'].split('_')[1:2] == ['1']]
         if len(first) == 1:
@@ -172,6 +190,9 @@ def main():
             hold.append({**rec, '理由': v}); return
         hits = idx.get(code, [])
         ch, why = pick_xml(hits, code)
+        if not hits:
+            why = ('XMLなし → 要確認（統一名収載）。アプリの対象から外す（2026-12-13 ユーザー決定）' if src == '統一名収載（メーカー名なし）'
+                   else 'XMLなし → ユーザーがPMDAで探して追加する。見つからなければ外す（2026-12-13 ユーザー決定）')
         rec.update({'剤形': v, '添付文書XML': ch['path'] if ch else '', '改訂年月': ch['rev'] if ch else '',
                     'XML': 'あり' if ch else ('なし' if not hits else '区別できない'), 'XMLの選び方': why})
         if len(hits) > 1:
@@ -203,11 +224,10 @@ def main():
     w('判定保留.csv', sorted(hold, key=key), ['YJコード', '品名', '成分名', '規格', '採用薬', '収載', '理由'])
     with open(os.path.join(OUT, '対象外_件数.csv'), 'w', newline='', encoding='utf-8-sig') as fp:
         wr = csv.writer(fp); wr.writerow(['区分', '件数']); wr.writerows(out.most_common())
-    # マイ医薬品集用：採用していない対象品目の薬価基準収載医薬品コード（形式はユーザー確認待ち。仮に1行1コード・見出しなし）
-    # まだXMLがない品目だけ。文字コードの印（BOM）は付けない。
+    # 探す品目のコード一覧（1行1コード・見出しなし）。XMLがない銘柄別の品目だけ。文字コードの印（BOM）は付けない。
     with open(os.path.join(OUT, 'mylist_import.csv'), 'w', newline='', encoding='ascii') as fp:
         for t in sorted(targets, key=key):
-            if t['XML'] != 'あり' and t['収載'] != NOT_IN_YAKKA:
+            if t['XML'] == 'なし' and t['収載'] == '銘柄別':  # 統一名収載は対象から外した（2026-12-13 ユーザー決定）
                 fp.write(t['YJコード'] + '\r\n')
     w('xml照合.csv', match, ['YJコード', '品名', '採用薬', '結果', '理由'])
     w('xml重複.csv', sorted(dup, key=key), ['YJコード', '品名', '採用薬', 'XMLの数', '候補', '使うXML', '理由'])

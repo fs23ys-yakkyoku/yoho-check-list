@@ -70,6 +70,7 @@ def one(yj, xml):
         else:
             dump(e, 0, out)
         out.append('')
+    os.makedirs(os.path.join(W, 'xml_text'), exist_ok=True)
     with open(os.path.join(W, 'xml_text', yj + '.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(out))
 
