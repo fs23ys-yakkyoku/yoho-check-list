@@ -4,6 +4,8 @@
 - 抽出A・抽出Bの内容を entry ごとに並べ、①の不一致（diff_report と同じ比べ方）と②の境界値テストの結果を表示する。
 - 添付文書の原文（xml_text の用法及び用量・関連する注意・小児等・禁忌）を同じ行に並べる。
 - 「承認」「承認日」「コメント」の列はユーザーが記入する。承認された薬だけを approved.json に入れる（別のスクリプト）。
+- 「区分」列：小児（entries）／成人量（参考）（adult_reference。小児用量のない商品だけ。2026-12 ユーザー指示「成人量も載せる」）。
+  成人量の行は小児の行のあとに並べる。成人量がAもBも空（数値の記載なし）なら、成人量の行を1行だけ置く（効能は空）。
 """
 import json, os, re, subprocess, sys, tempfile, shutil
 import openpyxl
@@ -83,6 +85,31 @@ def dose_text(e):
     return '\n'.join(parts)
 
 
+PREFER = {k: v for k, v in json.load(open(os.path.join(W, 'review', '見立て.json'), encoding='utf-8')).items() if not k.startswith('_')} \
+    if os.path.exists(os.path.join(W, 'review', '見立て.json')) else {}
+
+
+def hint(k, xa, xb, dk, ta, tb, yj=None):
+    """承認の手がかり（参考）。決めるのはユーザー。境界値テストは商品ごとの結果で、原文から別に作った期待値と比べたもの。"""
+    okA, okB = bool(ta and ta['ok']), bool(tb and tb['ok'])
+    if k is None:
+        return '成人量の数値の記載なし。原文を見て確認'
+    inA, inB = k in xa, k in xb
+    if inA and inB:
+        if not dk:
+            return 'AとBが一致' + ('・テスト合格' if okA or okB else '・テスト失敗（原文を確認）')
+        return 'AとBが違う。○にすると抽出Aの内容が入る' + ('（Aはテスト合格）' if okA else '（Aはテスト失敗：原文を確認）')
+    side, ok, other = ('A', okA, okB) if inA else ('B', okB, okA)
+    if ok and not other:
+        return f'{side}にだけある行。{side}はテスト合格、もう一方は失敗 → ○でよさそう'
+    if other and not ok:
+        return f'{side}にだけある行。{side}はテスト失敗、もう一方は合格 → ×でよさそう'
+    if yj in PREFER:
+        pick, why = PREFER[yj]
+        return f'{side}にだけある行。' + ('○でよさそう' if side == pick else '×でよさそう') + f'（{why}）'
+    return f'{side}にだけある行。原文を見て確認'
+
+
 def main():
     yjs = sys.argv[1:]
     if not yjs:
@@ -92,8 +119,8 @@ def main():
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = '承認'
-    head = ['YJコード', '商品名', '含量（A）', '含量（B）', '効能', '抽出A', '抽出B', 'AとBの不一致', '境界値テスト（A）', '境界値テスト（B）',
-            'unclear（A）', 'unclear（B）', '添付文書の原文', '承認（○／×）', '承認日', 'コメント']
+    head = ['YJコード', '商品名', '含量（A）', '含量（B）', '効能', '区分', '抽出A', '抽出B', 'AとBの不一致', '境界値テスト（A）', '境界値テスト（B）',
+            'unclear（A）', 'unclear（B）', '添付文書の原文', '見立て（参考）', '承認（○／×）', '承認日', 'コメント']
     ws.append(head)
     for yj in yjs:
         a, b = load('extract_a', yj), load('extract_b', yj)
@@ -104,25 +131,39 @@ def main():
         st = lambda x: json.dumps((x or {}).get('strength'), ensure_ascii=False)
         tx = lambda t: ('合格' if t['ok'] else '失敗') + f"（合格{t['pass']}・失敗{t['fail']}）" + ''.join('\n- ' + m for m in t['msgs']) if t else '（テストなし）'
         src = section_text(yj)
-        for i, k in enumerate(keys):
-            name = entry_title(ea.get(k) or eb.get(k), k) if (ea.get(k) or eb.get(k)) else ''
-            dk = [f"{f}：A={json.dumps(va, ensure_ascii=False)} B={json.dumps(vb, ensure_ascii=False)}" for ent, f, va, vb in diffs if ent in (name, '商品', 'entries')]
-            ws.append([yj, nm, st(a), st(b), (ea.get(k) or eb.get(k) or {}).get('indication', {}).get('name', ''),
-                       dose_text(ea.get(k)), dose_text(eb.get(k)), '\n'.join(dk) or '一致',
+        rows = [('小児', '', k, ea, eb) for k in keys]
+        if a and 'adult_reference' in a or b and 'adult_reference' in b:
+            ra, rb = keyed((a or {}).get('adult_reference')), keyed((b or {}).get('adult_reference'))
+            rows += [('成人量（参考）', '成人量（参考）：', k, ra, rb) for k in sorted(set(ra) | set(rb), key=str)] or [('成人量（参考）', '成人量（参考）', None, {}, {})]
+        for i, (kind, pre, k, xa, xb) in enumerate(rows):
+            e = xa.get(k) or xb.get(k) if k is not None else None
+            name = pre + entry_title(e, k) if e else pre
+            if k is None:
+                dk = [f"{f}：A={json.dumps(va, ensure_ascii=False)} B={json.dumps(vb, ensure_ascii=False)}" for ent, f, va, vb in diffs if ent == '成人量（参考）']
+                da = db = '（成人量の数値の記載なし）'
+            else:
+                dk = [f"{f}：A={json.dumps(va, ensure_ascii=False)} B={json.dumps(vb, ensure_ascii=False)}" for ent, f, va, vb in diffs
+                      if ent == name or (kind == '小児' and ent in ('商品', 'entries')) or (kind != '小児' and ent == '成人量（参考）')]
+                da, db = dose_text(xa.get(k)), dose_text(xb.get(k))
+            ws.append([yj, nm, st(a), st(b), ((e or {}).get('indication') or {}).get('name', ''), kind,
+                       da, db, '\n'.join(dk) or '一致',
                        tx(tA.get(yj)) if i == 0 else '', tx(tB.get(yj)) if i == 0 else '',
                        '\n'.join((a or {}).get('unclear') or []) if i == 0 else '', '\n'.join((b or {}).get('unclear') or []) if i == 0 else '',
-                       src if i == 0 else '', '', '', ''])
+                       src if i == 0 else '', hint(k, xa, xb, dk, tA.get(yj), tB.get(yj), yj), '', '', ''])
     for c in ws[1]:
         c.font = Font(bold=True); c.fill = PatternFill('solid', fgColor='DDDDDD')
-    for col, wdt in zip('ABCDEFGHIJKLMNOP', (13, 24, 22, 22, 28, 45, 45, 40, 35, 35, 40, 40, 80, 10, 12, 30)):
+    for col, wdt in zip('ABCDEFGHIJKLMNOPQR', (13, 24, 22, 22, 28, 12, 45, 45, 40, 35, 35, 40, 40, 80, 30, 10, 12, 30)):
         ws.column_dimensions[col].width = wdt
     red = PatternFill('solid', fgColor='FCE4E4')
     for row in ws.iter_rows(min_row=2):
         for c in row:
             c.alignment = Alignment(wrap_text=True, vertical='top')
-        if row[7].value and row[7].value != '一致':
-            row[7].fill = red
-        for j in (8, 9):
+        dcol, kcol = head.index('AとBの不一致'), head.index('区分')
+        if row[dcol].value and row[dcol].value != '一致':
+            row[dcol].fill = red
+        if row[kcol].value != '小児':
+            row[kcol].fill = PatternFill('solid', fgColor='E9F0FB')
+        for j in (head.index('境界値テスト（A）'), head.index('境界値テスト（B）')):
             if str(row[j].value).startswith('失敗'):
                 row[j].fill = red
     ws.freeze_panes = 'C2'

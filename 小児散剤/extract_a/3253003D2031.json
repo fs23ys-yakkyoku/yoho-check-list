@@ -34,6 +34,58 @@
   },
   "unclear": [
     "配合剤のため含量（strength）を1つの値に決められない。また組成は1包（4.15g）中の量で書かれている。value は null にし、組成を source_text に書いた。",
-    "用法及び用量は成人（1回1包、1日3回）のみで、小児用量の記載はないため dose_type は none にした。"
+    "用法及び用量は成人（1回1包、1日3回）のみで、小児用量の記載はないため dose_type は none にした。",
+    "adult_reference：用量は「1回1包」と包で書かれているため、製剤量・unit「包」のまま入れた。組成に「本剤1包（4.15g）中」とあるが、g には直していない。用法及び用量に「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "食事摂取量が十分にもかかわらず低アルブミン血症を呈する非代償性肝硬変患者の低アルブミン血症の改善",
+        "original_text": "食事摂取量が十分にもかかわらず低アルブミン血症を呈する非代償性肝硬変患者の低アルブミン血症の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "包",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1回1包を1日3回食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回1包を1日3回食後経口投与する。"
+      ]
+    }
   ]
 }

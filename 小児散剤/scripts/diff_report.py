@@ -70,25 +70,48 @@ def same(a, b):
     return a == b
 
 
-def compare(a, b):
+def norm(e):
+    """条件の並び順（年齢が先か体重が先か）は比べない。kind・数値の順に並べ替えてから比べる。"""
+    e = dict(e)
+    if e.get('age_weight_conditions'):
+        e['age_weight_conditions'] = sorted(e['age_weight_conditions'], key=lambda c: (str(c.get('kind')), str(c.get('min')), str(c.get('max'))))
+    return e
+
+
+def compare_entries(la, lb, pre=''):
     rows = []
-    fa, fb = flat({k: v for k, v in a.items() if k != 'entries'}), flat({k: v for k, v in b.items() if k != 'entries'})
-    ea, eb = keyed(a.get('entries')), keyed(b.get('entries'))
-    for k in sorted(set(fa) | set(fb)):
-        if not same(fa.get(k), fb.get(k)):
-            rows.append(('商品', k, fa.get(k), fb.get(k)))
+    ea, eb = keyed(la), keyed(lb)
     for k in sorted(set(ea) | set(eb), key=str):
-        name = entry_title(ea.get(k) or eb.get(k), k)
+        name = pre + entry_title(ea.get(k) or eb.get(k), k)
         if k not in ea or k not in eb:
             rows.append((name, 'entry がAかBの片方にしかない', 'あり' if k in ea else 'なし', 'あり' if k in eb else 'なし'))
             continue
-        ga, gb = flat(ea[k]), flat(eb[k])
+        ga, gb = flat(norm(ea[k])), flat(norm(eb[k]))
         for f in sorted(set(ga) | set(gb)):
             if not same(ga.get(f), gb.get(f)):
                 rows.append((name, f, ga.get(f), gb.get(f)))
         ca, cb = ea[k].get('contraindications_peds') or [], eb[k].get('contraindications_peds') or []
         if bool(ca) != bool(cb):
             rows.append((name, 'contraindications_peds（投与しない条件の有無）', len(ca), len(cb)))
+    return rows
+
+
+def compare(a, b):
+    rows = []
+    skip = ('entries', 'adult_reference')
+    fa, fb = flat({k: v for k, v in a.items() if k not in skip}), flat({k: v for k, v in b.items() if k not in skip})
+    for k in sorted(set(fa) | set(fb)):
+        if not same(fa.get(k), fb.get(k)):
+            rows.append(('商品', k, fa.get(k), fb.get(k)))
+    rows += compare_entries(a.get('entries'), b.get('entries'))
+    # 成人量（参考）（2026-12-14 ユーザー指示「成人量も載せる」）：小児用量のない商品だけ。片方にしかなければ要確認
+    ha, hb = 'adult_reference' in a, 'adult_reference' in b
+    if ha != hb:
+        rows.append(('成人量（参考）', 'adult_reference の有無', ha, hb))
+    elif ha:
+        if bool(a['adult_reference']) != bool(b['adult_reference']):
+            rows.append(('成人量（参考）', 'adult_reference が空か', not a['adult_reference'], not b['adult_reference']))
+        rows += compare_entries(a['adult_reference'], b['adult_reference'], '成人量（参考）：')
     return rows
 
 

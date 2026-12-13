@@ -27,8 +27,12 @@ function loadData(p) {
   return out;
 }
 const data = loadData(src);
+const fromApproved = !fs.statSync(src).isDirectory();
+const skipAdult = new Set();
 
 const results = {}; // yj -> {pass, fail, msgs[]}
+// 期待値はあるが、渡したデータに入っていない商品（承認前の商品など）は飛ばす。飛ばした数は最後に出す
+const skip = new Set();
 const rec = (yj, ok, msg) => {
   const r = (results[yj] = results[yj] || { pass: 0, fail: 0, msgs: [] });
   if (ok) r.pass++; else { r.fail++; r.msgs.push(msg); }
@@ -40,18 +44,22 @@ const show = (r) => (r == null ? 'なし' : `${C.fmt(r.min, 4)}～${C.fmt(r.max,
 // 含量
 for (const [yj, s] of Object.entries(exp.strength)) {
   const d = data[yj];
-  if (!d) { rec(yj, false, 'データがない'); continue; }
+  if (!d) { skip.add(yj); continue; }
   const g = d.strength || {};
-  rec(yj, g.unit === s.unit && near(g.value, s.value), `含量：期待 ${s.value} ${s.unit}／データ ${g.value} ${g.unit}`);
+  // value が null の期待は「濃度を1つに決められない（配合剤など）」：データも null であること
+  rec(yj, s.value === null ? g.value == null : g.unit === s.unit && near(g.value, s.value), `含量：期待 ${s.value} ${s.unit}／データ ${g.value} ${g.unit}`);
 }
 
 // 用量の範囲と判定
 const label = (e) => (e.age_weight_conditions || []).map((c) => c.label || '').join(' ');
 for (const c of exp.cases) {
   const d = data[c.yj];
-  const name = `${c.yj} ${c.ind || ''} ${c.grp || ''} ${c.dt || ''} ${c.type} 体重${c.w}kg ${c.age}か月`.replace(/\s+/g, ' ');
-  if (!d) { rec(c.yj, false, `${name}：データがない`); continue; }
-  let ents = (d.entries || []).filter((e) => (c.type === 'none' ? e.dose_type === 'none' || !e.dose : e.dose_type === c.type));
+  // adult: true は成人量（参考）（adult_reference）の entry。年齢・体重は使わない（小児の量に直さない）
+  const name = (c.adult ? `${c.yj} 成人量（参考） ${c.ind || ''} ${c.dt || ''} ${c.type}` : `${c.yj} ${c.ind || ''} ${c.grp || ''} ${c.dt || ''} ${c.type} 体重${c.w}kg ${c.age}か月`).replace(/\s+/g, ' ');
+  if (!d) { skip.add(c.yj); continue; }
+  // approved.json では、成人量（参考）が承認されていない商品（adult_reference がない）の成人量のケースは飛ばす
+  if (c.adult && fromApproved && !Array.isArray(d.adult_reference)) { skipAdult.add(c.yj); continue; }
+  let ents = ((c.adult ? d.adult_reference : d.entries) || []).filter((e) => (c.type === 'none' ? e.dose_type === 'none' || !e.dose : e.dose_type === c.type));
   if (c.ind) {
     const nm = (e) => (e.indication && e.indication.name) || '';
     // 効能名がちょうど同じ entry があればそれを使う（「単純疱疹」と「…（単純疱疹）の発症抑制」を区別する）
@@ -59,10 +67,11 @@ for (const c of exp.cases) {
   }
   // 同じ効能・同じ型で量だけが違う entry（例：通常量と「重症の場合」）は、dose の min で選ぶ
   if (c.doseMin != null) ents = ents.filter((e) => e.dose && e.dose.min === c.doseMin);
+  if (c.doseMax != null) ents = ents.filter((e) => e.dose && e.dose.max === c.doseMax);
   if (c.grp) ents = ents.filter((e) => label(e).includes(c.grp));
   if (c.dt) ents = ents.filter((e) => e.dose_stage === c.dt);
   if (!ents.length) { rec(c.yj, false, `${name}：当てはまる entry がない`); continue; }
-  const rs = ents.map((e) => C.calcEntry(e, d.strength, c.w, c.age));
+  const rs = ents.map((e) => (c.adult ? C.calcEntry(e, d.strength, null, null, { reference: true }) : C.calcEntry(e, d.strength, c.w, c.age)));
   const live = rs.filter((r) => r.status !== 'out_of_scope');
   if (c.status === 'out_of_scope') { rec(c.yj, live.length === 0, `${name}：条件外のはずが ${live.map((r) => r.status).join(',')}`); continue; }
   if (live.length !== 1) { rec(c.yj, false, `${name}：使える entry が ${live.length} 個（1個のはず）`); continue; }
@@ -73,6 +82,8 @@ for (const c of exp.cases) {
   for (const k of c.noWarn || []) rec(c.yj, !kinds.includes(k), `${name}：警告「${k}」が出てはいけない`);
   if (c.contraFirst) rec(c.yj, kinds[0] === 'contra', `${name}：投与しない条件の警告が、ほかの表示より先に出ていない`);
   if (c.status !== 'ok') continue;
+  // 量の単位（mg に直せる量は mg、μg は μg、それ以外は添付文書の単位：滴・包・mEq・濃度のない g など）
+  if (c.unit) rec(c.yj, r.unit === c.unit, `${name}：単位 期待 ${c.unit}／結果 ${r.unit}`);
   if ('perDay' in c) rec(c.yj, sameRange(r.perDay, c.perDay), `${name}：1日量 期待 ${c.perDay}／結果 ${show(r.perDay)}`);
   if ('perDose' in c) rec(c.yj, sameRange(r.perDose, c.perDose), `${name}：1回量 期待 ${c.perDose}／結果 ${show(r.perDose)}`);
   for (const [v, unit, per, want] of c.rx || []) {
@@ -91,6 +102,12 @@ for (const c of exp.cases) {
     rec(c.yj, x.errors.length === wErr, `${nm2} 入力エラー 期待 ${wErr}／結果 ${x.errors.length}`);
     if (wCap != null) { const n = ((x.other && x.other.capOver) || []).length; rec(c.yj, n === wCap, `${nm2} もう一方の上限超え 期待 ${wCap}／結果 ${n}`); }
   }
+}
+
+// 成人量（参考）がある商品は、小児用量の欄が「記載なし」だけであること（抽出仕様）
+for (const [yj, d] of Object.entries(data)) {
+  if (!Array.isArray(d.adult_reference)) continue;
+  rec(yj, (d.entries || []).length > 0 && d.entries.every((e) => e.dose_type === 'none' || !e.dose), '成人量（参考）があるのに、小児用量の欄に量がある');
 }
 
 // ありえない入力（どの薬でも計算しない）
@@ -140,5 +157,7 @@ for (const [yj, r] of Object.entries(results).sort()) {
   for (const m of r.msgs) console.log('    - ' + m);
   fail += r.fail;
 }
+if (skipAdult.size) console.log(`（成人量（参考）がまだ承認されていない商品 ${skipAdult.size} 品目は、成人量のケースを飛ばした）`);
+if (skip.size) console.log(`（期待値はあるがデータにない商品 ${skip.size} 品目は飛ばした）`);
 console.log(fail ? `失敗 ${fail} 件` : 'すべて合格');
 process.exit(fail ? 1 : 0);

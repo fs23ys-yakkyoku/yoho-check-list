@@ -36,6 +36,58 @@
     "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
     "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "「小児等」の項はXMLにない。",
-    "含量は組成が「1g中…1g」（原末）のため、単位を mg にそろえて 1000 とした（g→mg の単位の書き換えのみ）。"
+    "含量は組成が「1g中…1g」（原末）のため、単位を mg にそろえて 1000 とした（g→mg の単位の書き換えのみ）。",
+    "adult_reference：成分量「1日3～4g」を mg に書き換えて 3000～4000mg とした（g→mg の単位の書き換えのみ）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下痢症",
+        "original_text": "下痢症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3000,
+        "max": 4000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "タンニン酸アルブミンとして、通常、成人1日3～4gを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。禁忌：牛乳アレルギーのある患者（ショックまたはアナフィラキシー）、経口鉄剤を投与中の患者、出血性大腸炎の患者。",
+      "source_quotes": [
+        "タンニン酸アルブミンとして、通常、成人1日3～4gを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

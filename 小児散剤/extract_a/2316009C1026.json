@@ -35,6 +35,58 @@
   "unclear": [
     "用法及び用量は成人（細粒1日1.5～3g）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLに細粒と錠が入っている。細粒の記載（〈細粒〉、組成の1g中の記載）を使った。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：〈細粒〉の記載を使った。用量は製剤量（g）の記載のため basis を「製剤量」にした。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "腸内菌叢の異常による諸症状の改善",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1.5,
+        "max": 3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日1.5～3gを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1日1.5～3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

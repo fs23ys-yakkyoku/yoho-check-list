@@ -1,5 +1,6 @@
 """ユーザーが記入した承認表から approved.json を作る（第8章③）。あわせて画面用の公開データを作る（第3-2節）。
-使い方（リポジトリの直下で）: python 小児散剤/scripts/build_approved.py 小児散剤/review/review_sheet_記入済み_YYYYMMDD.xlsx
+使い方（リポジトリの直下で）: python 小児散剤/scripts/build_approved.py 承認表1.xlsx [承認表2.xlsx ...]
+  承認表は古い順に並べる。同じ商品が2つ以上の承認表にあれば、あとの承認表の行を使う（追加の承認で前の承認を置き換える）。
 出力:
   小児散剤/approved/approved.json   ← 承認された entry だけ（承認日・コメント・A/Bのどちらを採ったかつき）
   小児散剤/approved/shouni_data.json ← 画面に出す公開データ（第3-2節の項目だけ。コメント・unclear は入れない）
@@ -7,6 +8,9 @@
 読み方:
 - 承認表の1行は、review_sheet.py と同じ並び（keyed() のキーを sorted）の entry 1つ。行の YJコードと効能名が合わなければ止める。
 - 「○」の行の entry だけを入れる。AとBが一致の行はAの entry、片方にしかない行はその側の entry。
+- 「区分」列が「成人量（参考）」の行は adult_reference（小児用量のない商品の成人量。2026-12 ユーザー指示）。区分の列がない古い承認表は全部「小児」。
+  成人量も「○」の行の entry だけを入れる（AとBで分け方が違うときは、片方の行を×にする）。○の行が1つもなければ成人量は入れない。
+  数値の記載なしの1行が「○」なら空の成人量（[]：画面は「成人量も数値の記載なし」と出す）。
 - 商品の行に空欄（○／×・承認日のどちらか）が1つでもあれば、その商品は入れない。
 - 境界値テスト（tests/run_tests.js）を approved.json に対して流し、失敗した商品は入れない（第8章②）。
 """
@@ -23,6 +27,12 @@ PUBLIC_ENTRY_KEYS = ['indication', 'dose_type', 'dose_stage', 'dose', 'divisions
                      'contraindications_peds', 'adjust', 'peds_notes', 'source_quotes']
 
 
+def approve(e, r, col, side):
+    e = json.loads(json.dumps(e))
+    e['approval'] = {'date': day(r[col['承認日']]), 'comment': r[col['コメント']] or '', 'from': side}
+    return e
+
+
 def load(d, yj):
     p = os.path.join(W, d, yj + '.json')
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
@@ -37,19 +47,27 @@ def day(v):
 
 
 def main():
-    if len(sys.argv) != 2:
-        sys.exit('記入済みの承認表（xlsx）を1つ指定してください。')
-    ws = openpyxl.load_workbook(sys.argv[1])['承認']
-    head = [c.value for c in ws[1]]
-    col = {h: i for i, h in enumerate(head)}
-    rows = {}
-    for r in ws.iter_rows(min_row=2, values_only=True):
-        if r[col['YJコード']]:
-            rows.setdefault(r[col['YJコード']], []).append(r)
+    if len(sys.argv) < 2:
+        sys.exit('記入済みの承認表（xlsx）を指定してください（2つ以上なら古い順）。')
+    rows, cols = {}, {}
+    for sheet in sys.argv[1:]:
+        ws = openpyxl.load_workbook(sheet)['承認']
+        head = [c.value for c in ws[1]]
+        col = {h: i for i, h in enumerate(head)}
+        mine = {}
+        for r in ws.iter_rows(min_row=2, values_only=True):
+            if r[col['YJコード']]:
+                mine.setdefault(r[col['YJコード']], []).append(r)
+        for yj, rs in mine.items():
+            rows[yj], cols[yj] = rs, col
     targets = {t['YJコード']: t for t in csv.DictReader(open(os.path.join(W, 'targets', 'targets.csv'), encoding='utf-8-sig'))}
 
     products, skipped = [], []
-    for yj, rs in rows.items():
+    for yj, rs_all in rows.items():
+        col = cols[yj]
+        kind = (lambda r: r[col['区分']] or '小児') if '区分' in col else (lambda r: '小児')
+        rs = [r for r in rs_all if kind(r) == '小児']
+        rad = [r for r in rs_all if kind(r) != '小児']
         a, b = load('extract_a', yj), load('extract_b', yj)
         ea, eb = keyed((a or {}).get('entries')), keyed((b or {}).get('entries'))
         keys = sorted(set(ea) | set(eb), key=str)
@@ -57,7 +75,7 @@ def main():
             sys.exit(f'{yj}：承認表の行数 {len(rs)} と entry の数 {len(keys)} が合わない（承認表を作ったあとに抽出が変わった？）')
         if yj not in targets:
             skipped.append((yj, '対象薬リストにない（販売中止などで消えた）')); continue
-        blank = [i for i, r in enumerate(rs) if r[col['承認（○／×）']] not in ('○', '×') or not day(r[col['承認日']])]
+        blank = [i for i, r in enumerate(rs_all) if r[col['承認（○／×）']] not in ('○', '×') or not day(r[col['承認日']])]
         if blank:
             skipped.append((yj, f'承認表に空欄の行がある（{len(blank)}行）')); continue
         entries = []
@@ -68,11 +86,32 @@ def main():
             if r[col['承認（○／×）']] != '○':
                 continue
             side = 'A=B' if k in ea and k in eb else 'A' if k in ea else 'B'
-            e = json.loads(json.dumps(e))
-            e['approval'] = {'date': day(r[col['承認日']]), 'comment': r[col['コメント']] or '', 'from': side}
-            entries.append(e)
+            entries.append(approve(e, r, col, side))
         if not entries:
             skipped.append((yj, '○の行がない')); continue
+        # 成人量（参考）
+        adult = None
+        if rad:
+            ra, rb = keyed((a or {}).get('adult_reference')), keyed((b or {}).get('adult_reference'))
+            akeys = sorted(set(ra) | set(rb), key=str)
+            if not akeys:
+                if len(rad) != 1:
+                    sys.exit(f'{yj}：成人量の行の数 {len(rad)} が合わない（成人量の数値の記載なしは1行）')
+                adult = [] if rad[0][col['承認（○／×）']] == '○' else None
+            else:
+                if len(akeys) != len(rad):
+                    sys.exit(f'{yj}：成人量の行の数 {len(rad)} と成人量の entry の数 {len(akeys)} が合わない')
+                adult = []
+                for k, r in zip(akeys, rad):
+                    e = ra.get(k) or rb.get(k)
+                    if (e.get('indication') or {}).get('name', '') != (r[col['効能']] or ''):
+                        sys.exit(f'{yj}：成人量の行の効能「{r[col["効能"]]}」と entry の効能が合わない')
+                    if r[col['承認（○／×）']] == '○':
+                        adult.append(approve(e, r, col, 'A=B' if k in ra and k in rb else 'A' if k in ra else 'B'))
+                if not adult:
+                    adult = None
+            if adult is None:
+                skipped.append((yj, '成人量（参考）は○の行がないため入れない（小児の欄は入れる）'))
         base = a or b
         t = targets[yj]
         products.append({
@@ -80,7 +119,7 @@ def main():
             'strength': base.get('strength'), 'strength_basis': base.get('strength_basis'),
             'adopted': t.get('採用薬') == '○', 'transitional': t.get('経過措置') or None,
             'source': base.get('source'), 'approved_date': max(e['approval']['date'] for e in entries),
-            'status': '承認済み', 'entries': entries})
+            'status': '承認済み', 'entries': entries, **({'adult_reference': adult} if adult is not None else {})})
 
     # 境界値テスト（失敗した商品は入れない）
     tmp = tempfile.mkdtemp()
@@ -95,7 +134,7 @@ def main():
     products.sort(key=lambda x: (not x['adopted'], x['product_name']))
 
     out = {'_説明': 'ユーザーが承認表で「○」にした entry だけ（第8章③）。build_approved.py で作る。手で直さない。',
-           'review_sheet': os.path.relpath(sys.argv[1], ROOT), 'products': products}
+           'review_sheet': [os.path.relpath(x, ROOT) for x in sys.argv[1:]], 'products': products}
     os.makedirs(os.path.join(W, 'approved'), exist_ok=True)
     json.dump(out, open(os.path.join(W, 'approved', 'approved.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
@@ -105,7 +144,9 @@ def main():
                'yj_code': x['yj_code'], 'product_name': x['product_name'], 'ingredient': x['ingredient'],
                'strength': x['strength'], 'adopted': x['adopted'], 'transitional': x['transitional'],
                'revision': (x['source'] or {}).get('revision'), 'approved_date': x['approved_date'],
-               'entries': [dict({k: e.get(k) for k in PUBLIC_ENTRY_KEYS}, approved_date=e['approval']['date']) for e in x['entries']]}
+               'entries': [dict({k: e.get(k) for k in PUBLIC_ENTRY_KEYS}, approved_date=e['approval']['date']) for e in x['entries']],
+               **({'adult_reference': [dict({k: e.get(k) for k in PUBLIC_ENTRY_KEYS}, approved_date=e['approval']['date']) for e in x['adult_reference']]}
+                  if 'adult_reference' in x else {})}
                for x in products]}
     json.dump(pub, open(os.path.join(W, 'approved', 'shouni_data.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print(f'承認 {len(products)} 品目（entry {sum(len(x["entries"]) for x in products)}）／入れなかった {len(skipped)}')

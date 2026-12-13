@@ -1,0 +1,121 @@
+{
+  "yj_code": "3919006B1034",
+  "product_name": "タウリン散98%「大正」",
+  "ingredient": "タウリン",
+  "strength": {
+    "value": 980.3921568627451,
+    "unit": "mg_per_g",
+    "source_text": "1.02g中日局タウリン1g含有"
+  },
+  "strength_basis": "タウリンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "MELAS症候群における脳卒中様発作の抑制",
+        "original_text": "ミトコンドリア脳筋症・乳酸アシドーシス・脳卒中様発作（MELAS）症候群における脳卒中様発作の抑制"
+      },
+      "dose_type": "weight_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "weight": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 15,
+              "max_inclusive": false,
+              "label": "15kg未満"
+            },
+            "per": "dose",
+            "min": 1000,
+            "max": 1000,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 15,
+              "min_inclusive": true,
+              "max": 25,
+              "max_inclusive": false,
+              "label": "15kg以上25kg未満"
+            },
+            "per": "dose",
+            "min": 2000,
+            "max": 2000,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 25,
+              "min_inclusive": true,
+              "max": 40,
+              "max_inclusive": false,
+              "label": "25kg以上40kg未満"
+            },
+            "per": "dose",
+            "min": 3000,
+            "max": 3000,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "weight": {
+              "min": 40,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "40kg以上"
+            },
+            "per": "dose",
+            "min": 4000,
+            "max": 4000,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後に経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "新生児、乳児、幼児及び13歳以下の小児を対象とした臨床試験は実施していない。新生児及び2歳未満の乳児は体表面積あたりのGFRが低く、排泄されずに血中濃度が上昇するおそれがある。",
+      "source_quotes": [
+        "〈ミトコンドリア脳筋症・乳酸アシドーシス・脳卒中様発作（MELAS）症候群における脳卒中様発作の抑制〉 タウリンとして、下表の1回量を1日3回食後に経口投与する。 | 体重 | 1回量 | | 15kg未満 | 1g | | 15kg以上25kg未満 | 2g | | 25kg以上40kg未満 | 3g | | 40kg以上 | 4g |",
+        "〈MELAS症候群における脳卒中様発作の抑制〉 新生児、乳児、幼児及び13歳以下の小児を対象とした臨床試験は実施していない。一般に新生児及び2歳未満の乳児においては体表面積あたりのGFRが低いことから排泄されずに血中濃度が上昇するおそれがある。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/タウリン散９８％「大正」/400059_3919006B1034_1_06.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "含量は組成「1.02g中タウリン1g」から1gあたりを計算した（1000÷1.02、丸めていない）。",
+    "MELASの用量は成人・小児の区別なく体重の表で書かれている。CLAUDE.md 第12章のユーザー指示（MELAS のタウリン散の体重の表は entry にする）により entry にした。age_weight_conditions は表の体重以外に対象の記載がないので空。",
+    "表の1回量は g（1g・2g・3g・4g）で書かれている。タウリンとしての量なので成分量として mg（1000～4000mg）にした。",
+    "高ビリルビン血症・うっ血性心不全の用量（成人1回1gを1日3回）は成人量だけなので entry にしていない。",
+    "適宜増減の記載はない。"
+  ]
+}

@@ -38,6 +38,156 @@
     "1つのXMLにシロップ70%（500mL）・分包20mL・23mL・30mLが入っている。対象の分包30mL（CompositionForBrand ref=BRD_Drug4）の組成を使った。",
     "〈メニエール病〉の「1日体重当り1.5～2.0mL/kgを標準用量とし」は「通常成人1日量90～120mL」と同じ文にあり、小児に使う量とは書かれていない。小児用量の記載はないと判断し dose_type は none にした（体重あたりの記載の扱いは確認が必要）。",
     "「症状により適宜増量する」「症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "「小児等」の項はXMLにない。"
+    "「小児等」の項はXMLにない。",
+    "adult_reference：用量は製剤量（mL）の記載のため basis を「製剤量」にした。〈メニエール病〉は「1日体重当り1.5～2.0mL/kgを標準用量とし、通常成人1日量90～120mL」と体重あたりの量と成人の1日量が同じ文にあるため、別の entry として両方書いた。体重あたりの量は製剤量のため dose_type mg_per_kg_day・unit「mL/kg」にした（mg に直していない）。体重あたりの量にも対象の記載がないため label は「対象の記載なし（成人量として扱う）」。小児に使う量としては書かれていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "脳腫瘍時の脳圧降下、頭部外傷に起因する脳圧亢進時の脳圧降下、腎・尿管結石時の利尿、緑内障の眼圧降下",
+        "original_text": "脳腫瘍時の脳圧降下、頭部外傷に起因する脳圧亢進時の脳圧降下、腎・尿管結石時の利尿、緑内障の眼圧降下"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 70,
+        "max": 140,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分けて経口投与する。必要によって冷水で2倍程度に希釈して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "脳圧降下、眼圧降下、及び利尿を目的とする場合には、通常成人1日量70～140mLを2～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増量する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "脳圧降下、眼圧降下、及び利尿を目的とする場合には、通常成人1日量70～140mLを2～3回に分けて経口投与する。症状により適宜増量する。 ／ 必要によって冷水で2倍程度に希釈して経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "メニエール病",
+        "original_text": "メニエール病"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1.5,
+        "max": 2.0,
+        "unit": "mL/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "毎食後3回に分けて経口投与する。必要によって冷水で2倍程度に希釈して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "メニエール病の場合には、1日体重当り1.5～2.0mL/kgを標準用量とし、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "メニエール病の場合には、1日体重当り1.5～2.0mL/kgを標準用量とし、通常成人1日量90～120mLを毎食後3回に分けて経口投与する。症状により適宜増減する。 ／ 必要によって冷水で2倍程度に希釈して経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "メニエール病",
+        "original_text": "メニエール病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 90,
+        "max": 120,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "毎食後3回に分けて経口投与する。必要によって冷水で2倍程度に希釈して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日量90～120mLを毎食後3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "メニエール病の場合には、1日体重当り1.5～2.0mL/kgを標準用量とし、通常成人1日量90～120mLを毎食後3回に分けて経口投与する。症状により適宜増減する。 ／ 必要によって冷水で2倍程度に希釈して経口投与する。"
+      ]
+    }
   ]
 }

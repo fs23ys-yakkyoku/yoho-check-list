@@ -36,6 +36,58 @@
     "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
     "「症状に応じて適宜増減。」は成人の用量に続く記載のため adjust は null にした。",
     "「小児等」の項はXMLにない。",
-    "商品名はXMLの表記どおり「ケイキサレートドライシロップ 76%」（空白あり）。"
+    "商品名はXMLの表記どおり「ケイキサレートドライシロップ 76%」（空白あり）。",
+    "adult_reference：成分量（ポリスチレンスルホン酸ナトリウムとして1日量30g）と製剤量（1日量39.24g）が併記されているため成分量を使い、30g を mg に書き換えて 30000mg とした（g→mg の単位の書き換えのみ）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性および慢性腎不全による高カリウム血症",
+        "original_text": "急性および慢性腎不全による高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30000,
+        "max": 30000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日量39.24g（ポリスチレンスルホン酸ナトリウムとして1日量30g）を2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：過量投与を防ぐため、血清カリウム値及び血清ナトリウム値を測定しながら投与すること。",
+      "source_quotes": [
+        "通常、成人1日量39.24g（ポリスチレンスルホン酸ナトリウムとして1日量30g）を2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。症状に応じて適宜増減。"
+      ]
+    }
   ]
 }

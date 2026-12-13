@@ -1,0 +1,107 @@
+{
+  "yj_code": "3229005B1038",
+  "product_name": "アスパラカリウム散50%",
+  "ingredient": "L-アスパラギン酸カリウム",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ L-アスパラギン酸カリウム 500mg K^＋： 2.9mEq"
+  },
+  "strength_basis": "L-アスパラギン酸カリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "カリウム補給",
+        "original_text": "下記疾患又は状態におけるカリウム補給 ／ 降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時 ／ 低カリウム血症型周期性四肢麻痺 ／ 心疾患時の低カリウム状態 ／ 重症嘔吐、下痢、カリウム摂取不足及び手術後"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "低出生体重児、新生児、乳児には投与しないことが望ましい。"
+      ],
+      "adjust": null,
+      "peds_notes": "低出生体重児、新生児、乳児には投与しないことが望ましい（幼若動物で視床下部弓状核に病理組織学的変化の報告）。",
+      "source_quotes": [
+        "L-アスパラギン酸カリウムとして、通常成人1日0.9～2.7gを3回に分割経口投与する。 ／ なお、症状により1回3gまで増量できる。",
+        "低出生体重児、新生児、乳児には投与しないことが望ましい。動物実験（3週齢以下の幼若マウス及びラット：アスパラギン酸として250mg/kg以上を投与）で、視床下部弓状核に病理組織学的変化を認めたという報告がある。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/アスパラカリウム散５０％/530100_3229005B1038_3_01.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "「投与しないことが望ましい」はユーザー確認（CLAUDE.md 第12章）により contraindications_peds に入れた。「乳児」に年齢の数値の区切りは書かれていない。",
+    "成人量は原文の g（0.9～2.7g、1回3gまで）を mg にした。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "カリウム補給",
+        "original_text": "下記疾患又は状態におけるカリウム補給 ／ 降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時 ／ 低カリウム血症型周期性四肢麻痺 ／ 心疾患時の低カリウム状態 ／ 重症嘔吐、下痢、カリウム摂取不足及び手術後"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 900,
+        "max": 2700,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": 3000,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、症状により1回3gまで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "L-アスパラギン酸カリウムとして、通常成人1日0.9～2.7gを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [
+        "低出生体重児、新生児、乳児には投与しないことが望ましい。"
+      ],
+      "adjust": null,
+      "peds_notes": "低出生体重児、新生児、乳児には投与しないことが望ましい（幼若動物で視床下部弓状核に病理組織学的変化の報告）。",
+      "source_quotes": [
+        "L-アスパラギン酸カリウムとして、通常成人1日0.9～2.7gを3回に分割経口投与する。 ／ なお、症状により1回3gまで増量できる。",
+        "剤形換算 | 剤形 | 1日量 | 症状により増量（1回） | | 錠 | 3～9錠 | 10錠 | | 散 | 1.8～5.4g | 6g |"
+      ]
+    }
+  ]
+}

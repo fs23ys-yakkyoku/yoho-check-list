@@ -1,0 +1,103 @@
+{
+  "yj_code": "3229007C1032",
+  "product_name": "グルコンサンK細粒4mEq/g",
+  "ingredient": "グルコン酸カリウム",
+  "strength": {
+    "value": 4,
+    "unit": "mEq_per_g",
+    "source_text": "1g中 ／ カリウム 4mEq相当量 グルコン酸カリウム 937mg"
+  },
+  "strength_basis": "カリウムとして（mEq相当量）",
+  "entries": [
+    {
+      "indication": {
+        "name": "低カリウム状態時のカリウム補給",
+        "original_text": "低カリウム状態時のカリウム補給。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回カリウム10mEq相当量　1日3～4回経口投与。 ／ 症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/グルコンサンＫ細粒４ｍＥｑ／ｇ/480866_3229007C1032_3_04.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量に対象の記載がなく、小児の量は書かれていない。CLAUDE.md 第12章でグルコンサンK細粒は none）。",
+    "用量は「カリウム10mEq相当量」で mg ではない。mg に直さず、含量・用量とも mEq のまま入れた（strength.unit は mEq_per_g、dose.unit は mEq）。この単位をアプリが扱えるかは要確認。",
+    "用法及び用量に「成人」の記載がないため、adult_reference の label は「対象の記載なし（成人量として扱う）」。",
+    "XMLにはグルコンサンK錠5mEq・錠2.5mEqも含まれる。細粒の記載のみ使用。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "低カリウム状態時のカリウム補給",
+        "original_text": "低カリウム状態時のカリウム補給。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 10,
+        "unit": "mEq",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "1回カリウム10mEq相当量　1日3～4回経口投与。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回カリウム10mEq相当量　1日3～4回経口投与。 ／ 症状により適宜増減する。",
+        "血漿カリウム濃度が3.0～3.5mEq/Lの軽症例 低用量から投与開始することが望ましい。"
+      ]
+    }
+  ]
+}

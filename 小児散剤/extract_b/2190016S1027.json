@@ -1,0 +1,101 @@
+{
+  "yj_code": "2190016S1027",
+  "product_name": "カリメート経口液20%",
+  "ingredient": "ポリスチレンスルホン酸カルシウム",
+  "strength": {
+    "value": 200,
+    "unit": "mg_per_g",
+    "source_text": "25.0g中 ／ 日局ポリスチレンスルホン酸カルシウム 5.0g"
+  },
+  "strength_basis": "ポリスチレンスルホン酸カルシウムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全に伴う高カリウム血症",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日75～150g（ポリスチレンスルホン酸カルシウムとして1日15～30g）を2～3回に分け、経口投与する。なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全に伴う高カリウム血症",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15000,
+        "max": 30000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分け、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日75～150g（ポリスチレンスルホン酸カルシウムとして1日15～30g）を2～3回に分け、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日75～150g（ポリスチレンスルホン酸カルシウムとして1日15～30g）を2～3回に分け、経口投与する。なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/カリメート経口液２０％/270072_2190016S1027_1_12.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "含量は組成の「25.0g中 ポリスチレンスルホン酸カルシウム 5.0g」から計算した（5000mg ÷ 25.0g ＝ 200mg/g。丸めなし）。経口液だが組成も用量も重さ（g）で書かれ、1mLあたりの量や比重は書かれていないため、mg_per_mL ではなく mg_per_g で書いた。",
+    "成人量（参考）は製剤量（75～150g）と成分量（ポリスチレンスルホン酸カルシウムとして15～30g）の併記のため、成分量を mg に直して 15000～30000mg とした。"
+  ]
+}

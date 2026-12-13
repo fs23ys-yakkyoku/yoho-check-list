@@ -1,0 +1,101 @@
+{
+  "yj_code": "3136004C1038",
+  "product_name": "メチコバール細粒0.1%",
+  "ingredient": "メコバラミン",
+  "strength": {
+    "value": 1000,
+    "unit": "μg_per_g",
+    "source_text": "1g中 ／ メコバラミン 1,000μg（1mg）"
+  },
+  "strength_basis": "メコバラミンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "末梢性神経障害",
+        "original_text": "末梢性神経障害"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈細粒0.1%〉 通常、成人は1日3包（メコバラミンとして1日1,500μg）を3回に分けて経口投与する。 ／ ただし、年齢及び症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/メチコバール細粒０．１％/170033_3136004C1038_1_05.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人は」のみ）。",
+    "用量は μg で書かれているので、ユーザー指示により μg のまま入れた（含量も μg_per_g）。",
+    "XMLにはメチコバール錠250μg・錠500μgも含まれる。細粒0.1%の記載のみ使用。1包の重さは組成に書かれていない（用法及び用量は「1日3包（1日1,500μg）」）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "末梢性神経障害",
+        "original_text": "末梢性神経障害"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1500,
+        "max": 1500,
+        "unit": "μg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人は1日3包（メコバラミンとして1日1,500μg）を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢及び症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈細粒0.1%〉 通常、成人は1日3包（メコバラミンとして1日1,500μg）を3回に分けて経口投与する。 ／ ただし、年齢及び症状により適宜増減する。"
+      ]
+    }
+  ]
+}

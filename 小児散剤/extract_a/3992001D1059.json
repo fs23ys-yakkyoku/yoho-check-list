@@ -35,6 +35,107 @@
   },
   "unclear": [
     "要判断：用法及び用量（1回40～60mg 1日3回／めまいは1回100mg 1日3回）には成人・小児の区別が書かれていない。小児に使えるとの記載も小児用量の記載もなく、小児等の項は「臨床試験は実施していない」のみのため dose_type は none にした。この用量を小児に当てはめるかはユーザーの判断が必要。",
-    "「なお、症状により適宜増減する」は上記の対象の書かれていない用量に続く記載で、小児用量の entry がないため adjust は null にした。"
+    "「なお、症状により適宜増減する」は上記の対象の書かれていない用量に続く記載で、小児用量の entry がないため adjust は null にした。",
+    "adult_reference：用法及び用量に成人・小児の区別が書かれていないため、対象の label は「対象の記載なし（成人量として扱う）」にした。小児の量ではない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "頭部外傷後遺症に伴う諸症状の改善、心不全、調節性眼精疲労における調節機能の安定化、消化管機能低下のみられる慢性胃炎",
+        "original_text": "頭部外傷後遺症に伴う諸症状の改善、心不全、調節性眼精疲労における調節機能の安定化、消化管機能低下のみられる慢性胃炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 40,
+        "max": 60,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "アデノシン三リン酸二ナトリウム水和物として、1回40～60mgを1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "アデノシン三リン酸二ナトリウム水和物として、1回40～60mgを1日3回経口投与する。 ／ なお、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "メニエール病及び内耳障害に基づくめまい",
+        "original_text": "メニエール病及び内耳障害に基づくめまい"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 100,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "メニエール病及び内耳障害に基づくめまいに用いる場合には、アデノシン三リン酸二ナトリウム水和物として、1回100mgを1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "メニエール病及び内耳障害に基づくめまいに用いる場合には、アデノシン三リン酸二ナトリウム水和物として、1回100mgを1日3回経口投与する。 ／ なお、症状により適宜増減する。"
+      ]
+    }
   ]
 }

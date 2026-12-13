@@ -35,6 +35,108 @@
   },
   "unclear": [
     "用法及び用量に成人・小児の区別が書かれておらず、小児の量も書かれていないため、ユーザー指示（「バルプロ酸：小児用量書いてないから書かなくていい」「とにかく小児用量の記載がないものは書かなくていい」、2026-12-13）により「小児用量の記載なし」（none）にした。原文の量は source_quotes に残した。",
-    "1つのXMLに細粒20%と細粒40%が入っている。含量は細粒40%（CompositionForBrand ref=BRD_Drug2）の「1g中 バルプロ酸ナトリウム 400mg」を使った。用法及び用量は共通。"
+    "1つのXMLに細粒20%と細粒40%が入っている。含量は細粒40%（CompositionForBrand ref=BRD_Drug2）の「1g中 バルプロ酸ナトリウム 400mg」を使った。用法及び用量は共通。",
+    "adult_reference：用法及び用量に成人・小児の区別が書かれていないため、対象の label は「対象の記載なし（成人量として扱う）」にした。小児の量ではない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "各種てんかんおよびてんかんに伴う性格行動障害の治療、躁病および躁うつ病の躁状態の治療",
+        "original_text": "各種てんかん（小発作・焦点発作・精神運動発作ならびに混合発作）およびてんかんに伴う性格行動障害（不機嫌・易怒性等）の治療 ／ 躁病および躁うつ病の躁状態の治療"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 400,
+        "max": 1200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常1日量バルプロ酸ナトリウムとして400～1,200mgを1日2～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状に応じ適宜増減する",
+      "peds_notes": "小児等：〈効能共通〉低出生体重児又は新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。〈片頭痛発作の発症抑制〉小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。 効能又は効果に関連する注意：片頭痛発作の急性期治療のみでは日常生活に支障をきたしている患者にのみ投与。",
+      "source_quotes": [
+        "通常1日量バルプロ酸ナトリウムとして400～1,200mgを1日2～3回に分けて経口投与する。 ／ ただし、年齢・症状に応じ適宜増減する。",
+        "バルプロ酸の躁病および躁うつ病の躁状態に対する、3週間以上の長期使用については、国内外の臨床試験で明確なエビデンスは得られていない"
+      ]
+    },
+    {
+      "indication": {
+        "name": "片頭痛発作の発症抑制",
+        "original_text": "片頭痛発作の発症抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 400,
+        "max": 800,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 1000,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日量として1,000mgを超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常1日量バルプロ酸ナトリウムとして400～800mgを1日2～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状に応じ適宜増減する",
+      "peds_notes": "小児等：〈効能共通〉低出生体重児又は新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。〈片頭痛発作の発症抑制〉小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。 効能又は効果に関連する注意：片頭痛発作の急性期治療のみでは日常生活に支障をきたしている患者にのみ投与。",
+      "source_quotes": [
+        "通常1日量バルプロ酸ナトリウムとして400～800mgを1日2～3回に分けて経口投与する。 ／ なお、年齢・症状に応じ適宜増減するが、1日量として1,000mgを超えないこと。"
+      ]
+    }
   ]
 }

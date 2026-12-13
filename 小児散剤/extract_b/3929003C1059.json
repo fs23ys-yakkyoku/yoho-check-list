@@ -1,0 +1,101 @@
+{
+  "yj_code": "3929003C1059",
+  "product_name": "球形吸着炭細粒「マイラン」",
+  "ingredient": "球形吸着炭",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中　球形吸着炭（石油系芳香族由来の球形微粒多孔質炭素を高温にて酸化及び熱処理して得た球形吸着炭） 2.0g"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性腎不全（進行性）における尿毒症症状の改善及び透析導入の遅延",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/球形吸着炭細粒「マイラン」/730869_3929003C1059_3_02.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人に」のみ）。",
+    "組成は「1包中 2.0g」だけで1包の重さが書かれていないため、含量は null（CLAUDE.md 第12章の例のとおり）。",
+    "成人量「1日6g」は「球形吸着炭として」の記載がなく、成分量か製剤量か原文で区別されていない。原文どおり製剤量・g として入れた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎不全（進行性）における尿毒症症状の改善及び透析導入の遅延",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 6,
+        "max": 6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割し、経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1日6gを3回に分割し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。"
+      ]
+    }
+  ]
+}

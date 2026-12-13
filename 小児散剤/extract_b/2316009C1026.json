@@ -1,0 +1,101 @@
+{
+  "yj_code": "2316009C1026",
+  "product_name": "ミヤBM細粒",
+  "ingredient": "宮入菌末",
+  "strength": {
+    "value": 40,
+    "unit": "mg_per_g",
+    "source_text": "1g中に宮入菌末 40mgを含有する。"
+  },
+  "strength_basis": "宮入菌末として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "腸内菌叢の異常による諸症状の改善",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈細粒〉 通常、成人1日1.5～3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "腸内菌叢の異常による諸症状の改善",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1.5,
+        "max": 3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日1.5～3gを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈細粒〉 通常、成人1日1.5～3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ミヤＢＭ細粒/750144_2316009C1026_1_07.xml",
+    "revision": "2022-11"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "成人量（参考）は製剤量（g）で書かれている。",
+    "XMLにはミヤBM錠も含まれる。対象の細粒の記載のみ使用。"
+  ]
+}

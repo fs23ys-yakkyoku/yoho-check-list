@@ -1,0 +1,101 @@
+{
+  "yj_code": "3222013D1075",
+  "product_name": "クエン酸第一鉄ナトリウム顆粒8.3%「ツルハラ」",
+  "ingredient": "クエン酸第一鉄ナトリウム",
+  "strength": {
+    "value": 83.33333333333334,
+    "unit": "mg_per_g",
+    "source_text": "1.2g中 ／ クエン酸第一鉄ナトリウム ／ 941.8mg ／ （鉄として100.0mg）"
+  },
+  "strength_basis": "鉄として",
+  "entries": [
+    {
+      "indication": {
+        "name": "鉄欠乏性貧血",
+        "original_text": "鉄欠乏性貧血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は鉄として1日100～200mg（クエン酸第一鉄ナトリウム錠50mg「ツルハラ」2～4錠、クエン酸第一鉄ナトリウム顆粒8.3%「ツルハラ」1.2～2.4g）を1～2回に分けて食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/クエン酸第一鉄ナトリウム顆粒８．３％「ツルハラ」/460028_3222013D1075_1_09.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人は」のみ）。",
+    "含量は組成「1.2g中 鉄として100.0mg」から1gあたりを計算した（100÷1.2、丸めていない）。用量が「鉄として」なので含量も鉄として。",
+    "XMLにはクエン酸第一鉄ナトリウム錠50mg「ツルハラ」も含まれる。顆粒の記載のみ使用。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "鉄欠乏性貧血",
+        "original_text": "鉄欠乏性貧血"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 100,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1～2回に分けて食後経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は鉄として1日100～200mg（クエン酸第一鉄ナトリウム錠50mg「ツルハラ」2～4錠、クエン酸第一鉄ナトリウム顆粒8.3%「ツルハラ」1.2～2.4g）を1～2回に分けて食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は鉄として1日100～200mg（クエン酸第一鉄ナトリウム錠50mg「ツルハラ」2～4錠、クエン酸第一鉄ナトリウム顆粒8.3%「ツルハラ」1.2～2.4g）を1～2回に分けて食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ]
+}

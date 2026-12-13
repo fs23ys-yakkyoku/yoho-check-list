@@ -36,6 +36,58 @@
     "strength の value は、組成「25.0g中 ポリスチレンスルホン酸カルシウム 5.0g」から 5,000÷25 で計算した 200mg/g。（ユーザー指示「製剤量で考えて」「他のこういったのにおいても」、2026-12-13）",
     "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
     "「なお、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "「小児等」の項はXMLにない。"
+    "「小児等」の項はXMLにない。",
+    "adult_reference：成分量（ポリスチレンスルホン酸カルシウムとして1日15～30g）と製剤量（1日75～150g）が併記されているため成分量を使い、mg に書き換えて 15000～30000mg とした（g→mg の単位の書き換えのみ）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全に伴う高カリウム血症",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15000,
+        "max": 30000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分け、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日75～150g（ポリスチレンスルホン酸カルシウムとして1日15～30g）を2～3回に分け、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：過量投与を防ぐため、規則的に血清カリウム値及び血清カルシウム値を測定しながら投与すること。",
+      "source_quotes": [
+        "通常成人1日75～150g（ポリスチレンスルホン酸カルシウムとして1日15～30g）を2～3回に分け、経口投与する。なお、症状により適宜増減する。"
+      ]
+    }
   ]
 }

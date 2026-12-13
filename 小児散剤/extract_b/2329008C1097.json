@@ -1,0 +1,102 @@
+{
+  "yj_code": "2329008C1097",
+  "product_name": "アルサルミン細粒90％",
+  "ingredient": "スクラルファート水和物",
+  "strength": {
+    "value": 900,
+    "unit": "mg_per_g",
+    "source_text": "1g中　日局スクラルファート水和物（ショ糖硫酸エステルアルミニウム塩）　900mg"
+  },
+  "strength_basis": "スクラルファート水和物として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "胃潰瘍、十二指腸潰瘍、下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善（急性胃炎、慢性胃炎の急性増悪期）",
+        "original_text": "〇胃潰瘍、十二指腸潰瘍 ／ 〇下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／  　急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人1回1～1.2gずつ、1日3回経口投与する。 ／ 年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃潰瘍、十二指腸潰瘍、下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善（急性胃炎、慢性胃炎の急性増悪期）",
+        "original_text": "〇胃潰瘍、十二指腸潰瘍 ／ 〇下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／  　急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1.2,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回1～1.2gずつ、1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人1回1～1.2gずつ、1日3回経口投与する。 ／ 年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/アルサルミン細粒９０％/670082_2329008C1097_2_02.xml",
+    "revision": "2024-03"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。",
+    "成人量（参考）は製剤量（g）で書かれている。",
+    "改訂年月：XMLテキストでは「（読めない）」。元のXMLの DateOfPreparationOrRevision には id=\"前回\" の 2024-03（第1版）だけがあり、「今回」の記載がない。revision はこの 2024-03 を書いた。"
+  ]
+}

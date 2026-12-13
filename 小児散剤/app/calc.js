@@ -1,7 +1,9 @@
 /* 小児散剤 用量計算ロジック（画面から切り離した純粋な関数）
  * - 添付文書から抽出・承認したデータ（entry）だけを使う。換算式・推奨量・「適宜増減」の数値化はしない。
  * - ブラウザでは window.PedsCalc、Node では require() で使う（tests/ から直接検査する）。
- * - 量はすべて成分量 mg を基準に計算し、製剤量（g・mL）は濃度で換算して並べて出す。
+ * - 量は成分量 mg を基準に計算し、製剤量（g・mL）は濃度で換算して並べて出す。
+ *   添付文書が μg・mEq・滴・包、または濃度のない製剤量（配合剤の g など）で書いているときは、その単位のまま計算する（res.unit）。
+ *   単位の換算は、mg と μg の間（1000倍）と、濃度（○○_per_g・○○_per_mL）による成分量と製剤量の間だけ。それ以外は換算しない。
  */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
@@ -44,44 +46,96 @@
     return errors;
   }
 
-  /** 製剤量（g・mL）→ 成分量 mg。strength = {value, unit:'mg_per_g'|'mg_per_mL'} */
+  /* ---------- 単位 ---------- */
+  const COMP = { mg: 1, 'μg': 0.001 }; // mg に直す倍率（成分量の単位どうしの換算はこの2つだけ）
+  const COMP_UNITS = ['mg', 'μg', 'mEq'];
+  const isComp = (u) => COMP_UNITS.includes(u);
+  /** 含量 {value, unit:'mg_per_g'|'mg_per_mL'|'μg_per_g'|'μg_per_mL'|'mEq_per_g'|…} → {cu:成分の単位, pu:製剤の単位, v} */
+  function splitStrength(st) {
+    if (!st || st.value == null || !st.unit) return null;
+    const m = /^(mg|μg|mEq)_per_(g|mL)$/.exec(st.unit);
+    return m ? { cu: m[1], pu: m[2], v: st.value } : null;
+  }
+  const sameKind = (x, from, to) => (from === to ? x : COMP[from] != null && COMP[to] != null ? (x * COMP[from]) / COMP[to] : null);
+  /** 量 x（単位 u）を単位 to に直す。直せなければ null。 */
+  function convert(x, u, to, st) {
+    if (x == null || u == null || to == null) return null;
+    const d = sameKind(x, u, to);
+    if (d != null) return d;
+    const s = splitStrength(st);
+    if (!s || !s.v) return null;
+    if (u === s.pu) return sameKind(x * s.v, s.cu, to); // 製剤量 → 成分量
+    if (to === s.pu) { const c = sameKind(x, u, s.cu); return c == null ? null : c / s.v; } // 成分量 → 製剤量
+    return null;
+  }
+  /** 結果の単位 u の量 x を、製剤量と成分量の組にする（出せないほうは null）。 */
+  function pair(x, u, st) {
+    if (x == null) return { prod: null, comp: null };
+    const s = splitStrength(st);
+    if (isComp(u)) {
+      const pv = s ? convert(x, u, s.pu, st) : null;
+      return { comp: { value: x, unit: u }, prod: pv == null ? null : { value: pv, unit: s.pu } };
+    }
+    const cv = s ? convert(x, u, s.cu, st) : null;
+    return { prod: { value: x, unit: u }, comp: cv == null ? null : { value: cv, unit: s.cu } };
+  }
+
+  /** 製剤量（g・mL）→ 成分量 mg。strength = {value, unit:'mg_per_g'|'mg_per_mL'|…} */
   function toMg(amount, unit, strength) {
     if (unit === 'mg') return { mg: amount };
-    const need = strength && strength.unit === 'mg_per_g' ? 'g' : strength && strength.unit === 'mg_per_mL' ? 'mL' : null;
-    if (!need || strength.value == null) return { error: 'この薬は濃度が登録されていないため、製剤量では判定できません。' };
-    if (unit !== need) return { error: `この薬の製剤量は ${need} で入れてください（${unit} は使えません）。` };
-    return { mg: amount * strength.value };
+    const s = splitStrength(strength);
+    if (!s) return { error: 'この薬は濃度が登録されていないため、製剤量では判定できません。' };
+    if (unit !== s.pu && COMP[unit] == null) return { error: `この薬の製剤量は ${s.pu} で入れてください（${unit} は使えません）。` };
+    const v = convert(amount, unit, 'mg', strength);
+    return v == null ? { error: `${unit} を成分量に直せません。` } : { mg: v };
   }
   /** 成分量 mg → 製剤量 {value, unit} */
   function toProduct(mg, strength) {
-    if (mg == null || !strength || !strength.value) return null;
-    if (strength.unit === 'mg_per_g') return { value: mg / strength.value, unit: 'g' };
-    if (strength.unit === 'mg_per_mL') return { value: mg / strength.value, unit: 'mL' };
-    return null;
+    const s = splitStrength(strength);
+    if (mg == null || !s || !s.v) return null;
+    const v = convert(mg, 'mg', s.pu, strength);
+    return v == null ? null : { value: v, unit: s.pu };
   }
 
-  /** bands などの量を成分量 mg に直す。 */
+  /** dose・band の量の単位（/kg を除いたもの）。書いていなければ、成分量は mg、製剤量は含量の製剤の単位。 */
+  function amountUnit(x, strength) {
+    const u = x && x.unit ? String(x.unit).replace(/\/(kg|m2)$/, '') : null;
+    if (u) return u;
+    if (x && x.basis === '製剤量') { const s = splitStrength(strength); return s ? s.pu : null; }
+    return 'mg';
+  }
+  /** 計算に使う単位：mg に直せるものは mg（今までどおり）。μg は μg のまま。直せないもの（滴・包・mEq・濃度のない g など）はそのまま。 */
+  function baseUnit(u, strength) {
+    if (u === 'μg') return 'μg';
+    return convert(1, u, 'mg', strength) != null ? 'mg' : u;
+  }
+  /** bands などの量を成分量 mg に直す（今までの呼び方のため残す）。 */
   function amountToMg(x, basis, unit, strength) {
     if (x == null) return null;
     if (basis === '製剤量') { const r = toMg(x, unit, strength); return r.error ? null : r.mg; }
-    return unit == null || unit === 'mg' ? x : null;
+    return unit == null || unit === 'mg' ? x : convert(x, unit, 'mg', strength);
   }
 
   /** 1つの entry について計算する。
    *  戻り値: {status, warnings[], errors[], perDay:{min,max}|null, perDose:{min,max}|null, band, notes[]}
    *  status: 'error' | 'not_applicable'（計算対象外）| 'out_of_scope'（年齢・体重の条件外）| 'table_only' | 'ok' */
-  function calcEntry(entry, strength, weightKg, ageMonths) {
-    const res = { status: 'ok', warnings: [], errors: [], notes: [], perDay: null, perDose: null, band: null };
-    res.errors = validateInput(weightKg, ageMonths);
-    if (res.errors.length) { res.status = 'error'; return res; }
+  function calcEntry(entry, strength, weightKg, ageMonths, opt) {
+    const ref = !!(opt && opt.reference); // 成人量（参考）：年齢・体重を使わない。決まった量だけ計算する
+    const res = { status: 'ok', warnings: [], errors: [], notes: [], perDay: null, perDose: null, band: null, unit: 'mg' };
+    if (!ref) {
+      res.errors = validateInput(weightKg, ageMonths);
+      if (res.errors.length) { res.status = 'error'; return res; }
+    }
     if (!entry) { res.status = 'not_applicable'; return res; }
 
     // 投与しない条件は、計算より先に必ず出す（小児用量の記載がなく計算しない薬でも出す）
     for (const c of entry.contraindications_peds || []) res.warnings.push({ kind: 'contra', text: c });
     if (entry.dose_type === 'none' || !entry.dose) { res.status = 'not_applicable'; return res; }
 
+    // 成人量（参考）は決まった量だけを出す。体重あたり・表の成人量を、子どもの体重・年齢に当てはめない（小児の量に直すことになるため）
+    if (ref && entry.dose_type !== 'fixed') { res.status = 'ref_only'; return res; }
     // 年齢・体重の条件
-    for (const c of entry.age_weight_conditions || []) {
+    for (const c of ref ? [] : entry.age_weight_conditions || []) {
       const v = c.kind === 'age' ? ageMonths : c.kind === 'weight' ? weightKg : null;
       // 年齢・体重以外の条件（患者の状態など。抽出仕様の kind:"other"）は自動判定せず、必ず原文の対象を出す。
       if (c.kind === 'other') { res.warnings.push({ kind: 'other_condition', text: `対象：${c.label || c.text || ''}（年齢・体重以外の条件。判断は薬剤師が行う）`, source: c.text || '' }); continue; }
@@ -101,11 +155,13 @@
 
     if (entry.dose_type === 'mg_per_kg_day' || entry.dose_type === 'mg_per_kg_dose') {
       if (d.min == null || d.max == null) { res.status = 'error'; res.errors.push('用量の数値が登録されていません。'); return res; }
-      let lo = d.min * weightKg, hi = d.max * weightKg;
-      if (d.basis === '製剤量') { lo = amountToMg(lo, '製剤量', strength.unit === 'mg_per_g' ? 'g' : 'mL', strength); hi = amountToMg(hi, '製剤量', strength.unit === 'mg_per_g' ? 'g' : 'mL', strength); }
+      const u = amountUnit(d, strength); res.unit = baseUnit(u, strength);
+      const lo = convert(d.min * weightKg, u, res.unit, strength), hi = convert(d.max * weightKg, u, res.unit, strength);
+      if (lo == null || hi == null) { res.status = 'error'; res.errors.push('用量の単位を計算に使えません（濃度・単位を確認）。'); return res; }
       (entry.dose_type === 'mg_per_kg_day' ? fromDay : fromDose)(lo, hi);
     } else if (entry.dose_type === 'fixed') {
-      const lo = amountToMg(d.min, d.basis, d.unit, strength), hi = amountToMg(d.max, d.basis, d.unit, strength);
+      const u = amountUnit(d, strength); res.unit = baseUnit(u, strength);
+      const lo = convert(d.min, u, res.unit, strength), hi = convert(d.max, u, res.unit, strength);
       if (lo == null || hi == null) { res.status = 'error'; res.errors.push('用量の数値が登録されていません。'); return res; }
       (d.per === 'dose' ? fromDose : fromDay)(lo, hi);
     } else if (entry.dose_type === 'age_table' || entry.dose_type === 'weight_table') {
@@ -115,22 +171,26 @@
       const hit = bands.filter((b) => inRange(v, b[key]) === true);
       if (hit.length !== 1) { res.status = 'out_of_scope'; res.warnings.push({ kind: 'condition', text: hit.length ? '表の区切りが重なっています。添付文書で確認してください。' : `添付文書の表の範囲（${key === 'age' ? '年齢' : '体重'}）に当たりません。` }); return res; }
       const b = hit[0]; res.band = b;
-      const lo = amountToMg(b.min, b.basis, b.unit, strength), hi = amountToMg(b.max, b.basis, b.unit, strength);
-      if (lo == null || hi == null) { res.status = 'error'; res.errors.push('表の数値を成分量に直せません（濃度・単位を確認）。'); return res; }
+      const u = amountUnit(b, strength); res.unit = baseUnit(u, strength);
+      const lo = convert(b.min, u, res.unit, strength), hi = convert(b.max, u, res.unit, strength);
+      if (lo == null || hi == null) { res.status = 'error'; res.errors.push('表の数値を計算に使えません（濃度・単位を確認）。'); return res; }
       (b.per === 'dose' ? fromDose : fromDay)(lo, hi);
     } else { res.status = 'error'; res.errors.push('未対応の用量の型です。'); return res; }
 
     // 上限量（添付文書に書かれたものだけ）
     const m = entry.max_dose || {};
+    // 上限の数値は、mg に直せる量なら mg、そうでなければ用量と同じ単位で書いてある（抽出仕様）
+    const cu = res.unit === 'mg' ? 'mg' : res.unit, U = res.unit;
     const caps = [];
-    if (m.per_dose_mg != null) caps.push(['dose', m.per_dose_mg, `1回 ${m.per_dose_mg}mg`]);
-    if (m.per_dose_mg_per_kg != null) caps.push(['dose', m.per_dose_mg_per_kg * weightKg, `1回 ${m.per_dose_mg_per_kg}mg/kg`]);
-    if (m.per_day_mg != null) caps.push(['day', m.per_day_mg, `1日 ${m.per_day_mg}mg`]);
-    if (m.per_day_mg_per_kg != null) caps.push(['day', m.per_day_mg_per_kg * weightKg, `1日 ${m.per_day_mg_per_kg}mg/kg`]);
+    const put = (per, v, label) => { const x = convert(v, cu, U, strength); if (x != null) caps.push([per, x, label]); };
+    if (m.per_dose_mg != null) put('dose', m.per_dose_mg, `1回 ${m.per_dose_mg}${cu}`);
+    if (m.per_dose_mg_per_kg != null && !ref) put('dose', m.per_dose_mg_per_kg * weightKg, `1回 ${m.per_dose_mg_per_kg}${cu}/kg`);
+    if (m.per_day_mg != null) put('day', m.per_day_mg, `1日 ${m.per_day_mg}${cu}`);
+    if (m.per_day_mg_per_kg != null && !ref) put('day', m.per_day_mg_per_kg * weightKg, `1日 ${m.per_day_mg_per_kg}${cu}/kg`);
     res.caps = caps.map(([per, mg, label]) => ({ per, mg, label }));
     for (const c of res.caps) {
       const r = c.per === 'dose' ? res.perDose : res.perDay;
-      if (r && lt(c.mg, r.max)) res.warnings.push({ kind: 'cap', text: `体重から計算した${c.per === 'dose' ? '1回' : '1日'}量の上限側（${fmt(r.max)}mg）が、添付文書の上限（${c.label}＝${fmt(c.mg)}mg）を超えます。` });
+      if (r && lt(c.mg, r.max)) res.warnings.push({ kind: 'cap', text: `${ref ? '' : '体重から計算した'}${c.per === 'dose' ? '1回' : '1日'}量の上限側（${fmt(r.max)}${U}）が、添付文書の上限（${c.label}＝${fmt(c.mg)}${U}）を超えます。` });
     }
     if (m.adult_dose_cap) res.warnings.push({ kind: 'adult', text: `「${m.adult_dose_text || '成人の用量を超えない'}」と記載があります。成人量と比べて確認してください。` });
     if (entry.adjust) res.notes.push(`添付文書の記載：「${entry.adjust}」（増減後の範囲は計算していません）`);
@@ -144,11 +204,13 @@
     if (!rx.per) return { status: 'need_per', text: '1日量か1回量かを選んでください。' };
     if (typeof rx.value !== 'number' || !Number.isFinite(rx.value) || rx.value <= 0) return { status: 'error', text: '処方量は0より大きい数値を入れてください。' };
     if (!res || res.status !== 'ok') return { status: 'unable', text: '用量範囲が出ていないため判定できません。' };
-    const conv = toMg(rx.value, rx.unit, strength);
-    if (conv.error) return { status: 'error', text: conv.error };
+    const U = res.unit || 'mg';
+    let amt;
+    if (U === 'mg') { const conv = toMg(rx.value, rx.unit, strength); if (conv.error) return { status: 'error', text: conv.error }; amt = conv.mg; }
+    else { amt = convert(rx.value, rx.unit, U, strength); if (amt == null) return { status: 'error', text: `この薬は ${U}${isComp(U) ? '' : '（製剤量）'} で入れてください（${rx.unit} は使えません）。` }; }
     const r = rx.per === 'day' ? res.perDay : res.perDose;
-    if (!r) return Object.assign(judgeMg(res, conv.mg, rx.per), { text: `添付文書の記載からは${rx.per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。もう一方で入れてください。` });
-    return judgeMg(res, conv.mg, rx.per);
+    if (!r) return Object.assign(judgeMg(res, amt, rx.per), { text: `添付文書の記載からは${rx.per === 'day' ? '1日' : '1回'}量の範囲が出せません（分割回数の記載がないなど）。もう一方で入れてください。` });
+    return judgeMg(res, amt, rx.per);
   }
   /** 成分量 mg を、1日量（per='day'）か1回量（per='dose'）の範囲と上限に当てる。
    *  範囲が出せないとき（分割回数の記載がないなど）も、添付文書の上限（1日○mg など）は capOver で見る。 */
@@ -264,5 +326,5 @@
     return x.toFixed(digits == null ? 2 : digits);
   }
 
-  return { LIMITS, inRange, validateInput, toMg, toProduct, calcEntry, judge, judgeMg, judgeRx, fmt, fmtPct, parseDate, ageFromBirth };
+  return { LIMITS, inRange, validateInput, toMg, toProduct, convert, pair, isComp, splitStrength, amountUnit, calcEntry, judge, judgeMg, judgeRx, fmt, fmtPct, parseDate, ageFromBirth };
 });

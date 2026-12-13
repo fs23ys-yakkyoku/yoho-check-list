@@ -37,6 +37,108 @@
     "strength の value は、組成「100mL中にアルギン酸ナトリウム 5g」から 5,000÷100 で計算した 50mg/mL。（ユーザー指示「製剤量で考えて」「他のこういったのにおいても」、2026-12-13）",
     "【要確認】用法及び用量は「アルギン酸ナトリウムとして、通常1回1～3g…」で、対象（成人・小児）の記載がない。小児に使える用量と原文が書いているとは言えないため、小児用量の記載なし（dose_type none）とした。小児に適用してよいかはユーザーの判断が必要。",
     "「小児等」の項はXMLにない。",
-    "用法及び用量の「年齢、症状により適宜増減する。」は対象の書かれていない用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、症状により適宜増減する。」は対象の書かれていない用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量に成人・小児の区別が書かれていないため、対象の label は「対象の記載なし（成人量として扱う）」にした。小児の量ではない。成分量の g を mg に書き換えた（g→mg の単位の書き換えのみ）。",
+    "adult_reference：〈胃生検の出血時の止血〉は経口の「1回1.5g」だけを entry にした。経内視鏡的投与の「1回0.5～1.5g」は経口の量ではないため entry にしていない（source_quotes に原文を残した）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃・十二指腸潰瘍及びびらん性胃炎における止血及び自覚症状の改善並びに逆流性食道炎における自覚症状の改善",
+        "original_text": "胃・十二指腸潰瘍及びびらん性胃炎における止血及び自覚症状の改善並びに逆流性食道炎における自覚症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1000,
+        "max": 3000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回、空腹時に経口投与する。経口投与が不可能な場合には、ゾンデで経鼻的に投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "アルギン酸ナトリウムとして、通常1回1～3gを1日3～4回、空腹時に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "アルギン酸ナトリウムとして、通常1回1～3gを1日3～4回、空腹時に経口投与する。 ／ 経口投与が不可能な場合には、ゾンデで経鼻的に投与する。年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胃生検の出血時の止血",
+        "original_text": "胃生検の出血時の止血"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1500,
+        "max": 1500,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "アルギン酸ナトリウムとして、通常1回0.5～1.5gを経内視鏡的に投与するか、1回1.5gを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "アルギン酸ナトリウムとして、通常1回0.5～1.5gを経内視鏡的に投与するか、1回1.5gを経口投与する。年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

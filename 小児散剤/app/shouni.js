@@ -24,10 +24,27 @@
       .finally(() => { S.loading = false; if (root && root.isConnected) draw(); });
   }
 
-  const prodUnit = (st) => (st && st.unit === 'mg_per_g' ? 'g' : st && st.unit === 'mg_per_mL' ? 'mL' : null);
-  const strengthText = (st) => (!st || st.value == null ? '濃度の登録なし' : st.unit === 'mg_per_g' ? `1g中 ${st.value}mg` : st.unit === 'mg_per_mL' ? `1mL中 ${st.value}mg` : `${st.value} ${st.unit}`);
+  const prodUnit = (st) => { const s = C.splitStrength(st); return s ? s.pu : null; };
+  const strengthText = (st) => { if (!st || st.value == null) return '濃度の登録なし'; const s = C.splitStrength(st); return s ? `1${s.pu}中 ${numx(s.v)}${s.cu}` : `${st.value} ${st.unit}`; };
   const num = (x) => { if (x == null || !Number.isFinite(x)) return '—'; const t = x.toFixed(2).replace(/\.?0+$/, ''); return t; };
   const rng = (r, f) => (r ? (Math.abs(r.min - r.max) < 1e-9 ? f(r.min) : `${f(r.min)}〜${f(r.max)}`) : null);
+  /** 量の範囲 r（単位 U）を、製剤量の文字（pr）と成分量の文字（cp）にする。出せないほうは null。
+   *  滴・包・濃度のない g などは製剤量だけ、濃度の登録がない薬の mg は成分量だけになる。 */
+  // 製剤量の数字：g・mL は小数第2位まで「0.60」とそろえる（はかる量）。滴・包などは「7」のまま
+  const pfmt = (u) => (u === 'g' || u === 'mL' ? (x) => C.fmt(x, 2) : num);
+  function both(r, U, st) {
+    if (!r) return { pr: null, cp: null };
+    const a = C.pair(r.min, U, st), b = C.pair(r.max, U, st);
+    return {
+      pr: a.prod && b.prod ? `${rng({ min: a.prod.value, max: b.prod.value }, pfmt(a.prod.unit))} ${a.prod.unit}` : null,
+      cp: a.comp && b.comp ? `${rng({ min: a.comp.value, max: b.comp.value }, num)} ${a.comp.unit}` : null,
+    };
+  }
+  const oneAmt = (x, U, st) => both({ min: x, max: x }, U, st);
+  /** 判定の行などに出す量：「成分 120mg（製剤 0.6g）」。片方しか出せないときはそれだけ */
+  const amtText = (x, U, st) => { const a = oneAmt(x, U, st); return a.cp && a.pr ? `成分 ${a.cp}（製剤 ${a.pr}）` : a.cp ? `成分 ${a.cp}` : a.pr ? `製剤 ${a.pr}` : '—'; };
+  // 用量の単位（/kg を除く）。書いていなければ mg（抽出仕様）
+  const unitOf = (x) => (x && x.unit ? String(x.unit).replace(/\/(kg|m2)$/, '') : 'mg');
   const ymd = (s) => (s ? String(s).replace(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/, (_, y, m, d) => `${y}年${+m}月${d ? +d + '日' : ''}`) : '—');
 
   function inputs() {
@@ -71,10 +88,10 @@
     const per = (p) => (p === 'day' ? '1日' : p === 'dose' ? '1回' : '');
     if (d.bands) return '<table class="sht"><thead><tr><th>区分</th><th>量</th></tr></thead><tbody>' + d.bands.map((b) => {
       const k = b.age ? 'age' : b.weight ? 'weight' : 'bsa', r = b[k] || {};
-      return `<tr><td>${esc(bandLabel(r, k))}</td><td>${per(b.per)} ${numx(b.min)}${b.max !== b.min ? '〜' + numx(b.max) : ''} ${esc(b.unit || '')}（${esc(b.basis || '')}）</td></tr>`;
+      return `<tr><td>${esc(bandLabel(r, k))}</td><td>${per(b.per)} ${numx(b.min)}${b.max !== b.min ? '〜' + numx(b.max) : ''} ${esc(unitOf(b))}（${esc(b.basis || '')}）</td></tr>`;
     }).join('') + '</tbody></table>';
-    if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `<p class="sho">${per(d.per)} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} mg/kg（${esc(d.basis || '')}）</p>`;
-    if (e.dose_type === 'fixed') return `<p class="sho">${per(d.per)} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(d.unit || 'mg')}（${esc(d.basis || '')}）</p>`;
+    if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `<p class="sho">${per(d.per) || (e.dose_type === 'mg_per_kg_day' ? '1日' : '1回')} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(unitOf(d))}/kg（${esc(d.basis || '')}）</p>`;
+    if (e.dose_type === 'fixed') return `<p class="sho">${per(d.per)} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(unitOf(d))}（${esc(d.basis || '')}）</p>`;
     return '';
   }
   // 添付文書の数値はそのまま出す（0.025 を 0.03 に丸めない）。計算結果は num（小数第2位まで）。
@@ -84,59 +101,76 @@
   /** 添付文書の用量そのもの（入力に当てはまる区分だけ） */
   function doseRule(e, res) {
     const d = e.dose || {};
-    if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `${e.dose_type === 'mg_per_kg_day' ? '1日' : '1回'} ${rng(d, numx)} mg/kg${d.basis === '製剤量' ? '（製剤量）' : ''}`;
-    if (e.dose_type === 'fixed') return `${perJa(d.per)} ${rng(d, numx)} ${d.unit || 'mg'}${d.basis === '製剤量' ? '（製剤量）' : ''}`;
-    if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; return `${bandLabel(b[k], k)}：${perJa(b.per)} ${rng(b, numx)} ${b.unit || 'mg'}${b.basis === '製剤量' ? '（製剤量）' : ''}`; }
+    if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `${e.dose_type === 'mg_per_kg_day' ? '1日' : '1回'} ${rng(d, numx)} ${unitOf(d)}/kg${d.basis === '製剤量' ? '（製剤量）' : ''}`;
+    if (e.dose_type === 'fixed') return `${perJa(d.per)} ${rng(d, numx)} ${unitOf(d)}${d.basis === '製剤量' ? '（製剤量）' : ''}`;
+    if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; return `${bandLabel(b[k], k)}：${perJa(b.per)} ${rng(b, numx)} ${unitOf(b)}${b.basis === '製剤量' ? '（製剤量）' : ''}`; }
     return '';
   }
-  /** 監査用の計算式（表示している数値と同じ計算をたどる） */
+  /** 監査用の計算式（表示している数値と同じ計算をたどる）。
+   *  添付文書の単位（u）で書き、濃度があれば製剤量と成分量のあいだを1回だけ換算して見せる。 */
   function formula(e, res, st, w) {
-    const d = e.dose || {}, dv = e.divisions || {};
-    const hasSt = st && st.value && (st.unit === 'mg_per_g' || st.unit === 'mg_per_mL');
-    const u = st && st.unit === 'mg_per_mL' ? 'mL' : 'g';
-    const prod = (r) => rng({ min: r.min / st.value, max: r.max / st.value }, (x) => C.fmt(x, 2));
-    const basisOk = (x) => !x || x === '成分量';
+    const d = e.dose || {}, dv = e.divisions || {}, U = res.unit || 'mg';
+    const src = res.band || d, u = unitOf(src);
+    const inU = (r) => { if (!r) return null; const a = C.convert(r.min, U, u, st), b = C.convert(r.max, U, u, st); return a == null || b == null ? null : { min: a, max: b }; };
+    const fu = (r, unit) => `${rng(r, C.isComp(unit) ? num : pfmt(unit))}${unit}`;
     let per = null, head = '';
-    if ((e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') && basisOk(d.basis)) {
-      per = e.dose_type === 'mg_per_kg_day' ? 'day' : 'dose';
-      head = `${num(w)}kg × ${rng(d, numx)}mg/kg = ${rng(per === 'day' ? res.perDay : res.perDose, num)}mg/${per === 'day' ? '日' : '回'}`;
-    } else if (e.dose_type === 'fixed' && basisOk(d.basis) && (!d.unit || d.unit === 'mg')) {
-      per = d.per; head = `${perJa(per)} ${rng(per === 'day' ? res.perDay : res.perDose, num)}mg`;
-    } else if (res.band && basisOk(res.band.basis) && (!res.band.unit || res.band.unit === 'mg')) {
-      per = res.band.per; head = `表の区分の${perJa(per)} ${rng(per === 'day' ? res.perDay : res.perDose, num)}mg`;
-    }
+    const kg = e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose';
+    if (kg) per = e.dose_type === 'mg_per_kg_day' ? 'day' : 'dose';
+    else if (e.dose_type === 'fixed') per = d.per;
+    else if (res.band) per = res.band.per;
     const r1 = per === 'day' ? res.perDay : per === 'dose' ? res.perDose : null;
-    if (!r1) return '';
-    let f = head + (hasSt ? ` ÷ ${numx(st.value)}mg/${u} = ${prod(r1)}${u}/${per === 'day' ? '日' : '回'}` : '');
+    const a1 = inU(r1);
+    if (!a1) return '';
+    const pj = (pp) => (pp === 'day' ? '日' : '回');
+    if (kg) head = `${num(w)}kg × ${rng(d, numx)}${u}/kg = ${fu(a1, u)}/${pj(per)}`;
+    else if (e.dose_type === 'fixed') head = `${perJa(per)} ${fu(a1, u)}`;
+    else head = `表の区分の${perJa(per)} ${fu(a1, u)}`;
+    // 濃度での換算（成分量 → 製剤量、または製剤量 → 成分量）
+    const s = C.splitStrength(st);
+    let show = (r) => { const x = inU(r); return x ? fu(x, u) : null; };
+    let f = head;
+    if (s && s.v) {
+      const toP = (r) => { const a = C.convert(r.min, U, s.pu, st), b = C.convert(r.max, U, s.pu, st); return a == null || b == null ? null : { min: a, max: b }; };
+      const toC = (r) => { const a = C.convert(r.min, U, s.cu, st), b = C.convert(r.max, U, s.cu, st); return a == null || b == null ? null : { min: a, max: b }; };
+      if (C.isComp(u) && toP(r1)) {
+        f += `${u !== s.cu ? ` = ${fu(toC(r1), s.cu)}` : ''} ÷ ${numx(s.v)}${s.cu}/${s.pu} = ${fu(toP(r1), s.pu)}/${pj(per)}`;
+        show = (r) => { const x = toP(r); return x ? fu(x, s.pu) : null; };
+      } else if (u === s.pu && toC(r1)) {
+        f += ` × ${numx(s.v)}${s.cu}/${s.pu} = ${fu(toC(r1), s.cu)}/${pj(per)}`;
+      }
+    }
     const r2 = per === 'day' ? res.perDose : res.perDay;
     const dt = divText(dv);
-    if (r2 && dt) f += ` → ${per === 'day' ? '÷' : '×'} ${dt}回 = ${hasSt ? prod(r2) + u : rng(r2, num) + 'mg'}/${per === 'day' ? '回' : '日'}`;
+    if (r2 && dt && show(r2)) f += ` → ${per === 'day' ? '÷' : '×'} ${dt}回 = ${show(r2)}/${per === 'day' ? '回' : '日'}`;
     return f;
   }
   /** 現場向けの結果（製剤量のカード・要点のタイル・計算式） */
-  function practical(e, res, st, inp) {
-    const dv = e.divisions || {};
+  function practical(e, res, st, inp, opt) {
+    const ref = !!(opt && opt.reference); // 成人量（参考）：全量（日数分）は出さない
+    const dv = e.divisions || {}, U = res.unit || 'mg';
     const card = (lab, r, sub) => {
       if (!r) return `<div class="shcd none"><span class="shcl">${lab}</span><b class="shcv">—</b><span class="shcs">添付文書の記載からは出せません${lab === '1回量' ? '（分割回数の記載がないなど）' : ''}</span></div>`;
-      const pr = { min: C.toProduct(r.min, st), max: C.toProduct(r.max, st) };
-      const ok = pr.min && pr.max;
-      const big = ok ? `${rng({ min: pr.min.value, max: pr.max.value }, (x) => C.fmt(x, 2))} ${pr.min.unit}` : `${rng(r, num)} mg`;
-      return `<div class="shcd${sub ? ' sub' : ''}"><span class="shcl">${lab}${ok ? '（製剤）' : ''}</span><b class="shcv">${big}</b><span class="shcs">${ok ? `成分 ${rng(r, num)} mg` : '製剤の濃度の登録なし（成分量）'}</span></div>`;
+      const x = both(r, U, st);
+      const small = x.pr && x.cp ? `成分 ${x.cp}` : x.pr ? '添付文書の単位のまま（成分量には直していません）' : '製剤の濃度の登録なし（成分量）';
+      return `<div class="shcd${sub ? ' sub' : ''}"><span class="shcl">${lab}${x.pr ? '（製剤）' : ''}</span><b class="shcv">${x.pr || x.cp || '—'}</b><span class="shcs">${small}</span></div>`;
     };
     const days = intOrBlank(S.d);
     const dOk = days != null && Number.isInteger(days) && days >= 1 && days <= 365;
     // 包数＝日数×1日の回数。回数は処方の「1日○回」、なければ添付文書の回数が1つに決まるときだけ。
     const rt = intOrBlank(S.rxt);
     const times = rt != null && Number.isInteger(rt) && rt >= 1 && rt <= 12 ? rt : dv.min && dv.min === dv.max ? dv.min : null;
-    const tot = dOk && res.perDay ? card(`全量 ${days}日分${times ? `・${days * times}包` : ''}`, { min: res.perDay.min * days, max: res.perDay.max * days }, true) : '';
+    // 「○包」は散剤（g）のときだけ。液剤・滴・包の量は「○回分」
+    const packs = / g$/.test(both(res.perDay, U, st).pr || '') ? '包' : '回分';
+    const tot = !ref && dOk && res.perDay ? card(`全量 ${days}日分${times ? `・${days * times}${packs}` : ''}`, { min: res.perDay.min * days, max: res.perDay.max * days }, true) : '';
     let h = `<div class="shcds">${card('1回量', res.perDose)}${card('1日量', res.perDay)}${tot}</div>`;
     const tile = (lab, val, sub, wide) => `<div class="shti${wide ? ' wide' : ''}"><span class="shtl">${lab}</span><b>${esc(val)}</b>${sub ? `<span class="shts">${esc(sub)}</span>` : ''}</div>`;
     const tiles = [];
     const rule = doseRule(e, res);
     if (rule) tiles.push(tile('用量（添付文書）', rule));
-    if (res.perDose) tiles.push(tile('1回の成分量', `${rng(res.perDose, num)} mg/回`));
-    else if (res.perDay) tiles.push(tile('1日の成分量', `${rng(res.perDay, num)} mg/日`));
-    if ((res.caps || []).length) tiles.push(tile('上限（添付文書）', res.caps.map((c) => (/\/kg/.test(c.label) ? `${c.label}（＝${num(c.mg)}mg）` : c.label)).join('、')));
+    const cd = both(res.perDose, U, st).cp, cy = both(res.perDay, U, st).cp;
+    if (res.perDose && cd) tiles.push(tile('1回の成分量', `${cd}/回`));
+    else if (res.perDay && cy) tiles.push(tile('1日の成分量', `${cy}/日`));
+    if ((res.caps || []).length) tiles.push(tile('上限（添付文書）', res.caps.map((c) => (/\/kg/.test(c.label) ? `${c.label}（＝${num(c.mg)}${U}）` : c.label)).join('、')));
     const dt = divText(dv);
     if (dt || dv.text) tiles.push(tile('投与', dt ? `1日${dt}回` : '回数の記載なし', dv.text ? `原文：${dv.text}` : ''));
     const f = formula(e, res, st, inp.w);
@@ -213,12 +247,13 @@
     const ok = (x) => x.res && x.res.status === 'ok';
     const compact = new Set(parts.filter((x) => isTable(x.e) && ok(x) && parts.some((y) => y !== x && !isTable(y.e) && ok(y) && (y.e.dose_stage || '') === (x.e.dose_stage || ''))));
     const st = p.strength;
-    const prodTxt = (r) => { if (!r) return '—'; const a = C.toProduct(r.min, st), b = C.toProduct(r.max, st); return a && b ? `${rng({ min: a.value, max: b.value }, (v) => C.fmt(v, 2))} ${a.unit}` : `${rng(r, num)} mg`; };
+    const prodTxt = (r, U) => { if (!r) return '—'; const x = both(r, U, st); return x.pr || x.cp || '—'; };
+    const compTxt = (r, U) => (r ? both(r, U, st).cp : null);
     const alt = (x) => {
       const r = x.res, cap = tableCaption(x.e);
       const rx = inp.noJudge || S.rxv === '' ? '' : (() => { const j = C.judgeRx(r, { value: Number(S.rxv), unit: S.rxu || null, per: S.rxp || null, times: intOrBlank(S.rxt), days: intOrBlank(S.d) }, st, x.e).main; return j && ['in', 'below', 'above'].includes(j.status) ? `<span class="shts">処方の${S.rxp === 'day' ? '1日量' : '1回量'}は、この表の量と比べて：${esc(j.status === 'in' && !j.single ? '表の量の範囲内' : j.text.replace('添付文書の通常量', '表の量'))}</span>` : ''; })();
       return `<div class="shalt"><span class="shtl">照らし合わせ：${esc([x.e.dose_stage, `添付文書の${typeName(x.e)}`].filter(Boolean).join('　'))}${r.band ? `（${esc(bandLabel(r.band[r.band.age ? 'age' : r.band.weight ? 'weight' : 'bsa'], r.band.age ? 'age' : r.band.weight ? 'weight' : 'bsa'))}）` : ''}</span>` +
-        `<b>1回 ${prodTxt(r.perDose)}　1日 ${prodTxt(r.perDay)}</b><span class="shts">成分 1回 ${rng(r.perDose, num) || '—'} mg・1日 ${rng(r.perDay, num) || '—'} mg${cap ? `　原文：${esc(cap)}` : ''}</span>${rx}</div>`;
+        `<b>1回 ${prodTxt(r.perDose, r.unit)}　1日 ${prodTxt(r.perDay, r.unit)}</b><span class="shts">${both(r.perDose || r.perDay, r.unit, st).pr && (compTxt(r.perDose, r.unit) || compTxt(r.perDay, r.unit)) ? `成分 1回 ${compTxt(r.perDose, r.unit) || '—'}・1日 ${compTxt(r.perDay, r.unit) || '—'}` : ''}${cap ? `　原文：${esc(cap)}` : ''}</span>${rx}</div>`;
     };
     let h = shared.join('');
     const placed = new Set();
@@ -238,23 +273,21 @@
     if (S.rxv === '') return '';
     const v = Number(S.rxv);
     const x = C.judgeRx(res, { value: Number.isFinite(v) ? v : S.rxv, unit: S.rxu || null, per: S.rxp || null, times: intOrBlank(S.rxt), days: intOrBlank(S.d) }, st, e);
-    const j = x.main;
+    const j = x.main, U = res.unit || 'mg'; // 判定の量（r.mg）は res.unit の単位
     let h = x.errors.filter((t) => !t.startsWith('日数')).map((t) => `<div class="shw x">${esc(t)}</div>`).join(''); // 日数の誤りは上にまとめて出す
     if (!j) return h;
     const perName = (p) => (p === 'day' ? '1日量' : '1回量');
     const one = (r, label) => {
       const over = r.capOver && r.capOver.length;
       const cl = over ? 'ng' : r.status === 'in' ? 'ok' : 'dv';
-      const pr = C.toProduct(r.mg, st);
       const cap = r.capOver && r.capOver.length ? `<div class="shw x">添付文書の上限（${r.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '';
-      return `<div class="shj ${cl}">${label}：成分 ${num(r.mg)}mg${pr ? `（製剤 ${C.fmt(pr.value, 2)}${pr.unit}）` : ''}　<b>${esc(r.text)}</b></div>${cap}`;
+      return `<div class="shj ${cl}">${label}：${esc(amtText(r.mg, U, st))}　<b>${esc(r.text)}</b></div>${cap}`;
     };
     // 範囲が出せないときも、添付文書の上限（1日○mg など）を超えていないかは見る
     const unable = (r, label) => {
       if (r.mg == null) return `<div class="shj nj">${esc(r.text)}</div>`;
-      const pr = C.toProduct(r.mg, st);
       const over = r.capOver && r.capOver.length;
-      return `<div class="shj ${over ? 'ng' : 'nj'}">${label}：成分 ${num(r.mg)}mg${pr ? `（製剤 ${C.fmt(pr.value, 2)}${pr.unit}）` : ''}　${esc(r.text)}</div>` +
+      return `<div class="shj ${over ? 'ng' : 'nj'}">${label}：${esc(amtText(r.mg, U, st))}　${esc(r.text)}</div>` +
         (over ? `<div class="shw x">添付文書の上限（${r.capOver.map((c) => esc(c.label)).join('、')}）を超えます。</div>` : '');
     };
     if (['in', 'below', 'above'].includes(j.status)) {
@@ -262,8 +295,34 @@
       if (x.other) h += ['in', 'below', 'above'].includes(x.other.status) ? one(x.other, `${perName(x.other.per)}に直すと（1日${x.other.times}回）`) : unable(x.other, `${perName(x.other.per)}に直すと（1日${x.other.times}回）`);
     } else h += j.status === 'unable' ? unable(j, `処方の${perName(S.rxp)}`) : `<div class="shj nj">${esc(j.text)}</div>`;
     if (x.timesNote) h += `<div class="shw w">${esc(x.timesNote.text)}</div>`;
-    if (x.total) { const pr = C.toProduct(x.total.mg, st); h += `<p class="shtot">処方の${x.total.days}日分の総量：成分 ${num(x.total.mg)}mg${pr ? ` ＝ 製剤 <b>${C.fmt(pr.value, 2)}${pr.unit}</b>` : ''}</p>`; }
+    if (x.total) { const a = oneAmt(x.total.mg, U, st); h += `<p class="shtot">処方の${x.total.days}日分の総量：${a.cp ? `成分 ${esc(a.cp)}` : ''}${a.cp && a.pr ? ' ＝ ' : ''}${a.pr ? `製剤 <b>${esc(a.pr)}</b>` : ''}</p>`; }
     return h;
+  }
+
+  /* ---------- 小児用量の記載がない薬：成人量（参考） ---------- */
+  // 2026-12 ユーザーの指示「成人量も載せる」。小児の量には直さない（第10章）。処方量の判定もしない。
+  const noPeds = (p) => p.entries.length > 0 && p.entries.every((e) => e.dose_type === 'none' || !e.dose);
+  function adultHtml(p, inp) {
+    const st = p.strength, ar = p.adult_reference;
+    let h = '<div class="shnone"><b>小児用量の記載なし</b><span>添付文書に小児の用量は書かれていません。</span></div>';
+    if (!Array.isArray(ar)) return h;
+    h += '<section class="shadult"><h4 class="shadh">成人量（参考）<small>小児の量ではありません。小児の量に直していません。</small></h4>';
+    if (S.rxv !== '') h += '<div class="shw i">処方量の判定はしません（小児用量の記載がないため。成人量とも比べません）。</div>';
+    if (!ar.length) h += '<p class="shna">成人量も、添付文書に数値の記載がありません（下の根拠を見てください）。</p>';
+    for (const e of ar) {
+      const res = C.calcEntry(e, st, null, null, { reference: true });
+      const iname = (e.indication && e.indication.name) || '';
+      const stage = e.dose_stage ? `<span class="shst">${esc(e.dose_stage)}</span>` : '';
+      // 「成人」以外の対象（「対象の記載なし（成人量として扱う）」など）は、そのまま見せる
+      const tg = (e.age_weight_conditions || []).map((c) => c.label || c.text || '').filter((t) => t && t !== '成人').map((t) => `<div class="shw i">対象：${esc(t)}</div>`).join('');
+      const warns = res.warnings.filter((w) => w.kind !== 'contra').map((w) => `<div class="shw ${WARN_CLASS[w.kind] || 'w'}">${esc(w.text)}</div>`).join('');
+      let body;
+      if (res.status === 'ok') body = practical(e, res, st, inp, { reference: true });
+      else if (res.status === 'ref_only') body = (doseOriginal(e) || `<p class="sho">${esc(doseRule(e, {}))}</p>`) + '<p class="shmut">体重・年齢あたりの成人量のため、子どもの体重・年齢では計算していません。</p>';
+      else body = res.errors.map((t) => `<div class="shw x">${esc(t)}</div>`).join('') || doseOriginal(e);
+      h += `<article class="she adult"><h4>${esc(iname)}${stage}<small>成人量</small></h4>${tg}${warns}${body}${notesHtml(res.notes)}${srcHtml(p, [e])}</article>`;
+    }
+    return h + '</section>';
   }
 
   /* ---------- 画面 ---------- */
@@ -288,6 +347,12 @@
     const dn = intOrBlank(S.d);
     const derr = dn != null && !(Number.isInteger(dn) && dn >= 1 && dn <= 365) ? ['日数は1〜365の整数で入れてください。'] : [];
     h += inp.err.concat(derr).map((t) => `<div class="shw x">${esc(t)}</div>`).join('');
+    // 小児用量の記載がない薬：投与しない条件を出してから、「小児用量の記載なし」と成人量（参考）
+    if (noPeds(p) && Array.isArray(p.adult_reference)) {
+      const contra = uniq(p.entries.concat(p.adult_reference).flatMap((e) => e.contraindications_peds || []));
+      h += contra.map((c) => `<div class="shw x">投与しない条件：${esc(c)}</div>`).join('');
+      return h + adultHtml(p, inp) + `<details class="shhid"><summary>小児の欄の根拠（添付文書）</summary>${p.entries.map((e) => entryHtml(p, e, inp)).join('')}</details>`;
+    }
     // 効能ごとにまとめる
     const groups = [];
     for (const e of p.entries) {
@@ -334,9 +399,21 @@
 
   function unitOptions() {
     const p = S.data && S.data.products.find((x) => x.yj_code === S.yj);
-    const pu = p ? prodUnit(p.strength) : null;
-    const opts = [['', '単位を選ぶ'], ['mg', 'mg（成分量）']];
-    if (pu) opts.push([pu, `${pu}（製剤量）`]);
+    // その薬の用量で判定できる単位だけを出す（mg・μg・mEq＝成分量、g・mL・滴・包＝製剤量）。
+    // 用量が mg に直せる薬は mg と製剤の単位。滴・包・mEq・濃度のない g などは、その単位（と濃度で換算できる製剤の単位）。
+    const st = p ? p.strength : null, s = C.splitStrength(st);
+    const us = [];
+    const add = (u) => { if (u && !us.includes(u)) us.push(u); };
+    for (const e of p ? p.entries : []) {
+      if (e.dose_type === 'none' || !e.dose) continue;
+      for (const x of e.dose.bands || [e.dose]) {
+        const u = unitOf(x);
+        if (C.convert(1, u, 'mg', st) != null) { add('mg'); if (u === 'μg') add('μg'); if (s) add(s.pu); }
+        else { add(u); if (s && C.convert(1, s.pu, u, st) != null) add(s.pu); }
+      }
+    }
+    if (!us.length) { add('mg'); if (s) add(s.pu); }
+    const opts = [['', '単位を選ぶ']].concat(us.map((u) => [u, `${u}（${C.isComp(u) ? '成分量' : '製剤量'}）`]));
     if (S.rxu && !opts.some((o) => o[0] === S.rxu)) S.rxu = '';
     return opts.map(([v, l]) => `<option value="${v}"${S.rxu === v ? ' selected' : ''}>${l}</option>`).join('');
   }

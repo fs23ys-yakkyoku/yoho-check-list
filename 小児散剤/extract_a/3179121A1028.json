@@ -35,6 +35,58 @@
   "unclear": [
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
     "用法及び用量は成人（1日1～2g、製剤量）のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用量は製剤量（g）の記載のため basis を「製剤量」にした（配合剤）。分割回数の記載はないため divisions はすべて null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦など）",
+        "original_text": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給 ／ （消耗性疾患、妊産婦、授乳婦など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1,
+        "max": 2,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": null
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日1～2gを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。ビタミンA、D過剰症を起こしやすい。",
+      "source_quotes": [
+        "通常成人1日1～2gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

@@ -36,6 +36,59 @@
     "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
     "「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "「小児等」の項はXMLにない。",
-    "含量は組成が「1g中…1g」（原末）のため、単位を mg にそろえて 1000 とした（g→mg の単位の書き換えのみ）。"
+    "含量は組成が「1g中…1g」（原末）のため、単位を mg にそろえて 1000 とした（g→mg の単位の書き換えのみ）。",
+    "adult_reference：成分量「1回0.1～0.6g」を mg に書き換えて 100～600mg とした（g→mg の単位の書き換えのみ）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ねむけ、倦怠感、血管拡張性及び脳圧亢進性頭痛（片頭痛、高血圧性頭痛、カフェイン禁断性頭痛など）",
+        "original_text": "ねむけ、倦怠感、血管拡張性及び脳圧亢進性頭痛（片頭痛、高血圧性頭痛、カフェイン禁断性頭痛など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 100,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "安息香酸ナトリウムカフェインとして、通常成人1回0.1～0.6gを1日2～3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "安息香酸ナトリウムカフェインとして、通常成人1回0.1～0.6gを1日2～3回経口投与する。",
+        "なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

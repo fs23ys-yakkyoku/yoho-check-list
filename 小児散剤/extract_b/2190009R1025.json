@@ -1,0 +1,100 @@
+{
+  "yj_code": "2190009R1025",
+  "product_name": "ケイキサレートドライシロップ76%",
+  "ingredient": "ポリスチレンスルホン酸ナトリウム",
+  "strength": {
+    "value": 764.5,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ （日局）ポリスチレンスルホン酸ナトリウム 764.5mgを含有"
+  },
+  "strength_basis": "ポリスチレンスルホン酸ナトリウムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "急性および慢性腎不全による高カリウム血症",
+        "original_text": "急性および慢性腎不全による高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1日量39.24g（ポリスチレンスルホン酸ナトリウムとして1日量30g）を2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。症状に応じて適宜増減。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性および慢性腎不全による高カリウム血症",
+        "original_text": "急性および慢性腎不全による高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30000,
+        "max": 30000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日量39.24g（ポリスチレンスルホン酸ナトリウムとして1日量30g）を2～3回に分け"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1日量39.24g（ポリスチレンスルホン酸ナトリウムとして1日量30g）を2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。症状に応じて適宜増減。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ケイキサレートドライシロップ７６％/480306_2190009R1025_1_06.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。",
+    "成人量（参考）は製剤量（39.24g）と成分量（ポリスチレンスルホン酸ナトリウムとして30g）の併記のため、成分量を mg に直して 30000mg とした。"
+  ]
+}

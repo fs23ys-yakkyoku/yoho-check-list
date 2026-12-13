@@ -35,6 +35,59 @@
   "unclear": [
     "配合剤のため含量（strength）を1つの値に決められない。また組成は1包（50g）中の量で書かれている。value は null にし、組成（有効成分）を source_text に書いた。",
     "用法及び用量は成人（1回1包、1日3回）のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「なお、年齢・症状に応じて適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢・症状に応じて適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用量は「1回量として1包（50g）」と包と g が併記されているため、製剤量・unit「g」で 50 を入れた（配合剤）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "肝性脳症を伴う慢性肝不全患者の栄養状態の改善",
+        "original_text": "肝性脳症を伴う慢性肝不全患者の栄養状態の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 50,
+        "max": 50,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "約180mLの水又は温湯に溶かし（約200kcal/200mL）1日3回食事と共に経口摂取する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1回量として1包（50g）を約180mLの水又は温湯に溶かし（約200kcal/200mL）1日3回食事と共に経口摂取する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回量として1包（50g）を約180mLの水又は温湯に溶かし（約200kcal/200mL）1日3回食事と共に経口摂取する。 ／ なお、年齢・症状に応じて適宜増減する。",
+        "本剤の1日量（150g）で補充される蛋白質量は40.5g、総カロリーは639kcalである。残りの必要量については食事より摂取すること。"
+      ]
+    }
   ]
 }

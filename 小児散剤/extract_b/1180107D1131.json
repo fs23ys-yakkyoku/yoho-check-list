@@ -46,6 +46,61 @@
       ]
     }
   ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "感冒もしくは上気道炎に伴う症状の改善及び緩和",
+        "original_text": "感冒もしくは上気道炎に伴う下記症状の改善及び緩和 鼻汁、鼻閉、咽・喉頭痛、頭痛、関節痛、筋肉痛、発熱"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 4,
+        "max": 4,
+        "text": "1日4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には1回1gを1日4回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [
+        "2歳未満の乳幼児（禁忌）",
+        "2歳未満の乳幼児：投与しないこと。外国で、2歳未満の乳幼児へのプロメタジン製剤の投与により致死的な呼吸抑制が起こったとの報告がある。",
+        "2歳以上15歳未満の幼児、小児（水痘、インフルエンザの患者）：投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。"
+      ],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "2歳以上15歳未満の幼児、小児（水痘、インフルエンザの患者を除く）：治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。水痘、インフルエンザの患者は米国でサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある。（成人量は製剤量（g）で書かれている。配合剤のため成分量には直さない。）",
+      "source_quotes": [
+        "通常、成人には1回1gを1日4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
   "source": {
     "xml_file": "特殊条件/input/pmda_xml/ＰＬ配合顆粒/343018_1180107D1131_2_09.xml",
     "revision": "2026-08"

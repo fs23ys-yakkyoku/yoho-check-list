@@ -1,0 +1,118 @@
+{
+  "yj_code": "2339177B1038",
+  "product_name": "S・M配合散",
+  "ingredient": "タカヂアスターゼ、メタケイ酸アルミン酸マグネシウム、炭酸水素ナトリウム、沈降炭酸カルシウム、カンゾウ末、オウレン末、ケイヒ末、ショウキョウ末、チョウジ末、ウイキョウ末、サンショウ末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "成人1回服用量（1.3g）中に次の成分を含有 タカヂアスターゼ 100mg メタケイ酸アルミン酸マグネシウム（日局） 400mg 炭酸水素ナトリウム（日局） 300mg 沈降炭酸カルシウム（日局） 200mg カンゾウ（甘草）末（日局） 118mg オウレン（黄連）末（日局） 50mg ケイヒ（桂皮）末（日局） 74.5mg ショウキョウ（生姜）末（日局） 24.5mg チョウジ（丁子）末（日局） 10mg ウイキョウ（茴香）末（日局） 20mg サンショウ（山椒）末（日局） 1mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "7～14歳"
+            },
+            "per": "dose",
+            "min": 0.65,
+            "max": 0.65,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4～6歳"
+            },
+            "per": "dose",
+            "min": 0.43333333333333335,
+            "max": 0.43333333333333335,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "2～3歳"
+            },
+            "per": "dose",
+            "min": 0.21666666666666667,
+            "max": 0.21666666666666667,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後水又は温湯で服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "7～14歳／4～6歳／2～3歳",
+          "text": "| 成人 ／ 7～14歳 ／ 4～6歳 ／ 2～3歳 | 約1.3g ／ 成人の^1/_2量 ／ 成人の^1/_3量 ／ 成人の^1/_6量 |"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "疾患、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。小児量は成人1回量（約1.3g）に対する比（7～14歳1/2、4～6歳1/3、2～3歳1/6）で書かれている。",
+      "source_quotes": [
+        "通常1回量として、下表の用量を1日3回食後水又は温湯で服用する。",
+        "| 成人 ／ 7～14歳 ／ 4～6歳 ／ 2～3歳 | 約1.3g ／ 成人の^1/_2量 ／ 成人の^1/_3量 ／ 成人の^1/_6量 |",
+        "なお、疾患、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/Ｓ・Ｍ配合散/530258_2339177B1038_4_02.xml",
+    "revision": "2023-03"
+  },
+  "unclear": [
+    "小児の1回量は「成人の1/2量」「成人の1/3量」「成人の1/6量」と比で書かれており、成人1回量「約1.3g」に比を掛けた量を入れた（丸めていない：1.3×1/2＝0.65g、1.3×1/3＝0.4333…g、1.3×1/6＝0.2166…g）。成人量は「約1.3g」と「約」がついている。",
+    "「7～14歳」は84か月以上180か月未満、「4～6歳」は48か月以上84か月未満、「2～3歳」は24か月以上48か月未満とした（label は原文のまま）。",
+    "2歳未満の量は書かれていない（投与しないとの記載もない）。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。組成は成人1回服用量（1.3g）中で書かれている。"
+  ]
+}

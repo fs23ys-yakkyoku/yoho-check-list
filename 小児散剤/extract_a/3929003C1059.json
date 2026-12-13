@@ -34,6 +34,58 @@
   },
   "unclear": [
     "組成は「1包中…2.0g」で、1包の製剤重量と1g中の量の記載がないため strength の value は null にした。",
-    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。"
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。",
+    "adult_reference：用量「1日6g」には「球形吸着炭として」などの記載がないため、製剤量とみなして basis を「製剤量」にした。組成は「1包中 球形吸着炭 2.0g」で1包の重さの記載がなく、成分量か製剤量かの確認が必要。用法及び用量に「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記の疾患における尿毒症症状の改善及び透析導入の遅延（慢性腎不全（進行性））",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 6,
+        "max": 6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割し、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1日6gを3回に分割し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。"
+      ]
+    }
   ]
 }

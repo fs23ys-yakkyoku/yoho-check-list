@@ -1,0 +1,100 @@
+{
+  "yj_code": "3253003D2031",
+  "product_name": "リーバクト配合顆粒",
+  "ingredient": "L-イソロイシン、L-ロイシン、L-バリン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "本剤1包（4.15g）中L-イソロイシン 952mg 本剤1包（4.15g）中L-ロイシン 1904mg 本剤1包（4.15g）中L-バリン 1144mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "非代償性肝硬変患者の低アルブミン血症の改善",
+        "original_text": "食事摂取量が十分にもかかわらず低アルブミン血症を呈する非代償性肝硬変患者の低アルブミン血症の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回1包を1日3回食後経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/リーバクト配合顆粒/111890_3253003D2031_2_06.xml",
+    "revision": "2024-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人に」のみ）。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。成人量は包で書かれているので unit を「包」にした（1包は4.15g）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "非代償性肝硬変患者の低アルブミン血症の改善",
+        "original_text": "食事摂取量が十分にもかかわらず低アルブミン血症を呈する非代償性肝硬変患者の低アルブミン血症の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "包",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1回1包を1日3回食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回1包を1日3回食後経口投与する。"
+      ]
+    }
+  ]
+}

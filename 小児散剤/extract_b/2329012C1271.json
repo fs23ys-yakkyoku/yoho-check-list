@@ -39,6 +39,57 @@
       ]
     }
   ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃粘膜病変の改善",
+        "original_text": "下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 急性胃炎、慢性胃炎の急性増悪期／胃潰瘍"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 150,
+        "max": 150,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回に分けて食後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人、細粒1.5g（テプレノンとして150mg）を1日3回に分けて食後に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。（成人量は製剤量（細粒1.5g）と成分量（テプレノンとして150mg）の併記のため成分量を書いた。）",
+      "source_quotes": [
+        "〈テプレノン細粒10%「トーワ」〉 通常成人、細粒1.5g（テプレノンとして150mg）を1日3回に分けて食後に経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
   "source": {
     "xml_file": "特殊条件/input/pmda_xml/テプレノン細粒１０％「トーワ」/480235_2329012C1271_1_11.xml",
     "revision": "2023-11"

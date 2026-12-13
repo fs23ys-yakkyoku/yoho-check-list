@@ -3,9 +3,9 @@
   "product_name": "ポリフル細粒83.3%",
   "ingredient": "ポリカルボフィルカルシウム",
   "strength": {
-    "value": null,
+    "value": 833,
     "unit": "mg_per_g",
-    "source_text": "1g中 ポリカルボフィルカルシウム 乾燥物として 833mg ／ 分包：1包（0.6g）中 ポリカルボフィルカルシウム 乾燥物として 500mg ／ 1包（1.2g）中 ポリカルボフィルカルシウム 乾燥物として 1000mg"
+    "source_text": "1g中 ／ ポリカルボフィルカルシウム 乾燥物として 833mg"
   },
   "strength_basis": "ポリカルボフィルカルシウム 乾燥物として（組成）／ポリカルボフィルカルシウムとして（用量）",
   "entries": [
@@ -36,6 +36,62 @@
   "unclear": [
     "用法及び用量は成人（ポリカルボフィルカルシウムとして1日量1.5～3.0g）のみで、小児用量の記載はないため dose_type は none にした。",
     "用量は「ポリカルボフィルカルシウムとして」、組成は「ポリカルボフィルカルシウム（乾燥物として）833mg」で、基準の書き方が同じではないため含量の value は null にした（同じ基準とみなしてよいか確認が必要）。",
-    "1つのXMLに錠500mgと細粒83.3%が入っている。細粒の記載を使った。"
+    "1つのXMLに錠500mgと細粒83.3%が入っている。細粒の記載を使った。",
+    "adult_reference：成分量（ポリカルボフィルカルシウムとして1日量1.5～3.0g）を mg に書き換えて 1500～3000mg とした（g→mg の単位の書き換えのみ）。用法及び用量に関連する注意に細粒の製剤量「1日投与量 1.8～3.6g」の表があるが、用法及び用量の成分量を使った（source_quotes に残した）。含量（strength）の value が null のため、成分量から製剤量は計算できない。",
+    "adult_reference：「下痢状態の場合には1日1.5gから投与を開始することが望ましい」は開始量の目安として source_quotes に残し、別の entry にはしていない。用法及び用量に「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "過敏性腸症候群における便通異常（下痢、便秘）及び消化器症状",
+        "original_text": "過敏性腸症候群における便通異常（下痢、便秘）及び消化器症状"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1500,
+        "max": 3000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて、食後に水とともに経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはポリカルボフィルカルシウムとして1日量1.5～3.0gを3回に分けて、食後に水とともに経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。適用上の注意：服用後に途中でつかえた場合に膨張して喉や食道を閉塞する可能性があるので、十分量（コップ1杯程度）の水とともに服用させること。",
+      "source_quotes": [
+        "通常、成人にはポリカルボフィルカルシウムとして1日量1.5～3.0gを3回に分けて、食後に水とともに経口投与する。",
+        "| 細粒 | 1.8～3.6g |",
+        "下痢状態では1日1.5gでも効果が得られているので、下痢状態の場合には1日1.5gから投与を開始することが望ましい。",
+        "症状の改善が認められない場合、長期にわたって漫然と使用しないこと。（通常2週間）"
+      ]
+    }
   ]
 }
