@@ -507,8 +507,11 @@ function drawCands(){
 /* ================= 操作 ================= */
 let tmr=0;
 $("#rx").addEventListener("input",e=>{S.text=e.target.value;clearTimeout(tmr);tmr=setTimeout(render,180)});
-document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{S.text=EX[b.dataset.ex];$("#rx").value=S.text;S.ind={};S.open={};if(b.dataset.ex==="b")S.cond.renal="30-45";render()}));
-$("#clr").addEventListener("click",()=>{S.text="";$("#rx").value="";S.ind={};S.open={};render();$("#rx").focus()});
+/* 貼り付け欄は中身に合わせて高さが伸びる（上限は画面の7割、超えたらスクロール） */
+const fitRx=()=>{const t=$("#rx");t.style.height="auto";t.style.height=t.scrollHeight+2+"px"};
+["input","change"].forEach(e=>$("#rx").addEventListener(e,fitRx));
+document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{S.text=EX[b.dataset.ex];$("#rx").value=S.text;fitRx();S.ind={};S.open={};if(b.dataset.ex==="b")S.cond.renal="30-45";render()}));
+$("#clr").addEventListener("click",()=>{S.text="";$("#rx").value="";fitRx();S.ind={};S.open={};render();$("#rx").focus()});
 const setMode=m=>{S.mode=m;$("#mRx").setAttribute("aria-pressed",m==="rx");$("#mLk").setAttribute("aria-pressed",m==="lk");$("#fRx").hidden=m!=="rx";$("#fLk").hidden=m!=="lk";render();(m==="rx"?$("#rx"):$("#q")).focus()};
 $("#mRx").addEventListener("click",()=>setMode("rx"));
 $("#mLk").addEventListener("click",()=>setMode("lk"));
