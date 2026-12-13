@@ -52,7 +52,13 @@ for (const c of exp.cases) {
   const name = `${c.yj} ${c.ind || ''} ${c.grp || ''} ${c.dt || ''} ${c.type} 体重${c.w}kg ${c.age}か月`.replace(/\s+/g, ' ');
   if (!d) { rec(c.yj, false, `${name}：データがない`); continue; }
   let ents = (d.entries || []).filter((e) => (c.type === 'none' ? e.dose_type === 'none' || !e.dose : e.dose_type === c.type));
-  if (c.ind) ents = ents.filter((e) => ((e.indication && e.indication.name) || '').includes(c.ind));
+  if (c.ind) {
+    const nm = (e) => (e.indication && e.indication.name) || '';
+    // 効能名がちょうど同じ entry があればそれを使う（「単純疱疹」と「…（単純疱疹）の発症抑制」を区別する）
+    ents = ents.some((e) => nm(e) === c.ind) ? ents.filter((e) => nm(e) === c.ind) : ents.filter((e) => nm(e).includes(c.ind));
+  }
+  // 同じ効能・同じ型で量だけが違う entry（例：通常量と「重症の場合」）は、dose の min で選ぶ
+  if (c.doseMin != null) ents = ents.filter((e) => e.dose && e.dose.min === c.doseMin);
   if (c.grp) ents = ents.filter((e) => label(e).includes(c.grp));
   if (c.dt) ents = ents.filter((e) => e.dose_stage === c.dt);
   if (!ents.length) { rec(c.yj, false, `${name}：当てはまる entry がない`); continue; }
