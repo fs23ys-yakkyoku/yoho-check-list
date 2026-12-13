@@ -1,0 +1,42 @@
+{
+  "yj_code": "2222001A1020",
+  "product_name": "「純生」ノスカピン",
+  "ingredient": "ノスカピン",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "本品1g中、日本薬局方 ノスカピン 1g を含有する。"
+  },
+  "strength_basis": "ノスカピンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児用量の記載なし",
+        "original_text": "下記疾患に伴う咳そう ／ 感冒、気管支喘息、喘息性（様）気管支炎、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、肺癌、肺化膿症、胸膜炎、上気道炎（咽喉頭炎、鼻カタル）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": null,
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等への投与」の項はPDFにない。",
+      "source_quotes": [
+        "ノスカピンとして、通常、成人1回10～30mgを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/270108_2222001A1020_8_01.pdf",
+    "revision": "2012-04"
+  },
+  "unclear": [
+    "この商品にはXMLがないため、ユーザーが送った添付文書PDF（270108_2222001A1020_8_01.pdf）だけを根拠にした。XMLではない。PDFの文字は pdftotext で読んだ。PDFは旧い記載様式で、項目名が新様式と違う（【用法・用量】など）。",
+    "改訂年月はPDFの「2012年4月 第1版 作成」による。",
+    "含量の value は、組成「1g中 ノスカピン 1g」を1gあたりの mg に直した値（1000mg/g）。",
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。原文の量は source_quotes に残した。",
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+  ]
+}
