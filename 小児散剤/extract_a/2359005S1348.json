@@ -1,0 +1,146 @@
+{
+  "yj_code": "2359005S1348",
+  "product_name": "ピコスルファートナトリウム内用液0.75%「イワキ」",
+  "ingredient": "ピコスルファートナトリウム水和物",
+  "strength": {
+    "value": 7.5,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 日局 ピコスルファートナトリウム水和物 7.5mg(0.75%)"
+  },
+  "strength_basis": "ピコスルファートナトリウム水和物として（組成の記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "各種便秘症",
+        "original_text": "各種便秘症"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 7,
+              "max_inclusive": false,
+              "label": "7ヵ月未満"
+            },
+            "per": "day",
+            "min": 1.0,
+            "max": 1.0,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 7,
+              "min_inclusive": true,
+              "max": 12,
+              "max_inclusive": false,
+              "label": "1才未満～7ヵ月"
+            },
+            "per": "day",
+            "min": 1.5,
+            "max": 1.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "3～1才"
+            },
+            "per": "day",
+            "min": 3.0,
+            "max": 3.0,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "6～4才"
+            },
+            "per": "day",
+            "min": 3.5,
+            "max": 3.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "14～7才"
+            },
+            "per": "day",
+            "min": 5.0,
+            "max": 5.0,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "通常1日1回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 180,
+          "max_inclusive": false,
+          "label": "14～7才／6～4才／3～1才／1才未満～7ヵ月／7ヵ月未満",
+          "text": "通常1日1回下記の量を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。表には成分量と併せて本剤の滴数（14～7才10滴、6～4才7滴、3～1才6滴、1才未満～7ヵ月3滴、7ヵ月未満2滴）が書かれている。用法及び用量に「本剤1mL（7.5mg）は本滴下型容器では約15滴（1滴は0.5mg）に相当する」とある。",
+      "source_quotes": [
+        "〈各種便秘症〉通常1日1回下記の量を経口投与する。（表）年齢｜成人｜14～7才｜6～4才｜3～1才｜1才未満～7ヵ月｜7ヵ月未満：ピコスルファートナトリウム水和物｜5.0～7.5mg｜5.0mg｜3.5mg｜3.0mg｜1.5mg｜1.0mg、ピコスルファートナトリウム内用液0.75％「イワキ」｜10～15 滴｜10滴｜7滴｜6滴｜3滴｜2滴 なお、年齢、症状により適宜増減する。",
+        "◎本剤1mL（ピコスルファートナトリウム水和物7.5㎎）は、本滴下型容器では約15滴（1滴は0.5㎎）に相当する。滴下する場合は容器の胴の部分をゆっくり押し、1滴ずつ滴下する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ピコスルファートナトリウム内用液０．７５％「イワキ」/130202_2359005S1348_1_03.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "小児量は成分量（mg）と滴数が併記されている。抽出仕様（併記なら成分量）に従い成分量（mg）を入れ、滴数は source_quotes と peds_notes に残した（滴で入れるかはユーザーの確認が必要）。",
+    "本剤の滴数と、1滴0.5mg・1mL約15滴の換算は一致しない箇所がある（例：6～4才 3.5mg に対し7滴）。換算はしていない。",
+    "年齢は大きい順に書かれている。「～」は2026-12-13のユーザー指示どおり、「14～7才」は84か月以上180か月未満、「6～4才」は48か月以上84か月未満、「3～1才」は12か月以上48か月未満とした。「1才未満～7ヵ月」は7か月以上12か月未満、「7ヵ月未満」は7か月未満（label は原文）。",
+    "「なお、年齢、症状により適宜増減する」は〈各種便秘症〉の表（成人・小児）に続く記載のため adjust に入れた。",
+    "成人用量しかない効能（術後排便補助、造影剤投与後の排便促進、手術前・大腸検査前処置における腸管内容物の排除）は書いていない。",
+    "1回量・1日量の上限の記載はない。"
+  ]
+}
