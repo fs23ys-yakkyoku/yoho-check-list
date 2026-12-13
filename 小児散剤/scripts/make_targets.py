@@ -117,7 +117,11 @@ def xml_index():
                 idx.setdefault((y.text or '').strip(), []).append({'path': rel, 'rev': rev, 'no': no, 'hash': h})
     return idx, other, bad
 
-def pick_xml(hits):
+# 改訂年月が同じで中身の違うXMLがあり、YJコードで区別できなかった品目のうち、ユーザーが「_1_（添付文書番号の2つ目が1）を使う」と
+# 決めたもの（2026-12-13）。どれも用量に関わる節（組成・効能・用法用量・注意・禁忌・小児等）は同じだった。
+USE_FIRST_DOC = {'1139010R1080', '2242001B2327', '2359110B1037', '2359110B2025', '1139006C1030'}
+
+def pick_xml(hits, yj=None):
     """同じYJコードに複数のXMLがあるときの選び方（2026-12-13 ユーザー指示）：
     中身が同じなら1つにまとめる。違うなら改訂年月の新しいほう。新しいものが複数あって中身も違えば、区別できない（選ばない）。
     戻り値: (選んだもの or None, 理由)"""
@@ -135,6 +139,11 @@ def pick_xml(hits):
     newest = [h for h in u if h['rev'] == top]
     if len(newest) == 1:
         return newest[0], f'中身の違うXMLが{len(u)}つ。改訂年月の新しいもの（{top}）を使う'
+    if yj in USE_FIRST_DOC:
+        first = [h for h in newest if h['no'].split('_')[1:2] == ['1']]
+        if len(first) == 1:
+            return first[0], (f'区別できない（改訂年月が同じ{top}で中身の違うXMLが{len(newest)}つ）→ '
+                              f'ユーザー決定（2026-12-13）で _1_ の {first[0]["no"]} を使う')
     return None, f'区別できない：改訂年月が同じ（{top}）で中身の違うXMLが{len(newest)}つ'
 
 def main():
@@ -162,7 +171,7 @@ def main():
         if k == 'hold':
             hold.append({**rec, '理由': v}); return
         hits = idx.get(code, [])
-        ch, why = pick_xml(hits)
+        ch, why = pick_xml(hits, code)
         rec.update({'剤形': v, '添付文書XML': ch['path'] if ch else '', '改訂年月': ch['rev'] if ch else '',
                     'XML': 'あり' if ch else ('なし' if not hits else '区別できない'), 'XMLの選び方': why})
         if len(hits) > 1:
