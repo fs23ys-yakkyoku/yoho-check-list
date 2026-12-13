@@ -412,7 +412,7 @@ function cardHTML(c){
  rs.forEach(([k,t])=>h+=`<p class="reason ${k}">${esc(t)}</p>`);
  /* 当てはまる */
  if(c.hits.length){
-  h+=`<div class="band hits"><span class="bh">この患者さんに当てはまる</span>`+c.hits.map(x=>`<div class="it"><span class="pill ${x.lv==="ng"?"p-ng":x.lv==="chk"?"p-warn":"p-hit"}">${esc(x.kind)}</span><span>${esc(x.text)}<small style="color:#7A5A20;margin-left:6px">${esc(x.src||"")}</small></span></div>`).join("")+`</div>`;
+  h+=`<div class="band hits"><span class="bh">この患者さんに当てはまる</span>`+c.hits.map(x=>`<div class="it"><span class="pill ${x.lv==="ng"?"p-ng":x.lv==="chk"?"p-warn":"p-hit"}">${kindIc(x.kind)?`<span class="ic" aria-hidden="true">${kindIc(x.kind)}</span>`:""}${esc(x.kind)}</span><span>${esc(x.text)}<small style="color:#7A5A20;margin-left:6px">${esc(x.src||"")}</small></span></div>`).join("")+`</div>`;
  }
  /* 警告・禁忌 */
  if(c.alerts.length){
@@ -458,14 +458,17 @@ function cardHTML(c){
 }
 
 /* ================= 画面 ================= */
+/* 見つけやすくするための印（古いWindowsでも出る絵文字だけを使う） */
+const ICON={"腎機能":"💧","肝障害":"🧪","妊娠":"🤰","授乳":"🍼","緑内障":"👁️","前立腺肥大":"🚽","喘息・COPD":"🌬️","パーキンソン病":"🚶","QT延長":"〰️","心不全":"❤️","てんかん":"⚡","消化性潰瘍":"🍽️"};
+const kindIc=k=>k.split("・").map(x=>ICON[x]||ICON[k]||"").filter((v,i,a)=>v&&a.indexOf(v)===i).join("");
 function drawCond(){
  const C=S.cond;
- const cb=(id,l,on)=>`<label class="cb${on?" on":""}"><input type="checkbox" data-c="${id}"${on?" checked":""}>${esc(l)}</label>`;
+ const cb=(id,l,note,on)=>`<label class="cb${on?" on":""}"><input type="checkbox" data-c="${id}"${on?" checked":""}><span class="ic" aria-hidden="true">${ICON[l]||""}</span><b>${esc(l)}</b>${note?`<small>${esc(note)}</small>`:""}</label>`;
  const n=(C.renal?1:0)+(C.hep?1:0)+(C.preg?1:0)+(C.nurse?1:0)+C.dz.size;
  return `<section class="pane cond" aria-label="患者さんの状態"><div class="ttl"><div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2>患者さんの状態</h2><span>薬歴で分かっていることにチェック。当てはまる記載をカードの一番上に出します。</span></div>${n?`<button type="button" class="b3" id="cclr">選んだ ${n} 件を外す</button>`:""}</div>`+
- `<div class="row"><label for="renal" style="font-size:13px;font-weight:500">腎機能</label><select id="renal" class="${C.renal?"on":""}">${[["","指定なし"],["low","低下あり（eGFR不明）"],["45-60","eGFR 45〜60未満"],["30-45","eGFR 30〜45未満"],["lt30","eGFR 30未満・透析"]].map(([v,l])=>`<option value="${v}"${C.renal===v?" selected":""}>${l}</option>`).join("")}</select><span class="vsep" aria-hidden="true"></span>`+
- cb("hep","肝障害（重篤・重度）",C.hep)+cb("preg","妊娠・可能性あり",C.preg)+cb("nurse","授乳中",C.nurse)+`</div>`+
- `<div class="row"><span class="lab">疾患</span>`+D.H.map((h,i)=>cb("dz"+i,h[0]+(h[1]?`（${h[1]}）`:""),C.dz.has(i))).join("")+`</div></section>`;
+ `<div class="row"><label for="renal" class="rl"><span class="ic" aria-hidden="true">${ICON["腎機能"]}</span>腎機能</label><select id="renal" class="${C.renal?"on":""}">${[["","指定なし"],["low","低下あり（eGFR不明）"],["45-60","eGFR 45〜60未満"],["30-45","eGFR 30〜45未満"],["lt30","eGFR 30未満・透析"]].map(([v,l])=>`<option value="${v}"${C.renal===v?" selected":""}>${l}</option>`).join("")}</select><span class="vsep" aria-hidden="true"></span>`+
+ cb("hep","肝障害","重篤・重度",C.hep)+cb("preg","妊娠","可能性あり",C.preg)+cb("nurse","授乳","授乳中",C.nurse)+`</div>`+
+ `<div class="row"><span class="lab">疾患</span>`+D.H.map((h,i)=>cb("dz"+i,h[0],h[1],C.dz.has(i))).join("")+`</div></section>`;
 }
 function focusKey(){const a=document.activeElement;if(!a||!$("#main").contains(a))return null;return a.id?"#"+a.id:a.dataset.c?`[data-c="${a.dataset.c}"]`:a.dataset.a?`[data-a="${a.dataset.a}"][data-k="${a.dataset.k}"]${a.dataset.j?`[data-j="${a.dataset.j}"]`:""}`:null}
 function render(){

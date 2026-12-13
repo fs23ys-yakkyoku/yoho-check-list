@@ -21,6 +21,7 @@ main{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}
 .seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:var(--none-bg);border-radius:10px;padding:4px}
 .seg button{min-height:40px;border:0;border-radius:8px;background:transparent;color:var(--c-mut);font-weight:500;cursor:pointer}
 .seg button[aria-pressed=true]{background:#fff;color:var(--c-ink);font-weight:700;box-shadow:0 1px 2px rgba(23,33,43,.12)}
+[hidden]{display:none!important}
 .fl{display:flex;flex-direction:column;gap:10px;margin-top:14px}
 .fl label.h{font-weight:500}
 textarea#rx{width:100%;border:1px solid var(--c-field);border-radius:10px;padding:12px;font-size:14px;line-height:1.6;resize:vertical;min-height:260px;background:#fff}
@@ -38,6 +39,8 @@ input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius
 .legend h2{margin:0 0 8px;font-size:14px;color:var(--c-ink)}
 .legend div{display:flex;gap:10px;align-items:baseline;margin-top:8px}
 .legend .lg{flex:none;width:72px;text-align:center}
+.exs{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--c-line2);font-size:12px;color:var(--c-mut)}
+.exs .b3{min-height:32px;font-size:12px;padding:0 6px}
 /* 状態・印 */
 .pill{display:inline-flex;align-items:center;justify-content:center;border-radius:4px;padding:1px 8px;font-size:12px;font-weight:700;line-height:1.6;white-space:nowrap}
 .p-ok{background:var(--ok-bg);color:var(--ok)}.p-warn{background:var(--warn-bg);color:var(--warn)}.p-info{background:var(--info-bg);color:var(--info)}
@@ -51,6 +54,12 @@ input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius
 .ttl span{font-size:12px;color:var(--c-mut)}
 .cb{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--c-field);border-radius:999px;background:#fff;font-size:13px;cursor:pointer;user-select:none}
 .cb input{margin:0;width:16px;height:16px;accent-color:var(--teal)}
+.cb b{font-weight:700}
+.cb small{font-size:11px;color:var(--c-mut);font-weight:400}
+.cb.on small{color:var(--teal-ink)}
+.ic{font-family:"Segoe UI Emoji","Apple Color Emoji","Noto Color Emoji",sans-serif;font-size:16px;line-height:1;font-weight:400}
+.pill .ic{font-size:12px;margin-right:4px}
+.rl{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700}
 .cb.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
 select#renal{min-height:36px;border:1px solid var(--c-field);border-radius:8px;padding:0 10px;background:#fff;font-size:13px}
 select#renal.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
@@ -147,8 +156,6 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <textarea id="rx" spellcheck="false" placeholder="例：&#10;カロナール錠200&#10;1日3錠　1日3回　毎食後　7日分"></textarea>
 <p class="note" id="plog">薬の名前の行と、用法の行（1日○錠　1日○回　毎食後　○日分）を読み取ります。</p>
 <div class="btns">
-<button type="button" class="b2" data-ex="a">例1：2剤</button>
-<button type="button" class="b2" data-ex="b">例2：3剤（腎機能の条件つき）</button>
 <button type="button" class="b3" id="clr">消す</button>
 </div>
 </div>
@@ -167,6 +174,7 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <div><span class="pill p-ok lg">OK</span><span>添付文書の範囲に収まっている。</span></div>
 <div><span class="pill p-none lg">照合なし</span><span>添付文書の用量を機械で読み切れなかった薬。用量の文をそのまま出すので目で確かめてください。</span></div>
 <div><span class="pill p-info lg">特殊条件</span><span>その薬の特殊条件（腎機能・漸増・休薬など）。押すと開きます。</span></div>
+<p class="exs">使い方の例：<button type="button" class="b3" data-ex="a">2剤</button><button type="button" class="b3" data-ex="b">3剤（腎機能の条件つき）</button></p>
 </section>
 </aside>
 <main id="main">
