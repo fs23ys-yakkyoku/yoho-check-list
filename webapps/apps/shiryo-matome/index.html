@@ -29,6 +29,8 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .cl{display:flex;align-items:baseline;gap:6px;margin:2px 0}
 .gl{display:block;margin-top:6px}
 .gl .gt{margin-right:2px}
+.tab .tic{width:17px;height:17px;flex:none;color:#4F8FCB;margin-right:6px;vertical-align:-3px}
+.tab[aria-selected=true] .tic{color:currentColor}
 </style></head><body>
 
 <style>
@@ -294,6 +296,9 @@ $("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();retu
  const r=e.target.closest("[data-n]");if(r){const p=P.find(x=>x.n===r.dataset.n);if(p)pick(p.i)}});
 
 /* ---------- 資料の一覧 ---------- */
+/* タブの線アイコン（Lucide・ISCライセンス） */
+const TIC={"naifuku": "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7\"/><path d=\"m8.5 8.5 7 7\"/>", "gaiyo": "<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7\"/>", "tokushu": "<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>", "kinki": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M4.929 4.929 19.07 19.071\"/>", "haigou": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>", "kyunyu": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "dm": "<path d=\"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2\"/><path d=\"M8.5 2h7\"/><path d=\"M14.5 16h-5\"/>", "shouni": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>"};
+const tic=k=>TIC[k]?`<svg class="tic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TIC[k]}</svg>`:"";
 const TABS=[["naifuku","用法（内服）"],["gaiyo","用法（外用）"],["tokushu","特殊条件"],["kinki","疾患禁忌"],["haigou","配合剤"],["kyunyu","吸入薬"],["dm","糖尿病"],["shouni","小児用量（外部）"]];
 const hit=(...xs)=>!q||xs.some(x=>nz(x).includes(q));
 const chips=(id,opts,cur,multi)=>`<div class="chips" data-f="${id}">`+opts.map(([v,l])=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="${multi?cur.has(v):cur===v}">${esc(l)}</button>`).join("")+"</div>";
@@ -357,7 +362,7 @@ function cnt(k){F[k]??=L[k].f();const rs=L[k].rows();return FL[k]?FL[k](rs,F[k])
 function zeroMsg(){const all=L[tab].rows();if(!FL[tab]||!all.length)return "";const f=F[tab];if(FL[tab](all,f).length)return "";
  if(tab==="haigou"){const o=["内服","目薬","外用"].filter(x=>x!==f.s).map(x=>[x,all.filter(([r])=>r.sec===x).length]).filter(x=>x[1]);return `<div class="zero">「${esc(f.s)}」の区分には0件です。${o.map(([x,n])=>`<button type="button" data-sec="${x}">${x} ${n}件を見る</button>`).join("")}</div>`}
  return `<div class="zero">${q?"検索語には当たる薬がありますが、":""}絞り込み（${FD[tab](f).map(esc).join("・")}）のため0件です。<button type="button" data-clrf="1">絞り込みを解除</button>${tab==="kinki"?"<small>処方チェックに入れた薬はそのまま残ります（病気の選択は外れます）。</small>":""}</div>`}
-function drawTabs(){$("#tabs").innerHTML=TABS.map(([k,l])=>{const n=q&&k!=="shouni"?cnt(k):null;return `<button class="tab" role="tab" type="button" data-t="${k}" aria-selected="${k===tab}">${l}${n!=null?`<span class="n${n?"":" z"}">${n}</span>`:""}</button>`}).join("")}
+function drawTabs(){$("#tabs").innerHTML=TABS.map(([k,l])=>{const n=q&&k!=="shouni"?cnt(k):null;return `<button class="tab" role="tab" type="button" data-t="${k}" aria-selected="${k===tab}">${tic(k)}${l}${n!=null?`<span class="n${n?"":" z"}">${n}</span>`:""}</button>`}).join("")}
 function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab].kd?`<div class="kdf">指定の種類：${kchip(F[tab].kd)}だけ表示中<button type="button" data-kdclr="1" aria-label="指定の種類の絞り込みを外す">×</button></div>`:"";$("#list").innerHTML=L[tab].view(L[tab].rows()).replace(/<p class="cnt">/,kdp+'<p class="cnt">').replace('<p class="cnt"><b>0</b> 件</p>','<p class="cnt"><b>0</b> 件</p>'+z)+'<p class="foot">出典：yoho-check-list の各資料（添付文書に基づく）。行を押すと「薬から引く」でその薬の1枚を開きます。</p>';
  if(tab==="kinki"){const x=$("#rxq"),sg=$("#rxs");let cur=[];
   const drawS=()=>{cur=rxSug(x.value);sg.innerHTML=cur.map((p,k)=>`<button type="button" data-add="${p.i}"${k===0?' class="on"':""}>${esc(p.n)}${p.kc?"":'<small>表にない</small>'}</button>`).join("")};
