@@ -1,7 +1,7 @@
 /* 小児散剤 用量計算（「鑑査用 資料まとめ」の最後のタブ）
  * - 計算は shouni_calc.js（= 小児散剤/app/calc.js のコピー）だけで行う。この画面は表示だけ。
  * - データは shouni_data.json（ユーザーが承認した薬だけ。小児散剤/scripts/build_approved.py で作る）。
- * - 入力した体重・年齢・生年月日・処方量は、保存も送信もしない（localStorage・URL・Cookie にも入れない）。画面を閉じれば消える。
+ * - 入力した体重・年齢・処方量は、保存も送信もしない（localStorage・URL・Cookie にも入れない）。画面を閉じれば消える。
  */
 (function () {
   'use strict';
@@ -11,7 +11,7 @@
   const nz = (s) => kata(String(s ?? '').normalize('NFKC').toLowerCase()).replace(/[\s・\-ー－「」()（）［］\[\]〔〕]/g, '');
 
   // 画面の状態（メモリの中だけ。保存しない）
-  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', b: '', bd: '', ind: '' };
+  const S = { data: null, loading: false, failed: false, find: '', yj: null, w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', ind: '' };
   let root = null;
 
   function load() {
@@ -48,26 +48,6 @@
     if (!Number.isFinite(inp.age)) return '<span class="shchip bad">年齢の入れ方を確かめてください</span>';
     const y = Math.floor(inp.age / 12), m = inp.age % 12;
     return `<span class="shchip">${y}歳${m}か月（${inp.age}か月）</span>`;
-  }
-
-  // 生年月日から年齢（基準日は空なら今日。端末の日付を使う）
-  const todayYmd = () => { const t = new Date(); return { y: t.getFullYear(), m: t.getMonth() + 1, d: t.getDate() }; };
-  const ymdText = (x) => `${x.y}/${x.m}/${x.d}`;
-  function birthCalc() {
-    if (S.b === '') return null;
-    const b = C.parseDate(S.b);
-    if (b.error) return { error: b.error };
-    const base = S.bd === '' ? todayYmd() : C.parseDate(S.bd);
-    if (base.error) return { error: '基準日：' + base.error };
-    const a = C.ageFromBirth(b, base);
-    return a.error ? { error: a.error } : Object.assign(a, { b, base });
-  }
-  function birthChip() {
-    const r = birthCalc();
-    if (!r) return '<span class="shchip mute">処方箋の生年月日を入れると年齢が入ります</span>';
-    if (r.error) return `<span class="shchip bad">${esc(r.error)}</span>`;
-    const near = r.nextBirthdayDays <= 31 ? `<span class="shchip warn">あと${r.nextBirthdayDays}日で${r.nextAge}歳</span>` : '';
-    return `<span class="shchip">${ymdText(r.base)}時点で${r.years}歳${r.rest}か月</span>${near}`;
   }
 
   /* ---------- 1つの entry の表示 ---------- */
@@ -365,7 +345,6 @@
   const ICON = {
     w: '<circle cx="12" cy="5" r="3"/><path d="M6.5 8a2 2 0 0 0-1.905 1.46L2.1 18.5A2 2 0 0 0 4 21h16a2 2 0 0 0 1.925-2.54L19.4 9.5A2 2 0 0 0 17.48 8Z"/>',
     a: '<path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M15 12h.01"/><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/><path d="M9 12h.01"/>',
-    b: '<path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h.01"/><path d="M12 4h.01"/><path d="M17 4h.01"/>',
     i: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
     f: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',
     d: '<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/>',
@@ -379,7 +358,6 @@
     return `<div class="shb">医療従事者向け・添付文書に基づく計算。最終判断は薬剤師が行う</div>
 <div class="shbar" role="group" aria-label="患者さんの体重・年齢と日数">
  <div class="shf">${ic('w')}<span class="shlab">体重</span>${box('shw', S.w, 'inputmode="decimal" placeholder="0.0"', '体重（kg）')}<span class="shunit">kg</span></div>
- <div class="shf">${ic('b')}<span class="shlab">生年月日</span>${box('shb', S.b, 'inputmode="text" placeholder="R2.4.15"', '生年月日（西暦か和暦）')}<span class="shunit">基準日</span>${box('shbd', S.bd, `inputmode="text" placeholder="${ymdText(todayYmd())}"`, '基準日（空なら今日）')}<span id="shbchip">${birthChip()}</span></div>
  <div class="shf">${ic('a')}<span class="shlab">年齢</span>${box('shy', S.y, 'inputmode="numeric" placeholder="0"', '年齢（歳）')}<span class="shunit">歳</span>${box('shm', S.m, 'inputmode="numeric" placeholder="0"', '年齢（か月）')}<span class="shunit">か月</span><span id="shage">${ageChip()}</span></div>
  <div class="shf">${ic('d')}<span class="shlab">日数</span>${box('shd', S.d, 'inputmode="numeric" placeholder="—"', '日数')}<span class="shunit">日分</span></div>
  <button type="button" class="shclr" id="shclr">入力を消す</button>
@@ -411,7 +389,6 @@
   function drawResult() {
     root.querySelector('#shres').innerHTML = resultHtml();
     const a = root.querySelector('#shage'); if (a) a.innerHTML = ageChip();
-    const bc = root.querySelector('#shbchip'); if (bc) bc.innerHTML = birthChip();
     const u = root.querySelector('#shru'); if (u) u.innerHTML = unitOptions();
   }
   function draw() { drawList(); drawResult(); }
@@ -421,22 +398,9 @@
     // 数字の欄は全角で打っても読めるようにする（１０．５ → 10.5）。表示はそのまま
     const on = (id, k, f) => { const x = el.querySelector(id); x.addEventListener('input', () => { S[k] = k === 'find' ? x.value : x.value.normalize('NFKC').trim(); (f || drawResult)(); }); };
     on('#shf', 'find', drawList); on('#shw', 'w'); on('#shy', 'y'); on('#shm', 'm'); on('#shd', 'd'); on('#shrv', 'rxv'); on('#shrt', 'rxt');
-    // 生年月日（と基準日）が読めたら、歳・か月の欄に入れる。あとで歳・か月を手で直すこともできる
-    const fromBirth = () => {
-      const r = birthCalc();
-      if (r && !r.error) { S.y = String(r.years); S.m = String(r.rest); el.querySelector('#shy').value = S.y; el.querySelector('#shm').value = S.m; }
-      drawResult();
-    };
-    on('#shb', 'b', fromBirth); on('#shbd', 'bd', fromBirth);
-    // 数字の欄で Enter を押したら次の欄へ（体重 → 生年月日 → 歳 → か月 → 日数 → 薬）。生年月日が読めたら歳・か月はとばす
-    const order = ['#shw', '#shb', '#shy', '#shm', '#shd', '#shf'];
-    order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter') return;
-      e.preventDefault();
-      const r = id === '#shb' ? birthCalc() : null;
-      el.querySelector(r && !r.error ? '#shd' : order[i + 1]).focus();
-    }));
-    el.querySelector('#shbd').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector('#shd').focus(); } });
+    // 数字の欄で Enter を押したら次の欄へ（体重 → 歳 → か月 → 日数 → 薬）
+    const order = ['#shw', '#shy', '#shm', '#shd', '#shf'];
+    order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector(order[i + 1]).focus(); } }));
     // 効能をしぼるボタン
     el.querySelector('#shres').addEventListener('click', (e) => { const b = e.target.closest('[data-ind]'); if (!b) return; S.ind = b.dataset.ind; drawResult(); });
     el.querySelector('#shru').addEventListener('change', (e) => { S.rxu = e.target.value; drawResult(); });
@@ -452,8 +416,8 @@
       S.yj = b.dataset.yj; draw();
     });
     el.querySelector('#shclr').addEventListener('click', () => {
-      Object.assign(S, { w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', b: '', bd: '', ind: '' });
-      for (const id of ['#shw', '#shb', '#shbd', '#shy', '#shm', '#shd', '#shrv', '#shrt']) el.querySelector(id).value = '';
+      Object.assign(S, { w: '', y: '', m: '', d: '', rxv: '', rxu: '', rxp: '', rxt: '', ind: '' });
+      for (const id of ['#shw', '#shy', '#shm', '#shd', '#shrv', '#shrt']) el.querySelector(id).value = '';
       el.querySelector('#shrp').value = '';
       draw();
     });
