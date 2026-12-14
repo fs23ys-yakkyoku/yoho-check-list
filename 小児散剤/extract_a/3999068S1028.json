@@ -35,6 +35,63 @@
   },
   "unclear": [
     "小児の量の記載がない。用法及び用量は成人・小児の区別なく体表面積あたり（mL/m2）で書かれているため、指示どおり dose_type は none にした（source_quotes に原文を残した）。",
-    "含量は組成「1mL中 フェニル酪酸グリセロール 1.1g」を1mLあたり1100mgとして書いた。"
+    "含量は組成「1mL中 フェニル酪酸グリセロール 1.1g」を1mLあたり1100mgとして書いた。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は成人・小児の区別のない体表面積あたりの量のため、対象は「対象の記載なし（成人量として扱う）」とし、mg_per_m2_day で書いた。",
+    "adult_reference：量は「フェニル酪酸グリセロールとして1日4.5mL/m^2」と mL で書かれている。mg に直さず basis を「製剤量」、unit を「mL/m2」にした（1mL中1.1gからの換算はしていない）。上限「1日量は11.2mL/m^2を超えないこと」は dose と同じ単位（mL/m2）の値として max_dose.per_day_mg_per_m2 に 11.2 を入れた（項目名は mg だが中身は mL/m2）。確認が必要。",
+    "adult_reference：「4.5mL/m^2を開始用量とし」のため dose_stage「開始用量」（原文の語）。フェニル酪酸ナトリウムからの切り替えの換算式（用法及び用量に関連する注意）は entry にしていない。",
+    "adult_reference（要確認）：重要な基本的注意に「特に乳幼児や小児では」の記載がある。小児の病気の用量（第12章）として小児の entry にするかは、entries を変えない指示のため判断していない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "尿素サイクル異常症",
+        "original_text": "尿素サイクル異常症"
+      },
+      "dose_type": "mg_per_m2_day",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 4.5,
+        "max": 4.5,
+        "unit": "mL/m2",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 6,
+        "text": "3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": 11.2,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日量は11.2mL/m^2（体表面積）を超えないこと"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態に応じて適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。重要な基本的注意：活性代謝物フェニル酢酸の血中濃度の上昇により神経学的事象（嘔吐、悪心、頭痛、傾眠、錯乱等）が生じるおそれがあり、特に乳幼児や小児では血中フェニル酢酸濃度が上昇するおそれがあるため注意する。",
+      "source_quotes": [
+        "通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。",
+        "本剤の1回あたりの投与量が2mL未満の場合は0.1mL単位で切り上げ、2mL以上の場合は0.5mL単位で切り上げること。"
+      ]
+    }
   ]
 }

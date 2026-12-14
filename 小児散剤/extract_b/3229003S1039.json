@@ -1,0 +1,104 @@
+{
+  "yj_code": "3229003S1039",
+  "product_name": "酢酸カリウム液「司生堂」",
+  "ingredient": "酢酸カリウム",
+  "strength": {
+    "value": 380,
+    "unit": "mg_per_mL",
+    "source_text": "本品は 100ml 中酢酸カリウム（C2H3KO2：98.15）約３８ g を含む。［酢酸カリウム 38g ：0.387Eq (K：15.1g)］"
+  },
+  "strength_basis": "酢酸カリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患におけるカリウム補給（重症嘔吐、下痢、カリウム摂取不足及び手術後）",
+        "original_text": "下記疾患におけるカリウム補給 重症嘔吐、下痢、カリウム摂取不足及び手術後"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等に対する安全性は確立していない。",
+      "source_quotes": [
+        "酢酸カリウムとして、通常成人 1 日５.７ｇを希釈溶液とし、3 回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "7. 小児等への投与 小児等に対する安全性は確立していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患におけるカリウム補給（重症嘔吐、下痢、カリウム摂取不足及び手術後）",
+        "original_text": "下記疾患におけるカリウム補給 重症嘔吐、下痢、カリウム摂取不足及び手術後"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5700,
+        "max": 5700,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "希釈溶液とし、3 回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "酢酸カリウムとして、通常成人 1 日５.７ｇを希釈溶液とし、3 回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等に対する安全性は確立していない。",
+      "source_quotes": [
+        "酢酸カリウムとして、通常成人 1 日５.７ｇを希釈溶液とし、3 回に分割経口投与する。なお、年齢、症状により適宜増減する。",
+        "薄めずにそのまま投与すると胃腸障害を起こすおそれがあるので、多量の水（１０～２０倍量の水）で薄めて使用すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/340053_3229003S1039_1_01.pdf",
+    "revision": "2009-05"
+  },
+  "unclear": [
+    "XML（xml_text）がないため、添付文書PDF（input/pdf/340053_3229003S1039_1_01.pdf、2009年5月改訂 第2版）を pdftotext で読んで根拠にした。引用はPDFの文字（2段組み）を行をつないで書いた。",
+    "小児用量の記載なし（用法・用量は「通常成人」のみ）。小児等への投与は「小児等に対する安全性は確立していない」。",
+    "含量は組成「100ml 中酢酸カリウム約３８ g」から1mLあたりを計算した（38000÷100＝380mg/mL）。原文は「約」38g。",
+    "成人量は酢酸カリウムとして1日5.7g を mg（5700mg）で書いた。"
+  ]
+}

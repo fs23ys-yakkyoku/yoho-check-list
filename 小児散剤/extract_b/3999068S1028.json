@@ -1,0 +1,106 @@
+{
+  "yj_code": "3999068S1028",
+  "product_name": "ラヴィクティ内用液1.1g/mL",
+  "ingredient": "フェニル酪酸グリセロール",
+  "strength": {
+    "value": 1100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 ／ フェニル酪酸グリセロール 1.1g"
+  },
+  "strength_basis": "フェニル酪酸グリセロールとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "尿素サイクル異常症",
+        "original_text": "尿素サイクル異常症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "尿素サイクル異常症",
+        "original_text": "尿素サイクル異常症"
+      },
+      "dose_type": "mg_per_m2_day",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 4.5,
+        "max": 4.5,
+        "unit": "mL/m2",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 6,
+        "text": "3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": 11.2,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態に応じて適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。",
+        "定期的に血中アンモニア濃度を測定すること。また、患者の血中アンモニア濃度、血中グルタミン濃度、タンパク質摂取量等、患者の状態に応じて本剤の投与量を調節すること。",
+        "フェニル酪酸ナトリウム製剤から本剤に切り替える場合は、フェニル酪酸としての投与量が同等となるように、以下の換算式に従い、本剤の開始用量（1日投与量）を決定すること。 ／ フェニル酪酸ナトリウム錠の投与量（g）×0.86＝本剤の1日投与量（mL） ／ フェニル酪酸ナトリウム顆粒の投与量（g）×0.81＝本剤の1日投与量（mL）",
+        "本剤の1回あたりの投与量が2mL未満の場合は0.1mL単位で切り上げ、2mL以上の場合は0.5mL単位で切り上げること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ラヴィクティ内用液１．１ｇ／ｍＬ/181251_3999068S1028_1_01.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "【要判断】用法及び用量は「通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし…」で成人・小児の区別がなく、効能・注意・小児等の項（XMLにない）にも乳児・小児・新生児などの記載がないため、小児用量の記載なし（none）とし、量を adult_reference に書いた（label「対象の記載なし（成人量として扱う）」）。",
+    "成人量（参考）は体表面積あたりの製剤量（mL/m^2）で書かれているため、mg に直さず basis「製剤量」、unit「mL/m2」のまま mg_per_m2_day にした。dose_stage は原文の「開始用量」。",
+    "1日量の上限「11.2mL/m^2を超えないこと」は dose と同じ単位（mL/m2）で per_day_mg_per_m2 に 11.2 を入れた（項目名は mg だが値は mL/m2）。",
+    "含量は組成「1mL中 フェニル酪酸グリセロール 1.1g」を 1100mg/mL とした。",
+    "フェニル酪酸ナトリウム製剤からの切り替えの換算式、1回量の切り上げ（2mL未満は0.1mL単位、2mL以上は0.5mL単位）は数値の entry にせず source_quotes に残した。"
+  ]
+}

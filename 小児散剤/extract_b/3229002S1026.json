@@ -1,0 +1,103 @@
+{
+  "yj_code": "3229002S1026",
+  "product_name": "K.C.L.エリキシル（10w/v%）",
+  "ingredient": "塩化カリウム",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　日局塩化カリウム 0.1g カリウム（K）として 1.34mEq（52.45mg）"
+  },
+  "strength_basis": "塩化カリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患又は状態におけるカリウム補給（降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時／低カリウム血症型周期性四肢麻痺／重症嘔吐、下痢、カリウム摂取不足及び手術後／低クロール性アルカローシス）",
+        "original_text": "下記疾患又は状態におけるカリウム補給 降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時 低カリウム血症型周期性四肢麻痺 重症嘔吐、下痢、カリウム摂取不足及び手術後 低クロール性アルカローシス"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "塩化カリウムとして、通常成人1日2～10gを数回に分割し、多量の水とともに経口投与する。なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患又は状態におけるカリウム補給（降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時／低カリウム血症型周期性四肢麻痺／重症嘔吐、下痢、カリウム摂取不足及び手術後／低クロール性アルカローシス）",
+        "original_text": "下記疾患又は状態におけるカリウム補給 降圧利尿剤、副腎皮質ホルモン、強心配糖体、インスリン、ある種の抗生物質などの連用時 低カリウム血症型周期性四肢麻痺 重症嘔吐、下痢、カリウム摂取不足及び手術後 低クロール性アルカローシス"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2000,
+        "max": 10000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "数回に分割し、多量の水とともに経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "塩化カリウムとして、通常成人1日2～10gを数回に分割し、多量の水とともに経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "塩化カリウムとして、通常成人1日2～10gを数回に分割し、多量の水とともに経口投与する。なお、年齢、症状により適宜増減する。",
+        "1日あたりの製剤量 | | 1日投与量 | | 本剤 | 20～100mL |"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/Ｋ．Ｃ．Ｌ．エリキシル（１０ｗ／ｖ％）/730119_3229002S1026_1_10.xml",
+    "revision": "2023-11"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "含量は組成「1mL中 日局塩化カリウム 0.1g」を 100mg/mL とした（用量が塩化カリウムとしての量のため）。",
+    "成人量は塩化カリウムとして1日2～10g を mg（2000～10000mg）で書いた。用法及び用量に関連する注意の製剤量（本剤1日20～100mL）は source_quotes に残した。「数回」は回数の数値がないので divisions の min・max は null。"
+  ]
+}

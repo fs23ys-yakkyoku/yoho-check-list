@@ -35,6 +35,60 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量の「年齢・症状に応じて適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢・症状に応じて適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量は「1回量として1包（80g）」で、g が書かれているため製剤量・unit「g」の 80 にした（配合剤。包でも書ける）。用法及び用量に関連する注意の「1日量（160g）」は上限ではないので max_dose に入れていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "肝性脳症を伴う慢性肝不全患者の栄養状態の改善",
+        "original_text": "肝性脳症を伴う慢性肝不全患者の栄養状態の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 80,
+        "max": 80,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "約250mLの常温の水又は微温湯に溶かし（約310kcal/300mL）、1日2回食事とともに経口摂取する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1回量として1包（80g）を約250mLの常温の水又は微温湯に溶かし（約310kcal/300mL）、1日2回食事とともに経口摂取する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回量として1包（80g）を約250mLの常温の水又は微温湯に溶かし（約310kcal/300mL）、1日2回食事とともに経口摂取する。なお、年齢・症状に応じて適宜増減する。",
+        "本剤の1日量（160g）で補充されるアミノ酸量は22.4g、総カロリーは約620kcalであり、必要な1日総カロリー及び蛋白量を満たすことはできないので、患者の状態に合わせ、適切な食事を併用して、残りの必要な総カロリー及び蛋白量を確保すること。"
+      ]
+    }
   ]
 }

@@ -36,6 +36,111 @@
   },
   "unclear": [
     "小児の量の記載がない。用法及び用量は体重あたりの量（1日2～5mg/kg、1日10mg/kgから開始）だが、成人・小児の区別が書かれていないため、指示どおり小児用量としては書かず none にした（source_quotes に原文を残した）。扱いの確認が必要。",
-    "1つのXMLに顆粒2.5%（BRD_Drug1）と顆粒10%（BRD_Drug2）が入っている。含量は BRD_Drug2（ビオプテン顆粒10%） の組成を使った。"
+    "1つのXMLに顆粒2.5%（BRD_Drug1）と顆粒10%（BRD_Drug2）が入っている。含量は BRD_Drug2（ビオプテン顆粒10%） の組成を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は成人・小児の区別のない体重あたりの量のため、対象は「対象の記載なし（成人量として扱う）」とした。効能ごとに2つに分けた。テトラヒドロビオプテリン反応性は「1日10mg/kg…から投与を開始し」のため dose_stage「開始」（原文の語）。「有効維持量」は量の数値がないため entry にしていない。",
+    "adult_reference：用法及び用量に関連する注意の「原則として1日20mg/kgを超える投与は行わないこと」を max_dose.per_day_mg_per_kg 20 にした（「原則として」は text に残した）。",
+    "adult_reference（要確認）：小児等の項に「低出生体重児、新生児、乳児へ投与する場合は低用量より開始する」とあり、効能に関連する注意・用法の注意に「年齢に相応した」とある。小児の病気の用量（第12章）として小児の entry にするかは、entries を変えない指示のため判断していない。ユーザーの確認が必要。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ジヒドロビオプテリン合成酵素欠損、ジヒドロプテリジン還元酵素欠損に基づく高フェニルアラニン血症（異型高フェニルアラニン血症）における血清フェニルアラニン値の低下",
+        "original_text": "ジヒドロビオプテリン合成酵素欠損、ジヒドロプテリジン還元酵素欠損に基づく高フェニルアラニン血症（異型高フェニルアラニン血症）における血清フェニルアラニン値の低下"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、サプロプテリン塩酸塩として1日2～5mg/kgを1～3回に分割経口投与する"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：低出生体重児、新生児、乳児へ投与する場合は低用量より開始するなど、慎重に投与すること。幼若ラットで血漿中及び脳内総ビオプテリン濃度が成熟ラットに比し高くなることが報告されている。",
+      "source_quotes": [
+        "〈異型高フェニルアラニン血症〉 通常、サプロプテリン塩酸塩として1日2～5mg/kgを1～3回に分割経口投与するが、血清フェニルアラニン値が正常域に維持される用量をもって、有効維持量とする。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "テトラヒドロビオプテリン反応性フェニルアラニン水酸化酵素欠損に基づく高フェニルアラニン血症（テトラヒドロビオプテリン反応性高フェニルアラニン血症）における血清フェニルアラニン値の低下",
+        "original_text": "テトラヒドロビオプテリン反応性フェニルアラニン水酸化酵素欠損に基づく高フェニルアラニン血症（テトラヒドロビオプテリン反応性高フェニルアラニン血症）における血清フェニルアラニン値の低下"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": 20,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "原則として1日20mg/kgを超える投与は行わないこと"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、サプロプテリン塩酸塩として1日10mg/kg（1～3回に分割経口投与）から投与を開始し"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：低出生体重児、新生児、乳児へ投与する場合は低用量より開始するなど、慎重に投与すること。幼若ラットで血漿中及び脳内総ビオプテリン濃度が成熟ラットに比し高くなることが報告されている。",
+      "source_quotes": [
+        "〈テトラヒドロビオプテリン反応性高フェニルアラニン血症〉 通常、サプロプテリン塩酸塩として1日10mg/kg（1～3回に分割経口投与）から投与を開始し、臨床症状等の観察を行いながら、年齢に相応した血清フェニルアラニン値の目標値に維持される用量をもって、有効維持量とする。",
+        "〈テトラヒドロビオプテリン反応性高フェニルアラニン血症〉 原則として1日20mg/kgを超える投与は行わないこと。1日20mg/kgを超える使用経験は少ない。 公表されている治療指針の年齢に相応した血清フェニルアラニン値の維持範囲を治療の目標値とすること。"
+      ]
+    }
   ]
 }

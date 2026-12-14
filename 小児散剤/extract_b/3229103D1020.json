@@ -1,0 +1,65 @@
+{
+  "yj_code": "3229103D1020",
+  "product_name": "ホスリボン配合顆粒",
+  "ingredient": "リン酸二水素ナトリウム一水和物、無水リン酸水素二ナトリウム（配合剤）",
+  "strength": {
+    "value": 208.33333333333334,
+    "unit": "mg_per_g",
+    "source_text": "本剤は1包（0.48g）中に、リンとして100mg、成分としてリン酸二水素ナトリウム一水和物330mg及び無水リン酸水素二ナトリウム119mgを含有する。"
+  },
+  "strength_basis": "リンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "低リン血症",
+        "original_text": "低リン血症"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 40,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "数回に分割して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 3000,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "以後は患者の状態に応じて適宜増減するが、上限はリンとして1日あたり3,000mgとする。"
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": "患者の状態に応じて適宜増減",
+      "peds_notes": "1日あたり20～40mg/kgは「目安」。小児等の項はXMLにない。効能又は効果に関連する注意に未熟児くる病が挙がっている。",
+      "source_quotes": [
+        "通常、リンとして1日あたり20～40mg/kgを目安とし、数回に分割して経口投与する。以後は患者の状態に応じて適宜増減するが、上限はリンとして1日あたり3,000mgとする。",
+        "くる病や骨軟化症をきたす低リン血症の患者（原発性低リン血症性くる病・骨軟化症、Fanconi症候群、腫瘍性骨軟化症、未熟児くる病等）に投与すること。",
+        "血清リン濃度は服用1～2時間後に最高に達し、その後急激に低下することから、血清リン濃度を保つためには本剤の投与を分割し、1日あたりの投与回数を増やすことが望ましい。",
+        "胃腸障害が出現した場合には、1回あたりの投与量を減量し、投与回数を増やすことを考慮すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ホスリボン配合顆粒/380077_3229103D1020_1_05.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "【要判断】用法及び用量に成人・小児の区別がない（体重あたりの量だけ）。効能又は効果に関連する注意の対象に「未熟児くる病」が書かれているので、CLAUDE.md 第12章の「小児の病気の用量」として entry にした。age_weight_conditions は対象の記載がないので空。",
+    "含量は組成「1包（0.48g）中に、リンとして100mg」から、用量と同じリンとしての1gあたりを計算した（100÷0.48、丸めていない）。",
+    "1日20～40mg/kgは「目安」と書かれている。「数回」は回数の数値がないので divisions の min・max は null。",
+    "上限「リンとして1日あたり3,000mg」を max_dose.per_day_mg に入れた。"
+  ]
+}

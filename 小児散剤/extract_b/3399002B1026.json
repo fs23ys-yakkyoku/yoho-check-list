@@ -1,0 +1,101 @@
+{
+  "yj_code": "3399002B1026",
+  "product_name": "プレタール散20％",
+  "ingredient": "シロスタゾール",
+  "strength": {
+    "value": 200,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ シロスタゾール 200mg"
+  },
+  "strength_basis": "シロスタゾールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性動脈閉塞症に基づく潰瘍、疼痛及び冷感等の虚血性諸症状の改善、脳梗塞（心原性脳塞栓症を除く）発症後の再発抑制",
+        "original_text": "慢性動脈閉塞症に基づく潰瘍、疼痛及び冷感等の虚血性諸症状の改善 ／ 脳梗塞（心原性脳塞栓症を除く）発症後の再発抑制"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、シロスタゾールとして1回100mgを1日2回経口投与する。なお、年齢・症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性動脈閉塞症に基づく潰瘍、疼痛及び冷感等の虚血性諸症状の改善、脳梗塞（心原性脳塞栓症を除く）発症後の再発抑制",
+        "original_text": "慢性動脈閉塞症に基づく潰瘍、疼痛及び冷感等の虚血性諸症状の改善 ／ 脳梗塞（心原性脳塞栓症を除く）発症後の再発抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 100,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、シロスタゾールとして1回100mgを1日2回経口投与する。なお、年齢・症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、シロスタゾールとして1回100mgを1日2回経口投与する。なお、年齢・症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/プレタール散２０％/180078_3399002B1026_1_14.xml",
+    "revision": "2023-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量は2つの効能で同じなので1つの entry にまとめた。"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "yj_code": "3229101D2035",
+  "product_name": "ソリタ−T配合顆粒3号",
+  "ingredient": "塩化ナトリウム、塩化カリウム、無水リン酸二水素ナトリウム、クエン酸ナトリウム水和物、炭酸マグネシウム（配合剤）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包（4.0g）中 塩化ナトリウム 58mg 塩化カリウム 149mg 無水リン酸二水素ナトリウム 60mg クエン酸ナトリウム水和物 196mg 炭酸マグネシウム 14mg 白糖 適量 クエン酸水和物 100mg 香料（エチルバニリン、バニリン、プロピレングリコール） 微量 熱量 約13kcal 溶解後の電解質濃度（mEq/L） Na^+ 35 K^+ 20 Mg^2+ 3 Cl^- 30 Phosphate 5（mmol/L） Citrate^3- 34 本剤1包を水100mLに溶解したとき添加剤由来するものを含む"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "軽症又は中等症の脱水症及び手術後の回復期における電解質の補給・維持",
+        "original_text": "軽症又は中等症の脱水症及び手術後の回復期における電解質の補給・維持"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 20,
+        "max": 100,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": 8,
+        "max": 10,
+        "text": "1日8～10回（2～3時間毎）経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には1回20～100mLを1日8～10回（2～3時間毎）経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "乳幼児には初回に約20mL投与し、30～60分間経過後嘔吐のないことを確かめてから、追加することが望ましい（用法及び用量に関連する注意）。小児等の項はXMLにない。",
+      "source_quotes": [
+        "本剤1包（4.0g）を用時100mLの水又は微温湯に攪拌溶解する。通常成人1回100mLを1日数回患者の口渇に応じて経口投与する。小児には1回20～100mLを1日8～10回（2～3時間毎）経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "乳幼児には初回に約20mL投与し、30～60分間経過後嘔吐のないことを確かめてから、追加することが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ソリタ-Ｔ配合顆粒３号/830001_3229101D2035_4_01.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "小児の量「1回20～100mL」は、本剤1包（4.0g）を100mLの水又は微温湯に溶かした液の量。basis「製剤量」、unit「mL」とし、そのまま書いた（g には直していない）。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。source_text は組成の項の全文（空白を詰めた）。",
+    "「小児」には年齢の数値の区切りがないので、age の min・max は null。",
+    "乳幼児の「初回に約20mL投与し…追加することが望ましい」は用法及び用量に関連する注意の「望ましい」なので、別の entry にせず peds_notes と source_quotes に残した。",
+    "成人の量（1回100mL、1日数回）は小児の用量があるので entry にしていない（source_quotes に原文）。"
+  ]
+}

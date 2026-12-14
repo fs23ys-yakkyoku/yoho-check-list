@@ -1,0 +1,53 @@
+{
+  "yj_code": "3323001C1053",
+  "product_name": "経口用トロンビン細粒1万単位「サワイ」",
+  "ingredient": "トロンビン",
+  "strength": {
+    "value": 10000,
+    "unit": "単位_per_g",
+    "source_text": "1包（1g）中 日局トロンビン（ウシ血液由来） 10,000単位"
+  },
+  "strength_basis": "トロンビンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "上部消化管出血",
+        "original_text": "上部消化管出血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。",
+        "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/経口用トロンビン細粒０．５万単位「サワイ」/300119_3323001C1053_1_07.xml",
+    "revision": "2024-03"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量に成人・小児の区別がなく、小児の量の記載もない）。小児等の項は「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない」。",
+    "用法及び用量は溶かした溶液の濃度（トロンビンとして200～400単位/mL）だけで、1回量・1日量・回数が書かれていないため、adult_reference は [] にした（成人量として入れる量がない）。",
+    "含量は組成「1包（1g）中 10,000単位」から1gあたり10,000単位とした（1包が1gなので割り算の結果も同じ）。単位はトロンビンの「単位」（mg ではない）。",
+    "XMLには経口用トロンビン細粒0.5万単位「サワイ」も含まれる。対象の1万単位（1包（1g）中10,000単位）の組成を使った。"
+  ]
+}

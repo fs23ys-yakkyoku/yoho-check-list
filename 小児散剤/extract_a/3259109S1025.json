@@ -35,6 +35,59 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量は製剤量（mL）の記載のため basis「製剤量」・unit「mL」にした（配合剤）。段階の名前は原文の「標準量」。原文の「初期量は標準量の1/3～1/2量」は数値の量で書かれていないため、量を計算して entry にすることはせず source_quotes に残した。経管投与では持続的又は1日数回、経口投与では1日1回又は数回で、回数の数値が決まらないため divisions の回数は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "手術後患者の栄養保持、長期にわたり経口的食事摂取が困難な場合の経管栄養補給",
+        "original_text": "一般に、手術後患者の栄養保持に用いることができるが、特に長期にわたり、経口的食事摂取が困難な場合の経管栄養補給に使用する。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "標準量",
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1500,
+        "max": 2250,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経管投与では本剤を1時間に100～150mLの速度で持続的又は1日数回に分けて投与する。経口投与では1日1回又は数回に分けて投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "標準量として成人には1日1,500～2,250mL（1,500～2,250kcal）を経管又は経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性・安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "標準量として成人には1日1,500～2,250mL（1,500～2,250kcal）を経管又は経口投与する。1mL当たり1kcalである。 ／ なお、年齢、症状により適宜増減する。 ／ 経管投与では本剤を1時間に100～150mLの速度で持続的又は1日数回に分けて投与する。経口投与では1日1回又は数回に分けて投与する。 ／ ただし、初期量は標準量の1/3～1/2量とし、水で約倍量に希釈（0.5kcal/mL）して投与する。以後は患者の状態により徐々に濃度及び量を増し標準量とする。"
+      ]
+    }
   ]
 }

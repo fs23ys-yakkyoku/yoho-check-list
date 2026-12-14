@@ -1,0 +1,104 @@
+{
+  "yj_code": "3929003C1067",
+  "product_name": "クレメジン細粒分包2g",
+  "ingredient": "球形吸着炭",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中に、クレメジン原体（石油系炭化水素由来の球形微粒多孔質炭素を高温にて酸化及び還元処理して得た球形吸着炭）を 2g含有"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性腎不全（進行性）における尿毒症症状の改善及び透析導入の遅延",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎不全（進行性）における尿毒症症状の改善及び透析導入の遅延",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 6,
+        "max": 6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割し、経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1日6gを3回に分割し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。",
+        "本剤服用中においては、血清クレアチニン及び尿毒症症状の変化等の経過を適宜観察し、投与開始6ヵ月を目標に投与継続の適否を検討する。改善が見られない場合には、中止又は他の療法を考慮する等の適切な処置を行うこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クレメジン細粒分包２ｇ/250052_3929003C1067_1_07.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人に」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "組成は「1包中に、クレメジン原体…を 2g含有」だけで1包の重さが書かれていないため、含量は null（CLAUDE.md 第12章の球形吸着炭の例のとおり）。",
+    "XMLにはクレメジンカプセル200mgも含まれる。対象の細粒分包2gの組成を使った。",
+    "成人量「1日6g」は「球形吸着炭として」の記載がなく、成分量か製剤量か原文で区別されていない。原文どおり製剤量・g として入れた。"
+  ]
+}

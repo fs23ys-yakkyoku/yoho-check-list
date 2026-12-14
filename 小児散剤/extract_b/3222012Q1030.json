@@ -1,0 +1,107 @@
+{
+  "yj_code": "3222012Q1030",
+  "product_name": "インクレミンシロップ5％",
+  "ingredient": "溶性ピロリン酸第二鉄",
+  "strength": {
+    "value": 6,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中溶性ピロリン酸第二鉄 50mg 鉄として 6mg"
+  },
+  "strength_basis": "鉄として",
+  "entries": [
+    {
+      "indication": {
+        "name": "鉄欠乏性貧血",
+        "original_text": "鉄欠乏性貧血"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 12,
+              "max_inclusive": false,
+              "label": "1歳未満"
+            },
+            "per": "day",
+            "min": 2,
+            "max": 4,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 72,
+              "max_inclusive": false,
+              "label": "1～5歳"
+            },
+            "per": "day",
+            "min": 3,
+            "max": 10,
+            "basis": "製剤量",
+            "unit": "mL"
+          },
+          {
+            "age": {
+              "min": 72,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "6～15歳"
+            },
+            "per": "day",
+            "min": 10,
+            "max": 15,
+            "basis": "製剤量",
+            "unit": "mL"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "下痢、吐乳等を起こしやすい低出生体重児、新生児又は乳児に投与する場合、初め少量から開始し、身体の様子を見ながら徐々に通常1日量まで増量すること。小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常次の量を1日量とし、3～4回に分けて経口投与する。 | 年　齢 | シロップとして ／ （mL） | | 1歳未満 | 2～4 | | 1～5歳 | 3～10 | | 6～15歳 | 10～15 | なお、年齢、症状により適宜増減する。",
+        "1日量は以下のとおりである。 | 年　齢 | 溶性ピロリン酸 ／ 第二鉄として（mg） | 鉄として ／ （mg） | | 1歳未満 | 100～200 | 12～24 | | 1～5歳 | 150～500 | 18～60 | | 6～15歳 | 500～750 | 60～90 |",
+        "下痢、吐乳等を起こしやすい低出生体重児、新生児又は乳児に投与する場合、初め少量から開始し、身体の様子を見ながら徐々に通常1日量まで増量すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/インクレミンシロップ５％/530258_3222012Q1030_1_05.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "用法及び用量の年齢別の表はシロップ（製剤量 mL）で書かれているので、basis「製剤量」、unit「mL」で書いた。用法及び用量に関連する注意に、同じ年齢区分の1日量が溶性ピロリン酸第二鉄（mg）と鉄（mg）の両方で書かれている（例：1歳未満 100～200mg／12～24mg。どちらも mL×含量と一致）。",
+    "【要判断】含量は組成の「1mL中溶性ピロリン酸第二鉄 50mg（鉄として 6mg）」のうち、鉄として 6mg を入れた（strength_basis「鉄として」）。溶性ピロリン酸第二鉄として 50mg/mL を使う考え方もある。",
+    "年齢の「1～5歳」は12か月以上72か月未満、「6～15歳」は72か月以上192か月未満とした（CLAUDE.md 第12章の「2〜3歳」の決まり。label は原文のまま）。",
+    "低出生体重児・新生児・乳児で「初め少量から開始し…徐々に通常1日量まで増量」は数値がないので entry にせず peds_notes に書いた。"
+  ]
+}

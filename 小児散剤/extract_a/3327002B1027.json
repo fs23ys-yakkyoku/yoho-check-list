@@ -35,6 +35,59 @@
   "unclear": [
     "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠250mg・錠500mg・カプセル250mg・散50%が入っている。含量は散50%（ref BRD_Drug4）の「1g中 500mg」を使った。"
+    "1つのXMLに錠250mg・錠500mg・カプセル250mg・散50%が入っている。含量は散50%（ref BRD_Drug4）の「1g中 500mg」を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：効能が5つあるが量は同じなので1つにまとめた。1つのXMLに錠・カプセル・散が入っているが、用法及び用量は共通（成分量）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "全身性線溶亢進が関与すると考えられる出血傾向、局所線溶亢進が関与すると考えられる異常出血、湿疹及びその類症・蕁麻疹・薬疹・中毒疹における紅斑・腫脹・そう痒等の症状、扁桃炎・咽喉頭炎における咽頭痛・発赤・充血・腫脹等の症状、口内炎における口内痛及び口内粘膜アフター",
+        "original_text": "全身性線溶亢進が関与すると考えられる出血傾向（白血病、再生不良性貧血、紫斑病等、及び手術中・術後の異常出血） ／ 局所線溶亢進が関与すると考えられる異常出血（肺出血、鼻出血、性器出血、腎出血、前立腺手術中・術後の異常出血） ／ 下記疾患における紅斑・腫脹・そう痒等の症状 湿疹及びその類症、蕁麻疹、薬疹・中毒疹 ／ 下記疾患における咽頭痛・発赤・充血・腫脹等の症状 扁桃炎、咽喉頭炎 ／ 口内炎における口内痛及び口内粘膜アフター"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 750,
+        "max": 2000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "トラネキサム酸として、通常成人1日750～2,000mgを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "トラネキサム酸として、通常成人1日750～2,000mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

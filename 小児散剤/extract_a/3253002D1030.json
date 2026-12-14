@@ -35,6 +35,59 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量の「年齢、症状、体重により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、症状、体重により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量「1日2～8g」には「○○として」の記載がなく配合剤のため、製剤量とみなして basis「製剤量」・unit「g」にした。製剤量か成分量かの確認が必要。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "低蛋白血症、低栄養状態、手術前後のアミノ酸補給",
+        "original_text": "下記状態時のアミノ酸補給 ／ 低蛋白血症、低栄養状態、手術前後"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 2,
+        "max": 8,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日2～8gを1～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、体重により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人1日2～8gを1～3回に分割経口投与する。なお、年齢、症状、体重により適宜増減する。"
+      ]
+    }
   ]
 }

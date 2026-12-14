@@ -36,6 +36,829 @@
   "unclear": [
     "小児の量の記載がない。用法及び用量は「通常、成人には」体表面積に合わせた量のみのため dose_type は none にした。",
     "含量の value は、組成「1包（0.2g）中 テガフール 20mg」から 20÷0.2 で計算したテガフールの量（1gあたり）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。配合剤だが、用量がテガフール相当量で書かれているため用量と同じ基準のテガフールの量にした（ギメラシル・オテラシルカリウムは含めていない）。配合剤の含量を1つの値にしてよいか確認が必要。",
-    "1つのXMLにカプセルT20・T25と顆粒T20・T25が入っている。組成は CompositionForBrand（ref=BRD_Drug3＝4229101D1025）を使った。"
+    "1つのXMLにカプセルT20・T25と顆粒T20・T25が入っている。組成は CompositionForBrand（ref=BRD_Drug3＝4229101D1025）を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量はテガフール相当量（成分量）の体表面積別の1回量（初回基準量）のため bsa_table（per:\"dose\"）で書いた。dose_stage は原文の「初回投与量（1回量）」から「初回投与量」とした。",
+    "adult_reference：A法～F法は休薬期間・適宜増減の書き方が違うため、法ごとに entry を分け、使う法を条件 kind:\"other\"（「A法」など）に入れた。indication.name にはその法を使う癌（用法及び用量の冒頭の記載）を書いた。",
+    "adult_reference：A法の「75mg/回を限度とする」を max_dose.per_dose_mg 75 にした。用法及び用量に関連する注意のA法の増減の表（「参考とする」）は entry にせず source_quotes に残した。術後薬物療法の「初回基準量を超える増量は行わないこと」は体表面積で値が変わるため数値にせず max_dose.text に残した。",
+    "adult_reference：F法・術後薬物療法のクレアチニンクリアランス50～80mL/minの表の「1.25m^2未満」は朝と夕で量が違う（朝40・夕20、朝20・夕40）ため、band の min・max を20・40にし、label に朝・夕の量を原文どおり書いた。1つの量ではないので確認が必要。",
+    "adult_reference：術後薬物療法のクレアチニンクリアランス50mL/min以上80mL/min未満の量は用法及び用量に関連する注意の「次の投与量で開始する」の表から、条件 kind:\"other\"・dose_stage「開始」の entry にした。Cockcroft-Gault式は entry にしていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、28日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": 75,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "増量は…初回基準量から一段階までとし、75mg/回を限度とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "A法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "A法",
+          "text": "A法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、28日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "A法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、28日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜増減する。",
+        "A法～E法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |",
+        "増量は本剤の投与によると判断される臨床検査値異常（血液検査、肝・腎機能検査）及び消化器症状が発現せず、安全性に問題がなく、増量できると判断される場合に初回基準量から一段階までとし、75mg/回を限度とする。",
+        "通常、A法において患者の状態に合わせて増減する場合、次の用量を参考とする。 | 減量 | 初回基準量 | 増量 | | 休薬 | 40mg/回 | 50mg/回 | | 休薬←40mg/回 | 50mg/回 | 60mg/回 | | 休薬←40mg/回←50mg/回 | 60mg/回 | 75mg/回 | なお、増量する場合は1コース毎とし、一段階の増量にとどめること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胃癌、非小細胞肺癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、21日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "B法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "B法",
+          "text": "B法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、21日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "B法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、21日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。",
+        "A法～E法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胃癌、結腸・直腸癌、非小細胞肺癌、膵癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "C法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "C法",
+          "text": "C法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "C法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。",
+        "A法～E法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "結腸・直腸癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、14日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "D法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "D法",
+          "text": "D法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "D法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後14日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。",
+        "A法～E法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胆道癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、7日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "E法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "E法",
+          "text": "E法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、7日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "E法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、7日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。",
+        "A法～E法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胆道癌",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満（朝 40mg/回、夕 20mg/回）"
+            },
+            "per": "dose",
+            "min": 20,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "F法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、…"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "F法",
+          "text": "F法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "胃癌にはA法、B法又はC法、結腸・直腸癌にはA法、C法又はD法、頭頸部癌にはA法、非小細胞肺癌にはA法、B法又はC法、手術不能又は再発乳癌にはA法、膵癌にはA法又はC法、胆道癌にはA法、E法又はF法を使用する。",
+        "F法：通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして投与を繰り返す。なお、患者の状態により適宜減量する。",
+        "F法における初回投与量（1回量） | 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 朝 40mg/回、夕 20mg/回 | | 1.25m^2以上1.5m^2未満 | 40mg/回 | | 1.5m^2以上 | 50mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 60,
+            "max": 60,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして最長1年間、投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "初回基準量を超える増量は行わないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法〉 内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして最長1年間、投与を繰り返す。なお、患者の状態により適宜増減する。初回基準量を超える増量は行わないこと。",
+        "| 体表面積 | 初回基準量（テガフール相当量） | | 1.25m^2未満 | 40mg/回 | | 1.25m^2以上1.5m^2未満 | 50mg/回 | | 1.5m^2以上 | 60mg/回 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法",
+        "original_text": "胃癌、結腸・直腸癌、頭頸部癌、非小細胞肺癌、手術不能又は再発乳癌、膵癌、胆道癌、ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "bsa": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 1.25,
+              "max_inclusive": false,
+              "label": "1.25m^2未満（朝 20mg/回、夕 40mg/回）"
+            },
+            "per": "dose",
+            "min": 20,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.25,
+              "min_inclusive": true,
+              "max": 1.5,
+              "max_inclusive": false,
+              "label": "1.25m^2以上1.5m^2未満"
+            },
+            "per": "dose",
+            "min": 40,
+            "max": 40,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.5,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "1.5m^2以上"
+            },
+            "per": "dose",
+            "min": 50,
+            "max": 50,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝食後及び夕食後の1日2回（用法及び用量の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "初回基準量を超える増量は行わないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "クレアチニンクリアランスが50mL/min以上80mL/min未満の場合",
+          "text": "クレアチニンクリアランスが50mL/min以上80mL/min未満の場合には、次の投与量で開始する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法〉 内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。これを1コースとして最長1年間、投与を繰り返す。なお、患者の状態により適宜増減する。初回基準量を超える増量は行わないこと。",
+        "クレアチニンクリアランスが50mL/min以上80mL/min未満の場合には、次の投与量で開始する。 | クレアチニンクリアランス^注） | 体表面積 | 1回投与量（テガフール相当量） | | [rspan=3]50mL/min以上 ／ 80mL/min未満 | 1.25m^2未満 | 朝 20mg/回 ／ 夕 40mg/回 | | 1.25m^2以上1.5m^2未満 | 40mg/回 | | 1.5m^2以上 | 50mg/回 | 注）実測値が無い場合には、投与前血清クレアチニン値、性別、年齢及び体重から以下のCockcroft-Gault式を用いて算出したクレアチニンクリアランス値（Ccr推定値）を用いること。 ／ Cockcroft-Gault式 ／ Ccr推定値＝（（140-年齢）×体重（kg））/（72×血清クレアチニン（mg/dL））（女性の場合はさらに得られた値を0.85倍する）"
+      ]
+    }
   ]
 }

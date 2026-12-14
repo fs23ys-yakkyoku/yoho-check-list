@@ -35,6 +35,60 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量の「年齢、体重、症状により…適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、体重、症状により…適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量は製剤量（mL）のため basis「製剤量」・unit「mL」にした（配合剤）。原文は「成人標準量として」だが、ほかの段階の量の記載がない（関連注意は「投与初期には低速度から」で量ではない）ため dose_stage は null。回数の数値が決まらないため divisions の回数は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "手術後患者の栄養保持、長期にわたり経口的食事摂取が困難な場合の経管栄養補給",
+        "original_text": "一般に、手術後患者の栄養保持に用いることができるが、特に長期にわたり、経口的食事摂取が困難な場合の経管栄養補給に使用する。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 562.5,
+        "max": 937.5,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経管投与の投与速度は50～400mL/時間とし、持続的又は1日数回に分けて投与する。経口投与は1日1回又は数回に分けて投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人標準量として1日562.5～937.5mL（900～1,500kcal）を経管又は経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、体重、症状により投与量、投与速度を適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人標準量として1日562.5～937.5mL（900～1,500kcal）を経管又は経口投与する。経管投与の投与速度は50～400mL/時間とし、持続的又は1日数回に分けて投与する。経口投与は1日1回又は数回に分けて投与する。なお、年齢、体重、症状により投与量、投与速度を適宜増減する。",
+        "本剤の投与初期には低速度から投与を開始すること。 ／ 経口食により十分な栄養摂取が可能となった場合には、速やかに経口食にきりかえること。"
+      ]
+    }
   ]
 }

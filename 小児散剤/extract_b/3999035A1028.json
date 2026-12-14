@@ -1,0 +1,122 @@
+{
+  "yj_code": "3999035A1028",
+  "product_name": "サイスタダン原末",
+  "ingredient": "ベタイン",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "ベタイン ／ （本剤1g中） 1g"
+  },
+  "strength_basis": "ベタインとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "ホモシスチン尿症",
+        "original_text": "ホモシスチン尿症"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 50,
+        "max": 50,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": 132,
+          "max_inclusive": false,
+          "label": "11歳未満",
+          "text": "通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減",
+      "peds_notes": "慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。",
+      "source_quotes": [
+        "通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。",
+        "慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ホモシスチン尿症",
+        "original_text": "ホモシスチン尿症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 3000,
+        "max": 3000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 132,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "11歳以上",
+          "text": "通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減",
+      "peds_notes": "慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。",
+      "source_quotes": [
+        "通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。",
+        "慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/サイスタダン原末/870276_3999035A1028_2_04.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "含量は組成「ベタイン（本剤1g中）1g」から 1000mg/g とした。",
+    "用法及び用量に成人・小児の区別はなく、「11歳以上」「11歳未満」の年齢で分けて書かれているため、年齢の条件で2つの entry にした（11歳以上には成人も含まれる）。",
+    "11歳以上の「1回3g」は成分量（ベタインとして）なので 3000mg と書いた。"
+  ]
+}

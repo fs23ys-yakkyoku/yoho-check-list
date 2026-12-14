@@ -34,6 +34,110 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量に成人・小児の区別が書かれていない）。dose_type は none にした。",
-    "含量の value は組成「（1g中）日局 ジスルフィラム 1g」を mg に直した値（1g＝1000mg）。"
+    "含量の value は組成「（1g中）日局 ジスルフィラム 1g」を mg に直した値（1g＝1000mg）。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量に成人・小児の区別がないため、対象は「対象の記載なし（成人量として扱う）」とした。用量は「ジスルフィラムとして」の g を mg に書き換えた（0.1～0.5g→100～500mg、0.1～0.2g→100～200mg。単位の書き換えのみ）。",
+    "adult_reference：最初の「1日0.1～0.5g」は段階の語がないため dose_stage を null、「維持量としては、通常0.1～0.2g」を dose_stage「維持量」にした。維持量は1日量とみなした（原文に「1日」の語はない）。回数は書かれていないため divisions は null。確認が必要。",
+    "adult_reference：用法及び用量に「適宜増減」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性アルコール中毒に対する抗酒療法",
+        "original_text": "慢性アルコール中毒に対する抗酒療法"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 100,
+        "max": 500,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "ジスルフィラムとして、通常、1日0.1～0.5gを1～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "ジスルフィラムとして、通常、1日0.1～0.5gを1～3回に分割経口投与する。 ／ 本剤を1週間投与した後に通常実施する飲酒試験の場合には、患者の平常の飲酒量の1/10以下の酒量を飲ませる。 ／ 飲酒試験の結果発現する症状の程度により本剤の用量を調整し、維持量を決める。 ／ 維持量としては、通常0.1～0.2gで、毎日続けるか、あるいは1週ごとに1週間の休薬期間を設ける。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "慢性アルコール中毒に対する抗酒療法",
+        "original_text": "慢性アルコール中毒に対する抗酒療法"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 100,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "維持量としては、通常0.1～0.2gで、毎日続けるか、あるいは1週ごとに1週間の休薬期間を設ける（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "維持量としては、通常0.1～0.2gで、毎日続けるか、あるいは1週ごとに1週間の休薬期間を設ける。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "ジスルフィラムとして、通常、1日0.1～0.5gを1～3回に分割経口投与する。 ／ 本剤を1週間投与した後に通常実施する飲酒試験の場合には、患者の平常の飲酒量の1/10以下の酒量を飲ませる。 ／ 飲酒試験の結果発現する症状の程度により本剤の用量を調整し、維持量を決める。 ／ 維持量としては、通常0.1～0.2gで、毎日続けるか、あるいは1週ごとに1週間の休薬期間を設ける。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "yj_code": "3999001Q2058",
+  "product_name": "モニラック・シロップ65%",
+  "ingredient": "ラクツロース",
+  "strength": {
+    "value": 650,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　ラクツロース 650mg 日局ラクツロースとして 0.91mL"
+  },
+  "strength_basis": "記載どおり",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児における便秘の改善",
+        "original_text": "小児における便秘の改善"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 0.5,
+        "max": 2,
+        "unit": "mL/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児便秘症の場合、通常1日0.5～2mL/kgを3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "便性状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "小児便秘症の場合、通常1日0.5～2mL/kgを3回に分けて経口投与する。 ／ 投与量は便性状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/モニラック・シロップ６５％/730119_3999001Q2058_2_02.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児における便秘の改善の量は製剤量（mL/kg）で書かれているため basis「製剤量」・単位「mL/kg」のまま（dose_type は mg_per_kg_day）。",
+    "対象は「小児便秘症」で年齢の区切りの記載がない（age の min・max は null。label「小児」）。",
+    "高アンモニア血症・産婦人科術後の量は「成人1日量30～60mL」で成人の量だけなので entry にしていない（source_quotes にも入れていない。原文：通常、成人1日量30～60mLを高アンモニア血症の場合3回、産婦人科術後の排ガス・排便の目的には朝夕2回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。）。",
+    "小児等の項はXMLにない。"
+  ]
+}

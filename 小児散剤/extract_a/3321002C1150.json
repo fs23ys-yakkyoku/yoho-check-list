@@ -35,6 +35,59 @@
   "unclear": [
     "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠30mgと細粒10%が入っている。含量は細粒10%（ref BRD_Drug2）の「1g中 100mg」を使った。"
+    "1つのXMLに錠30mgと細粒10%が入っている。含量は細粒10%（ref BRD_Drug2）の「1g中 100mg」を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：効能が3つあるが量は同じなので1つにまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "毛細血管抵抗性の減弱及び透過性の亢進によると考えられる出血傾向、毛細血管抵抗性の減弱による皮膚あるいは粘膜及び内膜からの出血、眼底出血・腎出血・子宮出血、毛細血管抵抗性の減弱による手術中・術後の異常出血",
+        "original_text": "毛細血管抵抗性の減弱及び透過性の亢進によると考えられる出血傾向（例えば紫斑病など） ／ 毛細血管抵抗性の減弱による皮膚あるいは粘膜及び内膜からの出血、眼底出血・腎出血・子宮出血 ／ 毛細血管抵抗性の減弱による手術中・術後の異常出血"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 90,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "カルバゾクロムスルホン酸ナトリウム水和物として、通常成人1日30～90mgを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "カルバゾクロムスルホン酸ナトリウム水和物として、通常成人1日30～90mgを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

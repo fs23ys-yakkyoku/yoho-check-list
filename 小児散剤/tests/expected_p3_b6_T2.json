@@ -1,0 +1,5359 @@
+{
+ "_説明": "フェーズ3 b6_T2（/home/claude/work/p3/b6_T2.txt の25品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b5_T2.json と同じ。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし。体重あたりの成人量は計算しないので status ref_only だけを見る）。unit は perDay・perDose の単位（mg は成分量。含量 null のクレメジン細粒分包は製剤量 g）。perDose・perDay が null のものは「出せない」ことを期待し、キーを書いていないものは確かめない（ワルファリンの小児の維持投与量は回数の記載がないので perDose を書いていない。チクロピジンの虚血性脳血管障害は1日200mgなら1回投与もできるので perDose を書いていない）。同じ効能・同じ型の量が2つ以上あるときは ind・grp・doseMin で1つに選ぶ（リブマーリ・アセチルシステインは doseMin、イグザレルト細粒の静脈血栓塞栓症と酢酸亜鉛のウィルソン病は grp「小児」で成人の entry を除く）。rx の量は製剤量（g・mL）を含量から手で換算したもの（含量 null のイグザレルト細粒分包・DS は mg だけ判定でき、g・mL は error）。経口用トロンビン4品目は用法及び用量に量がなく（溶液の濃度だけ）、ケースを作っていない（含量だけ）。_用法 は人が見るための目印で run_tests.js は使わない。",
+ "strength": {
+  "3321002C1150": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "3323001C1053": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3323001C1061": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3323001C3056": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3323001C3064": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3327002B1027": {
+   "value": 500,
+   "unit": "mg_per_g"
+  },
+  "3327002Q1062": {
+   "value": 50,
+   "unit": "mg_per_mL"
+  },
+  "3327002Q1089": {
+   "value": 50,
+   "unit": "mg_per_mL"
+  },
+  "3332001C1028": {
+   "value": 2,
+   "unit": "mg_per_g"
+  },
+  "3332001D1023": {
+   "value": 2,
+   "unit": "mg_per_g"
+  },
+  "3339003C1028": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3339003C2024": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3339003R1020": {
+   "value": null,
+   "unit": "mg_per_mL"
+  },
+  "3339003R2027": {
+   "value": null,
+   "unit": "mg_per_mL"
+  },
+  "3399001C1027": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "3399002B1026": {
+   "value": 200,
+   "unit": "mg_per_g"
+  },
+  "3919008S1025": {
+   "value": 10000,
+   "unit": "μg_per_mL"
+  },
+  "3919009D1020": {
+   "value": null,
+   "unit": "μg_per_g"
+  },
+  "3919009D2027": {
+   "value": null,
+   "unit": "μg_per_g"
+  },
+  "3922001B2041": {
+   "value": 200,
+   "unit": "mg_per_g"
+  },
+  "3929003C1067": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3929003C1075": {
+   "value": 1000,
+   "unit": "mg_per_g"
+  },
+  "3929006S1049": {
+   "value": 176.2,
+   "unit": "mg_per_mL"
+  },
+  "3929007D1028": {
+   "value": 50,
+   "unit": "mg_per_g"
+  },
+  "3929007D1036": {
+   "value": 50,
+   "unit": "mg_per_g"
+  }
+ },
+ "cases": [
+  {
+   "yj": "3321002C1150",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    90
+   ],
+   "perDose": [
+    10,
+    30
+   ],
+   "_用法": "成人1日30～90mg（カルバゾクロムスルホン酸ナトリウム水和物として）を3回に分割"
+  },
+  {
+   "yj": "3327002B1027",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    750,
+    2000
+   ],
+   "perDose": [
+    187.5,
+    666.6666666666666
+   ],
+   "_用法": "成人1日750～2,000mgを3～4回に分割（1回187.5～666.67mg）"
+  },
+  {
+   "yj": "3399001C1027",
+   "adult": true,
+   "ind": "血管手術",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    200,
+    300
+   ],
+   "perDose": [
+    66.66666666666667,
+    150
+   ],
+   "_用法": "〈血管手術および血液体外循環…〉成人1日200～300mgを2～3回に分けて"
+  },
+  {
+   "yj": "3399001C1027",
+   "adult": true,
+   "ind": "慢性動脈閉塞症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    300
+   ],
+   "_用法": "〈慢性動脈閉塞症…〉成人1日300～600mgを2～3回に分けて"
+  },
+  {
+   "yj": "3399001C1027",
+   "adult": true,
+   "ind": "虚血性脳血管障害",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    200,
+    300
+   ],
+   "_用法": "〈虚血性脳血管障害…〉成人1日200～300mgを2～3回（1日200mgなら1回も可のため1回量は確かめない）"
+  },
+  {
+   "yj": "3399001C1027",
+   "adult": true,
+   "ind": "クモ膜下出血",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    300
+   ],
+   "perDose": [
+    100,
+    100
+   ],
+   "_用法": "〈クモ膜下出血術後…〉成人1日300mgを3回に分けて"
+  },
+  {
+   "yj": "3399002B1026",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    200,
+    200
+   ],
+   "perDose": [
+    100,
+    100
+   ],
+   "_用法": "成人1回100mg 1日2回"
+  },
+  {
+   "yj": "3919008S1025",
+   "adult": true,
+   "ind": "アラジール",
+   "doseMin": 200,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "〈アラジール症候群〉200μg/kgを1日1回（体重あたりの成人量（参考）は計算しない）"
+  },
+  {
+   "yj": "3919008S1025",
+   "adult": true,
+   "ind": "アラジール",
+   "doseMin": 400,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "〈アラジール症候群〉1週間後 400μg/kg 1日1回"
+  },
+  {
+   "yj": "3919008S1025",
+   "adult": true,
+   "ind": "進行性家族性",
+   "doseMin": 300,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "〈進行性家族性肝内胆汁うっ滞症〉300μg/kgを1日1回"
+  },
+  {
+   "yj": "3919008S1025",
+   "adult": true,
+   "ind": "進行性家族性",
+   "doseMin": 300,
+   "type": "mg_per_kg_dose",
+   "status": "ref_only",
+   "_用法": "〈進行性家族性肝内胆汁うっ滞症〉1週間後 1回300μg/kg 1日2回"
+  },
+  {
+   "yj": "3919008S1025",
+   "adult": true,
+   "ind": "進行性家族性",
+   "doseMin": 600,
+   "type": "mg_per_kg_dose",
+   "status": "ref_only",
+   "_用法": "〈進行性家族性肝内胆汁うっ滞症〉さらに1週間後 1回600μg/kg 1日2回"
+  },
+  {
+   "yj": "3919009D1020",
+   "adult": true,
+   "doseMin": 40,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "40μg/kgを1日1回（効果不十分なら120μg/kg、1日最高7200μg。体重あたりは計算しない）"
+  },
+  {
+   "yj": "3919009D2027",
+   "adult": true,
+   "doseMin": 40,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "40μg/kgを1日1回（効果不十分なら120μg/kg、1日最高7200μg。体重あたりは計算しない）"
+  },
+  {
+   "yj": "3922001B2041",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    300
+   ],
+   "perDose": [
+    50,
+    100
+   ],
+   "_用法": "成人1回50～100mgを1日1～3回"
+  },
+  {
+   "yj": "3929003C1067",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "g",
+   "perDay": [
+    6,
+    6
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1日6gを3回に分割（含量 null なので g のまま）"
+  },
+  {
+   "yj": "3929003C1075",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6000,
+    6000
+   ],
+   "perDose": [
+    2000,
+    2000
+   ],
+   "_用法": "成人1日6gを3回に分割（含量1000mg/gで mg に直る）"
+  },
+  {
+   "yj": "3929006S1049",
+   "adult": true,
+   "doseMin": 140,
+   "type": "mg_per_kg_dose",
+   "status": "ref_only",
+   "_用法": "初回 140mg/kg（体重あたりは計算しない）"
+  },
+  {
+   "yj": "3929006S1049",
+   "adult": true,
+   "doseMin": 70,
+   "type": "mg_per_kg_dose",
+   "status": "ref_only",
+   "_用法": "4時間後から 70mg/kgを4時間毎に17回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    200
+   ],
+   "perDose": [
+    18.75,
+    66.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     4,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "0か月（～1歳）1日75～200mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 11,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    200
+   ],
+   "perDose": [
+    18.75,
+    66.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     200,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     210,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     70,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     200,
+     "mL",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "23か月（～1歳）1日75～200mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    350
+   ],
+   "perDose": [
+    37.5,
+    116.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     3,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.5,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     350,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     7,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "24か月（2～3歳）1日150～350mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 15,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    350
+   ],
+   "perDose": [
+    37.5,
+    116.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     150,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     360,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     140,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "47か月（2～3歳）1日150～350mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 16,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    250,
+    650
+   ],
+   "perDose": [
+    62.5,
+    216.66666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     13,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     14,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     13,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     13,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "48か月（4～6歳）1日250～650mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 22,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    250,
+    650
+   ],
+   "perDose": [
+    62.5,
+    216.66666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     650,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     700,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "83か月（4～6歳）1日250～650mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 23,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400,
+    1000
+   ],
+   "perDose": [
+    100.0,
+    333.3333333333333
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     8,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     20,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     21,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     20,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     20,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "84か月（7～14歳）1日400～1000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 50,
+   "age": 179,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400,
+    1000
+   ],
+   "perDose": [
+    100.0,
+    333.3333333333333
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1050,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     350,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "179か月（7～14歳）1日400～1000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 55,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    750,
+    2000
+   ],
+   "perDose": [
+    187.5,
+    666.6666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     40,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     41,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     14,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     2000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2000,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     40,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "180か月（15歳～）1日750～2000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1062",
+   "type": "age_table",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    750,
+    2000
+   ],
+   "perDose": [
+    187.5,
+    666.6666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2100,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "240か月（15歳～）1日750～2000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    200
+   ],
+   "perDose": [
+    18.75,
+    66.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     4,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "0か月（～1歳）1日75～200mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 11,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    200
+   ],
+   "perDose": [
+    18.75,
+    66.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     200,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     210,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     70,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     200,
+     "mL",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "23か月（～1歳）1日75～200mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    350
+   ],
+   "perDose": [
+    37.5,
+    116.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     3,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.5,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     350,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     7,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "24か月（2～3歳）1日150～350mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 15,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    350
+   ],
+   "perDose": [
+    37.5,
+    116.66666666666667
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     150,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     360,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     140,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "47か月（2～3歳）1日150～350mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 16,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    250,
+    650
+   ],
+   "perDose": [
+    62.5,
+    216.66666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     13,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     14,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     13,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     13,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "48か月（4～6歳）1日250～650mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 22,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    250,
+    650
+   ],
+   "perDose": [
+    62.5,
+    216.66666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     650,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     700,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "83か月（4～6歳）1日250～650mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 23,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400,
+    1000
+   ],
+   "perDose": [
+    100.0,
+    333.3333333333333
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     8,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     20,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     21,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     20,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     20,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "84か月（7～14歳）1日400～1000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 50,
+   "age": 179,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400,
+    1000
+   ],
+   "perDose": [
+    100.0,
+    333.3333333333333
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1050,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     350,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "179か月（7～14歳）1日400～1000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 55,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    750,
+    2000
+   ],
+   "perDose": [
+    187.5,
+    666.6666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     40,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     41,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     14,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     2000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2000,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     40,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "180か月（15歳～）1日750～2000mg を3～4回"
+  },
+  {
+   "yj": "3327002Q1089",
+   "type": "age_table",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    750,
+    2000
+   ],
+   "perDose": [
+    187.5,
+    666.6666666666666
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2100,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "240か月（15歳～）1日750～2000mg を3～4回"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.48,
+    0.48
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.48,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.24,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     0.48,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.48,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "12カ月未満 0.16mg/kg/日（0か月・3kg）"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 8,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.28,
+    1.28
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1.28,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.64,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1.28,
+     "g",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "11か月（12カ月未満の上端）0.16mg/kg/日"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.4,
+    1.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.3,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     0.3,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "12か月（1歳以上15歳未満の下端）0.04～0.10mg/kg/日"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "10歳・30kg 0.04～0.10mg/kg/日"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 179,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.0,
+    5.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     5.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "179か月（15歳未満の上端）・50kg"
+  },
+  {
+   "yj": "3332001C1028",
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 180,
+   "status": "out_of_scope",
+   "_用法": "180か月（15歳ちょうど。1歳以上15歳未満の外、12カ月未満の外）"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.48,
+    0.48
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.48,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.24,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     0.48,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.48,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "12カ月未満 0.16mg/kg/日（0か月・3kg）"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 8,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.28,
+    1.28
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1.28,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.64,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1.28,
+     "g",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "11か月（12カ月未満の上端）0.16mg/kg/日"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.4,
+    1.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.3,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     0.3,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "12か月（1歳以上15歳未満の下端）0.04～0.10mg/kg/日"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "10歳・30kg 0.04～0.10mg/kg/日"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 179,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.0,
+    5.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     5.5,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "179か月（15歳未満の上端）・50kg"
+  },
+  {
+   "yj": "3332001D1023",
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 180,
+   "status": "out_of_scope",
+   "_用法": "180か月（15歳ちょうど。1歳以上15歳未満の外、12カ月未満の外）"
+  },
+  {
+   "yj": "3339003C1028",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 29.9kg（体重30kg以上の小児の外）"
+  },
+  {
+   "yj": "3339003C1028",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 30kgちょうど 15mgを1日1回"
+  },
+  {
+   "yj": "3339003C1028",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 60,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 60kg 15mgを1日1回"
+  },
+  {
+   "yj": "3339003C1028",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 49.9,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "Fontan 49.9kg（体重50kg以上の小児の外）"
+  },
+  {
+   "yj": "3339003C1028",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 50,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     7.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 50kgちょうど 10mgを1日1回"
+  },
+  {
+   "yj": "3339003C2024",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 29.9kg（体重30kg以上の小児の外）"
+  },
+  {
+   "yj": "3339003C2024",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 30kgちょうど 15mgを1日1回"
+  },
+  {
+   "yj": "3339003C2024",
+   "ind": "静脈血栓塞栓症",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 60,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 60kg 15mgを1日1回"
+  },
+  {
+   "yj": "3339003C2024",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 49.9,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "Fontan 49.9kg（体重50kg以上の小児の外）"
+  },
+  {
+   "yj": "3339003C2024",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 50,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     7.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 50kgちょうど 10mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.5,
+   "age": 0,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 2.5kg（2.6kg以上の外）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.6,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4000000000000004,
+    2.4000000000000004
+   ],
+   "perDose": [
+    0.8,
+    0.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.9,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     0.7,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     2.4,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 2.6kg 1回0.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.9,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4000000000000004,
+    2.4000000000000004
+   ],
+   "perDose": [
+    0.8,
+    0.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 2.9kg 1回0.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 3.0,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.7,
+    2.7
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 3.0kg 1回0.9mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 3.9,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.7,
+    2.7
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 3.9kg 1回0.9mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 4.0,
+   "age": 2,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.199999999999999,
+    4.199999999999999
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 4.0kg 1回1.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 4.9,
+   "age": 2,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.199999999999999,
+    4.199999999999999
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 4.9kg 1回1.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 5.0,
+   "age": 3,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.800000000000001,
+    4.800000000000001
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 5.0kg 1回1.6mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 6.9,
+   "age": 5,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.800000000000001,
+    4.800000000000001
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 6.9kg 1回1.6mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 7.0,
+   "age": 6,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.4,
+    5.4
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 7.0kg 1回1.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 7.9,
+   "age": 7,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.4,
+    5.4
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 7.9kg 1回1.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 8.0,
+   "age": 8,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.199999999999999,
+    7.199999999999999
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 8.0kg 1回2.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 8.9,
+   "age": 9,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.199999999999999,
+    7.199999999999999
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 8.9kg 1回2.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 9.0,
+   "age": 10,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    8.399999999999999,
+    8.399999999999999
+   ],
+   "perDose": [
+    2.8,
+    2.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 9.0kg 1回2.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 9.9,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    8.399999999999999,
+    8.399999999999999
+   ],
+   "perDose": [
+    2.8,
+    2.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 9.9kg 1回2.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 10.0,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.0,
+    9.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 10.0kg 1回3.0mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.0,
+    9.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     9,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     3,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     8,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     9,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 11.9kg 1回3.0mg 1日3回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 12kg（1日3回の表は12kg未満まで）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 11.9,
+   "age": 18,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 11.9kg（12kg以上の量の外）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 12kgちょうど 5mgを1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 29.9kg 5mgを1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 30kgちょうど 15mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 60,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 60kg 15mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 10,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "Fontan 23か月（2歳以上の外）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 6.9,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "Fontan 6.9kg（表は7kg以上）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 7.0,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.2,
+    2.2
+   ],
+   "perDose": [
+    1.1,
+    1.1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.2,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1.6,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     2.2,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     2.2,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 7.0kg 1回1.1mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 7.9,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.2,
+    2.2
+   ],
+   "perDose": [
+    1.1,
+    1.1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 7.9kg 1回1.1mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 8.0,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.2,
+    3.2
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 8.0kg 1回1.6mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 9.9,
+   "age": 30,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.2,
+    3.2
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 9.9kg 1回1.6mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 10.0,
+   "age": 30,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.4,
+    3.4
+   ],
+   "perDose": [
+    1.7,
+    1.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 10.0kg 1回1.7mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.4,
+    3.4
+   ],
+   "perDose": [
+    1.7,
+    1.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 11.9kg 1回1.7mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 12.0,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.0,
+    4.0
+   ],
+   "perDose": [
+    2.0,
+    2.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 12.0kg 1回2.0mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 19.9,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.0,
+    4.0
+   ],
+   "perDose": [
+    2.0,
+    2.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 19.9kg 1回2.0mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 20.0,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.0,
+    5.0
+   ],
+   "perDose": [
+    2.5,
+    2.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     6,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "Fontan 20.0kg 1回2.5mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.0,
+    5.0
+   ],
+   "perDose": [
+    2.5,
+    2.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 29.9kg 1回2.5mg 1日2回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 30,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "Fontan 30kg（1日2回の表は30kg未満まで）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "Fontan 29.9kg（30kg以上の量の外）"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 30,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "Fontan 30kgでも23か月は2歳以上の外"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.5,
+    7.5
+   ],
+   "perDose": [
+    7.5,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     7.5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     7.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 30kgちょうど 7.5mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 49.9,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.5,
+    7.5
+   ],
+   "perDose": [
+    7.5,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 49.9kg 7.5mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 50,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "Fontan 50kgちょうど 10mgを1日1回"
+  },
+  {
+   "yj": "3339003R1020",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 70,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 70kg 10mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.5,
+   "age": 0,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 2.5kg（2.6kg以上の外）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.6,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4000000000000004,
+    2.4000000000000004
+   ],
+   "perDose": [
+    0.8,
+    0.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.9,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     0.7,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     2.4,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 2.6kg 1回0.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 2.9,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4000000000000004,
+    2.4000000000000004
+   ],
+   "perDose": [
+    0.8,
+    0.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 2.9kg 1回0.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 3.0,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.7,
+    2.7
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 3.0kg 1回0.9mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 3.9,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.7,
+    2.7
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 3.9kg 1回0.9mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 4.0,
+   "age": 2,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.199999999999999,
+    4.199999999999999
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 4.0kg 1回1.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 4.9,
+   "age": 2,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.199999999999999,
+    4.199999999999999
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 4.9kg 1回1.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 5.0,
+   "age": 3,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.800000000000001,
+    4.800000000000001
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 5.0kg 1回1.6mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 6.9,
+   "age": 5,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.800000000000001,
+    4.800000000000001
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 6.9kg 1回1.6mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 7.0,
+   "age": 6,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.4,
+    5.4
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 7.0kg 1回1.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 7.9,
+   "age": 7,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.4,
+    5.4
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 7.9kg 1回1.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 8.0,
+   "age": 8,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.199999999999999,
+    7.199999999999999
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 8.0kg 1回2.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 8.9,
+   "age": 9,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.199999999999999,
+    7.199999999999999
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 8.9kg 1回2.4mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 9.0,
+   "age": 10,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    8.399999999999999,
+    8.399999999999999
+   ],
+   "perDose": [
+    2.8,
+    2.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 9.0kg 1回2.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 9.9,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    8.399999999999999,
+    8.399999999999999
+   ],
+   "perDose": [
+    2.8,
+    2.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 9.9kg 1回2.8mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 10.0,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.0,
+    9.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 10.0kg 1回3.0mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.0,
+    9.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     9,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     3,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     8,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     9,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 11.9kg 1回3.0mg 1日3回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "weight_table",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 12kg（1日3回の表は12kg未満まで）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 11.9,
+   "age": 18,
+   "status": "out_of_scope",
+   "_用法": "静脈血栓塞栓症 11.9kg（12kg以上の量の外）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 12kgちょうど 5mgを1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 29.9kg 5mgを1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "静脈血栓塞栓症 30kgちょうど 15mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "静脈血栓塞栓症",
+   "type": "fixed",
+   "w": 60,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    15,
+    15
+   ],
+   "perDose": [
+    15,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "静脈血栓塞栓症 60kg 15mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 10,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "Fontan 23か月（2歳以上の外）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 6.9,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "Fontan 6.9kg（表は7kg以上）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 7.0,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.2,
+    2.2
+   ],
+   "perDose": [
+    1.1,
+    1.1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.2,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1.6,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     2.2,
+     "mL",
+     "day",
+     "error"
+    ],
+    [
+     2.2,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 7.0kg 1回1.1mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 7.9,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.2,
+    2.2
+   ],
+   "perDose": [
+    1.1,
+    1.1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 7.9kg 1回1.1mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 8.0,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.2,
+    3.2
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 8.0kg 1回1.6mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 9.9,
+   "age": 30,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.2,
+    3.2
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 9.9kg 1回1.6mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 10.0,
+   "age": 30,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.4,
+    3.4
+   ],
+   "perDose": [
+    1.7,
+    1.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 10.0kg 1回1.7mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.4,
+    3.4
+   ],
+   "perDose": [
+    1.7,
+    1.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 11.9kg 1回1.7mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 12.0,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.0,
+    4.0
+   ],
+   "perDose": [
+    2.0,
+    2.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 12.0kg 1回2.0mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 19.9,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.0,
+    4.0
+   ],
+   "perDose": [
+    2.0,
+    2.0
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 19.9kg 1回2.0mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 20.0,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.0,
+    5.0
+   ],
+   "perDose": [
+    2.5,
+    2.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     6,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "Fontan 20.0kg 1回2.5mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.0,
+    5.0
+   ],
+   "perDose": [
+    2.5,
+    2.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 29.9kg 1回2.5mg 1日2回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "weight_table",
+   "w": 30,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "Fontan 30kg（1日2回の表は30kg未満まで）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "Fontan 29.9kg（30kg以上の量の外）"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 30,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "Fontan 30kgでも23か月は2歳以上の外"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.5,
+    7.5
+   ],
+   "perDose": [
+    7.5,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     7.5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     7.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "Fontan 30kgちょうど 7.5mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 49.9,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.5,
+    7.5
+   ],
+   "perDose": [
+    7.5,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 49.9kg 7.5mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 50,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     7.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "Fontan 50kgちょうど 10mgを1日1回"
+  },
+  {
+   "yj": "3339003R2027",
+   "ind": "Fontan",
+   "type": "fixed",
+   "w": 70,
+   "age": 200,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "Fontan 70kg 10mgを1日1回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "ウィルソン病 11か月（1歳以上の外）"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    50
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     25,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     50,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     75,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     25,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     50,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "ウィルソン病 1歳ちょうど 1回25mg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 20,
+   "age": 71,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    50
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     75,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "ウィルソン病 71か月（6歳未満の上端）1回25mg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     75,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     75,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     25,
+     "mg",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "ウィルソン病 6歳ちょうど 1回25mg 1日3回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 40,
+   "age": 150,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "ウィルソン病 12歳6か月 1回25mg 1日3回（6歳以上の小児の上の年齢の数値なし）"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.0,
+    4.5
+   ],
+   "perDose": [
+    1.5,
+    2.25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "低亜鉛血症 3kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 10,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.9,
+    14.850000000000001
+   ],
+   "perDose": [
+    4.95,
+    7.425000000000001
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     9,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 9.9kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10.0,
+    15.0
+   ],
+   "perDose": [
+    5.0,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "低亜鉛血症 10kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 29.9,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    29.9,
+    44.849999999999994
+   ],
+   "perDose": [
+    14.95,
+    22.424999999999997
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     40,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.8,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.8,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     25,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 29.9kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 30,
+   "age": 100,
+   "status": "out_of_scope",
+   "_用法": "低亜鉛血症 30kgちょうど（体重30kg未満の外）"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "fixed",
+   "w": 30,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    100
+   ],
+   "perDose": [
+    25,
+    50
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     40,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     50,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     100,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 30kgちょうど（成人及び体重30kg以上の小児）1回25～50mg 1日2回"
+  },
+  {
+   "yj": "3929007D1028",
+   "ind": "低亜鉛",
+   "type": "fixed",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    100
+   ],
+   "perDose": [
+    25,
+    50
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "低亜鉛血症 60kg・20歳（成人及び体重30kg以上の小児）"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "ウィルソン病 11か月（1歳以上の外）"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    50
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     25,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     50,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     75,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     25,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     50,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "ウィルソン病 1歳ちょうど 1回25mg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 20,
+   "age": 71,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    50
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     75,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "ウィルソン病 71か月（6歳未満の上端）1回25mg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     75,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     75,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     25,
+     "mg",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "ウィルソン病 6歳ちょうど 1回25mg 1日3回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "ウィルソン",
+   "grp": "小児",
+   "type": "fixed",
+   "w": 40,
+   "age": 150,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    25,
+    25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "ウィルソン病 12歳6か月 1回25mg 1日3回（6歳以上の小児の上の年齢の数値なし）"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.0,
+    4.5
+   ],
+   "perDose": [
+    1.5,
+    2.25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "低亜鉛血症 3kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 10,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    9.9,
+    14.850000000000001
+   ],
+   "perDose": [
+    4.95,
+    7.425000000000001
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     9,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 9.9kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10.0,
+    15.0
+   ],
+   "perDose": [
+    5.0,
+    7.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mg",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "低亜鉛血症 10kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 29.9,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    29.9,
+    44.849999999999994
+   ],
+   "perDose": [
+    14.95,
+    22.424999999999997
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     40,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.8,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.8,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     25,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 29.9kg（30kg未満）1回0.5～0.75mg/kg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "mg_per_kg_dose",
+   "w": 30,
+   "age": 100,
+   "status": "out_of_scope",
+   "_用法": "低亜鉛血症 30kgちょうど（体重30kg未満の外）"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "fixed",
+   "w": 30,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    100
+   ],
+   "perDose": [
+    25,
+    50
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     50,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     100,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     40,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     100,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     50,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     100,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "低亜鉛血症 30kgちょうど（成人及び体重30kg以上の小児）1回25～50mg 1日2回"
+  },
+  {
+   "yj": "3929007D1036",
+   "ind": "低亜鉛",
+   "type": "fixed",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    50,
+    100
+   ],
+   "perDose": [
+    25,
+    50
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "低亜鉛血症 60kg・20歳（成人及び体重30kg以上の小児）"
+  }
+ ],
+ "_根拠": {
+  "3321002C1150": "カルバゾクロムスルホン酸Na細粒10%「ツルハラ」（XMLは錠30mgと共通）。組成「1g中 ／ カルバゾクロムスルホン酸ナトリウム水和物100mg」。用法及び用量「カルバゾクロムスルホン酸ナトリウム水和物として、通常成人1日30～90mgを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。」。小児等「小児等を対象とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3323001C1053": "経口用トロンビン細粒1万単位「サワイ」（XMLは0.5万単位と共通）。組成「1包（1g）中 日局トロンビン（ウシ血液由来） 10,000単位」。用法及び用量「適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。」。小児等「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」。小児用量の記載なし。成人の量も溶液の濃度だけで、1回・1日の量はない。",
+  "3323001C3056": "経口用トロンビン細粒0.5万単位「サワイ」（XMLは1万単位と共通）。組成「1包（0.5g）中 日局トロンビン（ウシ血液由来） 5,000単位」。用法及び用量「適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。」。小児等「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3323001C1061": "経口用トロンビン細粒1万単位（XMLは5千単位と共通）。組成「1包中　トロンビンとして 10,000単位」（1包の重さの記載なし）。用法及び用量「適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。」。小児等「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3323001C3064": "経口用トロンビン細粒5千単位（XMLは1万単位と共通）。組成「1包中　トロンビンとして 5,000単位」（1包の重さの記載なし）。用法及び用量「適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。」。小児等「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3327002B1027": "トランサミン散50%（XMLは錠・カプセルと共通）。組成「1g中 ／ トラネキサム酸（日局） 500mg」。用法及び用量「トラネキサム酸として、通常成人1日750～2,000mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。」。小児等の項はXMLにない。小児用量の記載なし。",
+  "3327002Q1062": "トランサミンシロップ5%。組成「1mL中 ／ 日本薬局方　トラネキサム酸 50mg」。用法及び用量「トラネキサム酸として通常下記1日量を3～4回に分割経口投与する。なお、症状により適宜増減する。 | 年齢 | 1日量（mg） | 1日量（mL） | ～1歳 | 75～200 | 1.5～4 | 2～3歳 | 150～350 | 3～7 | 4～6歳 | 250～650 | 5～13 | 7～14歳 | 400～1,000 | 8～20 | 15歳～ | 750～2,000 | 15～40 |」。禁忌「トロンビンを投与中の患者」。小児等の項はXMLにない。",
+  "3327002Q1089": "トラネキサム酸シロップ5%「NIG」。組成「1mL中：トラネキサム酸 50mg」。用法及び用量「トラネキサム酸として、通常下記1日量を3～4回に分割経口投与する。 | 年齢（歳） | ～1 | 2～3 | 4～6 | 7～14 | 15～ | トラネキサム酸として（mg） | 75～200 | 150～350 | 250～650 | 400～1,000 | 750～2,000 | 本剤として（mL） | 1.5～4 | 3～7 | 5～13 | 8～20 | 15～40 | なお、症状により適宜増減する。」。小児等の項はXMLにない。",
+  "3332001C1028": "ワルファリンK細粒0.2%「NS」（XMLは錠1mg「日新」と共通）。組成「1g中 ／ 日本薬局方ワルファリンカリウム 2mg」。用法及び用量「…初回投与量を1日1回経口投与した後、数日間かけて血液凝固能検査で目標治療域に入るように用量調節し、維持投与量を決定する。…成人における初回投与量は、ワルファリンカリウムとして、通常1～5mg1日1回である。 ／ 小児における維持投与量（mg/kg/日）の目安を以下に示す。 ／ 12カ月未満：0.16mg/kg/日 ／ 1歳以上15歳未満：0.04～0.10mg/kg/日」。小児等「小児に本剤を使用する場合、小児の抗凝固薬療法に精通した医師が監督すること。」「新生児には、有益性が危険性を上回ると判断される場合にのみ投与すること。…新生児を対象とした臨床試験は実施していない。」",
+  "3332001D1023": "ワーファリン顆粒0.2%（XMLは錠0.5mg・1mg・5mgと共通）。組成「0.5g中ワルファリンカリウム 1mg」。用法及び用量「…成人における初回投与量は、ワルファリンカリウムとして、通常1～5mg1日1回である。 小児における維持投与量（mg／kg／日）の目安を以下に示す。 12ヵ月未満：0.16mg／kg／日 1歳以上15歳未満：0.04～0.10mg／kg／日」。用法関連注意「成人における維持投与量は1日1回1～5mg程度となることが多い。」。小児等は 3332001C1028 と同じ。",
+  "3339003C1028": "イグザレルト細粒分包10mg（XMLは細粒分包15mgと共通）。組成「1包中リバーロキサバン 10mg含有」（1包の重さの記載なし）。用法及び用量〈静脈血栓塞栓症の治療及び再発抑制〉「小児 通常、体重30kg以上の小児にはリバーロキサバンとして15mgを1日1回食後に経口投与する。」〈Fontan手術施行後における血栓・塞栓形成の抑制〉「通常、体重50kg以上の小児にはリバーロキサバンとして10mgを1日1回経口投与する。」。用法関連注意「体重30kg未満の小児等に投与する場合は、リバーロキサバンドライシロップを使用すること。」「体重20kg未満の小児等に投与する場合は、リバーロキサバンドライシロップを使用し、体重20kg以上50kg未満の小児等に投与する場合は、リバーロキサバン錠2.5mg又はドライシロップを使用すること。」。小児等〈Fontan〉「2歳未満及び9歳以上の小児を対象とした臨床試験は実施していない。」",
+  "3339003C2024": "イグザレルト細粒分包15mg（XMLは細粒分包10mgと共通、本文は 3339003C1028 と同じ）。組成「1包中リバーロキサバン 15mg含有」（1包の重さの記載なし）。小児の量は〈静脈血栓塞栓症〉「通常、体重30kg以上の小児にはリバーロキサバンとして15mgを1日1回食後に経口投与する。」〈Fontan〉「通常、体重50kg以上の小児にはリバーロキサバンとして10mgを1日1回経口投与する。」。",
+  "3339003R1020": "イグザレルトドライシロップ小児用51.7mg（XMLは103.4mgと共通）。組成「1瓶中リバーロキサバン 51.7mg含有」（懸濁後の量は組成にない）。用法及び用量〈静脈血栓塞栓症の治療及び再発抑制〉「通常、体重2.6kg以上12kg未満の小児には下記の用量を1回量とし、1日3回経口投与する。体重12kg以上30kg未満の小児にはリバーロキサバンとして5mgを1日2回、体重30kg以上の小児には15mgを1日1回経口投与する。」表「1回量（リバーロキサバン1mgは懸濁液1mLに相当）」2.6kg以上3kg未満 0.8mg（1日2.4mg）、3kg以上4kg未満 0.9mg（2.7mg）、4kg以上5kg未満 1.4mg（4.2mg）、5kg以上7kg未満 1.6mg（4.8mg）、7kg以上8kg未満 1.8mg（5.4mg）、8kg以上9kg未満 2.4mg（7.2mg）、9kg以上10kg未満 2.8mg（8.4mg）、10kg以上12kg未満 3.0mg（9.0mg）、12kg以上30kg未満 1日2回 5mg（10mg）、30kg以上 1日1回 15mg（15mg）。〈Fontan手術施行後における血栓・塞栓形成の抑制〉「通常、2歳以上の小児には、体重に応じて下記の用量を1回量とし、1日2回又は1日1回経口投与する。」表 7kg以上8kg未満 1日2回 1.1mg（2.2mg）、8kg以上10kg未満 1.6mg（3.2mg）、10kg以上12kg未満 1.7mg（3.4mg）、12kg以上20kg未満 2.0mg（4.0mg）、20kg以上30kg未満 2.5mg（5.0mg）、30kg以上50kg未満 1日1回 7.5mg（7.5mg）、50kg以上 1日1回 10mg（10mg）。小児等〈静脈血栓塞栓症〉「生後6ヵ月未満の下記に該当する乳児へは本剤投与による治療上の有益性が危険性を上回ると判断される場合にのみ…投与すること。」〈Fontan〉「2歳未満及び9歳以上の小児を対象とした臨床試験は実施していない。」",
+  "3339003R2027": "イグザレルトドライシロップ小児用103.4mg（XMLは51.7mgと共通、本文は 3339003R1020 と同じ）。組成「1瓶中リバーロキサバン 103.4mg含有」。用法及び用量・表・小児等は 3339003R1020 と同じ（静脈血栓塞栓症：2.6kg以上12kg未満は表の1回量を1日3回、12kg以上30kg未満 5mg 1日2回、30kg以上 15mg 1日1回。Fontan：2歳以上、7kg以上30kg未満は表の1回量を1日2回、30kg以上50kg未満 7.5mg・50kg以上 10mg を1日1回）。",
+  "3399001C1027": "パナルジン細粒10%（XMLは錠100mgと共通）。組成〈1g分包品〉〈100g包装品〉「1g中　日局チクロピジン塩酸塩 100mg」。用法及び用量〈血管手術および血液体外循環に伴う血栓・塞栓の治療ならびに血流障害の改善〉「チクロピジン塩酸塩として、通常成人1日200～300mg（錠：2～3錠または細粒：2～3g）を2～3回に分けて食後に経口投与する。」〈慢性動脈閉塞症…〉「通常成人1日300～600mg（錠：3～6錠または細粒：3～6g）を2～3回に分けて食後に経口投与する。」〈虚血性脳血管障害に伴う血栓・塞栓の治療〉「通常成人1日200～300mg…を2～3回に分けて食後に経口投与する。なお、1日200mg（錠：2錠または細粒：2g）の場合には1回に投与することもできる。」〈クモ膜下出血術後の脳血管攣縮に伴う血流障害の改善〉「通常成人1日300mg（錠：3錠または細粒：3g）を3回に分けて食後に経口投与する。」〈効能共通〉「年齢、症状により適宜増減する。」。小児等「小児等を対象とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3399002B1026": "プレタール散20%。組成「1g中 ／ シロスタゾール 200mg」。用法及び用量「通常、成人には、シロスタゾールとして1回100mgを1日2回経口投与する。なお、年齢・症状により適宜増減する。」。小児等「小児等を対象とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3919008S1025": "リブマーリ内用液10mg/mL。組成「1mL中 ／ マラリキシバット塩化物 10mg マラリキシバットとして 9.5mg」。用法及び用量〈アラジール症候群〉「通常、マラリキシバット塩化物として、200μg/kgを1日1回食前に経口投与する。1週間後、400μg/kg 1日1回に増量する。」〈進行性家族性肝内胆汁うっ滞症〉「通常、マラリキシバット塩化物として、300μg/kgを1日1回食前に経口投与する。1週間後、1回300μg/kg 1日2回に増量する。さらに、1週間後、1回600μg/kg 1日2回に増量する。」。用法関連注意「本剤投与に際しては、下記の体重別投与量表を参考にすること。」（4kg～70kg以上・3kg～80kg以上の mL の表）。小児等「1ヵ月齢未満の新生児を対象とした臨床試験は実施されていない。」。用法及び用量に「成人」「小児」の語はない。",
+  "3919009D1020": "ビルベイ顆粒200μg（XMLは600μgと共通）。組成「1カプセル型容器中オデビキシバット水和物 207μg オデビキシバットとして 200μg」（容器の中の顆粒の重さの記載なし）。用法及び用量「通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。なお、効果不十分な場合には、120μg/kgを1日1回に増量することができるが、1日最高用量として7200μgを超えないこと。」。用法関連注意「体重別の1日投与量は下表を参考にすること。」（5.0kg以上7.5kg未満 200μg … 55.5超 2400μg など）。小児等「体重5kg未満の小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」。用法及び用量に「成人」「小児」の語はない。",
+  "3919009D2027": "ビルベイ顆粒600μg（XMLは200μgと共通、本文は 3919009D1020 と同じ）。組成「1カプセル型容器中オデビキシバット水和物 622μg オデビキシバットとして 600μg」。用法及び用量「通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。なお、効果不十分な場合には、120μg/kgを1日1回に増量することができるが、1日最高用量として7200μgを超えないこと。」。小児等「体重5kg未満の小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」",
+  "3922001B2041": "タチオン散20%（XMLは錠50mg・100mgと共通）。組成「1g中 ／ 日局　グルタチオン 200mg」。効能に「アセトン血性嘔吐症（自家中毒、周期性嘔吐症）」がある。用法及び用量「還元型グルタチオンとして、通常成人1回50～100mgを1日1～3回経口投与する。 ／ なお、年齢、症状により適宜増減する。」。小児等の項はXMLにない。小児用量の記載なし。",
+  "3929003C1067": "クレメジン細粒分包2g（XMLはカプセル200mgと共通）。組成「1包中に、クレメジン原体（…球形吸着炭）を 2g含有」（1包の重さの記載なし）。用法及び用量「通常、成人に1日6gを3回に分割し、経口投与する。」。小児等「小児等を対象とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3929003C1075": "球形吸着炭細粒分包2g「日医工」。組成「1包（2g）中 ／ 球形吸着炭（…） 2g」。用法及び用量「通常、成人に1日6gを3回に分割し、経口投与する。」。小児等「小児等を対象とした臨床試験は実施していない。」。小児用量の記載なし。",
+  "3929006S1049": "アセチルシステイン内用液17.6%「あゆみ」。組成「（1mL中） ／ （日局）アセチルシステイン 176.2mg アセチルシステインナトリウム塩として 20w/v%」。効能「アセトアミノフェン過量摂取時の解毒」。用法及び用量「通常、本剤又は本剤を希釈した液を、初回にアセチルシステインとして140mg/kg、次いでその4時間後から70mg/kgを4時間毎に17回、計18回経口投与する。…投与後1時間以内に嘔吐した場合は、再度同量を投与する。」。用法関連注意「「患者の体重と本剤投与量の対比表」（本電子添文末尾に記載）を参考に投与すること。」。小児等「成人と同様に、「患者の体重と本剤投与量の対比表」（本電子添文末尾に記載）を参考に投与すること。」。用法及び用量に「成人」「小児」の語はない。",
+  "3929007D1028": "ノベルジン顆粒5%（XMLは錠25mg・50mgと共通）。組成「1g中 ／ 酢酸亜鉛水和物 167.8mg 亜鉛として 50mg」。用法及び用量〈ウィルソン病（肝レンズ核変性症）〉「成人には、亜鉛として、通常1回50mgを1日3回経口投与する。なお、年齢、症状に応じて適宜増減するが、最大投与量は1日250mg（1回50mgを1日5回投与）とする。 ／ 6歳以上の小児には、亜鉛として、通常1回25mgを1日3回経口投与する。 ／ 1歳以上6歳未満の小児には、亜鉛として、通常1回25mgを1日2回経口投与する。」〈低亜鉛血症〉「通常、成人及び体重30kg以上の小児では、亜鉛として、1回25～50mgを開始用量とし1日2回経口投与する。 ／ 通常、体重30kg未満の小児では、亜鉛として、1回0.5～0.75mg/kgを開始用量とし1日2回経口投与するが、患者の状態により1回25mgの1日1回経口投与から開始することもできる。 ／ なお、血清亜鉛濃度や患者の状態により適宜増減するが、最大投与量は以下のとおりとする。 | 成人及び体重30kg以上の小児 | 150mg（1回50mgを1日3回） | 体重10kg以上30kg未満の小児 | 75mg（1回25mgを1日3回） | 体重10kg未満の小児 | 25mg（1回12.5mgを1日2回、又は1回25mgを1日1回） |」。小児等〈ウィルソン病〉「低出生体重児、新生児、乳児又は幼児を対象とした臨床試験は実施していない。」〈低亜鉛血症〉「低出生体重児又は新生児を対象とした臨床試験は実施していない。」",
+  "3929007D1036": "酢酸亜鉛顆粒5%「サワイ」。組成「1g中 酢酸亜鉛水和物 167.84mg 亜鉛として 50mg」。用法及び用量・最大投与量の表・小児等は 3929007D1028 と同じ文（〈ウィルソン病〉6歳以上の小児 1回25mg 1日3回、1歳以上6歳未満の小児 1回25mg 1日2回。〈低亜鉛血症〉成人及び体重30kg以上の小児 1回25～50mgを開始用量とし1日2回、体重30kg未満の小児 1回0.5～0.75mg/kgを開始用量とし1日2回、最大投与量 150mg・75mg・25mg（1日あたり））。"
+ },
+ "_あいまい": [
+  "[p3-6組目 T2] 全般：根拠は xml_text/<YJ>.txt の原文だけ（25品目ともXMLあり、PDFは使っていない）。小児用量あり10品目（トランサミンシロップ5%・トラネキサム酸シロップ5%「NIG」・ワルファリンK細粒0.2%「NS」・ワーファリン顆粒0.2%・イグザレルト細粒分包10mg・15mg・イグザレルトDS小児用51.7mg・103.4mg・ノベルジン顆粒5%・酢酸亜鉛顆粒5%「サワイ」）、小児用量なし15品目（カルバゾクロム細粒、経口用トロンビン4、トランサミン散、パナルジン細粒、プレタール散、リブマーリ内用液、ビルベイ顆粒2、タチオン散、クレメジン細粒分包、球形吸着炭細粒分包「日医工」、アセチルシステイン内用液）。成人量（参考）のケースは前の組と同じく rx を付けていない。成人量しかない効能の not_applicable（type none）ケースは作っていない。禁忌に小児の年齢の条件のある品目はなかった（contra は期待していない）。",
+  "[p3-6組目 T2] 経口用トロンビン4品目（3323001C1053・C3056・C1061・C3064）：用法及び用量は「溶液（トロンビンとして200～400単位/mL）を経口投与する」で、溶かす濃度だけが書かれ、1回・1日の量はない。抽出仕様の「用法及び用量に量が書かれていない」ときに当たると読み、adult_reference は [] と期待して、ケースは作っていない（含量だけ）。含量は単位（サワイは1包（1g）中10,000単位・1包（0.5g）中5,000単位で、割り算すれば10,000単位/g。もう一方は1包の重さがない）で、5組目のチョコラA（ビタミンA単位）の直しどおり、計算画面が単位の含量を使えないので4品目とも null とした。サワイの2品目を 10000 単位_per_g と書く抽出だと合わない。",
+  "[p3-6組目 T2] トラネキサム酸シロップ2品目：表を成分量 mg（1日量）の age_table と読み、「～1歳」は第12章の「～」の決まりで max 24か月を含まない（下の端なし）、「2～3歳」24以上48未満、「4～6歳」48以上84未満、「7～14歳」84以上180未満、「15歳～」180以上（上の端なし）とし、23/24・47/48・83/84・179/180か月で区切りを確かめた。「15歳～」の行（750～2,000mg）は成人と同じ量だが表の行なので age_table の帯に入れる読み（抽出で外すと180・240か月が out_of_scope になって合わない）。1回量は1日量÷4～÷3。mL（製剤量）は含量50mg/mLで判定でき、g は error と期待した。年齢の数値があるので age_label_only は出ない、上限の記載もないので cap は出ないと期待した（noWarn）。",
+  "[p3-6組目 T2] ワルファリン2品目：小児の「維持投与量（mg/kg/日）の目安」を、年齢の条件つきの mg_per_kg_day の entry 2つ（12カ月未満 0.16mg/kg/日：max 12か月を含まない・下の端なし／1歳以上15歳未満 0.04～0.10mg/kg/日：12以上180か月未満）と読み、11/12・179/180か月で区切りを確かめた（180か月はどちらも out_of_scope）。決まり1で dose_stage は「維持投与量」と書かれるはずだが、型と年齢で1つに決まるので dt では選んでいない。小児の量に回数が書かれていない（「1日1回」は初回投与量と成人の維持量の文）ので perDose は確かめていない（キーなし）。1日量の処方だけで判定した（1回量の処方は unable になりうるので作っていない）。「目安」は peds_notes の話で、範囲は原文の数値どおり。ワーファリン顆粒の含量は組成「0.5g中ワルファリンカリウム 1mg」から 2mg/g と計算した（抽出仕様どおり unclear に書かれるはず）。新生児の注意は投与しない条件ではない。成人の初回投与量（1～5mg 1日1回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "[p3-6組目 T2] イグザレルト細粒分包10mg・15mg：含量は「1包中 10mg（15mg）」で1包の重さがないので null（量は mg のまま、g・mL の処方は error）。小児の量は〈静脈血栓塞栓症〉体重30kg以上 15mg 1日1回、〈Fontan〉体重50kg以上 10mg 1日1回を、体重の条件つきの fixed と読み、29.9/30kg・49.9/50kg で確かめた。「1日1回」は決まり5どおり1日量で、1回量も同じ値。静脈血栓塞栓症には成人の量（15mg 1日2回→1日1回）もあるので、成人の entry が小児の欄に入っても選ばれないよう grp「小児」で選んだ（条件の label に「体重30kg以上の小児」の「小児」が入っていない抽出だと当てはまる entry がない）。「小児」に年齢の数値はないが、条件は体重で書かれているので age_label_only が出るかは決めず warn・noWarn に入れていない。非弁膜症性心房細動は成人だけの効能で小児の entry にならない読み。用法関連注意の「体重30kg未満…ドライシロップを使用」「体重20kg以上50kg未満…錠2.5mg又はドライシロップ」は投与しない条件ではなく剤形の指示（contra は期待していない）。Fontan の小児等「2歳未満及び9歳以上の小児を対象とした臨床試験は実施していない」も投与しない条件ではない。",
+  "[p3-6組目 T2] イグザレルトDS小児用2品目の含量：組成は「1瓶中 51.7mg（103.4mg）」で懸濁液の量がないので null とした。用法及び用量の表の見出しに「リバーロキサバン1mgは懸濁液1mLに相当」とあり、1mg/mL と読めるが、組成以外の記載なので決まり6どおり使わず unclear に書くはず（使うかはユーザーの判断）。そのため mL の処方は error と期待した。1mg/mL を含量に入れる抽出だと含量と mL の処方が合わない。",
+  "[p3-6組目 T2] イグザレルトDS〈静脈血栓塞栓症〉の型：体重で1日の回数が変わる（2.6～12kg は表の1回量を1日3回、12～30kg は 5mg 1日2回、30kg以上は 15mg 1日1回）ので、抽出仕様の「体重10kg未満は1日3回、10kg以上は1日2回」の例どおり、体重で分けた entry（2.6kg以上12kg未満の weight_table（1回量・1日3回）、12kg以上30kg未満・30kg以上の体重の条件つき fixed 2つ）と読んだ（1つの値の区間はアルタット・ネキシウムの前例どおり fixed）。表の各区切り 2.5/2.6・2.9/3.0・3.9/4.0・4.9/5.0・6.9/7.0・7.9/8.0・8.9/9.0・9.9/10・11.9/12・29.9/30kg で確かめた。1日量は表の「1日用量」の列と同じ（1回量×回数）。12kg以上の行も含めて表全体を1つの weight_table（1日用量の列で per:\"day\" など）に書く抽出だと、12kg以上の fixed のケースと 12kg の weight_table の out_of_scope が合わない。年齢の条件は用法及び用量にない（小児等の「生後6ヵ月未満の…乳児」は投与しない条件ではない）ので0か月も ok にした。",
+  "[p3-6組目 T2] イグザレルトDS〈Fontan手術施行後〉：「2歳以上の小児」を年齢の下限24か月（含む）と読み、表全体（fixed の entry も）にかかるとした（23か月は weight_table・fixed とも out_of_scope）。7kg以上30kg未満は表の1回量を1日2回の weight_table、30kg以上50kg未満 7.5mg・50kg以上 10mg は1日1回の体重の条件つき fixed と読み、6.9/7・7.9/8・9.9/10・11.9/12・19.9/20・29.9/30・49.9/50kg で確かめた。上の年齢の数値はない（小児等の「9歳以上…臨床試験は実施していない」は条件ではない）ので16歳台（200か月）も ok にした。age_label_only は年齢の下限の数値があるので出ないはずだが、決めずに warn・noWarn に入れていない。",
+  "[p3-6組目 T2] 酢酸亜鉛2品目〈ウィルソン病〉：「6歳以上の小児 1回25mg 1日3回」「1歳以上6歳未満の小児 1回25mg 1日2回」は回数が違うので、年齢の条件つきの fixed の entry 2つと読んだ（age_table で書かれると type が合わない）。11/12・71/72か月で確かめた。成人の「1回50mg 1日3回」（最大1日250mg）は成人の量なので小児の欄に入らない読みだが、入っても選ばれないよう grp「小児」で選んだ。「6歳以上の小児」の上の年齢の数値はないので150か月も ok。小児等の「乳児又は幼児を対象とした臨床試験は実施していない」は投与しない条件ではない。",
+  "[p3-6組目 T2] 酢酸亜鉛2品目〈低亜鉛血症〉：「体重30kg未満の小児 1回0.5～0.75mg/kg 1日2回」を mg_per_kg_dose（29.9kg ok・30kg out_of_scope）、「成人及び体重30kg以上の小児 1回25～50mg 1日2回」を体重の条件つき fixed（30kg ok）と読んだ。どちらも原文の語は「開始用量」（決まり1で dose_stage「開始用量」になるはず）だが、ほかの段階の量はないので dt では選んでいない。「患者の状態により1回25mgの1日1回経口投与から開始することもできる」は別の entry にしない読み（別の fixed の entry にされても、体重30kg未満の条件なら30kg以上の fixed のケースには影響しない。そのため fixed の 29.9kg の out_of_scope ケースは作っていない）。最大投与量の表（30kg以上 1日150mg、10kg以上30kg未満 75mg、10kg未満 25mg）は、どの体重でも通常量（1.5mg/kg/日×29.9kg＝44.85mg、30kg以上で100mg、10kg未満で14.85mg）を超えないので cap のケースは作れず noWarn cap だけにした。10kg で entry を分ける（10kg未満・10kg以上30kg未満の mg_per_kg_dose 2つ）抽出でも 9.9/10kg のケースはそれぞれ1つに決まる。年齢の条件はない（低出生体重児・新生児は臨床試験なしの注意だけ）ので1か月も ok にした。「小児」の年齢のラベルの警告は決めず書いていない。",
+  "[p3-6組目 T2] リブマーリ内用液・ビルベイ顆粒2品目：効能（アラジール症候群・進行性家族性肝内胆汁うっ滞症に伴うそう痒）にも用法及び用量にも「小児」「乳児」「小児期」の語がなく、成人・小児の区別もない。体重別投与量表は3～4kgの行から始まり、小児等の項も「1ヵ月齢未満の新生児」「体重5kg未満の小児等」を臨床試験なしとするだけで、原文に小児の病気とは書かれていない。第12章の「小児の病気かどうかは添付文書の記載で決め、一般知識では決めない」と、リパクレオン（5組目）・イソソルビドの前例どおり、小児用量の記載なし（none）＋成人量（参考、label「対象の記載なし（成人量として扱う）」）と読み、体重あたりの量なので status ref_only だけを期待した。表の体重の行（3kg・4kg）から乳児への使用を前提にしているようにも読めるので、小児の欄に入れるべきかはユーザー確認が要るかもしれない（小児の欄に入れる抽出だと成人量のケースはすべて合わない）。",
+  "[p3-6組目 T2] リブマーリ内用液：用量の段階（アラジール 200μg/kg 1日1回→1週間後 400μg/kg 1日1回、PFIC 300μg/kg 1日1回→1週間後 1回300μg/kg 1日2回→さらに1週間後 1回600μg/kg 1日2回）を別の entry と読み、決まり1の dose_stage（「1週間後」など）の書き方が決まらないので doseMin（μg/kg の値）で選んだ。「1日1回」は決まり5どおり mg_per_kg_day、「1回…1日2回」は mg_per_kg_dose（PFIC の 300 は day と dose で型が違うので doseMin 300 が2つある）。含量は用量と同じ「マラリキシバット塩化物として」の 10mg/mL（マラリキシバットとしての9.5mgではない）を、用量が μg なのでプロカテロール（4組目）の前例どおり 10000 μg_per_mL とした。10 mg_per_mL と書く抽出だと含量が合わない。体重別投与量表（mL の点の表）は「参考にすること」の換算表で、別の entry にしない読み。",
+  "[p3-6組目 T2] ビルベイ顆粒：含量は「1カプセル型容器中 オデビキシバットとして200μg（600μg）」で容器の中の顆粒の重さがないので null（unit は μg_per_g を仮に置いた。null の期待では unit を見ない）。「効果不十分な場合には、120μg/kgを1日1回に増量することができる」は別の entry にするか（または40～120の範囲にするか）決まらないので、ケースは doseMin 40 の1件だけ（どちらの書き方でも min 40 の entry に当たる）。「1日最高用量として7200μg」は上限で、ref_only なので確かめていない。用法関連注意の体重別の1日投与量の表は「参考にすること」なので別の entry にしない読み。",
+  "[p3-6組目 T2] アセチルシステイン内用液17.6%「あゆみ」：用法及び用量に「成人」「小児」の語がなく、小児等の項は「成人と同様に、「患者の体重と本剤投与量の対比表」…を参考に投与すること」。小児にも同じ量を使うと読める（抽出仕様の「成人と一緒に書かれている用量も…entry にする」に近い）が、用法及び用量そのものには小児の量が書かれておらず、効能（アセトアミノフェン過量摂取時の解毒）も小児の病気ではないので、第12章どおり小児用量の記載なし（none）＋成人量（参考、label「対象の記載なし（成人量として扱う）」）と読んだ。初回 140mg/kg と以降の 70mg/kg（4時間毎に17回）を mg_per_kg_dose の2つの entry と読み doseMin（140・70）で選び、体重あたりなので ref_only だけを期待した。小児の欄に入れる抽出（小児等の「成人と同様に」を小児の量とみる）だと合わない。ユーザー確認が要るかもしれない。対比表は添付文書の末尾で xml_text にない。含量は用量と同じ「アセチルシステインとして」の 176.2mg/mL（ナトリウム塩の20w/v%ではない）。",
+  "[p3-6組目 T2] クレメジン細粒分包2g（3929003C1067）と球形吸着炭細粒分包2g「日医工」（3929003C1075）：クレメジンは組成に1包の重さがない（「1包中に…2g含有」）ので phase2 の 3929003C1059 と同じく含量 null、成人量は g のまま 1日6g・1回2g。日医工は組成が「1包（2g）中 球形吸着炭 2g」で1包の重さがあるので、抽出仕様どおり 2g÷2g＝1000mg/g と計算した（unclear に書かれるはず）。そのため成人量の 1日6g は成分量・製剤量どちらで書かれても mg に直って 6000mg（1回2000mg）になると期待した。日医工も第12章の前例（球形吸着炭「1包中2.0g」は null）に合わせて null にする抽出だと、含量と unit が合わない。",
+  "[p3-6組目 T2] パナルジン細粒10%：4効能を ind（「血管手術」「慢性動脈閉塞症」「虚血性脳血管障害」「クモ膜下出血」）で選んだ。〈虚血性脳血管障害〉の「1日200mgの場合には1回に投与することもできる」は回数を1～3回にするか2～3回のままにするか決まらないので、1回量は確かめず（キーなし）1日量200～300mgだけを見た。血管手術と虚血性脳血管障害は量が同じなので1つの entry にまとめる抽出もありうるが、効能名に両方が入っていれば ind の部分一致で選べ、1日量は同じ。量は成分量（細粒 g の併記は使わない）。",
+  "[p3-6組目 T2] タチオン散20%：効能に「アセトン血性嘔吐症（自家中毒、周期性嘔吐症）」があるが、用法及び用量は「通常成人1回50～100mgを1日1～3回」だけなので、5組目のビオチン散などの前例どおり小児の量にせず成人量（参考）とした（1日50～300mg、1回50～100mg）。含量は組成の「グルタチオン 200mg」を用量の「還元型グルタチオンとして」と同じ基準とみて200mg/g とした。",
+  "[p3-6組目 T2] カルバゾクロム細粒・トランサミン散50%・プレタール散20%：成人量の fixed（カルバゾクロム 1日30～90mg 3回、トランサミン 1日750～2,000mg 3～4回、プレタール 1回100mg 1日2回）。プレタールの2効能は量が同じなので1つの entry と読み ind を付けていない（効能ごとに同じ量の entry を2つ作る抽出だと「使える entry が2個」で合わない）。トランサミン散の小児等の項はXMLになく、シロップの年齢別の表は散の添付文書にないので散の小児の量にしない。"
+ ]
+}

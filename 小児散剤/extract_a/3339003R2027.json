@@ -225,7 +225,7 @@
       "dose_stage": null,
       "dose": {
         "basis": "成分量",
-        "per": "dose",
+        "per": "day",
         "min": 15,
         "max": 15,
         "unit": "mg",
@@ -398,42 +398,15 @@
         "name": "Fontan手術施行後における血栓・塞栓形成の抑制",
         "original_text": "Fontan手術施行後における血栓・塞栓形成の抑制"
       },
-      "dose_type": "weight_table",
+      "dose_type": "fixed",
       "dose_stage": null,
       "dose": {
         "basis": "成分量",
-        "per": null,
-        "min": null,
-        "max": null,
-        "unit": null,
-        "bands": [
-          {
-            "weight": {
-              "min": 30,
-              "min_inclusive": true,
-              "max": 50,
-              "max_inclusive": false
-            },
-            "per": "dose",
-            "min": 7.5,
-            "max": 7.5,
-            "basis": "成分量",
-            "unit": "mg"
-          },
-          {
-            "weight": {
-              "min": 50,
-              "min_inclusive": true,
-              "max": null,
-              "max_inclusive": null
-            },
-            "per": "dose",
-            "min": 10,
-            "max": 10,
-            "basis": "成分量",
-            "unit": "mg"
-          }
-        ]
+        "per": "day",
+        "min": 7.5,
+        "max": 7.5,
+        "unit": "mg",
+        "bands": null
       },
       "divisions": {
         "min": 1,
@@ -465,10 +438,70 @@
           "kind": "weight",
           "min": 30,
           "min_inclusive": true,
+          "max": 50,
+          "max_inclusive": false,
+          "label": "体重30kg以上50kg未満",
+          "text": "体重30kg以上50kg未満：1回7.5mg 1日1回"
+        }
+      ],
+      "contraindications_peds": [
+        "禁忌：重度の腎障害（eGFR 30mL/min/1.73m^2未満）のある患者"
+      ],
+      "adjust": null,
+      "peds_notes": "小児等：2歳未満及び9歳以上の小児を対象とした臨床試験は実施していない。重要な基本的注意：小児の抗凝固薬療法に精通した医師あるいはその指導のもとで治療を行うこと。適用上の注意：分包して交付しないこと。懸濁せずに顆粒のまま服用しないよう指導すること。",
+      "source_quotes": [
+        "〈Fontan手術施行後における血栓・塞栓形成の抑制〉通常、2歳以上の小児には、体重に応じて下記の用量を1回量とし、1日2回又は1日1回経口投与する。1日1回及び2回投与においては、それぞれ約24時間及び約12時間おきに投与する。（表）体重｜1回量（リバーロキサバン1mgは懸濁液1mLに相当）1日1回｜1日2回｜1日用量：7kg以上8kg未満｜｜1.1mg｜2.2mg、8kg以上10kg未満｜｜1.6mg｜3.2mg、10kg以上12kg未満｜｜1.7mg｜3.4mg、12kg以上20kg未満｜｜2.0mg｜4.0mg、20kg以上30kg未満｜｜2.5mg｜5.0mg、30kg以上50kg未満｜7.5mg｜｜7.5mg、50kg以上｜10mg｜｜10mg"
+      ]
+    },
+    {
+      "indication": {
+        "name": "Fontan手術施行後における血栓・塞栓形成の抑制",
+        "original_text": "Fontan手術施行後における血栓・塞栓形成の抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回（約24時間おき）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
           "max": null,
           "max_inclusive": null,
-          "label": "体重30kg以上（表の1日1回の区分）",
-          "text": "30kg以上50kg未満・50kg以上：1日1回"
+          "label": "2歳以上の小児",
+          "text": "通常、2歳以上の小児には、体重に応じて下記の用量を1回量とし"
+        },
+        {
+          "kind": "weight",
+          "min": 50,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "体重50kg以上",
+          "text": "体重50kg以上：1回10mg 1日1回"
         }
       ],
       "contraindications_peds": [
@@ -492,6 +525,7 @@
     "静脈血栓塞栓症の用量に年齢の条件は書かれていない（小児等の項に生後6ヵ月未満の乳児の注意あり）。",
     "表の1日用量（例：2.6kg以上3kg未満 2.4mg）は1回量×回数の値で、band には1回量を入れた。",
     "「適宜増減」の記載はないため adjust は null。上限の記載はない。",
-    "1つのXMLにドライシロップ51.7mgと103.4mgが入っている。組成は ref BRD_Drug2 の記載を使った。"
+    "1つのXMLにドライシロップ51.7mgと103.4mgが入っている。組成は ref BRD_Drug2 の記載を使った。",
+    "【まとめ役の直し 2026-12-14】Fontan の1日1回の区分（30kg以上50kg未満 7.5mg、50kg以上 10mg）を weight_table から体重の条件つきの fixed 2つに分けた（期待値と同じ形。1日1回なので1日量で書く）。静脈血栓塞栓症の30kg以上 15mg 1日1回も1日量にした。"
   ]
 }

@@ -36,6 +36,126 @@
   "unclear": [
     "用法及び用量は体重あたりの量（μg/kg）と体重別の表で、成人・小児の区別が書かれていない。ユーザー指示（成人・小児の区別が書かれていない場合も含めて小児の量の記載がないものは none）に従い dose_type は none にした。小児の量の記載がない。対象疾患から小児に使われる薬と考えられる点を含め、扱いの確認が必要。",
     "含量は「1カプセル型容器中」の量で、容器内の顆粒の重さが書かれていないため1gあたりの量を計算できない。value は null。",
-    "1つのXMLに顆粒200μgと600μgが入っている。組成は ref BRD_Drug2 の記載を使った。"
+    "1つのXMLに顆粒200μgと600μgが入っている。組成は ref BRD_Drug2 の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用法及び用量に成人・小児の区別が書かれていないため、抽出仕様どおり label は「対象の記載なし（成人量として扱う）」。小児の量としては扱っていない（entries は none のまま変えていない）。",
+    "adult_reference：用量は μg/kg のまま入れた（unit「μg/kg」）。1日1回のため1日量（mg_per_kg_day）。「効果不十分な場合には、120μg/kgを1日1回に増量することができる」は段階ではなく条件のため dose_stage は null にし、条件 kind:\"other\"（label「効果不十分な場合」）に入れた。増量の判断は投与開始3ヵ月以降（関連注意）。",
+    "adult_reference：「1日最高用量として7200μgを超えないこと」を max_dose.per_day_mg に 7200（dose と同じ μg の単位）で入れた。原文では120μg/kgへの増量の文にあるが、「1日最高用量」なので40μg/kg の entry にも入れた（確認が必要）。",
+    "adult_reference：用法及び用量に関連する注意の体重別の1日投与量の表（「参考にすること」）は entry にせず source_quotes に要約を残した。含量は1カプセル型容器中の量で1gあたりが出せず null のため、画面で製剤量に直せない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "進行性家族性肝内胆汁うっ滞症に伴うそう痒",
+        "original_text": "進行性家族性肝内胆汁うっ滞症に伴うそう痒"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 40,
+        "max": 40,
+        "unit": "μg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回朝食時に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 7200,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日最高用量として7200μgを超えないこと"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：体重5kg未満の小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。なお、効果不十分な場合には、120μg/kgを1日1回に増量することができるが、1日最高用量として7200μgを超えないこと。",
+        "本剤によるそう痒の改善や血清中胆汁酸濃度の低下は緩徐に認められることがあるため、増量の判断は投与開始3ヵ月以降とし、忍容性に問題がない場合に行うこと。また、本剤を6ヵ月間投与しても効果が認められない場合には、投与継続の是非を検討すること。",
+        "体重別の1日投与量は下表を参考にすること。（40μg/kg/日の場合：5.0以上7.5未満 200μg ～ 55.5超 2400μg、120μg/kg/日の場合：5.0以上7.5未満 600μg ～ 55.5超 7200μg）",
+        "カプセルは容器であることから、カプセルごと投与せず、容器内の顆粒剤のみを全量投与すること。 ／ 本剤は、1日の最初の食事の際に飲食物とともに投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "進行性家族性肝内胆汁うっ滞症に伴うそう痒",
+        "original_text": "進行性家族性肝内胆汁うっ滞症に伴うそう痒"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 120,
+        "max": 120,
+        "unit": "μg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "120μg/kgを1日1回に増量することができる"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 7200,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日最高用量として7200μgを超えないこと"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "効果不十分な場合",
+          "text": "なお、効果不十分な場合には、120μg/kgを1日1回に増量することができるが、1日最高用量として7200μgを超えないこと。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：体重5kg未満の小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、オデビキシバットとして40μg/kgを1日1回朝食時に経口投与する。なお、効果不十分な場合には、120μg/kgを1日1回に増量することができるが、1日最高用量として7200μgを超えないこと。",
+        "本剤によるそう痒の改善や血清中胆汁酸濃度の低下は緩徐に認められることがあるため、増量の判断は投与開始3ヵ月以降とし、忍容性に問題がない場合に行うこと。また、本剤を6ヵ月間投与しても効果が認められない場合には、投与継続の是非を検討すること。",
+        "体重別の1日投与量は下表を参考にすること。（40μg/kg/日の場合：5.0以上7.5未満 200μg ～ 55.5超 2400μg、120μg/kg/日の場合：5.0以上7.5未満 600μg ～ 55.5超 7200μg）",
+        "カプセルは容器であることから、カプセルごと投与せず、容器内の顆粒剤のみを全量投与すること。 ／ 本剤は、1日の最初の食事の際に飲食物とともに投与すること。"
+      ]
+    }
   ]
 }

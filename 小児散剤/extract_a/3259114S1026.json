@@ -35,6 +35,59 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量は製剤量（mL）の記載のため basis「製剤量」・unit「mL」にした（配合剤）。原文は「標準量として」だが、ほかの段階（初期量など）の記載がないため dose_stage は null。回数の数値が決まらないため divisions の回数は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "手術後患者の栄養保持、長期にわたり経口的食事摂取が困難な場合の経管栄養補給（単位量当たり高カロリー（1.5kcal/mL）の経腸栄養剤を必要とする患者）",
+        "original_text": "一般に、手術後患者の栄養保持に用いることができるが、特に長期にわたり、経口的食事摂取が困難で、単位量当たり高カロリー（1.5kcal/mL）の経腸栄養剤を必要とする下記の患者の経管栄養補給に使用する。 ／ 水分の摂取制限が必要な患者（心不全や腎不全を合併している患者など） ／ 安静時エネルギー消費量が亢進している患者（熱傷患者、感染症を合併している患者など） ／ 経腸栄養剤の投与容量を減らしたい患者（容量依存性の腹部膨満感を訴える患者など） ／ 経腸栄養剤の投与時間の短縮が望ましい患者（口腔外科や耳鼻科の術後患者など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1000,
+        "max": 1500,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経管投与では本剤を1時間に50～100mLの速度で持続的又は1日数回に分けて投与する。経口投与では1日1回又は数回に分けて投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "標準量として成人には1日1,000～1,500mL（1,500～2,250kcal）を経管又は経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性・安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "標準量として成人には1日1,000～1,500mL（1,500～2,250kcal）を経管又は経口投与する。1mL当たり1.5kcalである。 ／ なお、年齢、症状により適宜増減する。 ／ 経管投与では本剤を1時間に50～100mLの速度で持続的又は1日数回に分けて投与する。なお、消化吸収障害がなく経腸栄養剤の投与時間の短縮が望ましい患者には1時間に400mLの速度まで上げることができる。経口投与では1日1回又は数回に分けて投与する。"
+      ]
+    }
   ]
 }

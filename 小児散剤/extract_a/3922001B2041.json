@@ -3,7 +3,7 @@
   "product_name": "タチオン散20%",
   "ingredient": "グルタチオン",
   "strength": {
-    "value": null,
+    "value": 200,
     "unit": "mg_per_g",
     "source_text": "1g中 日局　グルタチオン 200mg"
   },
@@ -36,6 +36,61 @@
     "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "用量は「還元型グルタチオンとして」だが、組成は「日局　グルタチオン 200mg」で「還元型グルタチオンとして」の含量は書かれていないため、value は null にした（自分で同じものとみなしていない）。",
-    "1つのXMLに錠50mg・錠100mg・散20%が入っている。組成は散20%（ref BRD_Drug3）の記載を使った。"
+    "1つのXMLに錠50mg・錠100mg・散20%が入っている。組成は散20%（ref BRD_Drug3）の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能による量の違いはないため1つにまとめた。効能に「アセトン血性嘔吐症（自家中毒、周期性嘔吐症）」があるが、用法及び用量は「通常成人」の量だけである（小児の量に直していない）。",
+    "adult_reference：用量は「還元型グルタチオンとして」の成分量。含量（strength.value）は null のままなので、画面で製剤量（g）に直せない（含量は変えていない）。",
+    "【まとめ役の直し 2026-12-14】含量を None mg_per_g から 200 mg_per_g に直した（組成「1g中 グルタチオン 200mg」から）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "薬物中毒、アセトン血性嘔吐症（自家中毒、周期性嘔吐症）、金属中毒、妊娠悪阻、妊娠高血圧症候群",
+        "original_text": "薬物中毒 ／ アセトン血性嘔吐症（自家中毒、周期性嘔吐症） ／ 金属中毒 ／ 妊娠悪阻 ／ 妊娠高血圧症候群"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 50,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1日1～3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "還元型グルタチオンとして、通常成人1回50～100mgを1日1～3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "還元型グルタチオンとして、通常成人1回50～100mgを1日1～3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

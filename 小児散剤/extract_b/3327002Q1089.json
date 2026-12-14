@@ -1,0 +1,134 @@
+{
+  "yj_code": "3327002Q1089",
+  "product_name": "トラネキサム酸シロップ5%「NIG」",
+  "ingredient": "トラネキサム酸",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中：トラネキサム酸 50mg"
+  },
+  "strength_basis": "トラネキサム酸として",
+  "entries": [
+    {
+      "indication": {
+        "name": "全身性線溶亢進が関与すると考えられる出血傾向（白血病、再生不良性貧血、紫斑病等、及び手術中・術後の異常出血）、局所線溶亢進が関与すると考えられる異常出血（肺出血、鼻出血、性器出血、腎出血、前立腺手術中・術後の異常出血）、湿疹及びその類症・蕁麻疹・薬疹・中毒疹における紅斑・腫脹・そう痒等の症状、扁桃炎・咽喉頭炎における咽頭痛・発赤・充血・腫脹等の症状、口内炎における口内痛及び口内粘膜アフター",
+        "original_text": "全身性線溶亢進が関与すると考えられる出血傾向 ／ （白血病、再生不良性貧血、紫斑病など、および手術中・術後の異常出血） ／ 局所線溶亢進が関与すると考えられる異常出血 ／ （肺出血、鼻出血、性器出血、腎出血、前立腺手術中・術後の異常出血） ／ 下記疾患における紅斑・腫脹・瘙痒などの症状 ／ 湿疹およびその類症、蕁麻疹、薬疹・中毒疹 ／ 下記疾患における咽頭痛・発赤・充血・腫脹などの症状 ／ 扁桃炎、咽喉頭炎 ／ 口内炎における口内痛および口内粘膜アフター"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 24,
+              "max_inclusive": false,
+              "label": "～1歳"
+            },
+            "per": "day",
+            "min": 75,
+            "max": 200,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "2～3歳"
+            },
+            "per": "day",
+            "min": 150,
+            "max": 350,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4～6歳"
+            },
+            "per": "day",
+            "min": 250,
+            "max": 650,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 180,
+              "max_inclusive": false,
+              "label": "7～14歳"
+            },
+            "per": "day",
+            "min": 400,
+            "max": 1000,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 180,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "15歳～"
+            },
+            "per": "day",
+            "min": 750,
+            "max": 2000,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "トラネキサム酸として、通常下記1日量を3～4回に分割経口投与する。 ／ | [cspan=2]年齢（歳） | ～1 | 2～3 | 4～6 | 7～14 | 15～ | ／ | [rspan=2]1 ／ 日 ／ 量 | トラネキサム酸 ／ として（mg） | 75～ ／ 200 | 150～ ／ 350 | 250～ ／ 650 | 400～ ／ 1,000 | 750～ ／ 2,000 | ／ | 本剤として（mL） | 1.5～4 | 3～7 | 5～13 | 8～20 | 15～40 | ／ なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/トラネキサム酸シロップ５％「ＮＩＧ」/581120_3327002Q1089_1_05.xml",
+    "revision": "2026-02"
+  },
+  "unclear": [
+    "用法及び用量は成人・小児の区別のない年齢別の表（1日量）。mg（トラネキサム酸として）と mL（本剤として）が併記されているので成分量 mg を入れた。",
+    "年齢（歳）の「～1」は max 24か月未満、「2～3」は24か月以上48か月未満、「4～6」は48か月以上84か月未満、「7～14」は84か月以上180か月未満、「15～」は180か月以上とした（CLAUDE.md 第12章の「〜」の決まり）。表の見出しが「年齢（歳）」なので label は「～1歳」のように歳を付けた。",
+    "表が全年齢（～1歳から15歳～まで）をおおうため、age_weight_conditions には年齢の条件を置かなかった。",
+    "効能はすべて同じ表なので1つの entry にまとめた。",
+    "小児等の項はXMLにない。"
+  ]
+}

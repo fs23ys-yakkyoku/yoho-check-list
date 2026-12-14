@@ -1,0 +1,102 @@
+{
+  "yj_code": "3253001D1036",
+  "product_name": "アミユー配合顆粒",
+  "ingredient": "L-イソロイシン、L-ロイシン、L-リシン塩酸塩、L-メチオニン、L-フェニルアラニン、L-トレオニン、L-トリプトファン、L-バリン、L-ヒスチジン塩酸塩水和物（配合剤）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "L-イソロイシン 203.9mg L-ロイシン 320.3mg L-リシン塩酸塩 291.0mg L-メチオニン 320.3mg L-フェニルアラニン 320.3mg L-トレオニン 145.7mg L-トリプトファン 72.9mg L-バリン 233.0mg L-ヒスチジン塩酸塩水和物 216.2mg アミノ酸合計 2123.6mg 亜硫酸水素ナトリウム、バレイショデンプン、結晶セルロース、ポリビニルアセタールジエチルアミノアセテート、酸化チタン、精製白糖、l-メントール、流動パラフィン、ステビア抽出物、香料、硬化油、タルク、含水二酸化ケイ素 総窒素量 256mg 1包（2.5g）中"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性腎不全時のアミノ酸補給",
+        "original_text": "慢性腎不全時のアミノ酸補給"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は、1回1包1日3回食後に経口投与する。 ／ 年齢、症状、体重により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎不全時のアミノ酸補給",
+        "original_text": "慢性腎不全時のアミノ酸補給"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "包",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は、1回1包1日3回食後に経口投与する。 ／ 年齢、症状、体重により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状、体重により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は、1回1包1日3回食後に経口投与する。 ／ 年齢、症状、体重により適宜増減する。",
+        "本剤の投与にあたっては、腎機能に応じた低蛋白食及び熱量を1,800Kcal以上与えること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アミユー配合顆粒/111890_3253001D1036_2_08.xml",
+    "revision": "2026-04"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人は」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。source_text は組成の項の全文（空白を詰めた）。成人量は包で書かれているので unit を「包」にした（組成では1包は2.5g）。"
+  ]
+}

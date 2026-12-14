@@ -1,0 +1,3957 @@
+{
+ "_説明": "フェーズ3 b6_T4（/home/claude/work/p3/b6_T4.txt の25品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b5_T4.json と同じ（_説明 を参照）。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし）。unit は perDay・perDose の単位（mg は成分量）。perDose・perDay が null のものは「出せない」ことを期待し、キーを書いていないものは確かめない。同じ効能・同じ型の量が2つ以上あるときは ind・doseMin のどれかで1つに選ぶ。rx の量は製剤量（g・mL）を含量から手で換算したもの。1日1回の薬は1日量（perDay）として書き、perDose は perDay と同じ。_用法 は人が見るための目印で run_tests.js は使わない。",
+ "strength": {
+  "3999033S1024": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S2020": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S3027": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S1032": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S2039": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S3035": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S1040": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999033S3043": {
+   "value": 100,
+   "unit": "mg_per_mL"
+  },
+  "3999035A1028": {
+   "value": 1000,
+   "unit": "mg_per_g"
+  },
+  "3999035A1036": {
+   "value": 1000,
+   "unit": "mg_per_g"
+  },
+  "3999043S1028": {
+   "value": 2,
+   "unit": "mg_per_mL"
+  },
+  "3999048S1020": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "3999067D1024": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3999067D2020": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "3999068S1028": {
+   "value": 1100,
+   "unit": "mg_per_mL"
+  },
+  "3999070S1025": {
+   "value": 1000,
+   "unit": "mg_per_g"
+  },
+  "3999100D1037": {
+   "value": 769.2307692307692,
+   "unit": "mg_per_g"
+  },
+  "4211002X1023": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "4213002B1047": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "4221001B1052": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "4229100D3023": {
+   "value": 200,
+   "unit": "mg_per_g"
+  },
+  "4229100D4020": {
+   "value": 200,
+   "unit": "mg_per_g"
+  },
+  "4229100D5026": {
+   "value": 200,
+   "unit": "mg_per_g"
+  },
+  "4229101D1025": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "4229101D2021": {
+   "value": 100,
+   "unit": "mg_per_g"
+  }
+ },
+ "cases": [
+  {
+   "yj": "3999033S1024",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S1024",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1024",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1024",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S1024",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S2020",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S2020",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S2020",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S2020",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S2020",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S3027",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S3027",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3027",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3027",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S3027",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S1032",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S1032",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1032",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1032",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S1032",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S2039",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S2039",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S2039",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S2039",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S2039",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S3035",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S3035",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3035",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3035",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S3035",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S1040",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S1040",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1040",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S1040",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S1040",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999033S3043",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 3,
+   "age": 0,
+   "perDay": [
+    75,
+    300
+   ],
+   "perDose": [
+    25.0,
+    100.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 3kg"
+  },
+  {
+   "yj": "3999033S3043",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 10,
+   "age": 24,
+   "perDay": [
+    250,
+    1000
+   ],
+   "perDose": [
+    83.33333333333333,
+    333.3333333333333
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 10kg",
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     10.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     5,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     500,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.4,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3043",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30,
+   "age": 120,
+   "perDay": [
+    750,
+    3000
+   ],
+   "perDose": [
+    250.0,
+    1000.0
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30kg",
+   "rx": [
+    [
+     7.5,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     7,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "below"
+    ]
+   ]
+  },
+  {
+   "yj": "3999033S3043",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 30.1,
+   "age": 120,
+   "perDay": [
+    752.5,
+    3010.0
+   ],
+   "perDose": [
+    250.83333333333334,
+    1003.3333333333334
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 30.1kg"
+  },
+  {
+   "yj": "3999033S3043",
+   "type": "mg_per_kg_day",
+   "status": "ok",
+   "unit": "mg",
+   "warn": [
+    "age_label_only",
+    "adult"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "w": 50,
+   "age": 180,
+   "perDay": [
+    1250,
+    5000
+   ],
+   "perDose": [
+    416.6666666666667,
+    1666.6666666666667
+   ],
+   "_用法": "小児1日25～100mg/kg 3回分割 50kg"
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    150,
+    150
+   ],
+   "perDay": [
+    300,
+    300
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 0か月 3kg"
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    1000,
+    1000
+   ],
+   "perDay": [
+    2000,
+    2000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 120か月 20kg",
+   "rx": [
+    [
+     1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     2.2,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1000,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "mg_per_kg_dose",
+   "w": 35,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    1750,
+    1750
+   ],
+   "perDay": [
+    3500,
+    3500
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 131か月 35kg"
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "mg_per_kg_dose",
+   "w": 35,
+   "age": 132,
+   "status": "out_of_scope",
+   "_用法": "11歳ちょうど：11歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "fixed",
+   "w": 35,
+   "age": 131,
+   "status": "out_of_scope",
+   "_用法": "10歳11か月：11歳以上の欄は条件外"
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "fixed",
+   "w": 35,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3000,
+    3000
+   ],
+   "perDay": [
+    6000,
+    6000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳以上 1回3g 1日2回 132か月",
+   "rx": [
+    [
+     3,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     2.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     6,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     3,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999035A1028",
+   "type": "fixed",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3000,
+    3000
+   ],
+   "perDay": [
+    6000,
+    6000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳以上 1回3g 1日2回 240か月"
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    150,
+    150
+   ],
+   "perDay": [
+    300,
+    300
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 0か月 3kg"
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    1000,
+    1000
+   ],
+   "perDay": [
+    2000,
+    2000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 120か月 20kg",
+   "rx": [
+    [
+     1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     2.2,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1000,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "mg_per_kg_dose",
+   "w": 35,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    1750,
+    1750
+   ],
+   "perDay": [
+    3500,
+    3500
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳未満 1回50mg/kg 1日2回 131か月 35kg"
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "mg_per_kg_dose",
+   "w": 35,
+   "age": 132,
+   "status": "out_of_scope",
+   "_用法": "11歳ちょうど：11歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "fixed",
+   "w": 35,
+   "age": 131,
+   "status": "out_of_scope",
+   "_用法": "10歳11か月：11歳以上の欄は条件外"
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "fixed",
+   "w": 35,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3000,
+    3000
+   ],
+   "perDay": [
+    6000,
+    6000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳以上 1回3g 1日2回 132か月",
+   "rx": [
+    [
+     3,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     2.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     6,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     3000,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     3,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999035A1036",
+   "type": "fixed",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3000,
+    3000
+   ],
+   "perDay": [
+    6000,
+    6000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳以上 1回3g 1日2回 240か月"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 12,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "1歳11か月：2歳以上の欄は条件外"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    2
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "2歳 30kg未満 2mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     2,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    2
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "29.9kg 2mg 1日1回"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 4,
+   "type": "fixed",
+   "w": 29.9,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "29.9kg：30kg以上の欄は条件外"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "30kg 4mg 1日1回",
+   "rx": [
+    [
+     2,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     2.5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     2,
+     "mL",
+     "dose",
+     "in"
+    ]
+   ]
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 2,
+   "type": "fixed",
+   "w": 30,
+   "age": 120,
+   "status": "out_of_scope",
+   "_用法": "30kg：30kg未満の欄は条件外"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 60,
+   "age": 216,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "18歳 60kg 4mg 1日1回"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "円形脱毛症",
+   "type": "fixed",
+   "w": 40,
+   "age": 143,
+   "status": "out_of_scope",
+   "_用法": "11歳11か月 40kg：12歳以上の条件外"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "円形脱毛症",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "12歳 29.9kg：体重30kg以上の条件外"
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "円形脱毛症",
+   "type": "fixed",
+   "w": 30,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "12歳 30kg 4mg 1日1回",
+   "rx": [
+    [
+     2,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     2.2,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     1.8,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     4,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999043S1028",
+   "ind": "円形脱毛症",
+   "type": "fixed",
+   "w": 60,
+   "age": 240,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "成人 4mg 1日1回"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 12,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "1歳11か月：2歳以上の条件外"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 9.9,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "9.9kg：表の最小区分（10kg以上）より軽い"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3,
+    3
+   ],
+   "perDay": [
+    6,
+    6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "10kg 3mL（3mg）1日2回",
+   "rx": [
+    [
+     3,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     2.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     6,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     6.5,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     3,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     3,
+     "g",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 19.9,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    3,
+    3
+   ],
+   "perDay": [
+    6,
+    6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "19.9kg 3mg 1日2回"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 4,
+   "type": "fixed",
+   "w": 19.9,
+   "age": 60,
+   "status": "out_of_scope",
+   "_用法": "19.9kg：20kg以上30kg未満の欄は条件外"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    4,
+    4
+   ],
+   "perDay": [
+    8,
+    8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "20kg 4mL（4mg）1日2回",
+   "rx": [
+    [
+     4,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     8,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     4.5,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     3.5,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     4,
+     "mg",
+     "dose",
+     "in"
+    ]
+   ]
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 3,
+   "type": "fixed",
+   "w": 20,
+   "age": 60,
+   "status": "out_of_scope",
+   "_用法": "20kg：10kg以上20kg未満の欄は条件外"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    4,
+    4
+   ],
+   "perDay": [
+    8,
+    8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "29.9kg 4mg 1日2回"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 6,
+   "type": "fixed",
+   "w": 29.9,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "29.9kg：30kg以上の欄は条件外"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    6,
+    6
+   ],
+   "perDay": [
+    12,
+    12
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "30kg 6mL（6mg）1日2回",
+   "rx": [
+    [
+     6,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     12,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     6.5,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     5.5,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     6,
+     "g",
+     "dose",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "doseMin": 4,
+   "type": "fixed",
+   "w": 30,
+   "age": 96,
+   "status": "out_of_scope",
+   "_用法": "30kg：20kg以上30kg未満の欄は条件外"
+  },
+  {
+   "yj": "3999048S1020",
+   "ind": "若年性特発性関節炎",
+   "type": "fixed",
+   "w": 60,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    6,
+    6
+   ],
+   "perDay": [
+    12,
+    12
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "15歳 60kg 6mg 1日2回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 3.5,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    26.25,
+    26.25
+   ],
+   "perDose": [
+    26.25,
+    26.25
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "0か月 7.5mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 5,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    52.5,
+    52.5
+   ],
+   "perDose": [
+    52.5,
+    52.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "5か月 7.5mg/kg 1日1回",
+   "rx": [
+    [
+     52.5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     55,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     52.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     52.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 5,
+   "status": "out_of_scope",
+   "_用法": "5か月：6カ月以上1歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 6,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    105,
+    105
+   ],
+   "perDose": [
+    105,
+    105
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "6か月 15mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    135,
+    135
+   ],
+   "perDose": [
+    135,
+    135
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11か月 15mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "11か月：1歳以上2歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    270,
+    270
+   ],
+   "perDose": [
+    270,
+    270
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "1歳 30mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "1歳：6カ月以上1歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    360,
+    360
+   ],
+   "perDose": [
+    360,
+    360
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "1歳11か月 30mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "1歳11か月：2歳以上の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    720,
+    720
+   ],
+   "perDose": [
+    720,
+    720
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "2歳 60mg/kg 1日1回",
+   "rx": [
+    [
+     720,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     730,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     700,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     720,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.72,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     720,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "2歳：1歳以上2歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "2歳：0カ月以上6カ月未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D1024",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3000,
+    3000
+   ],
+   "perDose": [
+    3000,
+    3000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "15歳 60mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 3.5,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    26.25,
+    26.25
+   ],
+   "perDose": [
+    26.25,
+    26.25
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "0か月 7.5mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 5,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    52.5,
+    52.5
+   ],
+   "perDose": [
+    52.5,
+    52.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "5か月 7.5mg/kg 1日1回",
+   "rx": [
+    [
+     52.5,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     55,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     52.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     52.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 5,
+   "status": "out_of_scope",
+   "_用法": "5か月：6カ月以上1歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 6,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    105,
+    105
+   ],
+   "perDose": [
+    105,
+    105
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "6か月 15mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    135,
+    135
+   ],
+   "perDose": [
+    135,
+    135
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11か月 15mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "11か月：1歳以上2歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    270,
+    270
+   ],
+   "perDose": [
+    270,
+    270
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "1歳 30mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "1歳：6カ月以上1歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    360,
+    360
+   ],
+   "perDose": [
+    360,
+    360
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "1歳11か月 30mg/kg 1日1回"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 23,
+   "status": "out_of_scope",
+   "_用法": "1歳11か月：2歳以上の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    720,
+    720
+   ],
+   "perDose": [
+    720,
+    720
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "2歳 60mg/kg 1日1回",
+   "rx": [
+    [
+     720,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     730,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     700,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     720,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.72,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     720,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 30,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "2歳：1歳以上2歳未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 7.5,
+   "type": "mg_per_kg_day",
+   "w": 12,
+   "age": 24,
+   "status": "out_of_scope",
+   "_用法": "2歳：0カ月以上6カ月未満の欄は条件外"
+  },
+  {
+   "yj": "3999067D2020",
+   "doseMin": 60,
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3000,
+    3000
+   ],
+   "perDose": [
+    3000,
+    3000
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "15歳 60mg/kg 1日1回"
+  },
+  {
+   "yj": "3999068S1028",
+   "adult": true,
+   "type": "mg_per_m2_day",
+   "status": "ref_only",
+   "_用法": "1日4.5mL/m²（開始用量）、上限11.2mL/m²。体表面積あたりの成人量は計算しない"
+  },
+  {
+   "yj": "3999070S1025",
+   "type": "none",
+   "w": 10,
+   "age": 24,
+   "status": "not_applicable",
+   "_用法": "小児用量の記載なし（量は計算式だけ）。成人量（参考）も量の記載がないので adult のケースなし"
+  },
+  {
+   "yj": "3999100D1037",
+   "adult": true,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "1日0.12～0.38g/kg（L-アルギニンとして）3～6回。体重あたりの成人量は計算しない"
+  },
+  {
+   "yj": "4211002X1023",
+   "ind": "ネフローゼ",
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    20,
+    30
+   ],
+   "perDose": null,
+   "warn": [
+    "age_label_only"
+   ],
+   "_用法": "小児1日2～3mg/kg（1日100mgまで、回数の記載なし） 10kg",
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     20,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     31,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     19,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     30,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     0.03,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "4211002X1023",
+   "ind": "ネフローゼ",
+   "type": "mg_per_kg_day",
+   "w": 33.3,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    66.6,
+    99.89999999999999
+   ],
+   "perDose": null,
+   "warn": [
+    "age_label_only"
+   ],
+   "_用法": "小児1日2～3mg/kg（1日100mgまで、回数の記載なし） 33.3kg",
+   "noWarn": [
+    "cap"
+   ]
+  },
+  {
+   "yj": "4211002X1023",
+   "ind": "ネフローゼ",
+   "type": "mg_per_kg_day",
+   "w": 33.4,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    66.8,
+    100.19999999999999
+   ],
+   "perDose": null,
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "小児1日2～3mg/kg（1日100mgまで、回数の記載なし） 33.4kg"
+  },
+  {
+   "yj": "4211002X1023",
+   "ind": "ネフローゼ",
+   "type": "mg_per_kg_day",
+   "w": 49.9,
+   "age": 156,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    99.8,
+    149.7
+   ],
+   "perDose": null,
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "小児1日2～3mg/kg（1日100mgまで、回数の記載なし） 49.9kg"
+  },
+  {
+   "yj": "4211002X1023",
+   "ind": "ネフローゼ",
+   "type": "mg_per_kg_day",
+   "w": 50,
+   "age": 156,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    100,
+    150
+   ],
+   "perDose": null,
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "小児1日2～3mg/kg（1日100mgまで、回数の記載なし） 50kg"
+  },
+  {
+   "yj": "4213002B1047",
+   "adult": true,
+   "ind": "慢性骨髄性白血病",
+   "doseMin": 4,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    6
+   ],
+   "perDose": null,
+   "_用法": "慢性骨髄性白血病 投与法1 初期1日4～6mg（回数の記載なし）"
+  },
+  {
+   "yj": "4213002B1047",
+   "adult": true,
+   "ind": "真性多血症",
+   "doseMin": 2,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    4
+   ],
+   "perDose": null,
+   "_用法": "真性多血症 1日2～4mgから（6mgまで漸増。回数の記載なし）"
+  },
+  {
+   "yj": "4221001B1052",
+   "adult": true,
+   "type": "mg_per_kg_day",
+   "status": "ref_only",
+   "_用法": "成人 緩解導入 1日2～3mg/kg。体重あたりの成人量は計算しない"
+  },
+  {
+   "yj": "4229100D3023",
+   "adult": true,
+   "ind": "胃癌",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    300
+   ],
+   "_用法": "通常療法 1日テガフール300～600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D3023",
+   "adult": true,
+   "ind": "子宮頸癌",
+   "doseMin": 600,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    600,
+    600
+   ],
+   "perDose": [
+    200,
+    300
+   ],
+   "_用法": "子宮頸癌 1日テガフール600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D3023",
+   "adult": true,
+   "ind": "ホリナート",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    200
+   ],
+   "_用法": "ホリナート・テガフール・ウラシル療法 1日テガフール300～600mg 3回分割"
+  },
+  {
+   "yj": "4229100D4020",
+   "adult": true,
+   "ind": "胃癌",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    300
+   ],
+   "_用法": "通常療法 1日テガフール300～600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D4020",
+   "adult": true,
+   "ind": "子宮頸癌",
+   "doseMin": 600,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    600,
+    600
+   ],
+   "perDose": [
+    200,
+    300
+   ],
+   "_用法": "子宮頸癌 1日テガフール600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D4020",
+   "adult": true,
+   "ind": "ホリナート",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    200
+   ],
+   "_用法": "ホリナート・テガフール・ウラシル療法 1日テガフール300～600mg 3回分割"
+  },
+  {
+   "yj": "4229100D5026",
+   "adult": true,
+   "ind": "胃癌",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    300
+   ],
+   "_用法": "通常療法 1日テガフール300～600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D5026",
+   "adult": true,
+   "ind": "子宮頸癌",
+   "doseMin": 600,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    600,
+    600
+   ],
+   "perDose": [
+    200,
+    300
+   ],
+   "_用法": "子宮頸癌 1日テガフール600mg 2～3回分割"
+  },
+  {
+   "yj": "4229100D5026",
+   "adult": true,
+   "ind": "ホリナート",
+   "doseMin": 300,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    600
+   ],
+   "perDose": [
+    100,
+    200
+   ],
+   "_用法": "ホリナート・テガフール・ウラシル療法 1日テガフール300～600mg 3回分割"
+  },
+  {
+   "yj": "4229101D1025",
+   "adult": true,
+   "ind": "術後薬物療法",
+   "type": "bsa_table",
+   "status": "ref_only",
+   "_用法": "乳癌術後薬物療法 体表面積別の1回量（40/50/60mg 1日2回）。表の成人量は計算しない"
+  },
+  {
+   "yj": "4229101D2021",
+   "adult": true,
+   "ind": "術後薬物療法",
+   "type": "bsa_table",
+   "status": "ref_only",
+   "_用法": "乳癌術後薬物療法 体表面積別の1回量（40/50/60mg 1日2回）。表の成人量は計算しない"
+  }
+ ],
+ "_根拠": {
+  "3999033S1024": "エルカルチンFF内用液10%（XMLは同じシリーズの3包装と共通）。組成「1mL中 レボカルニチン 100mg」「1包5mL中 レボカルニチン 500mg」「1包10mL中 レボカルニチン 1000mg」（どの包装も1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S2020": "エルカルチンFF内用液10%分包5mL（XMLは同じシリーズの3包装と共通）。組成「1mL中 レボカルニチン 100mg」「1包5mL中 レボカルニチン 500mg」「1包10mL中 レボカルニチン 1000mg」（どの包装も1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S3027": "エルカルチンFF内用液10%分包10mL（XMLは同じシリーズの3包装と共通）。組成「1mL中 レボカルニチン 100mg」「1包5mL中 レボカルニチン 500mg」「1包10mL中 レボカルニチン 1000mg」（どの包装も1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S1032": "レボカルニチンFF内用液10％「アメル」（XMLは同じシリーズの3包装と共通）。組成「1mL中、レボカルニチン 100mgを含有する。」「1包5mL中、…500mg」「1包10mL中、…1000mg」（1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S2039": "レボカルニチンFF内用液10％分包5mL「アメル」（XMLは同じシリーズの3包装と共通）。組成「1mL中、レボカルニチン 100mgを含有する。」「1包5mL中、…500mg」「1包10mL中、…1000mg」（1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S3035": "レボカルニチンFF内用液10％分包10mL「アメル」（XMLは同じシリーズの3包装と共通）。組成「1mL中、レボカルニチン 100mgを含有する。」「1包5mL中、…500mg」「1包10mL中、…1000mg」（1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S1040": "レボカルニチンFF内用液10%「トーワ」（XMLは同じシリーズの3包装と共通）。組成「1mL中 レボカルニチン 100mg」「1包5mL中 … 500mg」「1包10mL中 … 1000mg」（1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999033S3043": "レボカルニチンFF内用液10%分包10mL「トーワ」（XMLは同じシリーズの3包装と共通）。組成「1mL中 レボカルニチン 100mg」「1包5mL中 … 500mg」「1包10mL中 … 1000mg」（1mLあたり100mg）。用法及び用量「通常、成人には、レボカルニチンとして、1日1.5～3g（15～30mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。／通常、小児には、レボカルニチンとして、1日体重1kgあたり25～100mg（0.25～1mL）を3回に分割経口投与する。なお、患者の状態に応じて適宜増減する。」用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」小児等の項はXMLにない。",
+  "3999035A1028": "サイスタダン原末。組成「ベタイン（本剤1g中）1g」→1gあたり1000mg。用法及び用量「通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。」小児等「慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。」",
+  "3999035A1036": "ベタイン「OJI」原末。組成「ベタイン（本剤1 g中）1 g」→1gあたり1000mg。用法及び用量「通常、ベタインとして11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回経口投与する。なお、患者の状態、血漿中総ホモシステイン値、血漿中メチオニン値等を参考に適宜増減する。」小児等「慎重に投与すること。希少疾患のため、国内臨床試験および承認後の小児等の使用実績は少数である。」",
+  "3999043S1028": "オルミエント内用懸濁液2mg/mL（XMLは錠4mg・2mg・1mgと共通）。組成「1mL中バリシチニブとして2mg」。用法及び用量〈アトピー性皮膚炎（小児）、多関節に活動性を有する若年性特発性関節炎〉「通常、2歳以上の患者には体重に応じバリシチニブとして以下の投与量を1日1回経口投与する。・30kg以上:通常、4mgとし、患者の状態に応じて2mgに減量すること。・30kg未満:通常、2mgとし、患者の状態に応じて1mgに減量すること。」〈円形脱毛症〉「通常、成人及び12歳以上かつ体重30kg以上の小児にはバリシチニブとして4mgを1日1回経口投与する。なお、患者の状態に応じて2mgに減量すること。」〈関節リウマチ、アトピー性皮膚炎（成人）〉〈SARS-CoV-2による肺炎〉は成人4mg 1日1回だけ。小児等「〈アトピー性皮膚炎、多関節に活動性を有する若年性特発性関節炎〉低出生体重児、新生児、乳児又は2歳未満の幼児を対象とした臨床試験は実施していない。」「〈円形脱毛症〉12歳未満又は体重30kg未満の小児等を対象とした臨床試験は実施していない。」効能関連注意「全身型若年性特発性関節炎に対する有効性及び安全性は確立していないため、投与しないこと。」",
+  "3999048S1020": "リンヴォック内用液0.1%（1mg/mL）（XMLは錠45・30・15・7.5mgと共通）。組成「1mL中 ウパダシチニブ水和物 1.02mg（ウパダシチニブとして 1mg）」。効能「〈錠剤、内用液〉既存治療で効果不十分な下記疾患 多関節に活動性を有する若年性特発性関節炎」（ほかの効能は〈錠剤〉だけ）。用法及び用量〈多関節に活動性を有する若年性特発性関節炎〉「通常、2歳以上の患者には、ウパダシチニブとして、下表のとおり体重に応じ、経口投与する。」表（内用液）「10kg以上20kg未満 3mL（3mg）を1日2回」「20kg以上30kg未満 4mL（4mg）を1日2回」「30kg以上 6mL（6mg）を1日2回」（錠剤は30kg以上 15mgを1日1回、10kg以上30kg未満は―）。用法関連注意「錠剤と内用液の生物学的同等性は示されていないため、錠剤と内用液のmg換算に基づく互換使用は行わないこと。」小児等「〈多関節に活動性を有する若年性特発性関節炎〉2歳未満又は体重10kg未満の幼児を対象とした臨床試験は実施していない。」",
+  "3999067D1024": "セピエンス顆粒分包250mg（XMLは250mg・1000mgと共通）。組成「1包中 セピアプテリン 250mg」（1包の重さの記載なし→1gあたりは出せない）。用法及び用量「通常、セピアプテリンとして、以下の用量を1日1回食後又は食事とともに経口投与する。なお、忍容性が認められない場合、6カ月以上2歳未満では1日7.5mg/kgまで、2歳以上では1日20mg/kgまでの範囲で適宜減量すること。」表「0カ月以上6カ月未満 7.5mg/kg」「6カ月以上1歳未満 15mg/kg」「1歳以上2歳未満 30mg/kg」「2歳以上 60mg/kg」（1日量）。小児等の項はXMLにない。",
+  "3999067D2020": "セピエンス顆粒分包1000mg（XMLは250mg・1000mgと共通）。組成「1包中 セピアプテリン 1000mg」（1包の重さの記載なし→1gあたりは出せない）。用法及び用量「通常、セピアプテリンとして、以下の用量を1日1回食後又は食事とともに経口投与する。なお、忍容性が認められない場合、6カ月以上2歳未満では1日7.5mg/kgまで、2歳以上では1日20mg/kgまでの範囲で適宜減量すること。」表「0カ月以上6カ月未満 7.5mg/kg」「6カ月以上1歳未満 15mg/kg」「1歳以上2歳未満 30mg/kg」「2歳以上 60mg/kg」（1日量）。小児等の項はXMLにない。",
+  "3999068S1028": "ラヴィクティ内用液1.1g/mL。組成「1mL中 フェニル酪酸グリセロール 1.1g」→1mLあたり1100mg。効能「尿素サイクル異常症」。用法及び用量「通常、フェニル酪酸グリセロールとして1日4.5mL/m^2（体表面積）を開始用量とし、3回から6回に分けて、食事若しくは栄養補給とともに又は食直後に経口投与する。その後は患者の状態に応じて適宜増減するが、1日量は11.2mL/m^2（体表面積）を超えないこと。」小児等の項はXMLにない（成人・小児の区別なし、小児の病気との記載なし）。",
+  "3999070S1025": "ドジョルビ内用液100%。組成「1g中トリヘプタノイン 1g」→1gあたり1000mg（1mLあたりの記載なし）。用法及び用量「通常、以下の計算式を用いて算出した本剤の1日総投与量を4回に分けて経口又は経管投与する。…1日総投与量（mL）＝1日あたりのカロリー摂取量（DCI）（kcal）×DCIに対する本剤の割合÷8.3（kcal/mL）」。用法関連注意「新生児及び乳児では、他の年齢層と比較して脂肪摂取が更に必要となることがある。」小児等の項はXMLにない。",
+  "3999100D1037": "アルギU配合顆粒。組成「本剤1.3g中 L-アルギニン塩酸塩 605mg、L-アルギニン 500mg、L-アルギニンとして計1000mg」→1gあたりL-アルギニンとして1000÷1.3＝769.23…mg。用法及び用量「通常、1日量として、体重1kg当たり0.15～0.50g（L-アルギニンとして0.12～0.38g）を3～6回に分割し、経口投与する。なお、年齢、症状に応じて適宜増減する。／一般に少量より開始し、…十分な効果が得られるまで漸増する。」禁忌「アルギナーゼ欠損症の患者」「リジン尿性蛋白不耐症の患者で、アルギニンの吸収阻害の程度が大きい患者」。小児等の項はXMLにない。",
+  "4211002X1023": "経口用エンドキサン原末100mg。組成「1瓶中 シクロホスファミド水和物 106.9mg 無水物として100mgに相当」（1gあたり・1mLあたりの記載なし。溶解後の濃度もxml_textにない）。用法及び用量〈ネフローゼ症候群〉「本剤を溶解し、通常、小児にはシクロホスファミド（無水物換算）として1日2～3mg/kgを8～12週間経口投与する。なお、年齢、症状により適宜増減するが、通常1日100mgまでとする。原則として、総投与量は300mg/kgまでとする。」（成人は1日50～100mg。ほかの効能は成人量だけ）。小児等「副作用の発現に特に注意し、慎重に投与すること。小児等を対象とした臨床試験は実施していない。」",
+  "4213002B1047": "マブリン散1%。組成「1g中 日局ブスルファン 10mgを含有」。用法及び用量〈慢性骨髄性白血病〉投与法1「ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。」投与法2「通常成人最初から1日2mg又はそれ以下を経口投与し、…維持療法としては、週1回又は2週に1回1日2mgを経口投与する。」〈真性多血症〉「ブスルファンとして、通常成人には1日2～4mgから経口投与し、血液所見をみながら1日6mgまで漸増する。／緩解後は減量維持する。」小児等「小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。」",
+  "4221001B1052": "ロイケリン散10%。組成「1g中日局メルカプトプリン水和物 100mgを含有」。用法及び用量「緩解導入量としては、メルカプトプリン水和物として、通常成人1日2〜3mg／kgを単独又は他の抗腫瘍剤と併用して経口投与する。緩解後は緩解導入量を下回る量を単独又は他の抗腫瘍剤と併用して経口投与する。／なお、年齢、症状により適宜増減する。」小児等「小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある。」",
+  "4229100D3023": "ユーエフティE配合顆粒T100（XMLはカプセルT100・顆粒T100・T150・T200と共通）。組成「1包（0.5g）中 テガフール 100mg、ウラシル 224mg」→テガフールとして1gあたり200mg（用量がテガフール相当量なのでテガフールで計算）。用法及び用量〈テガフール・ウラシル通常療法〉「通常、1日量として、テガフール300～600mg相当量を1日2～3回に分割経口投与する。／子宮頸癌については通常、1日量として、テガフール600mg相当量を1日2～3回に分割経口投与する。」製剤換算表（顆粒 1日1.5～3.0g、子宮頸癌3.0g）。〈ホリナート・テガフール・ウラシル療法〉「結腸・直腸癌に対して通常、1日量として、テガフール300～600mg相当量（300mg/m^2を基準）を1日3回に分けて（約8時間ごとに）、食事の前後1時間を避けて経口投与する。」小児等「副作用の発現に特に注意し、慎重に投与すること。小児等を対象とした臨床試験は実施していない。」",
+  "4229100D4020": "ユーエフティE配合顆粒T150（XMLはカプセルT100・顆粒T100・T150・T200と共通）。組成「1包（0.75g）中 テガフール 150mg、ウラシル 336mg」→テガフールとして1gあたり200mg（用量がテガフール相当量なのでテガフールで計算）。用法及び用量〈テガフール・ウラシル通常療法〉「通常、1日量として、テガフール300～600mg相当量を1日2～3回に分割経口投与する。／子宮頸癌については通常、1日量として、テガフール600mg相当量を1日2～3回に分割経口投与する。」製剤換算表（顆粒 1日1.5～3.0g、子宮頸癌3.0g）。〈ホリナート・テガフール・ウラシル療法〉「結腸・直腸癌に対して通常、1日量として、テガフール300～600mg相当量（300mg/m^2を基準）を1日3回に分けて（約8時間ごとに）、食事の前後1時間を避けて経口投与する。」小児等「副作用の発現に特に注意し、慎重に投与すること。小児等を対象とした臨床試験は実施していない。」",
+  "4229100D5026": "ユーエフティE配合顆粒T200（XMLはカプセルT100・顆粒T100・T150・T200と共通）。組成「1包（1.0g）中 テガフール 200mg、ウラシル 448mg」→テガフールとして1gあたり200mg（用量がテガフール相当量なのでテガフールで計算）。用法及び用量〈テガフール・ウラシル通常療法〉「通常、1日量として、テガフール300～600mg相当量を1日2～3回に分割経口投与する。／子宮頸癌については通常、1日量として、テガフール600mg相当量を1日2～3回に分割経口投与する。」製剤換算表（顆粒 1日1.5～3.0g、子宮頸癌3.0g）。〈ホリナート・テガフール・ウラシル療法〉「結腸・直腸癌に対して通常、1日量として、テガフール300～600mg相当量（300mg/m^2を基準）を1日3回に分けて（約8時間ごとに）、食事の前後1時間を避けて経口投与する。」小児等「副作用の発現に特に注意し、慎重に投与すること。小児等を対象とした臨床試験は実施していない。」",
+  "4229101D1025": "ティーエスワン配合顆粒T20（XMLはカプセルT20・T25・顆粒T20・T25と共通）。組成「1包（0.2g）中 テガフール 20mg、ギメラシル 5.8mg、オテラシルカリウム 19.6mg」→テガフールとして1gあたり100mg（用量がテガフール相当量なのでテガフールで計算）。用法及び用量：A法～F法はいずれも「通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回」投与（A～E法の表「1.25m^2未満 40mg/回」「1.25m^2以上1.5m^2未満 50mg/回」「1.5m^2以上 60mg/回」、F法の表は「1.25m^2未満 朝 40mg/回、夕 20mg/回」ほか）。〈ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法〉「内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。…初回基準量を超える増量は行わないこと。」（表は A～E法と同じ）。小児等「小児等を対象とした臨床試験は実施していない。」",
+  "4229101D2021": "ティーエスワン配合顆粒T25（XMLはカプセルT20・T25・顆粒T20・T25と共通）。組成「1包（0.25g）中 テガフール 25mg、ギメラシル 7.25mg、オテラシルカリウム 24.5mg」→テガフールとして1gあたり100mg（用量がテガフール相当量なのでテガフールで計算）。用法及び用量：A法～F法はいずれも「通常、成人には初回投与量（1回量）を体表面積に合わせて下表の基準量とし、朝食後及び夕食後の1日2回」投与（A～E法の表「1.25m^2未満 40mg/回」「1.25m^2以上1.5m^2未満 50mg/回」「1.5m^2以上 60mg/回」、F法の表は「1.25m^2未満 朝 40mg/回、夕 20mg/回」ほか）。〈ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法〉「内分泌療法剤との併用において、通常、成人には次の投与量を朝食後及び夕食後の1日2回、14日間連日経口投与し、その後7日間休薬する。…初回基準量を超える増量は行わないこと。」（表は A～E法と同じ）。小児等「小児等を対象とした臨床試験は実施していない。」"
+ },
+ "_あいまい": [
+  "[p3-6組目 T4] 全般：根拠は xml_text/<YJ>.txt の原文だけ（25品目ともXMLあり、PDFは使っていない）。小児用量あり16品目（レボカルニチン内用液8品目・サイスタダン・ベタイン「OJI」・オルミエント内用懸濁液・リンヴォック内用液・セピエンス2品目・経口用エンドキサン）、小児用量なし9品目（ラヴィクティ・ドジョルビ・アルギU・マブリン・ロイケリン・ユーエフティE3品目・ティーエスワン顆粒2品目）。成人量（参考）のケースは前の組と同じく rx を付けていない。1日1回の薬（オルミエント・セピエンス）は決まり5どおり1日量で、perDose は perDay と同じにした。1回量と1日量の両方が書かれて回数が割り切れない品目はなかった。",
+  "[p3-6組目 T4] レボカルニチン内用液10%の8品目（3999033S1024/S2020/S3027/S1032/S2039/S3035/S1040/S3043）：用法関連注意「小児への投与に際しては、原則として、成人用量を超えないことが望ましい。」は、expected.json のレボカルニチン（3999033S2047）の照合後の直しどおり、上限の数値（cap）にせず「成人量と比べて確認」の表示（warn adult）と読んだ。前例では 10kg（1日1000mg、成人量3gより少ない）でも adult が出ていたので、体重によらず全ケースに adult を期待した。成人量3gに達する 30kg／30.1kg を前後のケースにした（cap は出ない）。「小児」に年齢の数値がないので age_label_only。分包5mL・10mL も組成の1mL中100mgで mL の処方を確かめた（包の処方は作っていない）。",
+  "[p3-6組目 T4] サイスタダン原末・ベタイン「OJI」原末（3999035A1028・3999035A1036）：「11歳以上には1回3g、11歳未満には1回50mg/kgを1日2回」を、11歳未満＝mg_per_kg_dose（max 132か月を含まない）、11歳以上＝fixed 1回3000mg（min 132か月を含む、上限なし）の2つの entry と読み、131／132か月で確かめた。11歳以上の欄は小児と成人の区別がない書き方だが、11歳以上の小児に使える量なので entry にする読み。小児等の「慎重に投与すること」は投与しない条件ではない。",
+  "[p3-6組目 T4] オルミエント内用懸濁液2mg/mL（3999043S1028）：〈アトピー性皮膚炎（小児）、多関節に活動性を有する若年性特発性関節炎〉の「2歳以上…30kg以上:通常、4mg／30kg未満:通常、2mg（1日1回）」を、アルタット・リスペリドンの前例どおり体重の条件つき fixed の entry 2つ（年齢 24か月以上も条件）と読み、29.9／30kg と 23／24か月で確かめた。weight_table（1つの entry）で書かれると type が合わない。「2mgに減量」「1mgに減量」は量の範囲にしない（適宜減量の扱い）。アトピー性皮膚炎（小児）と若年性特発性関節炎を別の entry に分けても ind「若年性特発性関節炎」で選べる。〈円形脱毛症〉の「成人及び12歳以上かつ体重30kg以上の小児」は年齢 144か月以上かつ体重30kg以上の fixed 4mg と読んだ（成人の量でもあるが小児に使える量なので entry）。関節リウマチ・アトピー性皮膚炎（成人）・SARS-CoV-2肺炎は成人量だけで entry にならない読み。効能関連注意の「全身型若年性特発性関節炎…投与しないこと」は年齢・体重の条件ではないので contra は期待していない（contraindications_peds に入れる抽出もありうるので noWarn にもしていない）。腎機能別の表（関連注意）は entry にしない読み。",
+  "[p3-6組目 T4] リンヴォック内用液0.1%（3999048S1020）：効能の書き分けで内用液は〈錠剤、内用液〉の多関節に活動性を有する若年性特発性関節炎だけ（アトピー性皮膚炎・円形脱毛症は〈錠剤〉だけ）なので、内用液の列（10～20kg未満 3mg、20～30kg未満 4mg、30kg以上 6mg、いずれも1日2回の1回量）だけを体重の条件つき fixed の entry 3つと読んだ。錠剤の列「30kg以上 15mgを1日1回」を内用液の entry に入れると、30kg以上で使える entry が2つになりケースが失敗する。表に10kg未満の行がないので 9.9kg は条件外（out_of_scope）を期待した（10kg以上の下限を書かない抽出だと 9.9kg で3mgが出て失敗する）。小児等の「2歳未満又は体重10kg未満の幼児を対象とした臨床試験は実施していない」は投与しない条件ではない（2歳未満が条件外になるのは用法及び用量の「2歳以上の患者」による）。",
+  "[p3-6組目 T4] セピエンス顆粒分包250mg・1000mg（3999067D1024・3999067D2020）：組成は「1包中 セピアプテリン 250mg／1000mg」で1包の重さが書かれていないので含量は null（決まり6）。そのため rx は mg だけで確かめ、g は error を期待した（null 含量の前例 1139011R1025 と同じ）。年齢別の 1日 mg/kg の表は、年齢の条件つき mg_per_kg_day の entry 4つ（0～6か月未満 7.5、6か月～1歳未満 15、1～2歳未満 30、2歳以上 60）と読み、doseMin で選んで 5/6・11/12・23/24か月で確かめた。age_table の band に mg/kg を入れる抽出だと type が合わない。「忍容性が認められない場合、6カ月以上2歳未満では1日7.5mg/kgまで、2歳以上では1日20mg/kgまでの範囲で適宜減量」は減量の下限で、別の entry にしない読み（決まり3・4）。そのため 6か月で7.5の欄が条件外になるケースは作っていない（減量の entry を作る抽出がありうるため）。",
+  "[p3-6組目 T4] ラヴィクティ内用液1.1g/mL（3999068S1028）：用法及び用量に成人・小児の区別がなく、尿素サイクル異常症が小児の病気だという記載（乳児・小児・新生児・小児期発症など）も xml_text にないので、第12章どおり小児用量の記載なし（none）と読み、成人量（参考）を 1日4.5mL/m²（開始用量、製剤量、上限 11.2mL/m²）の mg_per_m2_day とした。体表面積あたりの成人量の前例がないので、体重あたり・表の成人量と同じく ref_only を期待した（計算が別の状態を返すなら、このケースの見直しが要る）。尿素サイクル異常症を小児の病気として entry にする抽出もありうる（ユーザーの判断が要るかもしれない点）。",
+  "[p3-6組目 T4] ドジョルビ内用液100%（3999070S1025）：量は DCI を使う計算式だけで、mg・mL の数値がない。成人・小児の区別もなく、用法関連注意の「新生児及び乳児では…脂肪摂取が更に必要となることがある」は小児の病気という記載ではないので、小児用量の記載なし。成人量（参考）も量の記載がないので adult_reference は [] になる読み（抽出仕様の最後の節）で、成人量のケースは作れず、小児の欄が none であることだけ（not_applicable）を確かめた。含量は組成「1g中トリヘプタノイン 1g」から 1000 mg_per_g にしたが、内用液なのに1mLあたりの記載がない（比重の記載もない）ので、mg_per_mL にしようとして null にする抽出もありうる。",
+  "[p3-6組目 T4] アルギU配合顆粒（3999100D1037）：用法及び用量に成人・小児の区別がなく、先天性尿素サイクル異常症・リジン尿性蛋白不耐症が小児の病気だという記載もないので、小児用量の記載なし・成人量（参考）の体重あたり（mg_per_kg_day、ref_only）と読んだ。量は製剤量「0.15～0.50g/kg」と成分量「L-アルギニンとして0.12～0.38g/kg」の併記なので成分量（120～380mg/kg）。含量は組成「本剤1.3g中 L-アルギニンとして計1000mg」から 1000÷1.3＝769.2307692…mg/g（L-アルギニンとして）と計算した（丸めない）。製剤量0.15g×769.23＝115mg で成分量0.12g とは少し合わない（原文の丸め）。「先天性」を小児の病気として entry にする抽出もありうる。",
+  "[p3-6組目 T4] 経口用エンドキサン原末100mg（4211002X1023）：含量は組成「1瓶中 シクロホスファミド水和物 106.9mg（無水物として100mgに相当）」で、1瓶の中身の重さ・溶解後の濃度が xml_text に書かれていないので null にした（添加物の記載がないので 100÷106.9 で 1gあたり935.4mg と計算する抽出もありうるが、組成の記載からは決められないと読んだ）。そのため rx は mg だけで、g は error を期待した。〈ネフローゼ症候群〉の小児 1日2～3mg/kg の「通常1日100mgまでとする」は1日量の上限（cap 100mg）と読み、33.3kg（最大99.9mg、cap なし）／33.4kg（100.2mg、cap）で確かめた。49.9kg・50kg は最小量も100mg前後になる点。「原則として、総投与量は300mg/kgまで」は1日量・1回量の上限ではないので数値にしない。分割回数の記載がないので perDose は null を期待した。成人の 1日50～100mg とほかの効能（成人量だけ）は entry にならない読み。",
+  "[p3-6組目 T4] マブリン散1%（4213002B1047）：成人量（参考）は〈慢性骨髄性白血病〉投与法1の初期1日4～6mg を doseMin 4 で、〈真性多血症〉の「1日2～4mgから…1日6mgまで漸増」を doseMin 2・1日2～4mg（6mg は上限で範囲に入れない読み）で選んだ。分割回数の記載がないので perDose は null。白血球数が減ったあとの「1日2mg又はそれ以下」、維持療法「週1回又は2週に1回1日2mg」、投与法2「最初から1日2mg又はそれ以下」は entry の分け方が揺れるので確かめていない（同じ効能で min 4 の entry は1つだけの読み）。真性多血症を 1日2～6mg の範囲にする抽出だと perDay が合わない。",
+  "[p3-6組目 T4] ロイケリン散10%（4221001B1052）：成人量（参考）は「緩解導入量としては…通常成人1日2〜3mg／kg」の体重あたり（ref_only）。「緩解後は緩解導入量を下回る量」は数値がないので entry にしない読み。",
+  "[p3-6組目 T4] ユーエフティE配合顆粒T100・T150・T200（4229100D3023・D4020・D5026）：配合剤だが、用量が「テガフール…相当量」なので含量もテガフールで 1g あたり200mg（100mg÷0.5g、150mg÷0.75g、200mg÷1.0g）と計算した（配合剤として null にする抽出もありうる）。成人量（参考）は 通常療法 1日300～600mg（2～3回）を ind「胃癌」・doseMin 300、子宮頸癌 1日600mg（2～3回）を ind「子宮頸癌」・doseMin 600、ホリナート・テガフール・ウラシル療法 1日300～600mg（3回）を ind「ホリナート」・doseMin 300 で選んだ。ホリナート療法の効能名が「結腸・直腸癌」だけになると ind で選べない（通常療法の効能名にも結腸・直腸癌が入る）。「300mg/m^2を基準」を体表面積あたりの量にする抽出だと type が合わない。製剤換算表の g（1.5～3.0g）は併記なので成分量（mg）で書く読み。",
+  "[p3-6組目 T4] ティーエスワン配合顆粒T20・T25（4229101D1025・D2021）：含量はテガフールで 1gあたり100mg（20mg÷0.2g、25mg÷0.25g。用量がテガフール相当量のため）。成人量（参考）は体表面積別の1回量の表（bsa_table）なので ref_only を期待した。A～E法・F法は効能・方法ごとの entry の分け方が揺れる（A～E法を1つにするか方法ごとにするか、効能名に何を書くか）ので、効能名がほかと重ならない〈ホルモン受容体陽性かつHER2陰性で再発高リスクの乳癌における術後薬物療法〉（ind「術後薬物療法」）の1件だけにした。クレアチニンクリアランス別の表（関連注意）は entry にしない読み。"
+ ]
+}

@@ -34,6 +34,109 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
-    "組成は「1包中 ラクチトール水和物 6g」で、1包の重さが書かれていないため1gあたりの量を計算できず、含量の value は null にした。"
+    "組成は「1包中 ラクチトール水和物 6g」で、1包の重さが書かれていないため1gあたりの量を計算できず、含量の value は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量は「ラクチトール水和物として」の g を mg に書き換えた（18g→18000mg、36g→36000mg。単位の書き換えのみ）。含量（strength.value）は null のままなので、画面で包数・製剤量に直せない（含量は変えていない）。",
+    "adult_reference：「初回投与量は1日量18gとして漸増し」を dose_stage「初回投与量」（原文の語）の entry にし、「1日量18～36g」を段階 null の entry にした。「1日量36gを超えないこととする」を max_dose.per_day_mg 36000 にした。用法及び用量に「適宜増減」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "非代償性肝硬変に伴う高アンモニア血症",
+        "original_text": "非代償性肝硬変に伴う高アンモニア血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回投与量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 18000,
+        "max": 18000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて用時、水に溶解後経口投与する（回数は「1日量18～36gを3回に分けて」の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 36000,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、1日量36gを超えないこととする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはラクチトール水和物として1日量18～36gを3回に分けて用時、水に溶解後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはラクチトール水和物として1日量18～36gを3回に分けて用時、水に溶解後経口投与する。 ／ なお、本剤の投与により下痢が惹起されることがあるので、初回投与量は1日量18gとして漸増し、便通状態として1日2～3回程度の軟便がみられる量を投与する。ただし、1日量36gを超えないこととする。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "非代償性肝硬変に伴う高アンモニア血症",
+        "original_text": "非代償性肝硬変に伴う高アンモニア血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 18000,
+        "max": 36000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて用時、水に溶解後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 36000,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、1日量36gを超えないこととする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはラクチトール水和物として1日量18～36gを3回に分けて用時、水に溶解後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはラクチトール水和物として1日量18～36gを3回に分けて用時、水に溶解後経口投与する。 ／ なお、本剤の投与により下痢が惹起されることがあるので、初回投与量は1日量18gとして漸増し、便通状態として1日2～3回程度の軟便がみられる量を投与する。ただし、1日量36gを超えないこととする。"
+      ]
+    }
   ]
 }

@@ -35,6 +35,61 @@
   "unclear": [
     "用法及び用量は成人の量のみで、小児の量の記載がないため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "含量は「1包中に…2g含有」で1包の重さが書かれていないため、1gあたりの量を計算できない。value は null。",
-    "1つのXMLにカプセル200mgと細粒分包2gが入っている。組成は細粒分包2g（ref BRD_Drug2）の記載を使った。"
+    "1つのXMLにカプセル200mgと細粒分包2gが入っている。組成は細粒分包2g（ref BRD_Drug2）の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量「1日6g」には「○○として」の記載がなく、分包2gの製剤の量（1包2g中 球形吸着炭2g）と同じ値になるため basis を「製剤量」、単位 g のまま入れた（3包分）。成分量として扱うかは確認が必要。",
+    "adult_reference：用法及び用量に「適宜増減」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎不全（進行性）における尿毒症症状の改善及び透析導入の遅延",
+        "original_text": "下記の疾患における尿毒症症状の改善及び透析導入の遅延 ／ 慢性腎不全（進行性）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 6,
+        "max": 6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割し、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1日6gを3回に分割し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日6gを3回に分割し、経口投与する。",
+        "本剤服用中においては、血清クレアチニン及び尿毒症症状の変化等の経過を適宜観察し、投与開始6ヵ月を目標に投与継続の適否を検討する。改善が見られない場合には、中止又は他の療法を考慮する等の適切な処置を行うこと。"
+      ]
+    }
   ]
 }

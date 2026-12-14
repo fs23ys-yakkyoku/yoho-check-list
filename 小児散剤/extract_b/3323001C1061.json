@@ -1,0 +1,53 @@
+{
+  "yj_code": "3323001C1061",
+  "product_name": "経口用トロンビン細粒1万単位",
+  "ingredient": "トロンビン",
+  "strength": {
+    "value": null,
+    "unit": "単位_per_g",
+    "source_text": "1包中　トロンビンとして 10,000単位"
+  },
+  "strength_basis": "トロンビンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "上部消化管出血",
+        "original_text": "上部消化管出血"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "適当な緩衝剤に溶かした溶液（トロンビンとして200～400単位/mL）を経口投与する。 ／ なお、出血の部位及び程度により適宜増減する。",
+        "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/経口用トロンビン細粒５千単位/790005_3323001C1061_1_07.xml",
+    "revision": "2023-01"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量に成人・小児の区別がなく、小児の量の記載もない）。小児等の項は「小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない」。",
+    "用法及び用量は溶かした溶液の濃度（トロンビンとして200～400単位/mL）だけで、1回量・1日量・回数が書かれていないため、adult_reference は [] にした（成人量として入れる量がない）。",
+    "組成は「1包中 トロンビンとして 10,000単位」だけで1包の重さが書かれていないため、含量は null。",
+    "XMLには経口用トロンビン細粒5千単位も含まれる。対象の1万単位の組成を使った。"
+  ]
+}

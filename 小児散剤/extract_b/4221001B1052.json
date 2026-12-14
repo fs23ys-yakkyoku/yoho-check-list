@@ -1,0 +1,102 @@
+{
+  "yj_code": "4221001B1052",
+  "product_name": "ロイケリン散10%",
+  "ingredient": "メルカプトプリン水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中日局メルカプトプリン水和物 100mgを含有"
+  },
+  "strength_basis": "メルカプトプリン水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "急性白血病、慢性骨髄性白血病",
+        "original_text": "下記疾患の自覚的並びに他覚的症状の緩解 ／ 急性白血病、慢性骨髄性白血病"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある。",
+      "source_quotes": [
+        "緩解導入量としては、メルカプトプリン水和物として、通常成人1日2〜3mg／kgを単独又は他の抗腫瘍剤と併用して経口投与する。緩解後は緩解導入量を下回る量を単独又は他の抗腫瘍剤と併用して経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性白血病、慢性骨髄性白血病",
+        "original_text": "下記疾患の自覚的並びに他覚的症状の緩解 ／ 急性白血病、慢性骨髄性白血病"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": "緩解導入量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 3,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "単独又は他の抗腫瘍剤と併用して経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "緩解導入量としては、メルカプトプリン水和物として、通常成人1日2〜3mg／kgを単独又は他の抗腫瘍剤と併用して経口投与する。緩解後は緩解導入量を下回る量を単独又は他の抗腫瘍剤と併用して経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある。",
+      "source_quotes": [
+        "緩解導入量としては、メルカプトプリン水和物として、通常成人1日2〜3mg／kgを単独又は他の抗腫瘍剤と併用して経口投与する。緩解後は緩解導入量を下回る量を単独又は他の抗腫瘍剤と併用して経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児に投与する場合には、副作用の発現に特に注意し、慎重に投与すること。本剤投与後に低血糖が生じたとの報告がある。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロイケリン散１０％/180095_4221001B1052_1_09.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は副作用・低血糖への注意だけで量の記載はない。",
+    "成人量（参考）は緩解導入量 1日2～3mg/kg（dose_stage は原文の「緩解導入量」）。「緩解後は緩解導入量を下回る量」は数値がないため entry にしていない。1日の分割回数は書かれていない。"
+  ]
+}

@@ -36,6 +36,59 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "「症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "含量の value は、組成「100mL中 ラクツロース 60g」から 60,000mg÷100mL で計算した値（1mLあたり600mg）。原文に1mLあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
-    "1つのXMLに60％（BRD_Drug1、100mL中）、分包10mL（BRD_Drug2）、分包15mL（BRD_Drug3）が入っている。対象の3999001Q1051 は BRD_Drug1 の組成を使った。"
+    "1つのXMLに60％（BRD_Drug1、100mL中）、分包10mL（BRD_Drug2）、分包15mL（BRD_Drug3）が入っている。対象の3999001Q1051 は BRD_Drug1 の組成を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量「1日量30～60mL」は製剤量（mL）の記載のため basis を「製剤量」にした（成分量では書かれていない）。「少量より投与を開始して漸増し」は量の数値がないため entry にせず source_quotes に残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高アンモニア血症に伴う精神神経障害、脳波異常、手指振戦の改善",
+        "original_text": "高アンモニア血症に伴う下記症候の改善 精神神経障害、脳波異常、手指振戦"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 30,
+        "max": 60,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日量30～60mLを2～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日量30～60mLを2～3回に分けて経口投与する。症状により適宜増減する。 ／ なお、本剤の投与により、下痢が惹起されることがあるので少量より投与を開始して漸増し、1日2～3回の軟便がみられる量を投与する。"
+      ]
+    }
   ]
 }

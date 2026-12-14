@@ -34,6 +34,289 @@
     "revision": "2023-10"
   },
   "unclear": [
-    "小児の量の記載がない。用法及び用量は成人の量のみのため dose_type は none にした。「適宜増減」は成人の用量に続く記載のため adjust は null。"
+    "小児の量の記載がない。用法及び用量は成人の量のみのため dose_type は none にした。「適宜増減」は成人の用量に続く記載のため adjust は null。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能ごとに分けた。慢性骨髄性白血病は投与法1.・投与法2.を条件 kind:\"other\" に入れ、段階は原文の語（「初期」「白血球数が15,000/mm^3前後に減少すれば」「最初から」「維持療法」）にした。維持療法は投与法1.・2.で同じ記載なので1つにした。",
+    "adult_reference：「1日2mg又はそれ以下」は dose を2mg（min=max=2）にし、「又はそれ以下」を max_dose.per_day_mg 2 と text に残した（下限は書かれていない）。確認が必要。",
+    "adult_reference：維持療法の「週1回又は2週に1回1日2mg」は、投与する日の1日量を2mgとして書き、週1回又は2週に1回であることは divisions.text に残した。回数（1日何回）はどの記載にもないため divisions は null。",
+    "adult_reference：真性多血症の「1日2～4mgから経口投与し…1日6mgまで漸増する」は、2～4mg を量、6mg を max_dose.per_day_mg にした（「から」には「開始」「初回」の語がないため段階は null）。「緩解後は減量維持する」は量の数値がないため entry にしていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性骨髄性白血病",
+        "original_text": "慢性骨髄性白血病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初期",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 4,
+        "max": 6,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "脾臓の縮小をみながら経口投与し（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "投与法1.",
+          "text": "ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。重要な基本的注意：骨髄抑制、肺線維症等の重篤な副作用、感染症・出血傾向、二次発癌に注意。",
+      "source_quotes": [
+        "〈慢性骨髄性白血病〉 投与法1. ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。",
+        "投与法2. ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。 ／ なお、いずれの方法でも、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "慢性骨髄性白血病",
+        "original_text": "慢性骨髄性白血病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "白血球数が15,000/mm^3前後に減少すれば",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1日2mg又はそれ以下に減量する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 2,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日2mg又はそれ以下に減量する"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "投与法1.",
+          "text": "ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。重要な基本的注意：骨髄抑制、肺線維症等の重篤な副作用、感染症・出血傾向、二次発癌に注意。",
+      "source_quotes": [
+        "〈慢性骨髄性白血病〉 投与法1. ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。",
+        "投与法2. ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。 ／ なお、いずれの方法でも、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "慢性骨髄性白血病",
+        "original_text": "慢性骨髄性白血病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "最初から",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "最初から1日2mg又はそれ以下を経口投与し、…白血球数が15,000/mm^3前後になるまで投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 2,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最初から1日2mg又はそれ以下を経口投与し"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "投与法2.",
+          "text": "ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。重要な基本的注意：骨髄抑制、肺線維症等の重篤な副作用、感染症・出血傾向、二次発癌に注意。",
+      "source_quotes": [
+        "〈慢性骨髄性白血病〉 投与法1. ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。",
+        "投与法2. ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。 ／ なお、いずれの方法でも、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "慢性骨髄性白血病",
+        "original_text": "慢性骨髄性白血病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持療法",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "週1回又は2週に1回1日2mgを経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "維持療法としては、週1回又は2週に1回1日2mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。重要な基本的注意：骨髄抑制、肺線維症等の重篤な副作用、感染症・出血傾向、二次発癌に注意。",
+      "source_quotes": [
+        "〈慢性骨髄性白血病〉 投与法1. ブスルファンとして、通常成人初期1日4～6mgを脾臓の縮小をみながら経口投与し、白血球数が15,000/mm^3前後に減少すれば1日2mg又はそれ以下に減量する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。",
+        "投与法2. ブスルファンとして、通常成人最初から1日2mg又はそれ以下を経口投与し、白血球数並びに脾臓の縮小をみながら白血球数が15,000/mm^3前後になるまで投与する。維持療法としては、週1回又は2週に1回1日2mgを経口投与する。 ／ なお、いずれの方法でも、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "真性多血症",
+        "original_text": "真性多血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1日2～4mgから経口投与し、血液所見をみながら1日6mgまで漸増する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 6,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "血液所見をみながら1日6mgまで漸増する"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ブスルファンとして、通常成人には1日2～4mgから経口投与し、血液所見をみながら1日6mgまで漸増する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "血液所見、年齢、症状等により適宜増減する",
+      "peds_notes": "小児等：小児に投与する場合には、副作用の発現に特に注意すること。小児等を対象とした臨床試験は実施していない。重要な基本的注意：骨髄抑制、肺線維症等の重篤な副作用、感染症・出血傾向、二次発癌に注意。",
+      "source_quotes": [
+        "〈真性多血症〉 ブスルファンとして、通常成人には1日2～4mgから経口投与し、血液所見をみながら1日6mgまで漸増する。 ／ 緩解後は減量維持する。 ／ なお、血液所見、年齢、症状等により適宜増減する。"
+      ]
+    }
   ]
 }
