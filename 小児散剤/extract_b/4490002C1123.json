@@ -1,0 +1,74 @@
+{
+  "yj_code": "4490002C1123",
+  "product_name": "リザベン細粒10%",
+  "ingredient": "トラニラスト",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局トラニラスト 100mg"
+  },
+  "strength_basis": "トラニラストとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕",
+        "original_text": "気管支喘息 ／ アレルギー性鼻炎 ／ アトピー性皮膚炎 ／ ケロイド・肥厚性瘢痕"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1日量0.05g/kg（トラニラストとして5mg/kg）を3回に分けて経口投与する。ただし、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、小児には1日量0.05g/kg（トラニラストとして5mg/kg）を3回に分けて経口投与する。ただし、年齢、症状により適宜増減する。",
+        "通常、成人には1回1g（トラニラストとして100mg）を1日3回経口投与する。ただし、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/リザベンドライシロップ５％/230034_4490002C1123_1_09.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "XMLにはリザベンカプセル100mg・細粒10%・ドライシロップ5%が含まれる。〈リザベン細粒10%〉の段落と細粒の組成（1g中100mg。組成の2番目）を使った。",
+    "〈リザベン細粒10%〉には成人量（1回1g＝トラニラストとして100mg、1日3回）もあるが、小児量があるので entry にせず source_quotes に残した。",
+    "製剤量（g/kg）と成分量（トラニラストとして5mg/kg）が併記されているので成分量を入れた。",
+    "効能ごとの書き分けはないので、4つの効能を1つの entry にまとめた。",
+    "対象は「小児」で年齢の区切りの記載なし。"
+  ]
+}

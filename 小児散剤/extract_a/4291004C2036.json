@@ -35,6 +35,62 @@
   "unclear": [
     "小児の量の記載がない。用法及び用量は成人の量のみのため dose_type は none にした。「適宜増減」は成人の用量に続く記載のため adjust は null。",
     "含量の value は、組成「1.0g中 ソブゾキサン 800mg」から 800÷1.0 で計算した値（1gあたり）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
-    "1つのXMLに細粒400mgと細粒800mgが入っている。組成は CompositionForBrand（ref=BRD_Drug2＝4291004C2036）を使った。"
+    "1つのXMLに細粒400mgと細粒800mgが入っている。組成は CompositionForBrand（ref=BRD_Drug2＝4291004C2036）を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：「病期によっては1日2400mgまで増量できる」は病期という条件つきの上限で、条件を別の entry に切り出せないため、per_day_mg に数値を入れず max_dose.text に原文で残した。",
+    "adult_reference：用法及び用量に関連する注意の高齢者の「例えば低用量（800mg/日）からの投与とする等」は例示で用法及び用量の量ではないため、別の entry にせず source_quotes に残した。",
+    "adult_reference：5日間連続投与・2～3週間休薬（1クール）の投与期間は divisions.text に原文で残した（数値の項目はない）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "悪性リンパ腫、成人T細胞白血病リンパ腫",
+        "original_text": "下記疾患の自覚的並びに他覚的症状の寛解：悪性リンパ腫、成人T細胞白血病リンパ腫"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1600,
+        "max": 1600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "病期によっては1日2400mgまで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：やむを得ず投与する場合は、観察を十分に行い、慎重に投与すること。小児等を対象とした臨床試験は実施していない。警告：がん化学療法に十分な知識・経験を持つ医師のもとで投与する。",
+      "source_quotes": [
+        "ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。なお、年齢、症状により適宜増減するが、病期によっては1日2400mgまで増量できる。",
+        "高齢者では患者の状態を観察しながら、例えば低用量（800mg/日）からの投与とする等、用量並びに投与間隔に留意して慎重に投与すること。異常が認められた場合には、減量、休薬等の適切な処置を行うこと。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,105 @@
+{
+  "yj_code": "4291004C1030",
+  "product_name": "ペラゾリン細粒400mg",
+  "ingredient": "ソブゾキサン",
+  "strength": {
+    "value": 800,
+    "unit": "mg_per_g",
+    "source_text": "0.5g中 ／ ソブゾキサン 400mg"
+  },
+  "strength_basis": "ソブゾキサンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "悪性リンパ腫、成人T細胞白血病リンパ腫（自覚的並びに他覚的症状の寛解）",
+        "original_text": "下記疾患の自覚的並びに他覚的症状の寛解 ／ 悪性リンパ腫、成人T細胞白血病リンパ腫"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "やむを得ず投与する場合は、観察を十分に行い、慎重に投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。なお、年齢、症状により適宜増減するが、病期によっては1日2400mgまで増量できる。",
+        "やむを得ず投与する場合は、観察を十分に行い、慎重に投与すること。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "悪性リンパ腫、成人T細胞白血病リンパ腫（自覚的並びに他覚的症状の寛解）",
+        "original_text": "下記疾患の自覚的並びに他覚的症状の寛解 ／ 悪性リンパ腫、成人T細胞白血病リンパ腫"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1600,
+        "max": 1600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "病期によっては1日2400mgまで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。なお、年齢、症状により適宜増減するが、病期によっては1日2400mgまで増量できる。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "やむを得ず投与する場合は、観察を十分に行い、慎重に投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。なお、年齢、症状により適宜増減するが、病期によっては1日2400mgまで増量できる。",
+        "高齢者では患者の状態を観察しながら、例えば低用量（800mg/日）からの投与とする等、用量並びに投与間隔に留意して慎重に投与すること。異常が認められた場合には、減量、休薬等の適切な処置を行うこと。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ペラゾリン細粒８００ｍｇ/380101_4291004C1030_1_12.xml",
+    "revision": "2025-03"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "組成「0.5g中 ソブゾキサン400mg」から 400÷0.5＝800mg/g を計算した。（XMLにはペラゾリン細粒400mg・800mgの2つの組成があり、1つ目（0.5g中400mg）を細粒400mgの組成とした。）",
+    "「病期によっては1日2400mgまで増量できる」は病期という条件つきの上限なので数値の上限にせず max_dose.text に残した。",
+    "5日間連続投与・2～3週間休薬（1クール）は divisions.text に残した。",
+    "用法及び用量に関連する注意の高齢者の「例えば低用量（800mg/日）からの投与とする等」は例示なので別の entry にしていない。"
+  ]
+}

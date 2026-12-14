@@ -38,6 +38,64 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "組成は「クロルフェニラミンマレイン酸塩」、用法及び用量は「dl-クロルフェニラミンマレイン酸塩として」と書かれており、組成に「dl-」の表記はない。組成の記載どおり value に入れた（小児用量がないため計算には使わない）。"
+    "組成は「クロルフェニラミンマレイン酸塩」、用法及び用量は「dl-クロルフェニラミンマレイン酸塩として」と書かれており、組成に「dl-」の表記はない。組成の記載どおり value に入れた（小児用量がないため計算には使わない）。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：adjust：用法及び用量の「なお、年齢、症状により適宜増減する」を成人量の entry の adjust に書いた（範囲は作っていない）。",
+    "adult_reference：用量は「dl-クロルフェニラミンマレイン酸塩として」の量。含量（strength）は組成の「クロルフェニラミンマレイン酸塩」の値で、「dl-」の表記はない（同じものとみなすかはユーザーの判断。含量は変えていない）。",
+    "adult_reference：contraindications_peds には entries と同じく禁忌・小児等の「低出生体重児・新生児」を書いた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "じん麻疹、血管運動性浮腫、枯草熱、皮膚疾患に伴うそう痒（湿疹・皮膚炎、皮膚そう痒症、薬疹）、アレルギー性鼻炎、血管運動性鼻炎、感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽",
+        "original_text": "じん麻疹、血管運動性浮腫、枯草熱 ／ 皮膚疾患に伴うそう痒（湿疹・皮膚炎、皮膚そう痒症、薬疹）、アレルギー性鼻炎、血管運動性鼻炎、感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 6,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 4,
+        "text": "1日2～4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "dl-クロルフェニラミンマレイン酸塩として、通常、成人1回2～6mgを1日2～4回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [
+        "禁忌：低出生体重児、新生児",
+        "小児等（低出生体重児、新生児）：投与しないこと。中枢神経系興奮など抗コリン作用に対する感受性が高く、痙攣など重篤な反応があらわれるおそれがある。"
+      ],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：乳児、幼児及び小児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "dl-クロルフェニラミンマレイン酸塩として、通常、成人1回2～6mgを1日2～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

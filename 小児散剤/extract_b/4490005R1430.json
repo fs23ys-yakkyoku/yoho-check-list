@@ -1,0 +1,71 @@
+{
+  "yj_code": "4490005R1430",
+  "product_name": "オキサトミドドライシロップ小児用2%「ツルハラ」",
+  "ingredient": "オキサトミド",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中　オキサトミド 20mg"
+  },
+  "strength_basis": "オキサトミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アトピー性皮膚炎、蕁麻疹、痒疹",
+        "original_text": "気管支喘息 ／ アトピー性皮膚炎 ／ 蕁麻疹 ／ 痒疹"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 0.5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝及び就寝前の1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": 0.75,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1回最高用量はオキサトミドとして0.75mg/kg（ドライシロップとして37.5mg/kg）を限度とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1回オキサトミドとして0.5mg/kg（ドライシロップとして25mg/kg）を用時水で懸濁して、朝及び就寝前の1日2回経口投与する。 ／ なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（ドライシロップとして37.5mg/kg）を限度とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "過量投与を避けること。幼児（特に2歳以下）において錐体外路症状が発現するおそれがある。",
+      "source_quotes": [
+        "通常、小児には1回オキサトミドとして0.5mg/kg（ドライシロップとして25mg/kg）を用時水で懸濁して、朝及び就寝前の1日2回経口投与する。 ／ なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（ドライシロップとして37.5mg/kg）を限度とする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オキサトミドドライシロップ小児用２％「ツルハラ」/460028_4490005R1430_1_03.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "製剤量と成分量（オキサトミドとして）が併記されているので成分量を入れた。1回最高用量 0.75mg/kg は1回量の体重あたりの上限（per_dose_mg_per_kg）にした。",
+    "対象は「小児」で年齢の区切りの記載なし。「幼児（特に2歳以下）において錐体外路症状が発現するおそれ」は投与しない条件ではないので peds_notes に書いた。",
+    "効能ごとの書き分けはないので1つの entry にまとめた。"
+  ]
+}

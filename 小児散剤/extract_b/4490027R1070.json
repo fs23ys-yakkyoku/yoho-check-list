@@ -1,0 +1,103 @@
+{
+  "yj_code": "4490027R1070",
+  "product_name": "ロラタジンドライシロップ1%「日医工」",
+  "ingredient": "ロラタジン",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ ロラタジン 10mg"
+  },
+  "strength_basis": "ロラタジンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性鼻炎、蕁麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒",
+        "original_text": "アレルギー性鼻炎 ／ 蕁麻疹 ／ 皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "3歳以上7歳未満"
+            },
+            "per": "dose",
+            "min": 5,
+            "max": 5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "7歳以上"
+            },
+            "per": "dose",
+            "min": 10,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回、食後に用時溶解して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 36,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "3歳以上7歳未満の小児／7歳以上の小児",
+          "text": "小児：通常、3歳以上7歳未満の小児にはロラタジンとして1回5mg（ドライシロップとして0.5g）、7歳以上の小児にはロラタジンとして1回10mg（ドライシロップとして1g）を1日1回、食後に用時溶解して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "低出生体重児、新生児、乳児又は3歳未満の幼児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "成人：通常、ロラタジンとして1回10mg（ドライシロップとして1g）を1日1回、食後に用時溶解して経口投与する。なお、年齢・症状により適宜増減する。 ／ 小児：通常、3歳以上7歳未満の小児にはロラタジンとして1回5mg（ドライシロップとして0.5g）、7歳以上の小児にはロラタジンとして1回10mg（ドライシロップとして1g）を1日1回、食後に用時溶解して経口投与する。",
+        "小児等：低出生体重児、新生児、乳児又は3歳未満の幼児を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロラタジンドライシロップ１％「日医工」/530169_4490027R1070_1_08.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "用量は「ロラタジンとして」の mg と「ドライシロップとして」の g が併記されているので成分量 mg を入れた。1回量で書かれ1日1回なので per は dose（b7 の決まり5）。",
+    "「なお、年齢・症状により適宜増減する。」は成人の文にだけあり、小児の文にはないので adjust は null にした。",
+    "7歳以上の小児の上限年齢は書かれていない（band・条件とも max は null）。3歳未満の量は書かれていない（小児等の項は臨床試験は実施していない旨）。",
+    "年齢の表が3歳以上をおおうので、age_weight_conditions に 3歳以上（36か月以上）の条件を置いた。",
+    "効能は成人・小児とも同じ3つで、小児の量は効能で分かれていないので1つの entry にまとめた。"
+  ]
+}

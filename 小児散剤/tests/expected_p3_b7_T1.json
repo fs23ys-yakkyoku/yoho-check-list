@@ -1,0 +1,5176 @@
+{
+ "_説明": "フェーズ3 b7_T1（/home/claude/work/p3/b7_T1.txt の25品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/。25品目とも xml_text あり）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b6_T1〜T4.json と同じ。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし。表の成人量は ref_only）。unit は perDay・perDose の単位（mg は成分量）。perDay・perDose のキーを書いていないものは確かめない。同じ効能・同じ型の量が2つ以上あるときは ind・doseMin で1つに選ぶ（ラパリムスの月齢別、プロメタジンの通常量と振せん麻痺・パーキンソニスム）。rx の量は製剤量（g・mL）を含量から手で換算したもの（含量 null の品目は mg だけ in/above/below、g・mL は error）。1日1回の薬（メキニスト）は1日量（perDay）で、perDose は perDay と同じ。体表面積あたりの量（ジャカビの6歳未満、ラパリムスの体表面積で分けた量、ヴァイトラックビ、コセルゴ）は run_tests.js が身長を渡せないので、量のケースは作らず、年齢で条件外になるものだけを見た（ヴァイトラックビ・コセルゴは含量だけ）。_用法 は人が見るための目印で run_tests.js は使わない。",
+ "strength": {
+  "4291004C1030": {
+   "value": 800,
+   "unit": "mg_per_g"
+  },
+  "4291004C2036": {
+   "value": 800,
+   "unit": "mg_per_g"
+  },
+  "4291034S1027": {
+   "value": 5,
+   "unit": "mg_per_mL"
+  },
+  "4291035D1022": {
+   "value": 2,
+   "unit": "mg_per_g"
+  },
+  "4291047R1022": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "4291071S1028": {
+   "value": 20,
+   "unit": "mg_per_mL"
+  },
+  "4291105R1027": {
+   "value": 25,
+   "unit": "mg_per_mL"
+  },
+  "4299004D1025": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "4299004D2021": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "4413002B1030": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "4413002C1035": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "4413003Q1037": {
+   "value": 0.5,
+   "unit": "mg_per_mL"
+  },
+  "4413004C2022": {
+   "value": 6,
+   "unit": "mg_per_g"
+  },
+  "4413004C2030": {
+   "value": 6,
+   "unit": "mg_per_g"
+  },
+  "4413004Q1058": {
+   "value": 0.3,
+   "unit": "mg_per_mL"
+  },
+  "4413004Q1066": {
+   "value": 0.3,
+   "unit": "mg_per_mL"
+  },
+  "4419002B1033": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "4419002Q1095": {
+   "value": 0.4,
+   "unit": "mg_per_mL"
+  },
+  "4419002Q1125": {
+   "value": 0.4,
+   "unit": "mg_per_mL"
+  },
+  "4419002Q1133": {
+   "value": 0.4,
+   "unit": "mg_per_mL"
+  },
+  "4419002Q1141": {
+   "value": 0.4,
+   "unit": "mg_per_mL"
+  },
+  "4419002R1031": {
+   "value": 2,
+   "unit": "mg_per_g"
+  },
+  "4419003B1291": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "4419003B1305": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "4419003B1313": {
+   "value": 10,
+   "unit": "mg_per_g"
+  }
+ },
+ "cases": [
+  {
+   "yj": "4291004C1030",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1600,
+    1600
+   ],
+   "perDose": [
+    800,
+    1600
+   ],
+   "_用法": "成人1日1600mgを1回又は2回に分割（5日間連続、2～3週間休薬）。1日2400mgまでの増量は病期による条件つき（確かめない）"
+  },
+  {
+   "yj": "4291004C2036",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1600,
+    1600
+   ],
+   "perDose": [
+    800,
+    1600
+   ],
+   "_用法": "成人1日1600mgを1回又は2回に分割（5日間連続、2～3週間休薬）。1日2400mgまでの増量は病期による条件つき（確かめない）"
+  },
+  {
+   "yj": "4291034S1027",
+   "type": "fixed",
+   "w": 19,
+   "age": 71,
+   "status": "out_of_scope",
+   "_用法": "5歳11か月は「6歳以上12歳未満」の外"
+  },
+  {
+   "yj": "4291034S1027",
+   "type": "fixed",
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     2,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     2.2,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     1.8,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     10,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "6歳ちょうど 1回5mg（1mL）1日2回"
+  },
+  {
+   "yj": "4291034S1027",
+   "type": "fixed",
+   "w": 38,
+   "age": 143,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "11歳11か月（12歳未満の上端）"
+  },
+  {
+   "yj": "4291034S1027",
+   "type": "fixed",
+   "w": 40,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "12歳は内用液の量の外（成人及び12歳以上の小児の1回10mgは錠だけ）"
+  },
+  {
+   "yj": "4291034S1027",
+   "type": "mg_per_m2_dose",
+   "w": 20,
+   "age": 72,
+   "status": "out_of_scope",
+   "_用法": "6歳未満の1回4mg/m²は6歳ちょうどでは当たらない（体表面積の量は計算しない）"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.02,
+   "type": "mg_per_kg_day",
+   "w": 5.5,
+   "age": 3,
+   "status": "out_of_scope",
+   "_用法": "3ヵ月未満 0.02mg/kg/日は3か月では当たらない"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.04,
+   "type": "mg_per_kg_day",
+   "w": 5,
+   "age": 2,
+   "status": "out_of_scope",
+   "_用法": "3ヵ月以上6ヵ月未満 0.04mg/kg/日は2か月では当たらない"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.04,
+   "type": "mg_per_kg_day",
+   "w": 7,
+   "age": 6,
+   "status": "out_of_scope",
+   "_用法": "3ヵ月以上6ヵ月未満は6か月では当たらない"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.06,
+   "type": "mg_per_kg_day",
+   "w": 6.5,
+   "age": 5,
+   "status": "out_of_scope",
+   "_用法": "6ヵ月以上12ヵ月未満 0.06mg/kg/日は5か月では当たらない"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.06,
+   "type": "mg_per_kg_day",
+   "w": 9,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "6ヵ月以上12ヵ月未満は12か月では当たらない"
+  },
+  {
+   "yj": "4291035D1022",
+   "doseMin": 0.08,
+   "type": "mg_per_kg_day",
+   "w": 8.5,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "12ヵ月以上 0.08mg/kg/日は11か月では当たらない"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 7.9,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "7.9kg は表（8kg以上）の外"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.3,
+    0.3
+   ],
+   "perDose": [
+    0.3,
+    0.3
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.3,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     0.35,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.25,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     0.3,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     0.3,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "8kg以上9kg未満 1日1回 0.3mg（8kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 8.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.3,
+    0.3
+   ],
+   "perDose": [
+    0.3,
+    0.3
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "8kg以上9kg未満 1日1回 0.3mg（8.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.35,
+    0.35
+   ],
+   "perDose": [
+    0.35,
+    0.35
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "9kg以上11kg未満 1日1回 0.35mg（9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 10.9,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.35,
+    0.35
+   ],
+   "perDose": [
+    0.35,
+    0.35
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "9kg以上11kg未満 1日1回 0.35mg（10.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 11,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.4,
+    0.4
+   ],
+   "perDose": [
+    0.4,
+    0.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "11kg以上12kg未満 1日1回 0.4mg（11kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.4,
+    0.4
+   ],
+   "perDose": [
+    0.4,
+    0.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "11kg以上12kg未満 1日1回 0.4mg（11.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 12,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.45,
+    0.45
+   ],
+   "perDose": [
+    0.45,
+    0.45
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "12kg以上14kg未満 1日1回 0.45mg（12kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 13.9,
+   "age": 36,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.45,
+    0.45
+   ],
+   "perDose": [
+    0.45,
+    0.45
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "12kg以上14kg未満 1日1回 0.45mg（13.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 14,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.55,
+    0.55
+   ],
+   "perDose": [
+    0.55,
+    0.55
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "14kg以上18kg未満 1日1回 0.55mg（14kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 17.9,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.55,
+    0.55
+   ],
+   "perDose": [
+    0.55,
+    0.55
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "14kg以上18kg未満 1日1回 0.55mg（17.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 18,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.7,
+    0.7
+   ],
+   "perDose": [
+    0.7,
+    0.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "18kg以上22kg未満 1日1回 0.7mg（18kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 21.9,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.7,
+    0.7
+   ],
+   "perDose": [
+    0.7,
+    0.7
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "18kg以上22kg未満 1日1回 0.7mg（21.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 22,
+   "age": 108,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.85,
+    0.85
+   ],
+   "perDose": [
+    0.85,
+    0.85
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "22kg以上26kg未満 1日1回 0.85mg（22kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 25.9,
+   "age": 108,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.85,
+    0.85
+   ],
+   "perDose": [
+    0.85,
+    0.85
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "22kg以上26kg未満 1日1回 0.85mg（25.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 26,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.9,
+    0.9
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "26kg以上30kg未満 1日1回 0.9mg（26kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.9,
+    0.9
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "26kg以上30kg未満 1日1回 0.9mg（29.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.05,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     0.95,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "30kg以上34kg未満 1日1回 1mg（30kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 33.9,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "30kg以上34kg未満 1日1回 1mg（33.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 34,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.15,
+    1.15
+   ],
+   "perDose": [
+    1.15,
+    1.15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "34kg以上38kg未満 1日1回 1.15mg（34kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 37.9,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.15,
+    1.15
+   ],
+   "perDose": [
+    1.15,
+    1.15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "34kg以上38kg未満 1日1回 1.15mg（37.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 38,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.25,
+    1.25
+   ],
+   "perDose": [
+    1.25,
+    1.25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "38kg以上42kg未満 1日1回 1.25mg（38kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 41.9,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.25,
+    1.25
+   ],
+   "perDose": [
+    1.25,
+    1.25
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "38kg以上42kg未満 1日1回 1.25mg（41.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 42,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.4,
+    1.4
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "42kg以上46kg未満 1日1回 1.4mg（42kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 45.9,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.4,
+    1.4
+   ],
+   "perDose": [
+    1.4,
+    1.4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "42kg以上46kg未満 1日1回 1.4mg（45.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 46,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.6,
+    1.6
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "46kg以上51kg未満 1日1回 1.6mg（46kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 50.9,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.6,
+    1.6
+   ],
+   "perDose": [
+    1.6,
+    1.6
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "46kg以上51kg未満 1日1回 1.6mg（50.9kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 51,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    2
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "51kg以上 1日1回 2mg（51kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "神経膠腫",
+   "type": "weight_table",
+   "w": 80,
+   "age": 168,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    2
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "51kg以上 1日1回 2mg（80kg）"
+  },
+  {
+   "yj": "4291047R1022",
+   "ind": "固形腫瘍",
+   "type": "weight_table",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "固形腫瘍（同じ表）30kg 1日1回1mg"
+  },
+  {
+   "yj": "4291105R1027",
+   "adult": true,
+   "type": "bsa_table",
+   "status": "ref_only",
+   "_用法": "体表面積別の1回量（週1回）。小児の病気という記載がないので成人量（参考）の表と読む。表なので計算しない"
+  },
+  {
+   "yj": "4413002B1030",
+   "adult": true,
+   "doseMin": 5,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5,
+    75
+   ],
+   "perDose": [
+    5,
+    25
+   ],
+   "_用法": "成人1回5～25mgを1日1～3回"
+  },
+  {
+   "yj": "4413002B1030",
+   "adult": true,
+   "doseMin": 25,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    25,
+    200
+   ],
+   "_用法": "振せん麻痺、パーキンソニスム 1日25～200mgを適宜分割（perDose は確かめない）"
+  },
+  {
+   "yj": "4413002C1035",
+   "adult": true,
+   "doseMin": 5,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5,
+    75
+   ],
+   "perDose": [
+    5,
+    25
+   ],
+   "_用法": "成人1回5～25mgを1日1～3回"
+  },
+  {
+   "yj": "4413002C1035",
+   "adult": true,
+   "doseMin": 25,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    25,
+    200
+   ],
+   "_用法": "振せん麻痺、パーキンソニスム 1日25～200mgを適宜分割（perDose は確かめない）"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "11か月は表（1歳から）の外"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 9.5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.5,
+    2.0
+   ],
+   "perDose": [
+    0.5,
+    0.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     1,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     3,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     4.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     2.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     0.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "1歳 1mL（12か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 12,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.5,
+    2.0
+   ],
+   "perDose": [
+    0.5,
+    0.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "1歳 1mL（23か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.25,
+    3.0
+   ],
+   "perDose": [
+    0.75,
+    0.75
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "2〜3歳 1.5mL（24か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 16,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.25,
+    3.0
+   ],
+   "perDose": [
+    0.75,
+    0.75
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "2〜3歳 1.5mL（47か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 16,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.0,
+    4.0
+   ],
+   "perDose": [
+    1.0,
+    1.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "4〜6歳 2mL（48か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 24,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.0,
+    4.0
+   ],
+   "perDose": [
+    1.0,
+    1.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "4〜6歳 2mL（83か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 24,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.5,
+    6.0
+   ],
+   "perDose": [
+    1.5,
+    1.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     3,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     3.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     2.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     9,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     12,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     12.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     8.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1.5,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     3,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "7〜9歳 3mL（84か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 33,
+   "age": 119,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.5,
+    6.0
+   ],
+   "perDose": [
+    1.5,
+    1.5
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "7〜9歳 3mL（119か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 33,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.25,
+    7.0
+   ],
+   "perDose": [
+    1.75,
+    1.75
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "10〜12歳 3.5mL（120か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 45,
+   "age": 155,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    5.25,
+    7.0
+   ],
+   "perDose": [
+    1.75,
+    1.75
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "10〜12歳 3.5mL（155か月）1日3〜4回"
+  },
+  {
+   "yj": "4413003Q1037",
+   "type": "age_table",
+   "w": 45,
+   "age": 156,
+   "status": "out_of_scope",
+   "_用法": "13歳は表（10〜12歳まで）の外"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.72,
+    0.72
+   ],
+   "perDose": [
+    0.36,
+    0.36
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.2,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.21,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.19,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.4,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.2,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.2,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.21,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.19,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.4,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.2,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 12か月・8kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 23か月・11.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 24か月・12kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 47か月・16.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 48か月・17kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 83か月・24.9kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.6,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.63,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.57,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     1.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.6,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 84か月・25kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 131か月・39.9kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 132か月・40kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 191か月・60kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.36,
+    0.36
+   ],
+   "perDose": [
+    0.18,
+    0.18
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.105,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.095,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.105,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.095,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 12か月・8kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 23か月・11.9kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 24か月・12kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 47か月・16.9kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 48か月・17kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 83か月・24.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.3,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.315,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.285,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.6,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.3,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 84か月・25kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 131か月・39.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 132か月・40kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 191か月・60kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2022",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.72,
+    0.72
+   ],
+   "perDose": [
+    0.36,
+    0.36
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.2,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.21,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.19,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.4,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.2,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.2,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.21,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.19,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.4,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.2,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 12か月・8kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 23か月・11.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 24か月・12kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 47か月・16.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 48か月・17kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 83か月・24.9kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.6,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.63,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.57,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     1.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.6,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 84か月・25kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 131か月・39.9kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 132か月・40kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 191か月・60kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.36,
+    0.36
+   ],
+   "perDose": [
+    0.18,
+    0.18
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.105,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.095,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.1,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.105,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.095,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.2,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.1,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 12か月・8kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 23か月・11.9kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 24か月・12kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 47か月・16.9kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 48か月・17kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 83か月・24.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     0.3,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.315,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.285,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.6,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.3,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 84か月・25kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 131か月・39.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 132か月・40kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 191か月・60kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004C2030",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.72,
+    0.72
+   ],
+   "perDose": [
+    0.36,
+    0.36
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     4.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     4.2,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     3.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     8.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     4.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     4.2,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     3.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     8.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 12か月・8kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 23か月・11.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 24か月・12kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 47か月・16.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 48か月・17kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 83か月・24.9kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     12.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     12.6,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     11.4,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     24.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     3.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     12.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 84か月・25kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 131か月・39.9kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 132か月・40kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 191か月・60kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.36,
+    0.36
+   ],
+   "perDose": [
+    0.18,
+    0.18
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     1.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     4.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     2.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     1.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     4.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     2.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 12か月・8kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 23か月・11.9kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 24か月・12kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 47か月・16.9kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 48か月・17kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 83か月・24.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     6.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     6.3,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     5.7,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     12.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     6.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 84か月・25kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 131か月・39.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 132か月・40kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 191か月・60kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1058",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.72,
+    0.72
+   ],
+   "perDose": [
+    0.36,
+    0.36
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     4.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     4.2,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     3.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     8.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "気管支喘息 小児1回0.12mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     4.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     4.2,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     3.8,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     8.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.2,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     4.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 12か月・8kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 23か月・11.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 24か月・12kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 47か月・16.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 48か月・17kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4.8,
+    4.8
+   ],
+   "perDose": [
+    2.4,
+    2.4
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 83か月・24.9kg 1回2.4mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     12.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     12.6,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     11.4,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     24.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     3.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     12.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 84か月・25kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    7.2,
+    7.2
+   ],
+   "perDose": [
+    3.6,
+    3.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 131か月・39.9kg 1回3.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 132か月・40kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    12.0,
+    12.0
+   ],
+   "perDose": [
+    6.0,
+    6.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "気管支喘息 年齢別の標準投与量 191か月・60kg 1回6.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "気管支喘息",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "気管支喘息 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    0.36,
+    0.36
+   ],
+   "perDose": [
+    0.18,
+    0.18
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（3kg・0か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 18,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     1.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     4.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     2.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（10kg・18か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（20kg・60か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "mg_per_kg_dose",
+   "w": 50,
+   "age": 180,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "アレルギー性鼻炎 小児1回0.06mg/kg 1日2回（50kg・180か月）"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 7.9,
+   "age": 11,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 11か月（7.9kg）は表の外"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 8,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     2.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2.1,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     1.9,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     4.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     0.6,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     2.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 12か月・8kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 11.9,
+   "age": 23,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.2,
+    1.2
+   ],
+   "perDose": [
+    0.6,
+    0.6
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 23か月・11.9kg 1回0.6mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 12,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 24か月・12kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 16.9,
+   "age": 47,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1.8,
+    1.8
+   ],
+   "perDose": [
+    0.9,
+    0.9
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 47か月・16.9kg 1回0.9mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 17,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 48か月・17kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 24.9,
+   "age": 83,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2.4,
+    2.4
+   ],
+   "perDose": [
+    1.2,
+    1.2
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 83か月・24.9kg 1回1.2mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 25,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "rx": [
+    [
+     6.0,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     6.3,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     5.7,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     12.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.8,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     6.0,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 84か月・25kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 39.9,
+   "age": 131,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3.6,
+    3.6
+   ],
+   "perDose": [
+    1.8,
+    1.8
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 131か月・39.9kg 1回1.8mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 40,
+   "age": 132,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 132か月・40kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 191,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    6.0,
+    6.0
+   ],
+   "perDose": [
+    3.0,
+    3.0
+   ],
+   "noWarn": [
+    "cap",
+    "age_label_only"
+   ],
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 191か月・60kg 1回3.0mg 1日2回"
+  },
+  {
+   "yj": "4413004Q1066",
+   "ind": "アレルギー性鼻炎",
+   "type": "age_table",
+   "w": 60,
+   "age": 192,
+   "status": "out_of_scope",
+   "_用法": "アレルギー性鼻炎 年齢別の標準投与量 16歳は表（16歳未満）の外"
+  },
+  {
+   "yj": "4419002B1033",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419002Q1095",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419002Q1125",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419002Q1133",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419002Q1141",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419002R1031",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    2,
+    8
+   ],
+   "perDose": [
+    2,
+    2
+   ],
+   "_用法": "成人1回2mgを1日1～4回"
+  },
+  {
+   "yj": "4419003B1291",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    24
+   ],
+   "perDose": [
+    2,
+    6
+   ],
+   "_用法": "成人1回2～6mgを1日2～4回"
+  },
+  {
+   "yj": "4419003B1305",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    24
+   ],
+   "perDose": [
+    2,
+    6
+   ],
+   "_用法": "成人1回2～6mgを1日2～4回"
+  },
+  {
+   "yj": "4419003B1313",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    4,
+    24
+   ],
+   "perDose": [
+    2,
+    6
+   ],
+   "_用法": "成人1回2～6mgを1日2～4回"
+  }
+ ],
+ "_根拠": {
+  "4291004C1030": "ペラゾリン細粒400mg（XMLは800mgと共通）。組成「0.5g中 ／ ソブゾキサン 400mg」→ 800mg/g（「1.0g中 800mg」と同じ濃度）。用法及び用量「ソブゾキサンとして、通常成人には1日1600mgを1回又は2回に分割、5日間連続経口投与し、2～3週間休薬する。これを1クールとして投与を繰り返す。なお、年齢、症状により適宜増減するが、病期によっては1日2400mgまで増量できる。」関連注意「高齢者では…例えば低用量（800mg/日）からの投与とする等…」。小児等「やむを得ず投与する場合は、観察を十分に行い、慎重に投与すること。小児等を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "4291004C2036": "ペラゾリン細粒800mg。組成「1.0g中 ／ ソブゾキサン 800mg」→ 800mg/g。用法及び用量・小児等は 4291004C1030 と同じ（成人1日1600mg、1回又は2回に分割）。小児用量の記載なし。",
+  "4291034S1027": "ジャカビ内用液小児用0.5%（XMLは錠と共通）。組成「1mL中ルキソリチニブリン酸塩6.60mg （ルキソリチニブとして5mg）」→ 用量と同じ「ルキソリチニブとして」5mg/mL。効能（内用液）「造血幹細胞移植後の移植片対宿主病 （ステロイド剤の投与で効果不十分な場合）」。用法及び用量（内用液）「通常、6歳以上12歳未満の小児にはルキソリチニブとして1回5mgを1日2回、12時間毎を目安に経口投与する。患者の状態により適宜減量する。 ／ 通常、6歳未満の小児にはルキソリチニブとして1回4mg/m^2を1日2回、12時間毎を目安に経口投与する。患者の状態により適宜減量する。」（「成人及び12歳以上の小児…1回10mg」は錠5mg・10mg の段落だけ）。小児等〈GVHD〉「28日齢未満の小児等を対象とした臨床試験は実施していない。また、2歳未満の患者に対する本剤の用法及び用量の適切性について、臨床試験で十分な検討は行われていない。」",
+  "4291035D1022": "ラパリムス顆粒0.2%（XMLは錠と共通）。組成「1g中 シロリムス 2mg」→ 2mg/g。用法及び用量（顆粒）「通常、シロリムスとして、体表面積が1.0m^2以上の場合は2mg、0.6m^2以上1.0m^2未満の場合は1mgを開始用量とし、1日1回経口投与する。以後は、血中トラフ濃度や患者の状態により投与量を調節するが、1日1回4mgを超えないこと。 ／ 体表面積が0.6m^2未満の場合は、月齢に応じて開始用量を下記のとおりとし、1日1回経口投与する。…下記の最大用量を超えないこと。| 月齢 | 1日あたり開始用量（最大1mgまで） | 1日あたり最大用量（最大4mgまで） | 3ヵ月未満 | 0.02mg/kg | 0.08mg/kg | 3ヵ月以上6ヵ月未満 | 0.04mg/kg | 0.16mg/kg | 6ヵ月以上12ヵ月未満 | 0.06mg/kg | 0.24mg/kg | 12ヵ月以上 | 0.08mg/kg | 0.32mg/kg |」。小児等「顆粒剤を用いて、低出生体重児又は新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。」",
+  "4291047R1022": "メキニスト小児用ドライシロップ4.7mg（XMLは錠と共通）。組成「1瓶中 ／ トラメチニブ　ジメチルスルホキシド付加物5.3mg（トラメチニブとして4.7mg）」で1瓶の重さ・調製後の濃度の記載なし → 含量 null。効能（小児用DS）「標準的な治療が困難なBRAF遺伝子変異を有する進行・再発の固形腫瘍（結腸・直腸癌を除く）」「BRAF遺伝子変異を有する低悪性度神経膠腫」。用法及び用量（小児用DS）「ダブラフェニブとの併用において、通常、小児にはトラメチニブとして体重に合わせて次の用量を1日1回、空腹時に経口投与する。| 8kg以上9kg未満 0.3mg | 9kg以上11kg未満 0.35mg | 11kg以上12kg未満 0.4mg | 12kg以上14kg未満 0.45mg | 14kg以上18kg未満 0.55mg | 18kg以上22kg未満 0.7mg | 22kg以上26kg未満 0.85mg | 26kg以上30kg未満 0.9mg | 30kg以上34kg未満 1mg | 34kg以上38kg未満 1.15mg | 38kg以上42kg未満 1.25mg | 42kg以上46kg未満 1.4mg | 46kg以上51kg未満 1.6mg | 51kg以上 2mg |」。関連注意「8kg未満の小児患者における有効性及び安全性は確立していない。」効能関連注意「1歳未満の患者における有効性及び安全性は確立していない。」",
+  "4291071S1028": "ヴァイトラックビ内用液20mg/mL（XMLはカプセルと共通）。組成「1mL中ラロトレクチニブ 20.0mg含有 ラロトレクチニブ硫酸塩として 24.6mg」→ 用量と同じ「ラロトレクチニブとして」20mg/mL。用法及び用量「通常、成人にはラロトレクチニブとして1回100mgを1日2回経口投与する。…通常、小児にはラロトレクチニブとして1回100mg/m^2（体表面積）を1日2回経口投与する。ただし、1回100mgを超えないこと。なお、患者の状態により適宜減量する。」小児等の項はXMLにない。",
+  "4291105R1027": "オジェンダドライシロップ300mg（XMLは錠と共通）。組成「1ボトル中　トボラフェニブ 429.72mg」「懸濁液調製時の損失を考慮し、1ボトルに14mLの水を加えて12mLの懸濁液を調製し、トボラフェニブ300mgを投与できるように過量充填されており、懸濁液のトボラフェニブ濃度は25mg/mLである。」→ 組成の項にある 25mg/mL。効能「BRAF遺伝子変異又は融合遺伝子を有する低悪性度神経膠腫」。効能関連注意「生後6ヵ月未満の患者における有効性及び安全性は確立していない。」用法及び用量〈ドライシロップ〉「通常、トボラフェニブとして以下の用量を週1回、経口投与する。なお、患者の状態により適宜減量する。」体表面積別の1回投与量（0.30～0.35m²125mg … 1.40m²以上600mg）。成人・小児の区別なし。小児等「生後6ヵ月未満の乳児及び新生児を対象とした臨床試験は実施していない。」",
+  "4299004D1025": "コセルゴ顆粒5mg（XMLは7.5mgと共通）。組成「カプセル型容器1個中 セルメチニブ硫酸塩 6.05mg セルメチニブとして5mg」で容器の中身の重さの記載なし → 含量 null。用法及び用量「通常、小児にはセルメチニブとして1回25mg/m^2（体表面積）を1日2回経口投与するが、患者の状態により適宜減量する。ただし、1回量は50mgを上限とする。」関連注意に体表面積から換算した投与量の表（0.40-0.49m² 1回10mg … 1.10-1.29m² 1回30mg、1日2回）、「1歳未満の患者における有効性及び安全性は確立していない。」小児等「低出生体重児、新生児、乳児又は体表面積0.40m^2未満の小児を対象とした…臨床試験は実施していない。」",
+  "4299004D2021": "コセルゴ顆粒7.5mg。組成「カプセル型容器1個中 セルメチニブ硫酸塩 9.08mg セルメチニブとして7.5mg」で重さの記載なし → 含量 null。用法及び用量は 4299004D1025 と同じ（小児1回25mg/m² 1日2回、1回50mg上限）。",
+  "4413002B1030": "ヒベルナ散10%。組成「（1g中）ヒベンズ酸プロメタジン 165mg プロメタジン塩酸塩として 100mgに相当」→ 用量と同じ「プロメタジン塩酸塩として」100mg/g。禁忌「2歳未満の乳幼児」。用法及び用量「プロメタジン塩酸塩として通常成人1回5～25mgを、1日1～3回経口投与する。振せん麻痺、パーキンソニスムには1日25～200mgを適宜分割経口投与する。 ／ なお、年齢、症状により適宜増減する。」関連注意の製剤量の表（1回0.05～0.25g、1日0.25～2g）。小児等「2歳未満の乳幼児 投与しないこと。…」「2歳以上の幼児、小児 治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。…臨床試験は実施していない。」小児用量の記載なし。",
+  "4413002C1035": "ピレチア細粒10％（XMLは錠と共通）。組成「1g中 ／ プロメタジンメチレンジサリチル酸塩 135mg プロメタジン塩酸塩として100mg」→ 100mg/g。禁忌「2歳未満の乳幼児」。用法及び用量「プロメタジン塩酸塩として、通常成人1回5～25mgを1日1～3回経口投与する。 ／ 振せん麻痺、パーキンソニスムには1日25～200mgを、適宜分割経口投与する。 ／ なお、年齢、症状により適宜増減する。」小児等はヒベルナと同じ。小児用量の記載なし。",
+  "4413003Q1037": "アリメジンシロップ0.05％。組成「1mL中 ／ 日本薬局方　アリメマジン酒石酸塩 0.5mg」→ 0.5mg/mL。用法及び用量「アリメマジン酒石酸塩として、通常成人1回2.5mg（5mL）を1日3〜4回経口投与する。なお、年齢、症状により適宜増減する。 ／ 就寝時の頓用には5mg（10mL）を経口投与する。」用法及び用量に関連する注意「小児の1回投与量例：下記用量を1日3〜4回経口投与する。| 1歳 | 1mL | 2〜3歳 | 1.5mL | 4〜6歳 | 2mL | 7〜9歳 | 3mL | 10〜12歳 | 3.5mL | <Harnackの方法（体表面積）に準拠>」。小児等「小児等を対象とした臨床試験は実施していない。」",
+  "4413004C2022": "ゼスラン小児用細粒0.6%。組成「1g中 ／ 日局　メキタジン 6mg」→ 6mg/g。用法及び用量「〈気管支喘息〉通常小児1回メキタジンとして0.12mg/kgを1日2回経口投与する。…〈アレルギー性鼻炎、じん麻疹、皮膚疾患に伴うそう痒（湿疹・皮膚炎、皮膚そう痒症）〉通常小児1回メキタジンとして0.06mg/kgを1日2回経口投与する。なお、年齢、症状に応じて適宜増減する。 ／ 年齢別の標準投与量は、通常、下記の用量を1回量とする。」表（年齢・標準体重・細粒1回投与量g（メキタジンとしてmg））：1歳以上2歳未満／8kg以上12kg未満 0.2g（1.2mg）・0.1g（0.6mg）、2歳以上4歳未満／12kg以上17kg未満 0.3g（1.8mg）・0.15g（0.9mg）、4歳以上7歳未満／17kg以上25kg未満 0.4g（2.4mg）・0.2g（1.2mg）、7歳以上11歳未満／25kg以上40kg未満 0.6g（3.6mg）・0.3g（1.8mg）、11歳以上16歳未満／40kg以上 1g（6.0mg）・0.5g（3.0mg）（左が気管支喘息、右がアレルギー性鼻炎等）。小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」",
+  "4413004C2030": "ニポラジン小児用細粒0.6％。組成「1g中メキタジン（日局） 6mg」→ 6mg/g。用法及び用量・表・小児等は 4413004C2022 と同じ文面。",
+  "4413004Q1058": "ゼスラン小児用シロップ0.03%。組成「1mL中 ／ 日局　メキタジン 0.3mg」→ 0.3mg/mL。用法及び用量は細粒と同じ（気管支喘息 1回0.12mg/kg、アレルギー性鼻炎等 1回0.06mg/kg、1日2回）。表のシロップ1回投与量 4mL（1.2mg）／2mL（0.6mg）、6mL（1.8mg）／3mL（0.9mg）、8mL（2.4mg）／4mL（1.2mg）、12mL（3.6mg）／6mL（1.8mg）、20mL（6.0mg）／10mL（3.0mg）。",
+  "4413004Q1066": "ニポラジン小児用シロップ0.03％。組成「1mL中メキタジン（日局） 0.3mg」→ 0.3mg/mL。用法及び用量・表・小児等は 4413004Q1058 と同じ文面。",
+  "4419002B1033": "ポララミン散1%（XMLは錠と共通）。組成「1g中 ／ 日局 d-クロルフェニラミンマレイン酸塩 10mg」→ 10mg/g。禁忌「低出生体重児・新生児」。用法及び用量「d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1〜4回経口投与する。なお、年齢、症状により適宜増減する。」小児等「低出生体重児及び新生児 投与しないこと。…」「乳児、幼児及び小児を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "4419002Q1095": "ポララミンシロップ0.04％。組成「1mL中 ／ 日局 d-クロルフェニラミンマレイン酸塩 0.4mg」→ 0.4mg/mL。用法及び用量・禁忌・小児等はポララミン散と同じ（成人1回2mg 1日1〜4回）。",
+  "4419002Q1125": "d−クロルフェニラミンマレイン酸塩シロップ0.04%「トーワ」。組成「1mL中 日局 d-クロルフェニラミンマレイン酸塩 0.4mg」→ 0.4mg/mL。用法及び用量「d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。」小児等「低出生体重児及び新生児 投与しないこと。…」（禁忌の項には低出生体重児・新生児の記載なし）。",
+  "4419002Q1133": "d−クロルフェニラミンマレイン酸塩シロップ0.04%「ツルハラ」。組成「1mL中 ／ d-クロルフェニラミンマレイン酸塩 ／ 0.4mg」→ 0.4mg/mL。用法及び用量「d‐クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回経口投与する。…」小児等は「トーワ」と同じ。",
+  "4419002Q1141": "d−クロルフェニラミンマレイン酸塩シロップ0.04%「日新」。組成「1mL中 ／ 日本薬局方d-クロルフェニラミンマレイン酸塩 0.4mg」→ 0.4mg/mL。用法及び用量「d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回経口投与する。 ／ なお、年令、症状により適宜増減する。」小児等は「トーワ」と同じ。",
+  "4419002R1031": "ポララミンドライシロップ0.2％。組成「1g中 ／ 日局　d-クロルフェニラミンマレイン酸塩 2mg」→ 2mg/g。用法及び用量「d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回、用時溶解して経口投与する。なお、年齢、症状により適宜増減する。」禁忌「低出生体重児・新生児」。小児用量の記載なし。",
+  "4419003B1291": "クロルフェニラミンマレイン酸塩散1%「日医工」。組成「1g中 ／ クロルフェニラミンマレイン酸塩 10mg」→ 10mg/g。用法及び用量「dl-クロルフェニラミンマレイン酸塩として、通常成人1回2～6mgを1日2～4回経口投与する。 ／ なお、年令・症状により適宜増減する。」小児等「低出生体重児及び新生児 投与しないこと。…」。小児用量の記載なし。",
+  "4419003B1305": "アレルギン散1%。組成「1g中 ／ クロルフェニラミンマレイン酸塩（日局） 10mg」→ 10mg/g。用法及び用量「dl-クロルフェニラミンマレイン酸塩として、通常、成人1回2～6mgを1日2～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。」小児等は「日医工」と同じ。",
+  "4419003B1313": "ネオレスタミンコーワ散1％。組成「1g中　クロルフェニラミンマレイン酸塩 10.0mg」→ 10mg/g。用法及び用量「通常、成人1回0.2～0.6g（dl-クロルフェニラミンマレイン酸塩として2～6mg）を1日2～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。」（製剤量と成分量の併記なので成分量）。小児等「低出生体重児及び新生児 投与しないこと。…」。小児用量の記載なし。"
+ },
+ "_あいまい": [
+  "[p3-7組目 T1] 全般：根拠は xml_text/<YJ>.txt の原文だけ（25品目とも xml_text あり、PDFは使っていない）。小児用量ありと読んだのは10品目（ジャカビ内用液小児用・ラパリムス顆粒・メキニスト小児用DS・ヴァイトラックビ内用液・コセルゴ顆粒2品目・アリメジンシロップ・メキタジン小児用4品目（ゼスラン・ニポラジンの細粒とシロップ））、小児用量なし（成人量（参考）adult: true のケース）は15品目（ペラゾリン2・オジェンダDS・ヒベルナ散・ピレチア細粒・d-クロルフェニラミン6・dl-クロルフェニラミン3）。量のケースを作れなかったのは3品目（ヴァイトラックビ・コセルゴ2。体表面積あたりの量だけで年齢・体重の数値の条件もないので含量だけ）。成人量のケースは前の組と同じく rx を付けていない。成人量しかない効能の not_applicable ケース、成人量しかない商品の小児の欄（none）のケースは作っていない。添付文書の上限（1回・1日の上限量）のある小児の量は体表面積あたり・体表面積の条件つきのもの（ヴァイトラックビ1回100mg、コセルゴ1回50mg、ラパリムス1日4mg・月齢別の最大用量）だけで計算できないので、上限に達する体重の前後（cap）のケースはなく、ほかは noWarn cap だけにした。",
+  "[p3-7組目 T1] ジャカビ内用液小児用0.5%（4291034S1027）：内用液の段落の小児の量だけを使った。「6歳以上12歳未満」の fixed（1回5mg 1日2回、72以上144か月未満）を71／72／143／144か月で確かめた。錠の段落の「成人及び12歳以上の小児…1回10mg」を内用液の entry に入れる抽出だと 144か月で使える entry ができて out_of_scope のケースが合わない（錠と液剤の切替えを避ける注意もあり、内用液には 12歳以上の量がない読み）。「6歳未満の小児…1回4mg/m^2」は mg_per_m2_dose で量は計算できないので、72か月で条件外になることだけを見た（身長がないことでエラーにする作りだと「条件外のはずが error」で失敗する。タンボコールの前例と同じ注意）。小児等の「28日齢未満…臨床試験は実施していない」「2歳未満…十分な検討は行われていない」は投与しない条件ではないので contra は期待していない。関連注意の1段階減量の表は量の範囲にしない（適宜減量の扱い）。",
+  "[p3-7組目 T1] ラパリムス顆粒0.2%（4291035D1022）：ここが一番迷った点。用法及び用量に成人・小児の区別はなく、効能（難治性脈管腫瘍・脈管奇形）に小児の病気という記載もないが、「体表面積が0.6m^2未満の場合は、月齢に応じて」の表は月齢で区切った乳児の量なので、小児用量の entry（月齢の条件つきの mg_per_kg_day 4つ、開始用量 0.02／0.04／0.06／0.08mg/kg/日、doseMin で選ぶ）と読んだ。全体を「小児用量の記載なし」＋成人量（参考）にする抽出だと全ケースが合わない。体表面積0.6m²未満（kind:bsa）も条件なので量（ok）のケースは作らず、月齢の境目（3ヵ月未満の欄が3か月で、3ヵ月以上6ヵ月未満の欄が2か月・6か月で、6ヵ月以上12ヵ月未満の欄が5か月・12か月で、12ヵ月以上の欄が11か月で条件外）だけを見た。体表面積の条件を年齢より先に見てエラーにする作りだと「条件外のはずが error」で失敗する。最大用量（0.08～0.32mg/kg/日）を dose の max にする抽出でも doseMin（開始用量）で選べる。「開始用量（最大1mgまで）」「最大用量（最大4mgまで）」の上限、体表面積1.0m²以上 2mg・0.6～1.0m² 1mg（1日1回）の fixed は体表面積がないと確かめられないのでケースにしていない。",
+  "[p3-7組目 T1] メキニスト小児用ドライシロップ4.7mg（4291047R1022）：組成は「1瓶中…トラメチニブとして4.7mg」で1瓶の重さも調製後の濃度も xml_text に書かれていないので含量 null（決まり6）、rx は mg だけで g・mL は error を期待した。体重別の1日1回量を weight_table（14区分、下限を含み上限を含まない、51kg以上は上限なし）と読み、各区分の下端と上端の0.1kg手前で確かめた。1日1回なので決まり5どおり1日量（perDay）で、perDose も同じ値。7.9kg は表の外（関連注意「8kg未満…確立していない」）。2つの効能は同じ表なので、効能ごとの entry 2つでも1つにまとめた entry でも選べるよう ind「神経膠腫」（と1件だけ「固形腫瘍」）で選んだ。「小児」に年齢の数値はないが条件は体重で書かれているので、age_label_only が出るかは決めず warn・noWarn に入れていない（イグザレルトの前例）。錠の段落の小児の表（26kg以上 1mg など）は錠の量なので入れない読み。用量調節の目安（減量）の表は量の範囲にしない。",
+  "[p3-7組目 T1] ヴァイトラックビ内用液20mg/mL（4291071S1028）・コセルゴ顆粒5mg・7.5mg（4299004D1025・D2021）：小児の量は体表面積あたり（ヴァイトラックビ 1回100mg/m² 1日2回・1回100mgを超えない、コセルゴ 1回25mg/m² 1日2回・1回50mg上限）で、対象は「小児」だけ（年齢・体重の数値の条件なし）なので、セルセプトの前例どおり含量だけにした（量・上限・条件外のケースなし）。コセルゴの関連注意の体表面積別の量の表（0.40-0.49m² 1回10mg など）は bsa_table の entry にする読みもあるが、どちらにしてもケースは作れない。コセルゴの含量は「カプセル型容器1個中…セルメチニブとして5mg（7.5mg）」で中身の重さがないので null。ヴァイトラックビの含量は用量と同じ「ラロトレクチニブとして」の 20mg/mL（硫酸塩の24.6mg ではない）。",
+  "[p3-7組目 T1] オジェンダドライシロップ300mg（4291105R1027）：迷った点が2つ。①小児用量か：用法及び用量は体表面積別の表（週1回）で成人・小児の区別がなく、効能（低悪性度神経膠腫）に小児の病気という記載もない（「生後6ヵ月未満の患者における有効性及び安全性は確立していない」だけ）ので、ラヴィクティ・ビオプテンの前例どおり小児用量の記載なし＋成人量（参考）の bsa_table（ref_only）と読んだ。表の小さい体表面積（0.30m²～）から小児の病気とみて小児の欄に入れる抽出だと、adult のケースが「当てはまる entry がない」になる（小児の欄に入れても体表面積の表なので小児のケースは作れない）。②含量：組成の「1ボトル中 トボラフェニブ 429.72mg」は過量充填の量で1ボトルの重さがなく1gあたりは出せないが、組成の項に「懸濁液のトボラフェニブ濃度は25mg/mLである」とあるので、組成の記載として 25 mg_per_mL にした。調製後の液の濃度なので決まり6（組成以外の濃度は null＋unclear）に近いとみて null にする抽出もありうる。ユーザー確認が要るかもしれない。",
+  "[p3-7組目 T1] ヒベルナ散10%・ピレチア細粒10％（4413002B1030・C1035）：成人量（参考）を2つの entry と読み、doseMin で選んだ（通常量 1回5～25mg 1日1～3回＝doseMin 5、1日5～75mg／振せん麻痺・パーキンソニスム 1日25～200mg 適宜分割＝doseMin 25、perDose は確かめない）。効能名の書き方が揺れても選べるよう ind は使っていない。含量はヒベンズ酸塩165mg・メチレンジサリチル酸塩135mg ではなく、用量と同じ「プロメタジン塩酸塩として」100mg/g。禁忌・小児等の「2歳未満の乳幼児 投与しないこと」は contraindications_peds に入るはずだが、adult ケースは年齢を使わず、成人量しかない商品の小児の欄（none）のケースは作らない決まりなので contra のケースにしていない。",
+  "[p3-7組目 T1] アリメジンシロップ0.05％（4413003Q1037）：迷った点。用法及び用量は成人量（1回2.5mg 1日3〜4回、就寝時頓用5mg）だけで、小児の量は用法及び用量に関連する注意の「小児の1回投与量例」の表（Harnackの方法に準拠）だけにある。ウインタミン細粒（小児等の項にだけある小児の量を小児の欄に入れた、ユーザー確認済み）の前例どおり、小児用量（年齢別の表 age_table、製剤量 mL の1回量、1日3〜4回）と読んだ。除去ミルクの前例のように関連注意の「例」なので entry にしない（小児用量の記載なし＋成人量（参考））と読む抽出だと、全ケースが「当てはまる entry がない」になり、成人量（参考）のケースもない。年齢は第12章の「～」の決まりで「1歳」＝12以上24か月未満、「2〜3歳」＝24以上48未満、「4〜6歳」＝48以上84未満、「7〜9歳」＝84以上120未満、「10〜12歳」＝120以上156未満とし、各区分の下端・上端と11か月・156か月（表の外）で確かめた。量は含量0.5mg/mL で成分量 mg に直った値（1mL＝0.5mg …3.5mL＝1.75mg）、1日量は1回量×3～×4。決まり4（「〜が望ましい」）には当たらない書き方だが、関連注意の表という点で揺れる。",
+  "[p3-7組目 T1] メキタジン小児用細粒0.6%・小児用シロップ0.03%（ゼスラン・ニポラジン、4413004C2022・C2030・Q1058・Q1066）：用法及び用量の本文に体重あたりの量と「年齢別の標準投与量」の表が両方あるので、抽出仕様どおり別の entry（mg_per_kg_dose と age_table）と読み、type と ind（「気管支喘息」「アレルギー性鼻炎」）で選んだ。表は文中ではアレルギー性鼻炎等の段落の後にあるが、列が気管支喘息とアレルギー性鼻炎等に分かれているので、効能ごとの表と読んだ（表をアレルギー性鼻炎等だけに付ける抽出だと気管支喘息の表のケースが合わない）。表は年齢と標準体重の両方の列があり、テオフィリン・フェノテロールの前例どおり年齢の表（age_table）と読んだが、体重の表（weight_table）とする抽出もありうるので、ケースの体重は年齢と同じ区分の標準体重にそろえた（11か月・7.9kg は年齢・体重どちらでも表の外、16歳は年齢で外）。表は製剤量と成分量（括弧内）の併記なので成分量 mg。体重あたりの量の対象「小児」は年齢の数値がないので age_label_only を期待し、表の entry は年齢の数値があるので noWarn にした。表の外の年齢（0か月）でも体重あたりの量は使える読み。",
+  "[p3-7組目 T1] d-クロルフェニラミン6品目（ポララミン散・シロップ・DS、シロップ「トーワ」「ツルハラ」「日新」）：成人量（参考）1回2mg 1日1～4回（1日2～8mg）。禁忌・小児等の「低出生体重児・新生児 投与しないこと」は adult ケースでは確かめていない（none ケースは作らない決まり）。dl-クロルフェニラミン3品目（「日医工」・アレルギン・ネオレスタミンコーワ）：成人量 1回2～6mg 1日2～4回（1日4～24mg）。ネオレスタミンは製剤量（0.2～0.6g）と成分量の併記なので成分量 mg。含量はどれも組成の塩の量（d体は d-クロルフェニラミンマレイン酸塩、dl体の組成は「クロルフェニラミンマレイン酸塩」で用量は「dl-クロルフェニラミンマレイン酸塩として」、同じものとみた）。",
+  "[p3-7組目 T1] ペラゾリン細粒400mg・800mg（4291004C1030・C2036）：含量は「0.5g中 400mg」「1.0g中 800mg」でどちらも 800mg/g（400mg は割り算した値）。成人量（参考）は 1日1600mg を1回又は2回（1回800～1600mg）。「病期によっては1日2400mgまで増量できる」は条件つきの増量で、決まり3どおり数値の上限にも量の範囲にもしない読み（adult ケースでは上限を確かめない）。高齢者の「低用量（800mg/日）からの投与とする等」は決まり4どおり別の entry にしない読み（別の entry にされると同じ型の成人量が2つになり「使える entry が2個」で合わない）。5日間連続投与・休薬は量に入れていない。"
+ ]
+}

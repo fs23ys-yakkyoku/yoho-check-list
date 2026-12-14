@@ -1,0 +1,74 @@
+{
+  "yj_code": "4490026C1030",
+  "product_name": "シングレア細粒4mg",
+  "ingredient": "モンテルカストナトリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "日本薬局方　モンテルカストナトリウム ／ 1包中モンテルカストとして ／ 4mg"
+  },
+  "strength_basis": "モンテルカストとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息",
+        "original_text": "気管支喘息"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 4,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 12,
+          "min_inclusive": true,
+          "max": 72,
+          "max_inclusive": false,
+          "label": "1歳以上6歳未満の小児",
+          "text": "通常、1歳以上6歳未満の小児にはモンテルカストとして4mg（本剤1包）を1日1回就寝前に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "体重、年齢、症状等による用量調節をせず、全量を服用すること。6歳以上の小児に対しては、モンテルカストチュアブル錠5mgを1日1回就寝前に投与すること（用法及び用量に関連する注意）。国内において、低出生体重児、新生児、1歳未満の乳児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、1歳以上6歳未満の小児にはモンテルカストとして4mg（本剤1包）を1日1回就寝前に経口投与する。",
+        "体重、年齢、症状等による用量調節をせず、全量を服用すること。 ／ 6歳以上の小児に対しては、モンテルカストチュアブル錠5mgを1日1回就寝前に投与すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/シングレア細粒４ｍｇ/181615_4490026C1030_3_03.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "1日1回の薬なので1日量（per:\"day\"）として書いた（原文は「4mg（本剤1包）を1日1回」で「1回」量の書き方ではない）。",
+    "「体重、年齢、症状等による用量調節をせず、全量を服用すること」とあるので adjust は null。",
+    "「6歳以上の小児に対しては、モンテルカストチュアブル錠5mgを…投与すること」は本剤を投与しない条件とは書かれていないので contraindications_peds に入れず peds_notes に書いた（本剤の年齢の条件は1歳以上6歳未満）。",
+    "組成は1包中（モンテルカストとして4mg）で、1包の重さが組成に書かれていないため、1gあたりの含量は null にした。用量は「4mg（本剤1包）」。",
+    "組成の記載は「日本薬局方 モンテルカストナトリウム ／ 1包中モンテルカストとして 4mg」で、モンテルカストナトリウムの量は書かれていない。"
+  ]
+}

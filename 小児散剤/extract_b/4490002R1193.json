@@ -1,0 +1,73 @@
+{
+  "yj_code": "4490002R1193",
+  "product_name": "トラニラストDS5%「CH」",
+  "ingredient": "トラニラスト",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "トラニラストDS5%「CH」 1g中 有効成分 日局 トラニラスト 50mg"
+  },
+  "strength_basis": "トラニラストとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アレルギー性鼻炎、アトピー性皮膚炎、ケロイド・肥厚性瘢痕",
+        "original_text": "気管支喘息 ／ アレルギー性鼻炎 ／ アトピー性皮膚炎 ／ ケロイド・肥厚性瘢痕"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分け、用時懸濁して経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1日量0.1g/kg（トラニラストとして5mg/kg）を3回に分け、用時懸濁して経口投与する。ただし、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "添付文書PDFに小児等の項（9.7）はない。",
+      "source_quotes": [
+        "通常、小児には1日量0.1g/kg（トラニラストとして5mg/kg）を3回に分け、用時懸濁して経口投与する。ただし、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/450064_4490002M1439_2_07.pdf",
+    "revision": "2024-09"
+  },
+  "unclear": [
+    "xml_text がないため、添付文書PDF（小児散剤/input/pdf/450064_4490002M1439_2_07.pdf、2024年9月改訂 第2版）を pdftotext で読んで根拠にした（XMLではない）。PDFは2段組で、引用は〈トラニラストDS5%「CH」〉の段落をつなげて書いた。",
+    "PDFにはトラニラストカプセル100mg「CH」も含まれる。DS5%の組成（1g中 日局トラニラスト 50mg）を使った。",
+    "製剤量（g/kg）と成分量（トラニラストとして5mg/kg）が併記されているので成分量を入れた。",
+    "効能ごとの書き分けはないので、4つの効能を1つの entry にまとめた。",
+    "対象は「小児」で年齢の区切りの記載なし。"
+  ]
+}

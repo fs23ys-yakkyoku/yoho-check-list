@@ -1,0 +1,101 @@
+{
+  "yj_code": "4490025D1022",
+  "product_name": "アレロック顆粒0.5％",
+  "ingredient": "オロパタジン塩酸塩",
+  "strength": {
+    "value": 5,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日本薬局方オロパタジン塩酸塩 ／ 5mg"
+  },
+  "strength_basis": "オロパタジン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒",
+        "original_text": "小児：アレルギー性鼻炎、じん麻疹、皮膚疾患（湿疹・皮膚炎、皮膚そう痒症）に伴うそう痒"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 24,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "2歳以上7歳未満"
+            },
+            "per": "dose",
+            "min": 2.5,
+            "max": 2.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": null,
+              "max_inclusive": null,
+              "label": "7歳以上"
+            },
+            "per": "dose",
+            "min": 5,
+            "max": 5,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝及び就寝前の1日2回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 24,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "7歳以上の小児、2歳以上7歳未満の小児",
+          "text": "通常、7歳以上の小児には1回オロパタジン塩酸塩として5mg（顆粒剤として1g） ／ 通常、2歳以上7歳未満の小児には1回オロパタジン塩酸塩として2.5mg（顆粒剤として0.5g）"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "低出生体重児、新生児、乳児又は2歳未満の幼児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "小児：通常、7歳以上の小児には1回オロパタジン塩酸塩として5mg（顆粒剤として1g）を朝及び就寝前の1日2回経口投与する。 ／ 通常、2歳以上7歳未満の小児には1回オロパタジン塩酸塩として2.5mg（顆粒剤として0.5g）を朝及び就寝前の1日2回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アレロック顆粒０．５％/530113_4490025D1022_2_01.xml",
+    "revision": "2025-11"
+  },
+  "unclear": [
+    "年齢は「2歳以上7歳未満」を24か月以上84か月未満、「7歳以上」を84か月以上（上の端なし）とした。表の範囲（2歳以上）を年齢の条件にも入れた。",
+    "小児の用法及び用量には「適宜増減」の記載がない（成人の文にだけある）ので adjust は null。",
+    "量は成分量（オロパタジン塩酸塩として mg）と製剤量（顆粒剤として g）の併記なので成分量を入れた。",
+    "成人の用量（1回5mg、1日2回）は成人の記載なので entry にしていない。"
+  ]
+}

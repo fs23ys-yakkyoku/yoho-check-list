@@ -1,0 +1,73 @@
+{
+  "yj_code": "6125001B1039",
+  "product_name": "コリマイシン散200万単位/g",
+  "ingredient": "コリスチンメタンスルホン酸ナトリウム",
+  "strength": {
+    "value": 2000000,
+    "unit": "単位_per_g",
+    "source_text": "1g中 ／ 日局 コリスチンメタンスルホン酸ナトリウム 200万単位［66.8mg（力価）］"
+  },
+  "strength_basis": "コリスチンメタンスルホン酸ナトリウムとして（単位）",
+  "entries": [
+    {
+      "indication": {
+        "name": "感染性腸炎",
+        "original_text": "〈適応菌種〉 コリスチンに感性の大腸菌、赤痢菌 ／ 〈適応症〉 感染性腸炎"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300000,
+        "max": 400000,
+        "unit": "単位/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": true,
+        "adult_dose_text": "ただし、小児用量は成人量を上限とする。",
+        "text": "ただし、小児用量は成人量を上限とする。（成人量：コリスチンメタンスルホン酸ナトリウムとして1回300万～600万単位を1日3～4回経口投与）"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児には1日30万～40万単位/kgを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人にはコリスチンメタンスルホン酸ナトリウムとして1回300万～600万単位を1日3～4回経口投与する。小児には1日30万～40万単位/kgを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。ただし、小児用量は成人量を上限とする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コリマイシン散２００万単位／ｇ/480866_6125001B1039_2_03.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "用量は単位（コリスチンメタンスルホン酸ナトリウムとして）で書かれているので、単位のまま入れた（dose の unit「単位/kg」、含量「単位_per_g」。CLAUDE.md 第12章「コリマイシンの単位/kg … そのままでよい」）。組成の［66.8mg（力価）］は用量と基準が違うので含量には使っていない。",
+    "「小児用量は成人量を上限とする」：成人量は「1回300万～600万単位を1日3～4回」で、上限の数値として書かれていないので max_dose の数値は入れず、adult_dose_cap と text に原文を残した（1日の上限を計算していない）。",
+    "対象は「小児」とだけ書かれ、年齢の区切りがないので年齢の条件の min・max は null（判断は薬剤師）。",
+    "「なお、年齢、症状により適宜増減する。」は成人・小児の両方の文の後にあるので小児の entry の adjust にも入れた。",
+    "小児等の項はXMLにない。"
+  ]
+}

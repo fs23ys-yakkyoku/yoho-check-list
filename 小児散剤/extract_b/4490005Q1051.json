@@ -1,0 +1,72 @@
+{
+  "yj_code": "4490005Q1051",
+  "product_name": "オキサトミドシロップ小児用0.2%「VTRS」",
+  "ingredient": "オキサトミド",
+  "strength": {
+    "value": 2.0,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　オキサトミド 2.0mg"
+  },
+  "strength_basis": "オキサトミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "気管支喘息、アトピー性皮膚炎、蕁麻疹、痒疹（小児）",
+        "original_text": "小児 ／ 気管支喘息 ／ アトピー性皮膚炎 ／ 蕁麻疹 ／ 痒疹"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 0.5,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝及び就寝前の1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": 0.75,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1回最高用量はオキサトミドとして0.75mg/kg（シロップとして0.375mL/kg）を限度とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児には1回オキサトミドとして0.5mg/kg（シロップとして0.25mL/kg）を朝及び就寝前の1日2回経口投与する。なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（シロップとして0.375mL/kg）を限度とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "過量投与を避けること。幼児（特に2歳以下）において錐体外路症状が発現するおそれがある。",
+      "source_quotes": [
+        "通常、小児には1回オキサトミドとして0.5mg/kg（シロップとして0.25mL/kg）を朝及び就寝前の1日2回経口投与する。なお、年齢、症状により適宜増減する。ただし、1回最高用量はオキサトミドとして0.75mg/kg（シロップとして0.375mL/kg）を限度とする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/オキサトミドシロップ小児用０．２％「ＶＴＲＳ」/730869_4490005Q1051_1_04.xml",
+    "revision": "2026-03"
+  },
+  "unclear": [
+    "製剤量と成分量（オキサトミドとして）が併記されているので成分量を入れた。1回最高用量 0.75mg/kg は1回量の体重あたりの上限（per_dose_mg_per_kg）にした。",
+    "対象は「小児」で年齢の区切りの記載なし。「幼児（特に2歳以下）において錐体外路症状が発現するおそれ」は投与しない条件ではないので peds_notes に書いた。",
+    "効能ごとの書き分けはないので1つの entry にまとめた。",
+    "効能又は効果は見出し「小児」の下に4つの効能が並ぶ。"
+  ]
+}

@@ -138,6 +138,8 @@
     for (const c of ref ? [] : entry.age_weight_conditions || []) {
       const v = c.kind === 'age' ? ageMonths : c.kind === 'weight' ? weightKg : null;
       // 年齢・体重以外の条件（患者の状態など。抽出仕様の kind:"other"）は自動判定せず、必ず原文の対象を出す。
+      // 体表面積の条件は身長を入れないため自動判定しない。対象を必ず出して薬剤師が判断する（2026-12-14 7組目で追加）
+      if (c.kind === 'bsa') { res.warnings.push({ kind: 'other_condition', text: `対象：${c.label || c.text || ''}（体表面積の条件。身長を入れないため自動では判定しません。判断は薬剤師が行う）`, source: c.text || '' }); continue; }
       if (c.kind === 'other') { res.warnings.push({ kind: 'other_condition', text: `対象：${c.label || c.text || ''}（年齢・体重以外の条件。判断は薬剤師が行う）`, source: c.text || '' }); continue; }
       // 年齢の区切りが書かれていない区分（乳児・幼児・学童など）は自動判定しない。一般的な区切りを当てはめない（第12章）。
       if (v != null && !hasBounds(c) && c.label) { res.warnings.push({ kind: 'age_label_only', text: `対象：${c.label}（添付文書に${c.kind === 'age' ? '年齢' : '体重'}の区切りの記載なし。判断は薬剤師が行う）`, source: c.text || '' }); continue; }
@@ -175,6 +177,12 @@
       const lo = convert(b.min, u, res.unit, strength), hi = convert(b.max, u, res.unit, strength);
       if (lo == null || hi == null) { res.status = 'error'; res.errors.push('表の数値を計算に使えません（濃度・単位を確認）。'); return res; }
       (b.per === 'dose' ? fromDose : fromDay)(lo, hi);
+    } else if (entry.dose_type === 'mg_per_m2_day' || entry.dose_type === 'mg_per_m2_dose') {
+      // 体表面積あたりの量は、身長を入れないため計算しない。添付文書の量を出す
+      res.status = 'table_only'; res.notes.push('体表面積（m²）あたりの量です。身長を入れないため計算しません。体表面積を出して判断してください。'); return res;
+    } else if (entry.dose_type === 'bsa_table') {
+      // 体表面積で決まる表は、身長を入れないため自動で選ばない。表（添付文書の記載）を出す
+      res.status = 'table_only'; res.notes.push('体表面積で決まる量です。自動では選べません。表を見て判断してください。'); return res;
     } else { res.status = 'error'; res.errors.push('未対応の用量の型です。'); return res; }
 
     // 上限量（添付文書に書かれたものだけ）

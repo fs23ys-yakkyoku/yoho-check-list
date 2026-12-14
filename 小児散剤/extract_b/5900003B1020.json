@@ -1,0 +1,103 @@
+{
+  "yj_code": "5900003B1020",
+  "product_name": "ヨクイニンエキス散「コタロー」",
+  "ingredient": "ヨクイニンエキス（日局ヨクイニンより抽出した水製乾燥エキス）",
+  "strength": {
+    "value": 333.3333333333333,
+    "unit": "mg_per_g",
+    "source_text": "本剤6.0g中に日局ヨクイニンより抽出した水製乾燥エキス 2.0gを含有する。"
+  },
+  "strength_basis": "ヨクイニンエキスとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "青年性扁平疣贅、尋常性疣贅",
+        "original_text": "青年性扁平疣贅、尋常性疣贅。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨクイニンエキスとして、通常成人1日1.0～2.0gを3回に分割経口投与する。（ヨクイニンエキス散「コタロー」は、通常成人1日3.0～6.0gを3回に分割経口投与する） ／ なお、年齢、症状により適宜増減する。",
+        "小児等：小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "青年性扁平疣贅、尋常性疣贅",
+        "original_text": "青年性扁平疣贅、尋常性疣贅。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1000,
+        "max": 2000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ヨクイニンエキスとして、通常成人1日1.0～2.0gを3回に分割経口投与する。（ヨクイニンエキス散「コタロー」は、通常成人1日3.0～6.0gを3回に分割経口投与する） ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨクイニンエキスとして、通常成人1日1.0～2.0gを3回に分割経口投与する。（ヨクイニンエキス散「コタロー」は、通常成人1日3.0～6.0gを3回に分割経口投与する） ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ヨクイニンエキス散「コタロー」/270127_5900003B1020_1_16.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。効能の「青年性扁平疣贅」は添付文書に小児の病気とは書かれていない。",
+    "含量：組成「本剤6.0g中に…水製乾燥エキス2.0g」から1gあたり 2000÷6＝333.333…mg を計算して入れた（丸めていない）。",
+    "成人量は「ヨクイニンエキスとして1日1.0～2.0g」（成分量）と「ヨクイニンエキス散「コタロー」は1日3.0～6.0g」（製剤量）が併記されているので、成分量 1000～2000mg を入れた（含量から製剤量に直すと3.0～6.0g で原文と合う）。",
+    "改訂年月：XMLテキストでは「（読めない）」。元のXMLの DateOfPreparationOrRevision には id=\"前回\" の 2023-09（第1版）だけがあり、「今回」の記載がない。revision はこの 2023-09 を書いた。"
+  ]
+}

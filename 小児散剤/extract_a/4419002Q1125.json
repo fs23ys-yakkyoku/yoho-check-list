@@ -37,6 +37,62 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。効能による量の違いはないため1つにまとめた。",
+    "adult_reference：contraindications_peds には禁忌・小児等の「低出生体重児・新生児」を成人量の entry にも書いた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "じん麻疹、血管運動性浮腫、枯草熱、皮膚疾患に伴うそう痒（湿疹・皮膚炎、皮膚そう痒症、薬疹）、アレルギー性鼻炎、血管運動性鼻炎、感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽",
+        "original_text": "じん麻疹 ／ 血管運動性浮腫 ／ 枯草熱 ／ 皮膚疾患に伴うそう痒（湿疹・皮膚炎、皮膚そう痒症、薬疹） ／ アレルギー性鼻炎 ／ 血管運動性鼻炎 ／ 感冒等上気道炎に伴うくしゃみ・鼻汁・咳嗽"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 4,
+        "text": "1日1～4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [
+        "禁忌：低出生体重児・新生児",
+        "小児等（低出生体重児及び新生児）：投与しないこと。中枢神経系興奮等の抗コリン作用に対する感受性が高く、痙攣等の重篤な反応があらわれるおそれがある。"
+      ],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：乳児、幼児及び小児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "d-クロルフェニラミンマレイン酸塩として、通常成人1回2mgを1日1～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

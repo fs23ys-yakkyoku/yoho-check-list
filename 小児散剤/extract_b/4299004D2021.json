@@ -1,0 +1,210 @@
+{
+  "yj_code": "4299004D2021",
+  "product_name": "コセルゴ顆粒7.5mg",
+  "ingredient": "セルメチニブ硫酸塩（セルメチニブとして）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "カプセル型容器1個中 ／ セルメチニブ硫酸塩 ／ 9.08mg ／ セルメチニブとして7.5mg"
+  },
+  "strength_basis": "セルメチニブとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "神経線維腫症1型における叢状神経線維腫",
+        "original_text": "神経線維腫症1型における叢状神経線維腫"
+      },
+      "dose_type": "mg_per_m2_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 25,
+        "max": 25,
+        "unit": "mg/m2",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": 50,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、1回量は50mgを上限とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児にはセルメチニブとして1回25mg/m^2（体表面積）を1日2回経口投与するが、患者の状態により適宜減量する。ただし、1回量は50mgを上限とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量",
+      "peds_notes": "低出生体重児、新生児、乳児又は体表面積0.40m^2未満の小児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。用法及び用量に関連する注意：1歳未満の患者における有効性及び安全性は確立していない。",
+      "source_quotes": [
+        "通常、小児にはセルメチニブとして1回25mg/m^2（体表面積）を1日2回経口投与するが、患者の状態により適宜減量する。ただし、1回量は50mgを上限とする。",
+        "中等度の肝機能障害（Child-Pugh分類B）のある患者では、7.7項の表を参考に、本剤1回20mg/m^2の1日2回投与とすること。, ／ 強い又は中程度のCYP3A阻害剤若しくはフルコナゾールとの併用は可能な限り避けること。やむを得ず併用する場合には、以下の表に従い、1回20mg/m^2の1日2回投与とし、併用中に副作用が発現した場合には、1回15mg/m^2の1日2回投与に減量すること。,,, ／ 1回20mg/m^2 1日2回及び1回15mg/m^2 1日2回の投与量 ／ | [rspan=2]体表面積（m^2） | [cspan=2]20mg/m^2（1回用量） | [cspan=2]15mg/m^2（1回用量） | ／ | 朝 | 夜 | 朝 | 夜 | ／ | 0.40 - 0.49 | 7.5mg | 7.5mg | 7.5mg | 5mg | ／ | 0.50 - 0.59 | 10mg | 10mg | 7.5mg | 7.5mg | ／ | 0.60 - 0.69 | 12.5mg | 12.5mg | 10mg | 7.5mg | ／ | 0.70 - 0.89 | 15mg | 15mg | 10mg | 10mg | ／ | 0.90 - 1.09 | 20mg | 20mg | 15mg | 15mg | ／ | 1.10 - 1.29 | 25mg | 25mg | 25mg | 10mg | ／ 体表面積が1.29m^2を超え、セルメチニブカプセルの服用が困難な患者に本剤を継続して投与する場合には、その投与量はセルメチニブカプセルで設定されている用量に準じること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "神経線維腫症1型における叢状神経線維腫",
+        "original_text": "神経線維腫症1型における叢状神経線維腫"
+      },
+      "dose_type": "bsa_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "bsa": {
+              "min": 0.4,
+              "min_inclusive": true,
+              "max": 0.49,
+              "max_inclusive": true,
+              "label": "0.40 - 0.49"
+            },
+            "per": "dose",
+            "min": 10,
+            "max": 10,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 0.5,
+              "min_inclusive": true,
+              "max": 0.59,
+              "max_inclusive": true,
+              "label": "0.50 - 0.59"
+            },
+            "per": "dose",
+            "min": 12.5,
+            "max": 12.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 0.6,
+              "min_inclusive": true,
+              "max": 0.69,
+              "max_inclusive": true,
+              "label": "0.60 - 0.69"
+            },
+            "per": "dose",
+            "min": 15,
+            "max": 15,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 0.7,
+              "min_inclusive": true,
+              "max": 0.89,
+              "max_inclusive": true,
+              "label": "0.70 - 0.89"
+            },
+            "per": "dose",
+            "min": 20,
+            "max": 20,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 0.9,
+              "min_inclusive": true,
+              "max": 1.09,
+              "max_inclusive": true,
+              "label": "0.90 - 1.09"
+            },
+            "per": "dose",
+            "min": 25,
+            "max": 25,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "bsa": {
+              "min": 1.1,
+              "min_inclusive": true,
+              "max": 1.29,
+              "max_inclusive": true,
+              "label": "1.10 - 1.29"
+            },
+            "per": "dose",
+            "min": 30,
+            "max": 30,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": 50,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "ただし、1回量は50mgを上限とする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児にはセルメチニブとして1回25mg/m^2（体表面積）を1日2回経口投与するが、患者の状態により適宜減量する。ただし、1回量は50mgを上限とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態により適宜減量",
+      "peds_notes": "低出生体重児、新生児、乳児又は体表面積0.40m^2未満の小児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。用法及び用量に関連する注意：1歳未満の患者における有効性及び安全性は確立していない。体表面積から換算した本剤の投与量の表（用法及び用量に関連する注意）。",
+      "source_quotes": [
+        "通常、小児にはセルメチニブとして1回25mg/m^2（体表面積）を1日2回経口投与するが、患者の状態により適宜減量する。ただし、1回量は50mgを上限とする。",
+        "体表面積から換算した本剤の投与量は以下の表のとおりとする。 ／ | 体表面積（m^2） | 投与量 | ／ | 0.40 - 0.49 | 1回10mg 1日2回 | ／ | 0.50 - 0.59 | 1回12.5mg 1日2回 | ／ | 0.60 - 0.69 | 1回15mg 1日2回 | ／ | 0.70 - 0.89 | 1回20mg 1日2回 | ／ | 0.90 - 1.09 | 1回25mg 1日2回 | ／ | 1.10 - 1.29 | 1回30mg 1日2回 | ／ 体表面積が1.29m^2を超え、セルメチニブカプセルの服用が困難な患者に本剤を継続して投与する場合には、その投与量はセルメチニブカプセルで設定されている用量に準じること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コセルゴ顆粒５ｍｇ/870056_4299004D1025_1_02.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "含量：組成は「カプセル型容器1個中 セルメチニブとして7.5mg」で、容器内の顆粒の重さが書かれていないため1gあたりを出せず null にした。",
+    "XMLにはコセルゴ顆粒5mg・7.5mgの2つの組成がある。2つ目（セルメチニブとして7.5mg）を顆粒7.5mgの組成とした。",
+    "用法及び用量の体表面積あたりの量（1回25mg/m^2、1日2回、1回量50mg上限）と、用法及び用量に関連する注意の「体表面積から換算した本剤の投与量」の表（0.40～1.29m^2）の両方があるので、別の entry にした。",
+    "表の体表面積の区切り「0.40 - 0.49」などは両端を含むとした（原文に以上・以下の語はない）。区切りのあいだ（例：0.495m^2）は表にない。0.40m^2未満・1.29m^2超の量は表にない（1.29m^2超はセルメチニブカプセルの用量に準じる、とある）。",
+    "用法及び用量に関連する注意の中等度の肝機能障害（Child-Pugh分類B）、CYP3A阻害剤等との併用時の1回20mg/m^2（副作用時15mg/m^2）と、副作用時の減量の表は、用量の entry にしていない（source_quotes に一部を残した）。",
+    "体表面積の計算式は添付文書に書かれていない。"
+  ]
+}

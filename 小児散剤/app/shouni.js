@@ -91,6 +91,7 @@
       return `<tr><td>${esc(bandLabel(r, k))}</td><td>${per(b.per)} ${numx(b.min)}${b.max !== b.min ? '〜' + numx(b.max) : ''} ${esc(unitOf(b))}（${esc(b.basis || '')}）</td></tr>`;
     }).join('') + '</tbody></table>';
     if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `<p class="sho">${per(d.per) || (e.dose_type === 'mg_per_kg_day' ? '1日' : '1回')} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(unitOf(d))}/kg（${esc(d.basis || '')}）</p>`;
+    if (e.dose_type === 'mg_per_m2_day' || e.dose_type === 'mg_per_m2_dose') return `<p class="sho">${per(d.per) || (e.dose_type === 'mg_per_m2_day' ? '1日' : '1回')} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(unitOf(d))}/m²（${esc(d.basis || '')}）</p>`;
     if (e.dose_type === 'fixed') return `<p class="sho">${per(d.per)} ${numx(d.min)}${d.max !== d.min ? '〜' + numx(d.max) : ''} ${esc(unitOf(d))}（${esc(d.basis || '')}）</p>`;
     return '';
   }
@@ -102,6 +103,7 @@
   function doseRule(e, res) {
     const d = e.dose || {};
     if (e.dose_type === 'mg_per_kg_day' || e.dose_type === 'mg_per_kg_dose') return `${e.dose_type === 'mg_per_kg_day' ? '1日' : '1回'} ${rng(d, numx)} ${unitOf(d)}/kg${d.basis === '製剤量' ? '（製剤量）' : ''}`;
+    if (e.dose_type === 'mg_per_m2_day' || e.dose_type === 'mg_per_m2_dose') return `${e.dose_type === 'mg_per_m2_day' ? '1日' : '1回'} ${rng(d, numx)} ${unitOf(d)}/m²${d.basis === '製剤量' ? '（製剤量）' : ''}`;
     if (e.dose_type === 'fixed') return `${perJa(d.per)} ${rng(d, numx)} ${unitOf(d)}${d.basis === '製剤量' ? '（製剤量）' : ''}`;
     if (res.band) { const b = res.band, k = b.age ? 'age' : b.weight ? 'weight' : 'bsa'; return `${bandLabel(b[k], k)}：${perJa(b.per)} ${rng(b, numx)} ${unitOf(b)}${b.basis === '製剤量' ? '（製剤量）' : ''}`; }
     return '';
@@ -227,7 +229,7 @@
   }
   // 表の上の原文（「体重別の標準投与量は、通常、…」）。添付文書が表を何と呼んでいるかを、推測せずに原文で見せる
   const tableCaption = (e) => { const q = (e.source_quotes || []).find((t) => t.includes('（表）')); return q ? q.slice(0, q.indexOf('（表）')).trim() : ''; };
-  const isTable = (e) => e.dose_type === 'age_table' || e.dose_type === 'weight_table';
+  const isTable = (e) => e.dose_type === 'age_table' || e.dose_type === 'weight_table' || e.dose_type === 'bsa_table';
   /** 同じ効能に用量が2つ以上あるときは、1つの欄にまとめる（ユーザーの指示：どっちがどっちか分からなくなる）。
    *  - 共通の注意（対象・成人量など）は1回だけ出す。
    *  - それぞれの量には、何の量かを見出しで言葉にする（段階・対象のちがい・計算のしかた）。
@@ -267,7 +269,7 @@
     const iname = (es[0].indication && es[0].indication.name) || '';
     return `<article class="she grp"><h4>${esc(iname)}<small>用量の記載 ${es.length}通り</small></h4>${h}${srcHtml(p, es)}</article>`;
   }
-  const typeName = (e) => ({ mg_per_kg_day: '体重あたり1日量', mg_per_kg_dose: '体重あたり1回量', age_table: '年齢別の表', weight_table: '体重別の表', fixed: '決まった量', none: '小児用量の記載なし' }[e.dose_type] || e.dose_type);
+  const typeName = (e) => ({ mg_per_kg_day: '体重あたり1日量', mg_per_kg_dose: '体重あたり1回量', age_table: '年齢別の表', weight_table: '体重別の表', bsa_table: '体表面積別の表', mg_per_m2_day: '体表面積あたり1日量', mg_per_m2_dose: '体表面積あたり1回量', fixed: '決まった量', none: '小児用量の記載なし' }[e.dose_type] || e.dose_type);
 
   function rxJudge(res, st, e) {
     if (S.rxv === '') return '';

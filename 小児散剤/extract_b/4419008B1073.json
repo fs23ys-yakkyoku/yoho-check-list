@@ -1,0 +1,102 @@
+{
+  "yj_code": "4419008B1073",
+  "product_name": "タベジール散0.1%",
+  "ingredient": "クレマスチンフマル酸塩",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日本薬局方クレマスチンフマル酸塩 1.34mg クレマスチンとして 1mg"
+  },
+  "strength_basis": "クレマスチンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症）、アレルギー性鼻炎",
+        "original_text": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "乳児、幼児に投与する場合には、観察を十分に行い慎重に投与すること。痙攣、興奮等の中枢神経症状があらわれることがある。",
+      "source_quotes": [
+        "通常成人1日量2g（クレマスチンとして2mg）を朝晩2回に分けて経口投与する。 ／ なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症）、アレルギー性鼻炎",
+        "original_text": "アレルギー性皮膚疾患（蕁麻疹、湿疹、皮膚炎、そう痒症） ／ アレルギー性鼻炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝晩2回に分けて経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日量2g（クレマスチンとして2mg）を朝晩2回に分けて経口投与する。 ／ なお、年令、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年令、症状により適宜増減",
+      "peds_notes": "乳児、幼児に投与する場合には、観察を十分に行い慎重に投与すること。痙攣、興奮等の中枢神経症状があらわれることがある。",
+      "source_quotes": [
+        "通常成人1日量2g（クレマスチンとして2mg）を朝晩2回に分けて経口投与する。 ／ なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/タベジール散０．１％/530113_4419008B1073_3_04.xml",
+    "revision": "2023-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（対象の散の用法及び用量は「通常成人1日量」のみ）。",
+    "XMLにはタベジール錠1mg・散0.1%・散1%が含まれ、用法及び用量の見出しは「〈〉」と空欄。組成の順（錠・散0.1%・散1%）と量（散0.1%は2g、散1%は200mg、どちらもクレマスチンとして2mg）から対象の散の段落を選んだ。",
+    "成人量は1日量で書かれている（per:\"day\"）。製剤量と成分量が併記されているので成分量（クレマスチンとして2mg）を入れた。",
+    "成人量は2つの効能で同じなので1つの entry にまとめた。"
+  ]
+}
