@@ -38,6 +38,127 @@
     "用法及び用量の「症状に応じて適宜増減」は成人の用量に続く記載のため adjust は null にした。",
     "組成は「1g中 1g」の g 表示のため、value は mg に直して 1000 にした。",
     "〈注腸〉の用法もあるが成人の量のみ。",
-    "「小児等」の項はXMLにない。"
+    "「小児等」の項はXMLにない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量「成人1日量30g」「成人1回30g」には「ポリスチレンスルホン酸ナトリウムとして」などの記載がないため、製剤量とみなして basis を「製剤量」・unit「g」にした（組成は1g中1gだが、mg には直していない）。成分量か製剤量かの確認が必要。",
+    "adult_reference：用法及び用量は〈内服〉と〈注腸〉に分かれているため、別の entry にし、条件 kind:\"other\" の label に見出しの語（「内服」「注腸」）を入れた。注腸は経口の量ではないので、画面での扱い（出すか）は確認が必要。注腸には回数の記載がないため divisions の回数は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全による高カリウム血症",
+        "original_text": "急性および慢性腎不全による高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 30,
+        "max": 30,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日量30gを2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "内服",
+          "text": "〈内服〉 通常、成人1日量30gを2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1日量30gを2～3回に分け、その1回量を水50～150mLに懸濁し、経口投与する。症状に応じて適宜増減。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全による高カリウム血症",
+        "original_text": "急性および慢性腎不全による高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 30,
+        "max": 30,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "水または2%メチルセルロース溶液100mLに懸濁して注腸する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回30gを水または2%メチルセルロース溶液100mLに懸濁して注腸する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "注腸",
+          "text": "〈注腸〉 通常、成人1回30gを水または2%メチルセルロース溶液100mLに懸濁して注腸する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1回30gを水または2%メチルセルロース溶液100mLに懸濁して注腸する。症状に応じて適宜増減。"
+      ]
+    }
   ]
 }

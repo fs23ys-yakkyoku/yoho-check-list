@@ -1,0 +1,103 @@
+{
+  "yj_code": "2229002D1030",
+  "product_name": "コルドリン顆粒4.17%",
+  "ingredient": "クロフェダノール塩酸塩",
+  "strength": {
+    "value": 41.66666666666667,
+    "unit": "mg_per_g",
+    "source_text": "0.6g中 ／ クロフェダノール塩酸塩 25.0mg"
+  },
+  "strength_basis": "クロフェダノール塩酸塩として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽（急性気管支炎、急性上気道炎）",
+        "original_text": "下記疾患に伴う咳嗽 ／ 急性気管支炎、急性上気道炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈コルドリン顆粒4.17%〉 成人1回0.6g1日3回経口投与する。年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽（急性気管支炎、急性上気道炎）",
+        "original_text": "下記疾患に伴う咳嗽 ／ 急性気管支炎、急性上気道炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.6,
+        "max": 0.6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "成人1回0.6g1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈コルドリン顆粒4.17%〉 成人1回0.6g1日3回経口投与する。年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コルドリン顆粒４．１７％/530263_2229002D1030_1_06.xml",
+    "revision": "2022-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「成人」のみ）。",
+    "含量は組成「0.6g中 クロフェダノール塩酸塩 25.0mg」から 25.0mg÷0.6g で1gあたりを計算した（丸めていない）。",
+    "成人量は製剤量（1回0.6g）だけで書かれているので basis「製剤量」・単位 g のまま入れた。",
+    "XMLにはコルドリン錠12.5mgも含まれる。対象の〈コルドリン顆粒4.17%〉の記載を使用。"
+  ]
+}

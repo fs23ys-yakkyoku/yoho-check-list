@@ -1,0 +1,72 @@
+{
+  "yj_code": "2123005C1030",
+  "product_name": "小児用ミケラン細粒0.2%",
+  "ingredient": "カルテオロール塩酸塩",
+  "strength": {
+    "value": 2,
+    "unit": "mg_per_g",
+    "source_text": "1g中カルテオロール塩酸塩 2mg"
+  },
+  "strength_basis": "カルテオロール塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "ファロー四徴症に伴うチアノーゼ発作",
+        "original_text": "ファロー四徴症に伴うチアノーゼ発作"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.2,
+        "max": 0.3,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "朝・夕の2回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "乳幼児",
+          "text": "通常、乳幼児には1日量として体重1kg当たり0.1～0.15g（カルテオロール塩酸塩として0.2～0.3mg）を、朝・夕の2回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "低出生体重児及び新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、乳幼児には1日量として体重1kg当たり0.1～0.15g（カルテオロール塩酸塩として0.2～0.3mg）を、朝・夕の2回に分割経口投与する。なお、症状に応じて適宜増減する。",
+        "低出生体重児及び新生児を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/小児用ミケラン細粒０．２％/180078_2123005C1030_1_11.xml",
+    "revision": "2023-05"
+  },
+  "unclear": [
+    "対象は「乳幼児」とだけ書かれ、年齢の数値の境界がないため age の min/max は null（label に原文）。",
+    "用量は製剤量（0.1～0.15g/kg）と成分量（カルテオロール塩酸塩として0.2～0.3mg/kg）の併記のため、成分量を入れた。",
+    "禁忌（気管支喘息、うっ血性心不全など）は小児に限った投与しない条件ではないため contraindications_peds には入れていない。"
+  ]
+}

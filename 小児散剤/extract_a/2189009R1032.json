@@ -37,6 +37,168 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "含量の value は、組成「9g中にコレスチラミン4g（無水物として）」から 4000mg÷9 で計算した値（1gあたり約444.4mg。丸めていない）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。製品名の「44.4%」は使っていない。",
     "用法及び用量に「適宜増減」の記載はない。",
-    "「小児等」の記載は〈レフルノミドの活性代謝物の体内からの除去〉の見出しの下にだけある。"
+    "「小児等」の記載は〈レフルノミドの活性代謝物の体内からの除去〉の見出しの下にだけある。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：効能ごとに量が違うため効能ごとに entry にした。量は「コレスチラミン無水物として」の成分量（g）を mg に直した（4g→4000mg、8g→8000mg）。〈レフルノミドの活性代謝物の体内からの除去〉の「レフルノミド製剤投与による重篤な副作用発現時には…1回8g…1日3回」は別の量のため別の entry にし、条件 kind:\"other\" に入れた（この文には「成人」の語がないが、同じ段落の「通常成人には」に続く文のため label は「成人」にした）。服用期間の目安（17日間・11日間）は source_quotes に残した。用法及び用量に「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高コレステロール血症",
+        "original_text": "高コレステロール血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 4000,
+        "max": 4000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "水約100mLに懸濁し、1日2～3回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日2～3回服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等（〈レフルノミドの活性代謝物の体内からの除去〉の項）：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日2～3回服用する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "レフルノミドの活性代謝物の体内からの除去",
+        "original_text": "レフルノミドの活性代謝物の体内からの除去"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 4000,
+        "max": 4000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "水約100mLに懸濁し、1日3回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日3回服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等（〈レフルノミドの活性代謝物の体内からの除去〉の項）：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日3回服用する。レフルノミド製剤投与による重篤な副作用発現時にはコレスチラミン無水物として1回8gを水約200mLに懸濁し、1日3回服用する。",
+        "通常、本剤1回9g（コレスチラミン無水物として4g）を1日3回服用する場合、服用期間は17日間を目安とする。レフルノミド製剤投与による重篤な副作用発現時には、本剤1回18g（コレスチラミン無水物として8g）を1日3回服用し、服用期間は11日間を目安とすること。 ／ なお、患者の臨床症状及び検査所見の推移により服用期間を調節すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "レフルノミドの活性代謝物の体内からの除去",
+        "original_text": "レフルノミドの活性代謝物の体内からの除去"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 8000,
+        "max": 8000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "水約200mLに懸濁し、1日3回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日3回服用する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "レフルノミド製剤投与による重篤な副作用発現時",
+          "text": "レフルノミド製剤投与による重篤な副作用発現時にはコレスチラミン無水物として1回8gを水約200mLに懸濁し、1日3回服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等（〈レフルノミドの活性代謝物の体内からの除去〉の項）：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人にはコレスチラミン無水物として1回4gを水約100mLに懸濁し、1日3回服用する。レフルノミド製剤投与による重篤な副作用発現時にはコレスチラミン無水物として1回8gを水約200mLに懸濁し、1日3回服用する。",
+        "通常、本剤1回9g（コレスチラミン無水物として4g）を1日3回服用する場合、服用期間は17日間を目安とする。レフルノミド製剤投与による重篤な副作用発現時には、本剤1回18g（コレスチラミン無水物として8g）を1日3回服用し、服用期間は11日間を目安とすること。 ／ なお、患者の臨床症状及び検査所見の推移により服用期間を調節すること。"
+      ]
+    }
   ]
 }

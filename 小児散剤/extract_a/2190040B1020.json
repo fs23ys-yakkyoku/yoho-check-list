@@ -37,6 +37,170 @@
     "1つのXMLに5g分包と10g分包の2商品が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug1）の組成を使った。",
     "組成は1包中の有効成分の量（g）のみで、1包の重さが書かれていないため、1gあたりの含量を計算できず strength.value は null にした（添加剤の記載はないが、1包の重さとしての記載ではない）。",
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
-    "用法及び用量の「血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量「1回10g」「1回5g」には「ジルコニウムシクロケイ酸ナトリウム水和物として」などの記載がないため、製剤量とみなして basis を「製剤量」・unit「g」にした（組成は「1包中 ジルコニウムシクロケイ酸ナトリウム水和物 5g／10g」で1包の重さの記載がない）。成分量か製剤量かの確認が必要。上限「最高用量は1日1回15gまで」も g のため max_dose の mg の項目には入れず text にだけ書いた。",
+    "adult_reference：原文に「初回」「維持」の語はないため、dose_stage は原文の言葉「開始用量」（1回10g、1日3回、2日間）と「以後」（1回5g、1日1回）にした。「最長3日間まで経口投与できる」は divisions.text に残した。上限「1日1回15gまで」は「以後」の量に続く記載のため、開始用量の entry には書いていない。血液透析施行中の量は別の段落のため別の entry（条件 kind:\"other\"）にした。この段落には成人の語がないため age の label は「対象の記載なし（成人量として扱う）」。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高カリウム血症",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 10,
+        "max": 10,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "水で懸濁して1日3回、2日間経口投与する。なお、血清カリウム値や患者の状態に応じて、最長3日間まで経口投与できる"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、開始用量として1回10gを水で懸濁して1日3回、2日間経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、開始用量として1回10gを水で懸濁して1日3回、2日間経口投与する。なお、血清カリウム値や患者の状態に応じて、最長3日間まで経口投与できる。以後は、1回5gを水で懸濁して1日1回経口投与する。なお、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする。",
+        "本剤投与開始3日目に1回10gを1日3回投与する場合には、3日目の投与前に血清カリウム値が治療目標値に達していないことを確認すること。また、本剤投与開始3日後にも血清カリウム値が治療目標値に達していない場合は、他の治療方法を検討すること（血液透析施行中を除く）。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "高カリウム血症",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "以後",
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 5,
+        "max": 5,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "水で懸濁して1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "以後は、1回5gを水で懸濁して1日1回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "血清カリウム値や患者の状態に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、開始用量として1回10gを水で懸濁して1日3回、2日間経口投与する。なお、血清カリウム値や患者の状態に応じて、最長3日間まで経口投与できる。以後は、1回5gを水で懸濁して1日1回経口投与する。なお、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする。",
+        "増量を行う場合は5gずつとし、1週間以上の間隔を空けること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "高カリウム血症",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 5,
+        "max": 5,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "水で懸濁して非透析日に1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、最大透析間隔後の透析前の血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "血液透析施行中の場合には、通常、1回5gを水で懸濁して非透析日に1日1回経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "血液透析施行中の場合",
+          "text": "血液透析施行中の場合には、通常、1回5gを水で懸濁して非透析日に1日1回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "最大透析間隔後の透析前の血清カリウム値や患者の状態に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "血液透析施行中の場合には、通常、1回5gを水で懸濁して非透析日に1日1回経口投与する。なお、最大透析間隔後の透析前の血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回15gまでとする。",
+        "増量を行う場合は5gずつとし、1週間以上の間隔を空けること。"
+      ]
+    }
   ]
 }

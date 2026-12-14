@@ -1,0 +1,102 @@
+{
+  "yj_code": "2223001B1210",
+  "product_name": "メジコン散10%",
+  "ingredient": "デキストロメトルファン臭化水素酸塩水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 デキストロメトルファン臭化水素酸塩水和物 100mg"
+  },
+  "strength_basis": "デキストロメトルファン臭化水素酸塩水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽（感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル））、気管支造影術および気管支鏡検査時の咳嗽",
+        "original_text": "下記疾患に伴う咳嗽 ／ 感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル） ／ 気管支造影術および気管支鏡検査時の咳嗽"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはデキストロメトルファン臭化水素酸塩水和物として1回15～30mgを1日1～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽（感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル））、気管支造影術および気管支鏡検査時の咳嗽",
+        "original_text": "下記疾患に伴う咳嗽 ／ 感冒、急性気管支炎、慢性気管支炎、気管支拡張症、肺炎、肺結核、上気道炎（咽喉頭炎、鼻カタル） ／ 気管支造影術および気管支鏡検査時の咳嗽"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 15,
+        "max": 30,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 4,
+        "text": "1日1～4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはデキストロメトルファン臭化水素酸塩水和物として1回15～30mgを1日1～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはデキストロメトルファン臭化水素酸塩水和物として1回15～30mgを1日1～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/メジコン錠１５ｍｇ/343018_2223001B1210_2_04.xml",
+    "revision": "2022-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人のみ）。",
+    "2つの効能で成人量が同じなので、成人量は1つの entry にまとめた。",
+    "XMLにはメジコン錠15mgも含まれる。対象の組成を使用（用法及び用量は共通）。"
+  ]
+}

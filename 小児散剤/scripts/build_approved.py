@@ -132,6 +132,14 @@ def main():
             if adult is None:
                 skipped.append((yj, '成人量（参考）は○の行がないため入れない（小児の欄は入れる）'))
         base = a or b
+        # 含量がAとBで違うときは、○にした行の側（AだけかBだけ）の含量を使う。どちらとも決まらなければ止める
+        sv = lambda x: ((x.get('strength') or {}).get('value'), (x.get('strength') or {}).get('unit'))
+        if a and b and sv(a) != sv(b):
+            sides = {e['approval']['from'] for e in entries + (adult or [])} - {'A=B'}
+            if sides == {'B'}:
+                base = dict(a, strength=b.get('strength'), strength_basis=b.get('strength_basis'))
+            elif sides != {'A'}:
+                sys.exit(f'{yj}：含量がAとBで違い、○の行からどちらの含量か決まらない')
         t = targets[yj]
         products.append({
             'yj_code': yj, 'product_name': base['product_name'], 'ingredient': base.get('ingredient'),

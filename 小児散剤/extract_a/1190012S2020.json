@@ -36,6 +36,324 @@
   "unclear": [
     "含量の value は、組成「1包(2.5mL)中 ドネペジル塩酸塩 5mg」から 5÷2.5 で計算した1mLあたりの値（丸めていない）。原文に1mLあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
     "1つのXMLに内用液3mg・5mg・10mg「トーワ」が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug2）の記載を使った。",
-    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。用法及び用量の「症状により適宜減量する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。用法及び用量の「症状により適宜減量する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。アルツハイマー型とレビー小体型で書き方（10mgの対象、減量の書き方）が違うため効能ごとに分けた。",
+    "adult_reference：段階の名前は原文の語を使った（2026-12-14 ユーザー確認）。原文に「初回」「維持」の語がないため、「1日1回3mgから開始し」は dose_stage「開始」、「1～2週間後に5mgに増量」は「1～2週間後」、「5mgで4週間以上経過後、10mgに増量する」は「5mgで4週間以上経過後」にした。",
+    "adult_reference：「1日1回」は最初の文（3mgから開始）にだけ書かれている。5mg・10mgの段階も同じ文の続きとして divisions を1回にした（divisions.text にその旨を書いた）。アルツハイマー型の10mgは「高度のアルツハイマー型認知症患者には」のため条件 kind:\"other\" に入れた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 3,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回3mgから開始し"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈アルツハイマー型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。高度のアルツハイマー型認知症患者には、5mgで4週間以上経過後、10mgに増量する。なお、症状により適宜減量する。",
+        "3mg／日投与は有効用量ではなく、消化器系副作用の発現を抑える目的なので、原則として1～2週間を超えて使用しないこと。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "1～2週間後",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1～2週間後に5mgに増量し、経口投与する（回数は「1日1回3mgから開始し」の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈アルツハイマー型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。高度のアルツハイマー型認知症患者には、5mgで4週間以上経過後、10mgに増量する。なお、症状により適宜減量する。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "5mgで4週間以上経過後",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "5mgで4週間以上経過後、10mgに増量する（回数は「1日1回3mgから開始し」の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "高度のアルツハイマー型認知症患者",
+          "text": "高度のアルツハイマー型認知症患者には、5mgで4週間以上経過後、10mgに増量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈アルツハイマー型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。高度のアルツハイマー型認知症患者には、5mgで4週間以上経過後、10mgに増量する。なお、症状により適宜減量する。",
+        "10mg／日に増量する場合は、消化器系副作用に注意しながら投与すること。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "レビー小体型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 3,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回3mgから開始し"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により5mgまで減量できる",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈レビー小体型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。5mgで4週間以上経過後、10mgに増量する。なお、症状により5mgまで減量できる。 ／ 投与開始12週間後までを目安に、認知機能検査、患者及び家族・介護者から自他覚症状の聴取等による有効性評価を行い、認知機能、精神症状・行動障害、日常生活動作等を総合的に評価してベネフィットがリスクを上回ると判断できない場合は、投与を中止すること。投与開始12週間後までの有効性評価の結果に基づき投与継続を判断した場合であっても、定期的に有効性評価を行い、投与継続の可否を判断すること。",
+        "3mg／日投与は有効用量ではなく、消化器系副作用の発現を抑える目的なので、原則として1～2週間を超えて使用しないこと。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "レビー小体型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "1～2週間後",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1～2週間後に5mgに増量し、経口投与する（回数は「1日1回3mgから開始し」の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により5mgまで減量できる",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈レビー小体型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。5mgで4週間以上経過後、10mgに増量する。なお、症状により5mgまで減量できる。 ／ 投与開始12週間後までを目安に、認知機能検査、患者及び家族・介護者から自他覚症状の聴取等による有効性評価を行い、認知機能、精神症状・行動障害、日常生活動作等を総合的に評価してベネフィットがリスクを上回ると判断できない場合は、投与を中止すること。投与開始12週間後までの有効性評価の結果に基づき投与継続を判断した場合であっても、定期的に有効性評価を行い、投与継続の可否を判断すること。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "レビー小体型認知症における認知症症状の進行抑制",
+        "original_text": "アルツハイマー型認知症及びレビー小体型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "5mgで4週間以上経過後",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "5mgで4週間以上経過後、10mgに増量する（回数は「1日1回3mgから開始し」の記載）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により5mgまで減量できる",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈レビー小体型認知症における認知症症状の進行抑制〉通常、成人にはドネペジル塩酸塩として1日1回3mgから開始し、 ／ 1～2週間後に5mgに増量し、経口投与する。5mgで4週間以上経過後、10mgに増量する。なお、症状により5mgまで減量できる。 ／ 投与開始12週間後までを目安に、認知機能検査、患者及び家族・介護者から自他覚症状の聴取等による有効性評価を行い、認知機能、精神症状・行動障害、日常生活動作等を総合的に評価してベネフィットがリスクを上回ると判断できない場合は、投与を中止すること。投与開始12週間後までの有効性評価の結果に基づき投与継続を判断した場合であっても、定期的に有効性評価を行い、投与継続の可否を判断すること。",
+        "10mg／日に増量する場合は、消化器系副作用に注意しながら投与すること。",
+        "医療従事者、家族などの管理のもとで投与すること。"
+      ]
+    }
   ]
 }

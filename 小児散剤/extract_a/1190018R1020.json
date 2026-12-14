@@ -33,6 +33,175 @@
     "revision": "2020-06"
   },
   "unclear": [
-    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。用法及び用量に「適宜増減」の記載はない。"
+    "用法及び用量は成人のみで、小児用量の記載はないため dose_type は none にした。用法及び用量に「適宜増減」の記載はない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。「1日1回5mgから開始し」を dose_stage「開始」（原文に「初回」の語がないため原文の語）、「維持量として1日1回20mg」を dose_stage「維持量」にした。途中の「1週間に5mgずつ増量」は量が1つに決まらないため entry にせず divisions.text に残した。",
+    "adult_reference：用法及び用量に関連する注意の「高度の腎機能障害（クレアチニンクリアランス値：30mL/min未満）のある患者には…維持量は1日1回10mg（本剤0.5g）とすること」を、dose_stage「維持量」、条件 kind:\"other\" の entry にした。成分量と製剤量（本剤0.25g など）が併記されているため成分量を使った。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回5mgから開始し、1週間に5mgずつ増量し"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。",
+        "各有効成分に対するドライシロップとしての用量は次のとおりである。 | 有効成分 | ドライシロップ | | 5mg | 0.25g | | 10mg | 0.5g | | 15mg | 0.75g | | 20mg | 1.0g |",
+        "1日1回5mg（本剤0.25g）からの漸増投与は、副作用の発現を抑える目的であるので、維持量まで増量すること。",
+        "医療従事者、家族等の管理の下で投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "維持量として1日1回20mgを経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。",
+        "各有効成分に対するドライシロップとしての用量は次のとおりである。 | 有効成分 | ドライシロップ | | 5mg | 0.25g | | 10mg | 0.5g | | 15mg | 0.75g | | 20mg | 1.0g |",
+        "1日1回5mg（本剤0.25g）からの漸増投与は、副作用の発現を抑える目的であるので、維持量まで増量すること。",
+        "医療従事者、家族等の管理の下で投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制",
+        "original_text": "中等度及び高度アルツハイマー型認知症における認知症症状の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "維持量は1日1回10mg（本剤0.5g）とすること"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "高度の腎機能障害（クレアチニンクリアランス値：30mL/min未満）のある患者",
+          "text": "高度の腎機能障害（クレアチニンクリアランス値：30mL/min未満）のある患者には、患者の状態を観察しながら慎重に投与し、維持量は1日1回10mg（本剤0.5g）とすること。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはメマンチン塩酸塩として1日1回5mgから開始し、1週間に5mgずつ増量し、維持量として1日1回20mgを経口投与する。",
+        "高度の腎機能障害（クレアチニンクリアランス値：30mL/min未満）のある患者には、患者の状態を観察しながら慎重に投与し、維持量は1日1回10mg（本剤0.5g）とすること。",
+        "各有効成分に対するドライシロップとしての用量は次のとおりである。 | 有効成分 | ドライシロップ | | 5mg | 0.25g | | 10mg | 0.5g | | 15mg | 0.75g | | 20mg | 1.0g |",
+        "医療従事者、家族等の管理の下で投与すること。"
+      ]
+    }
   ]
 }

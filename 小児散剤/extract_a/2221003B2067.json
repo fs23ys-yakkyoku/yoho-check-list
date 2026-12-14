@@ -36,6 +36,60 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "用法及び用量に関連する注意の製剤量の表（1回0.25〜0.5g）は成人の1回量の製剤量で、小児の量ではない。"
+    "用法及び用量に関連する注意の製剤量の表（1回0.25〜0.5g）は成人の1回量の製剤量で、小児の量ではない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：2つの効能（咳嗽、蕁麻疹・湿疹）で用法及び用量が共通のため、1つの entry にまとめた。用法及び用量に関連する注意の1回あたりの製剤量の表（散10%：0.25〜0.5g）は source_quotes に残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽（気管支喘息、感冒、急性気管支炎、慢性気管支炎、肺結核、上気道炎（咽喉頭炎、鼻カタル））、蕁麻疹、湿疹",
+        "original_text": "下記疾患に伴う咳嗽 気管支喘息、感冒、急性気管支炎、慢性気管支炎、肺結核、上気道炎（咽喉頭炎、鼻カタル） ／ 蕁麻疹、湿疹"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 25,
+        "max": 50,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "dl-メチルエフェドリン塩酸塩として、通常成人1回25〜50mgを1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。重要な基本的注意：小児に投与する場合には、使用法を正しく指導し、経過の観察を十分に行うこと。",
+      "source_quotes": [
+        "dl-メチルエフェドリン塩酸塩として、通常成人1回25〜50mgを1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "| 散10% | 0.25〜0.5g |"
+      ]
+    }
   ]
 }

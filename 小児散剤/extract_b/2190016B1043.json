@@ -1,0 +1,101 @@
+{
+  "yj_code": "2190016B1043",
+  "product_name": "ポリスチレンスルホン酸Ca散96.7％分包5.17g〈ハチ〉",
+  "ingredient": "ポリスチレンスルホン酸カルシウム",
+  "strength": {
+    "value": 967.1179883945841,
+    "unit": "mg_per_g",
+    "source_text": "1包（5.17g）中 ／ 日局ポリスチレンスルホン酸カルシウム5g"
+  },
+  "strength_basis": "ポリスチレンスルホン酸カルシウムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全に伴う高カリウム血症",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日15.51～31.02g（ポリスチレンスルホン酸カルシウムとして15～30g）を2～3回にわけ、その1回量を水30～50mLを用いて経口投与する。 なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急性及び慢性腎不全に伴う高カリウム血症",
+        "original_text": "急性及び慢性腎不全に伴う高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15000,
+        "max": 30000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回にわけ、その1回量を水30～50mLを用いて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日15.51～31.02g（ポリスチレンスルホン酸カルシウムとして15～30g）を2～3回にわけ、その1回量を水30～50mLを用いて経口投与する。 なお、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日15.51～31.02g（ポリスチレンスルホン酸カルシウムとして15～30g）を2～3回にわけ、その1回量を水30～50mLを用いて経口投与する。 なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ポリスチレンスルホン酸Ｃａ散９６．７％分包５．１７ｇ〈ハチ〉/480199_2190016B1043_1_02.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ。小児等の項はXMLにない）。",
+    "含量は組成の「1包（5.17g）中 ポリスチレンスルホン酸カルシウム5g」から計算した（5000mg ÷ 5.17g ＝ 967.117…mg/g。丸めなし）。",
+    "用法及び用量は製剤量（g）と成分量（ポリスチレンスルホン酸カルシウムとして15～30g）が併記されているため、成分量を mg に直して書いた（15000～30000mg）。"
+  ]
+}

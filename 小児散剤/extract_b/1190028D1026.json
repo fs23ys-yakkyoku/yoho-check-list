@@ -1,0 +1,76 @@
+{
+  "yj_code": "1190028D1026",
+  "product_name": "メラトベル顆粒小児用0.2%",
+  "ingredient": "メラトニン",
+  "strength": {
+    "value": 2,
+    "unit": "mg_per_g",
+    "source_text": "1g中メラトニン 2mg"
+  },
+  "strength_basis": "メラトニンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "小児期の神経発達症に伴う入眠困難の改善",
+        "original_text": "小児期の神経発達症に伴う入眠困難の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1,
+        "max": 1,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回就寝前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": 4,
+        "per_day_mg": 4,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日1回4mgを超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児にはメラトニンとして1日1回1mgを就寝前に経口投与する。なお、症状により適宜増減するが、1日1回4mgを超えないこと。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "低出生体重児、新生児、乳児又は6歳未満の幼児を対象とした有効性及び安全性を評価する臨床試験は実施していない。増量は睡眠状況を観察しながら1週間以上の間隔を空ける。就寝の直前に服用。食事と同時又は食直後の服用は避ける。",
+      "source_quotes": [
+        "通常、小児にはメラトニンとして1日1回1mgを就寝前に経口投与する。なお、症状により適宜増減するが、1日1回4mgを超えないこと。",
+        "本剤は、就寝の直前に服用させること。また、服用して就寝した後、睡眠途中において一時的に起床して作業等をする可能性があるときには服用させないこと。",
+        "増量にあたっては患者ごとに睡眠状況を観察しながら行い、1週間以上の間隔を空けること。",
+        "最高血中濃度が低下するおそれがあるため、本剤は食事と同時又は食直後の服用は避けること。",
+        "低出生体重児、新生児、乳児又は6歳未満の幼児を対象とした有効性及び安全性を評価する臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/メラトベル顆粒小児用０．２％/620095_1190028D1026_1_09.xml",
+    "revision": "2026-09"
+  },
+  "unclear": [
+    "対象は「小児」（数値の境界の記載なし）。年齢で自動判定しない。",
+    "「1日1回4mgを超えないこと」は1日1回投与のため、1回量の上限・1日量の上限とも 4mg とした。",
+    "「6歳未満の幼児」等は臨床試験を実施していないとの記載で、投与しない条件ではないため contraindications_peds には入れず peds_notes に書いた。",
+    "XMLには錠小児用1mg・2mgも含まれる。対象の顆粒0.2%の組成を使った。"
+  ]
+}

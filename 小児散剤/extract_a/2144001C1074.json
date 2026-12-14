@@ -35,6 +35,58 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠12.5mg・錠25mg・細粒5%が入っている。含量は CompositionForBrand（BRD_Drug3＝カプトリル細粒5%／2144001C1074）の「細粒1g中 カプトプリル（日局）50.0mg」を使った。"
+    "1つのXMLに錠12.5mg・錠25mg・細粒5%が入っている。含量は CompositionForBrand（BRD_Drug3＝カプトリル細粒5%／2144001C1074）の「細粒1g中 カプトプリル（日局）50.0mg」を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。「重症例においても1日最大投与量は150mgまでとする」は、重症例でも超えない1日の最大量（条件つきで量を増やせる書き方ではない）と読んで max_dose.per_day_mg 150 に入れた。用法及び用量に「○○として」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "本態性高血圧症、腎性高血圧症、腎血管性高血圧症、悪性高血圧",
+        "original_text": "本態性高血圧症 ／ 腎性高血圧症 ／ 腎血管性高血圧症 ／ 悪性高血圧"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 37.5,
+        "max": 75,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 150,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、重症例においても1日最大投与量は150mgまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1日37.5～75mgを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1日37.5～75mgを3回に分割経口投与する。年齢、症状により適宜増減する。 ／ なお、重症例においても1日最大投与量は150mgまでとする。"
+      ]
+    }
   ]
 }

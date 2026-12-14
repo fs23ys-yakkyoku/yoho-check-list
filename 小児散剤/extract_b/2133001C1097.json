@@ -1,0 +1,102 @@
+{
+  "yj_code": "2133001C1097",
+  "product_name": "アルダクトンA細粒10%",
+  "ingredient": "スピロノラクトン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局　スピロノラクトン ／ （100mg）"
+  },
+  "strength_basis": "スピロノラクトンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "高血圧症（本態性、腎性等）、心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫、原発性アルドステロン症の診断および症状の改善",
+        "original_text": "高血圧症（本態性、腎性等） 心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫 原発性アルドステロン症の診断および症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。乳児は電解質バランスがくずれやすい。",
+      "source_quotes": [
+        "スピロノラクトンとして、通常成人1日50～100mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。 ／ ただし、「原発性アルドステロン症の診断および症状の改善」のほかは他剤と併用することが多い。",
+        "小児等を対象とした臨床試験は実施していない。乳児は電解質バランスがくずれやすい。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高血圧症（本態性、腎性等）、心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫、原発性アルドステロン症の診断および症状の改善",
+        "original_text": "高血圧症（本態性、腎性等） 心性浮腫（うっ血性心不全）、腎性浮腫、肝性浮腫、特発性浮腫、悪性腫瘍に伴う浮腫および腹水、栄養失調性浮腫 原発性アルドステロン症の診断および症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 50,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "スピロノラクトンとして、通常成人1日50～100mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。乳児は電解質バランスがくずれやすい。",
+      "source_quotes": [
+        "スピロノラクトンとして、通常成人1日50～100mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。 ／ ただし、「原発性アルドステロン症の診断および症状の改善」のほかは他剤と併用することが多い。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/アルダクトンＡ錠２５ｍｇ/672212_2133001C1097_3_05.xml",
+    "revision": "2025-03"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "成人量の分割回数は「分割経口投与」とだけ書かれ、回数の数値がないため divisions の min/max は null。",
+    "XMLにはアルダクトンA錠25mg・錠50mgも含まれる。対象の細粒10%の記載のみ使用。"
+  ]
+}

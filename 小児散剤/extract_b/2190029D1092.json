@@ -1,0 +1,112 @@
+{
+  "yj_code": "2190029D1092",
+  "product_name": "炭酸ランタン顆粒分包250mg「ニプロ」",
+  "ingredient": "炭酸ランタン水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中 ／ 炭酸ランタン水和物 541.7mg ランタンとして 250mg"
+  },
+  "strength_basis": "ランタンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性腎臓病患者における高リン血症の改善、FGFR阻害剤投与に伴う高リン血症の改善",
+        "original_text": "〇慢性腎臓病患者における高リン血症の改善\n〇FGFR阻害剤投与に伴う高リン血症の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "投与しないことが望ましい。"
+      ],
+      "adjust": null,
+      "peds_notes": "投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。",
+        "投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎臓病患者における高リン血症の改善、FGFR阻害剤投与に伴う高リン血症の改善",
+        "original_text": "〇慢性腎臓病患者における高リン血症の改善\n〇FGFR阻害剤投与に伴う高リン血症の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 750,
+        "max": 750,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回に分割して食直後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 2250,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日2,250mgとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。"
+        }
+      ],
+      "contraindications_peds": [
+        "投与しないことが望ましい。"
+      ],
+      "adjust": "症状、血清リン濃度の程度により適宜増減",
+      "peds_notes": "投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。",
+        "本剤投与開始時又は用量変更時には、1週間後を目安に血清リン濃度の確認を行うことが望ましい。",
+        "増量を行う場合は増量幅をランタンとして1日あたりの用量で750mgまでとし、1週間以上の間隔をあけて行うこと。",
+        "2週間で効果が認められない場合には、他の適切な治療法に切り替えること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/炭酸ランタン顆粒分包２５０ｍｇ「ニプロ」/530100_2190029D1092_1_07.xml",
+    "revision": "2026-01"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項の「投与しないことが望ましい。」を投与しない条件（contraindications_peds）に入れた。",
+    "含量：組成は1包あたり（1包中 ／ 炭酸ランタン水和物 541.7mg ランタンとして 250mg）で、1包の重さが書かれていないため1gあたりの量を計算できず null にした。",
+    "用量は「ランタンとして」のため、含量もランタンとしての量を基準にした（炭酸ランタン水和物としての量は source_text に残した）。",
+    "段階の名前は原文に「初回」「維持」の語がないため、原文の言葉「開始用量」を dose_stage に書いた。以後は適宜増減（最高用量1日2,250mg）で、維持の量は書かれていない。",
+    "効能が2つあるが、用法及び用量に効能の区別がないため、成人量（参考）は効能をまとめて1つにした。",
+    "XMLには炭酸ランタン顆粒分包500mg「ニプロ」も含まれる。対象商品の組成のみ使用。"
+  ]
+}

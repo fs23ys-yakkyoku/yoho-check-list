@@ -34,6 +34,58 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。成分量（ドカルパミンとして2250mg）と製剤量（本剤3g）が併記されているため成分量を使った。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合",
+        "original_text": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2250,
+        "max": 2250,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドカルパミンとして1日量2250mg（本剤3g）を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはドカルパミンとして1日量2250mg（本剤3g）を3回に分けて経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

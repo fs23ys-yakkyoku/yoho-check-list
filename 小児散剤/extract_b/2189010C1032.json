@@ -1,0 +1,103 @@
+{
+  "yj_code": "2189010C1032",
+  "product_name": "メバロチン細粒0.5%",
+  "ingredient": "プラバスタチンナトリウム",
+  "strength": {
+    "value": 5,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ プラバスタチンナトリウム（日局） 5mg"
+  },
+  "strength_basis": "プラバスタチンナトリウムとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "高脂血症、家族性高コレステロール血症",
+        "original_text": "高脂血症\n家族性高コレステロール血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプラバスタチンナトリウムとして、1日10mgを1回または2回に分け経口投与する。 ／ なお、年齢・症状により適宜増減するが、重症の場合は1日20mgまで増量できる。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高脂血症、家族性高コレステロール血症",
+        "original_text": "高脂血症\n家族性高コレステロール血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1日10mgを1回または2回に分け経口投与する（1日1回投与の場合、夕食後投与とすることが望ましい）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "重症の場合は1日20mgまで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはプラバスタチンナトリウムとして、1日10mgを1回または2回に分け経口投与する。 ／ なお、年齢・症状により適宜増減するが、重症の場合は1日20mgまで増量できる。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプラバスタチンナトリウムとして、1日10mgを1回または2回に分け経口投与する。 ／ なお、年齢・症状により適宜増減するが、重症の場合は1日20mgまで増量できる。",
+        "メバロン酸の生合成は夜間に亢進することが報告されているので、適用にあたっては、1日1回投与の場合、夕食後投与とすることが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/メバロチン細粒１％/430574_2189010C1032_2_15.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ。小児等の項は「小児等を対象とした臨床試験は実施していない」）。",
+    "「重症の場合は1日20mgまで増量できる」は条件つきの量のため、per_day_mg に入れず max_dose の text に残した。",
+    "XMLにはメバロチン錠5・錠10と細粒0.5%・細粒1%が含まれる。対象の細粒の組成（1g中5mg）のみ使用。"
+  ]
+}

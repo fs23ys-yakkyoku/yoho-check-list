@@ -1,0 +1,109 @@
+{
+  "yj_code": "2190029D2048",
+  "product_name": "炭酸ランタン顆粒分包500mg「ケミファ」",
+  "ingredient": "炭酸ランタン水和物",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中 ／ 炭酸ランタン水和物 1083.4mg ／ ランタンとして 500mg"
+  },
+  "strength_basis": "ランタンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性腎臓病患者における高リン血症の改善",
+        "original_text": "慢性腎臓病患者における高リン血症の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "投与しないことが望ましい。（小児等の項）"
+      ],
+      "adjust": null,
+      "peds_notes": "小児等には投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。",
+        "投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性腎臓病患者における高リン血症の改善",
+        "original_text": "慢性腎臓病患者における高リン血症の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 750,
+        "max": 750,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回に分割して食直後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 2250,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日2,250mgとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。"
+        }
+      ],
+      "contraindications_peds": [
+        "投与しないことが望ましい。（小児等の項）"
+      ],
+      "adjust": "症状、血清リン濃度の程度により適宜増減",
+      "peds_notes": "小児等には投与しないことが望ましい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはランタンとして1日750mgを開始用量とし、1日3回に分割して食直後に経口投与する。以後、症状、血清リン濃度の程度により適宜増減するが、最高用量は1日2,250mgとする。",
+        "本剤投与開始時又は用量変更時には、1週間後を目安に血清リン濃度の確認を行うことが望ましい。 ／ 増量を行う場合は増量幅をランタンとして1日あたりの用量で750mgまでとし、1週間以上の間隔をあけて行うこと。 ／ 2週間で効果が認められない場合には、他の適切な治療法に切り替えること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/炭酸ランタン顆粒分包５００ｍｇ「ケミファ」/530213_2190029D1041_1_05.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。",
+    "小児等の項の「投与しないことが望ましい。」は、CLAUDE.md 第12章のユーザー確認により contraindications_peds に入れた。",
+    "成人量は「1日750mgを開始用量」とあるので dose_stage を原文の語「開始用量」とした（原文に「初回」「維持」の語はない）。開始後の維持の量の数値は書かれていない（増量幅は1日750mgまで、最高用量1日2,250mg）。",
+    "含量は1包あたりで書かれ、1包の重さが書かれていないため、1gあたりの量を計算できず value を null にした。",
+    "XMLには炭酸ランタン顆粒分包250mg「ケミファ」も含まれる。対象の500mg分包の組成を使用。"
+  ]
+}

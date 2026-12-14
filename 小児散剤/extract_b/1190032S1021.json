@@ -1,0 +1,102 @@
+{
+  "yj_code": "1190032S1021",
+  "product_name": "ラジカット内用懸濁液2.1%",
+  "ingredient": "エダラボン",
+  "strength": {
+    "value": 21,
+    "unit": "mg_per_mL",
+    "source_text": "含量（1mL中） ／ 日局 エダラボン 21mg"
+  },
+  "strength_basis": "エダラボンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "筋萎縮性側索硬化症（ALS）における機能障害の進行抑制",
+        "original_text": "筋萎縮性側索硬化症（ALS）における機能障害の進行抑制"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回5mL（エダラボンとして105mg）を空腹時に1日1回経口投与する。 ／ 通常、本剤投与期と休薬期を組み合わせた28日間を1クールとし、これを繰り返す。第1クールは14日間連日投与する投与期の後14日間休薬し、第2クール以降は14日間のうち10日間投与する投与期の後14日間休薬する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "筋萎縮性側索硬化症（ALS）における機能障害の進行抑制",
+        "original_text": "筋萎縮性側索硬化症（ALS）における機能障害の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 105,
+        "max": 105,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "空腹時に1日1回。28日間を1クールとし、第1クールは14日間連日投与する投与期の後14日間休薬し、第2クール以降は14日間のうち10日間投与する投与期の後14日間休薬する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人に1回5mL（エダラボンとして105mg）を空腹時に1日1回経口投与する。 ／ 通常、本剤投与期と休薬期を組み合わせた28日間を1クールとし、これを繰り返す。第1クールは14日間連日投与する投与期の後14日間休薬し、第2クール以降は14日間のうち10日間投与する投与期の後14日間休薬する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人に1回5mL（エダラボンとして105mg）を空腹時に1日1回経口投与する。 ／ 通常、本剤投与期と休薬期を組み合わせた28日間を1クールとし、これを繰り返す。第1クールは14日間連日投与する投与期の後14日間休薬し、第2クール以降は14日間のうち10日間投与する投与期の後14日間休薬する。",
+        "本剤は食事の影響により血漿中濃度が低下するため、起床時等の8時間絶食後に本剤を服用することとし、服用後少なくとも1時間は水以外の飲食は避けること。 ／ 8時間絶食ができない場合、低脂肪食では摂取後4時間以上、軽食では摂取後2時間以上あけて、本剤を服用することが可能である。ただし、高脂肪食では摂取後8時間以上あけて本剤を服用すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ラジカット内用懸濁液２．１％/340018_1190032S1021_2_01.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人に」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量は製剤量（5mL）と成分量（105mg）の併記のため成分量で書いた。投与期・休薬期（28日間1クール）は divisions.text に残した。"
+  ]
+}

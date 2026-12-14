@@ -1,0 +1,101 @@
+{
+  "yj_code": "2119007D1031",
+  "product_name": "タナドーパ顆粒75%",
+  "ingredient": "ドカルパミン",
+  "strength": {
+    "value": 750,
+    "unit": "mg_per_g",
+    "source_text": "ドカルパミン 750mg（1g中）"
+  },
+  "strength_basis": "ドカルパミンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合",
+        "original_text": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはドカルパミンとして1日量2250mg（本剤3g）を3回に分けて経口投与する。なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合",
+        "original_text": "ドパミン塩酸塩注射液、ドブタミン塩酸塩注射液等の少量静脈内持続点滴療法（5μg/kg/min未満）からの離脱が困難な循環不全で、少量静脈内持続点滴療法から経口剤への早期離脱を必要とする場合"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2250,
+        "max": 2250,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはドカルパミンとして1日量2250mg（本剤3g）を3回に分けて経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはドカルパミンとして1日量2250mg（本剤3g）を3回に分けて経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/タナドーパ顆粒７５％/400315_2119007D1031_1_08.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。",
+    "成人量（参考）は成分量2250mgで書いた（原文に「本剤3g」の併記あり）。"
+  ]
+}

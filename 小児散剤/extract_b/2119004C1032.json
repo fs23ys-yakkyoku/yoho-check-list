@@ -1,0 +1,102 @@
+{
+  "yj_code": "2119004C1032",
+  "product_name": "カルグート細粒5%",
+  "ingredient": "デノパミン",
+  "strength": {
+    "value": 50,
+    "unit": "mg_per_g",
+    "source_text": "デノパミン 1g中　50mg"
+  },
+  "strength_basis": "デノパミンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "慢性心不全",
+        "original_text": "慢性心不全"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "少量より開始するなど慎重に投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "デノパミンとして通常成人1日量15～30mgを3回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。 ／ ただし、多くの場合、他剤（ジギタリス、利尿剤、血管拡張剤等）と併用する。",
+        "少量より開始するなど慎重に投与すること。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "慢性心不全",
+        "original_text": "慢性心不全"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15,
+        "max": 30,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "デノパミンとして通常成人1日量15～30mgを3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "少量より開始するなど慎重に投与すること。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "デノパミンとして通常成人1日量15～30mgを3回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。 ／ ただし、多くの場合、他剤（ジギタリス、利尿剤、血管拡張剤等）と併用する。",
+        "| カルグート細粒5% | 0.3～0.6g |"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カルグート細粒５％/400315_2119004C1032_1_08.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「少量より開始するなど慎重に投与すること。小児等を対象とした臨床試験は実施していない。」で、量は書かれていない。",
+    "XMLにはカルグート錠5・錠10も含まれる。対象の細粒5%の記載のみ使用。用法及び用量に関連する注意の製剤量の表（細粒5% 0.3～0.6g）は成人1日量の換算表。"
+  ]
+}

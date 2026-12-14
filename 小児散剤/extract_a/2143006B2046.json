@@ -36,6 +36,158 @@
     "この商品にはXMLがないため、ユーザーが送った添付文書PDF（430574_2143006B2046_2_05.pdf）だけを根拠にした。XMLではない。PDFの文字は pdftotext で読んだ。PDFは旧い記載様式で、項目名が新様式と違う（【用法・用量】など）。組成・用法及び用量はページの画像でも確かめた。",
     "このPDFはアポプロン錠0.25mgと本剤の共通の添付文書。組成は散0.1%の行を使った。",
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。原文の量は source_quotes に残した。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。根拠はXMLではなく添付文書PDF（430574_2143006B2046_2_05.pdf、2009年6月改訂 第7版）を pdftotext で読んだもの。PDFは2段組みで、用法・用量の行に隣の段の文字が混ざって出るため、本文の順を読み分けて書いた（source_quotes は既存の entries と同じ読み）。",
+    "adult_reference：用法・用量は「降圧の目的には」「鎮静の目的には」で書かれ、効能名との対応は原文に書かれていない。降圧の目的を高血圧症・悪性高血圧、鎮静の目的を統合失調症に当てて indication.name に書いた（original_text は効能の原文）。この対応は確認が必要。",
+    "adult_reference：成分量（レセルピンとして mg）と製剤量（錠・散の量）が併記されているため成分量を使った。降圧は「維持量として」の量を dose_stage「維持量」の entry にし、その前の量（1日0.2～0.5mg）は原文に段階の語がないため dose_stage null にした。鎮静は「より始め」のため dose_stage を原文の語「始め」にした（その後の量は書かれていない）。維持量・鎮静の分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高血圧症（本態性）、高血圧症（腎性等）、悪性高血圧（他の降圧剤と併用する）",
+        "original_text": "○高血圧症（本態性）、高血圧症（腎性等） ／ ○悪性高血圧（他の降圧剤と併用する） ／ ○フェノチアジン系薬物の使用困難な統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.2,
+        "max": 0.5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "降圧の目的には、レセルピンとして、通常成人1日0.2～0.5mg（錠：1～2錠、散：200～500mg）を1～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等への投与」の項はPDFにない。妊婦、産婦、授乳婦等への投与：授乳中の婦人には本剤投与中は授乳を避けさせること（ヒト母乳中に移行し、新生児に気道内分泌物増加、鼻充血、チアノーゼ、食欲不振等があらわれるおそれがある）。",
+      "source_quotes": [
+        "○降圧の目的には、レセルピンとして、通常成人1日0.2～0.5mg（錠：1～2錠、散：200～500mg）を1～3回に分割経口投与する。血圧が下降し、安定化した場合は維持量として1日0.1～0.25mg（錠：1/2～1錠、散：100～250mg）を経口投与する。 ／ ○鎮静の目的には、レセルピンとして、通常成人1日0.2～2mg（錠：1～8錠、散：0.2～2g）より始め、患者の反応を観察しつつ増減する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "高血圧症（本態性）、高血圧症（腎性等）、悪性高血圧（他の降圧剤と併用する）",
+        "original_text": "○高血圧症（本態性）、高血圧症（腎性等） ／ ○悪性高血圧（他の降圧剤と併用する） ／ ○フェノチアジン系薬物の使用困難な統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.1,
+        "max": 0.25,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "血圧が下降し、安定化した場合は維持量として…経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "血圧が下降し、安定化した場合は維持量として1日0.1～0.25mg（錠：1/2～1錠、散：100～250mg）を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等への投与」の項はPDFにない。妊婦、産婦、授乳婦等への投与：授乳中の婦人には本剤投与中は授乳を避けさせること（ヒト母乳中に移行し、新生児に気道内分泌物増加、鼻充血、チアノーゼ、食欲不振等があらわれるおそれがある）。",
+      "source_quotes": [
+        "○降圧の目的には、レセルピンとして、通常成人1日0.2～0.5mg（錠：1～2錠、散：200～500mg）を1～3回に分割経口投与する。血圧が下降し、安定化した場合は維持量として1日0.1～0.25mg（錠：1/2～1錠、散：100～250mg）を経口投与する。 ／ ○鎮静の目的には、レセルピンとして、通常成人1日0.2～2mg（錠：1～8錠、散：0.2～2g）より始め、患者の反応を観察しつつ増減する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "フェノチアジン系薬物の使用困難な統合失調症",
+        "original_text": "○高血圧症（本態性）、高血圧症（腎性等） ／ ○悪性高血圧（他の降圧剤と併用する） ／ ○フェノチアジン系薬物の使用困難な統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "始め",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "より始め、患者の反応を観察しつつ増減する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "鎮静の目的には、レセルピンとして、通常成人1日0.2～2mg（錠：1～8錠、散：0.2～2g）より始め、患者の反応を観察しつつ増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の反応を観察しつつ増減する。年齢、症状により適宜増減する",
+      "peds_notes": "「小児等への投与」の項はPDFにない。妊婦、産婦、授乳婦等への投与：授乳中の婦人には本剤投与中は授乳を避けさせること（ヒト母乳中に移行し、新生児に気道内分泌物増加、鼻充血、チアノーゼ、食欲不振等があらわれるおそれがある）。",
+      "source_quotes": [
+        "○降圧の目的には、レセルピンとして、通常成人1日0.2～0.5mg（錠：1～2錠、散：200～500mg）を1～3回に分割経口投与する。血圧が下降し、安定化した場合は維持量として1日0.1～0.25mg（錠：1/2～1錠、散：100～250mg）を経口投与する。 ／ ○鎮静の目的には、レセルピンとして、通常成人1日0.2～2mg（錠：1～8錠、散：0.2～2g）より始め、患者の反応を観察しつつ増減する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

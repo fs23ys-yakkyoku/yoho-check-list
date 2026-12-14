@@ -1,0 +1,102 @@
+{
+  "yj_code": "2149019B1059",
+  "product_name": "ペルジピン散10%",
+  "ingredient": "ニカルジピン塩酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局 ニカルジピン塩酸塩 100mg"
+  },
+  "strength_basis": "ニカルジピン塩酸塩として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "本態性高血圧症",
+        "original_text": "本態性高血圧症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人には1回ニカルジピン塩酸塩として10～20mgを1日3回経口投与する。",
+        "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "本態性高血圧症",
+        "original_text": "本態性高血圧症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人には1回ニカルジピン塩酸塩として10～20mgを1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人には1回ニカルジピン塩酸塩として10～20mgを1日3回経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ペルジピン錠１０ｍｇ/171911_2149019B1059_2_04.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人には」のみ）。",
+    "用法及び用量に「適宜増減」の記載はないため adjust は null。",
+    "XMLにはペルジピン錠10mg・錠20mgも含まれる。対象の散10%の記載のみ使用。"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "yj_code": "2190046B1028",
+  "product_name": "ビルタサ懸濁用散分包8.4g",
+  "ingredient": "パチロマーソルビテクスカルシウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中、パチロマーソルビテクスカルシウムをパチロマーとして 8.4g含有する"
+  },
+  "strength_basis": "パチロマーとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "高カリウム血症",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、パチロマーとして8.4gを開始用量とし、水で懸濁して、1日1回経口投与する。以後、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回25.2gとする。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "高カリウム血症",
+        "original_text": "高カリウム血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 8400,
+        "max": 8400,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "水で懸濁して、1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": 25200,
+        "per_day_mg": 25200,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日1回25.2gとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、パチロマーとして8.4gを開始用量とし、水で懸濁して、1日1回経口投与する。以後、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回25.2gとする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "血清カリウム値や患者の状態に応じて適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、パチロマーとして8.4gを開始用量とし、水で懸濁して、1日1回経口投与する。以後、血清カリウム値や患者の状態に応じて適宜増減するが、最高用量は1日1回25.2gとする。",
+        "本剤投与開始時及び投与量調整時は、1週間後を目安に血清カリウム値を測定すること。以後は、患者の状態等に応じて、定期的に血清カリウム値を測定すること。なお、血液透析患者では透析前の血清カリウム値を測定すること。 ／ 増量する場合は8.4gずつとし、増量間隔は1週間以上空けること。 ／ 血清カリウム値が3.5mmol/L未満に低下した場合、本剤の減量又は中止を考慮すること。血清カリウム値が3.0mmol/L未満に低下した場合、本剤を中止すること。血清カリウム値に応じて、カリウム補充の必要性を検討すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビルタサ懸濁用散分包８．４ｇ/380077_2190046B1028_1_03.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。",
+    "含量は1包あたり（パチロマーとして8.4g）で書かれ、1包の重さが書かれていないため value を null にした。",
+    "成人量は「パチロマーとして8.4gを開始用量」なので dose_stage を原文の語「開始用量」とし、g を mg（8400mg）にした。最高用量「1日1回25.2g」は1回・1日とも25200mgとした。"
+  ]
+}

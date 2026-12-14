@@ -35,6 +35,58 @@
   "unclear": [
     "含量の value は、組成「100g中 日局ロートエキス10g」から 10,000mg÷100g で計算した値（1gあたり100mg）。原文に1gあたりの記載はなく、ユーザーの指示（2026-12-13）でこの組成の記載から計算した。",
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。量はロートエキスとしての量（成分量として扱った。strength と同じ基準）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患における分泌・運動亢進並びに疼痛：胃酸過多、胃炎、胃・十二指腸潰瘍、痙攣性便秘",
+        "original_text": "下記疾患における分泌・運動亢進並びに疼痛 ／ 胃酸過多、胃炎、胃・十二指腸潰瘍、痙攣性便秘"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 90,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ロートエキスとして、通常成人1日20～90mgを2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ロートエキスとして、通常成人1日20～90mgを2～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

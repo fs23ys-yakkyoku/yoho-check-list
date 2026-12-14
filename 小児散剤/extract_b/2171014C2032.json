@@ -1,0 +1,151 @@
+{
+  "yj_code": "2171014C2032",
+  "product_name": "セパミット−R細粒2％",
+  "ingredient": "ニフェジピン",
+  "strength": {
+    "value": 20.0,
+    "unit": "mg_per_g",
+    "source_text": "有効成分 ／ （1g中） 日局　ニフェジピン　20.0mg"
+  },
+  "strength_basis": "ニフェジピンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "本態性高血圧症、狭心症",
+        "original_text": "本態性高血圧症\n狭心症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈本態性高血圧症〉 通常、成人にはニフェジピンとして1回10～20mgを1日2回食後経口投与する。なお、症状により適宜増減する。",
+        "〈狭心症〉 通常、成人にはニフェジピンとして1回20mgを1日2回食後経口投与する。なお、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "本態性高血圧症",
+        "original_text": "本態性高血圧症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "〈本態性高血圧症〉 通常、成人にはニフェジピンとして1回10～20mgを1日2回食後経口投与する。なお、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈本態性高血圧症〉 通常、成人にはニフェジピンとして1回10～20mgを1日2回食後経口投与する。なお、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "狭心症",
+        "original_text": "狭心症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 20,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日2回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "〈狭心症〉 通常、成人にはニフェジピンとして1回20mgを1日2回食後経口投与する。なお、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈狭心症〉 通常、成人にはニフェジピンとして1回20mgを1日2回食後経口投与する。なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セパミット-Ｒ細粒２％/580591_2171014C2032_3_08.xml",
+    "revision": "2026-01"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ。小児等の項は「小児等を対象とした臨床試験は実施していない」）。",
+    "高齢者の項の「低用量から投与を開始するなど」は用法及び用量の量ではないため、成人量（参考）の entry にしていない。"
+  ]
+}

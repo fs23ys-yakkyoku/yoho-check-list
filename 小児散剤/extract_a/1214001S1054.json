@@ -35,6 +35,58 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "小児等の「幼児（特に3歳以下）には、低用量から投与を開始する」は注意の記載で、量の記載はない。",
-    "用法及び用量の「年齢、麻酔領域、部位、組織、体質により適宜増減する」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、麻酔領域、部位、組織、体質により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児等の項の「幼児（特に3歳以下）には、低用量から投与を開始する等…」は量の数値がないため peds_notes にだけ書いた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "表面麻酔",
+        "original_text": "表面麻酔"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 100,
+        "max": 300,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1日1～3回経口的に投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "リドカイン塩酸塩として、通常成人では1回100～300mgを1日1～3回経口的に投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、麻酔領域、部位、組織、体質により適宜増減する",
+      "peds_notes": "小児等：幼児（特に3歳以下）には、低用量から投与を開始する等、患者の状態を観察しながら慎重に投与すること。麻酔効果の把握が困難なため高用量又は頻回投与されやすく、中毒を起こすことがある。重要な基本的注意：前投薬や術中に投与した鎮静薬、鎮痛薬等による呼吸抑制が発現することがあるので、少量より投与し、必要に応じて追加投与することが望ましい。高齢者、小児、全身状態が不良な患者等では特に注意すること。",
+      "source_quotes": [
+        "リドカイン塩酸塩として、通常成人では1回100～300mgを1日1～3回経口的に投与する。 ／ なお、年齢、麻酔領域、部位、組織、体質により適宜増減する。"
+      ]
+    }
   ]
 }

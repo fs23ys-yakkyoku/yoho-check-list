@@ -37,6 +37,380 @@
   "unclear": [
     "小児の量の記載がない（どの効能も用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに複数の商品（OD錠7.5mg・OD錠15mg・OD錠30mg・顆粒1%（顆粒1%の id は BRD_Drug3））が入っている。含量は CompositionForBrand の ref（BRD_Drug3）が対象商品の DetailBrandName と一致する組成を使った。"
+    "1つのXMLに複数の商品（OD錠7.5mg・OD錠15mg・OD錠30mg・顆粒1%（顆粒1%の id は BRD_Drug3））が入っている。含量は CompositionForBrand の ref（BRD_Drug3）が対象商品の DetailBrandName と一致する組成を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。顆粒1%に効能がある効能（効能又は効果の参考表の顆粒1%の列）ごとに書いた。",
+    "adult_reference：用法及び用量に関連する注意の「半量（7.5mg）／半量（3.75mg）から開始することが望ましい」は量が書かれているため、効能ごとに条件 kind:\"other\"（原文の患者の書き方のまま。心不全の「高齢者」も同じ条件の中に含めた）、dose_stage「開始」（原文の語）の entry にした。回数はその文になく、用法及び用量の1日1回を divisions に書いた（divisions.text に明記）。",
+    "adult_reference：常染色体優性多発性のう胞腎は、用法及び用量の参考表の語から1日60mgを dose_stage「開始用量」、増量の2段階を原文の語で dose_stage「1日90mg」「1日120mg」とした（原文に「初回」「維持」の語がない）。1日量で書き、朝・夕方の量は divisions.text に原文で残した（朝と夕方で量が違う）。「最高用量は1日120mgまで」を max_dose.per_day_mg 120 に入れた。CYP3A4阻害剤併用時の用量調節の表（通常用量の1/2量・1/4量）は併用薬による調節のため entry にせず source_quotes に要約を残した。",
+    "adult_reference：このXMLの顆粒1%の効能は心不全・肝硬変・常染色体優性多発性のう胞腎の3つ（SIADHはない）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ループ利尿薬等の他の利尿薬で効果不十分な心不全における体液貯留",
+        "original_text": "ループ利尿薬等の他の利尿薬で効果不十分な心不全における体液貯留"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15,
+        "max": 15,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして15mgを1日1回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈心不全における体液貯留〉通常、成人にはトルバプタンとして15mgを1日1回経口投与する。",
+        "〈心不全における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者、高齢者、血清ナトリウム濃度が正常域内で高値の患者に投与する場合は、半量（7.5mg）から開始することが望ましい。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ループ利尿薬等の他の利尿薬で効果不十分な心不全における体液貯留",
+        "original_text": "ループ利尿薬等の他の利尿薬で効果不十分な心不全における体液貯留"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 7.5,
+        "max": 7.5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "半量（7.5mg）から開始することが望ましい（回数は用法及び用量の1日1回）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして15mgを1日1回経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者、高齢者、血清ナトリウム濃度が正常域内で高値の患者",
+          "text": "〈心不全における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者、高齢者、血清ナトリウム濃度が正常域内で高値の患者に投与する場合は、半量（7.5mg）から開始することが望ましい。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈心不全における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者、高齢者、血清ナトリウム濃度が正常域内で高値の患者に投与する場合は、半量（7.5mg）から開始することが望ましい。",
+        "〈心不全における体液貯留〉通常、成人にはトルバプタンとして15mgを1日1回経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ループ利尿薬等の他の利尿薬で効果不十分な肝硬変における体液貯留",
+        "original_text": "ループ利尿薬等の他の利尿薬で効果不十分な肝硬変における体液貯留"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 7.5,
+        "max": 7.5,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして7.5mgを1日1回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈肝硬変における体液貯留〉通常、成人にはトルバプタンとして7.5mgを1日1回経口投与する。",
+        "〈肝硬変における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者に投与する場合は、半量（3.75mg）から開始することが望ましい。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "ループ利尿薬等の他の利尿薬で効果不十分な肝硬変における体液貯留",
+        "original_text": "ループ利尿薬等の他の利尿薬で効果不十分な肝硬変における体液貯留"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3.75,
+        "max": 3.75,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "半量（3.75mg）から開始することが望ましい（回数は用法及び用量の1日1回）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして7.5mgを1日1回経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者",
+          "text": "〈肝硬変における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者に投与する場合は、半量（3.75mg）から開始することが望ましい。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈肝硬変における体液貯留〉血清ナトリウム濃度が125mEq/L未満の患者、急激な循環血漿量の減少が好ましくないと判断される患者に投与する場合は、半量（3.75mg）から開始することが望ましい。",
+        "〈肝硬変における体液貯留〉通常、成人にはトルバプタンとして7.5mgを1日1回経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制",
+        "original_text": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始用量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 60,
+        "max": 60,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "2回（朝45mg、夕方15mg）に分けて経口投与を開始する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 120,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日120mgまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "忍容性に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈常染色体優性多発性のう胞腎〉通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。1日60mgの用量で1週間以上投与し、忍容性がある場合には、1日90mg（朝60mg、夕方30mg）、1日120mg（朝90mg、夕方30mg）と1週間以上の間隔を空けて段階的に増量する。なお、忍容性に応じて適宜増減するが、最高用量は1日120mgまでとする。",
+        "〈常染色体優性多発性のう胞腎〉CYP3A4阻害剤との併用は避けることが望ましい。やむを得ず併用する場合は、下表を参照し、本剤の用量調節を行うこと。（表：弱い又は中等度のCYP3A4阻害剤との併用時は通常用量の1/2量、強力なCYP3A4阻害剤との併用時は通常用量の1/4量）"
+      ]
+    },
+    {
+      "indication": {
+        "name": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制",
+        "original_text": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "1日90mg",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 90,
+        "max": 90,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日60mgの用量で1週間以上投与し、忍容性がある場合には、1日90mg（朝60mg、夕方30mg）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 120,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日120mgまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "忍容性に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈常染色体優性多発性のう胞腎〉通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。1日60mgの用量で1週間以上投与し、忍容性がある場合には、1日90mg（朝60mg、夕方30mg）、1日120mg（朝90mg、夕方30mg）と1週間以上の間隔を空けて段階的に増量する。なお、忍容性に応じて適宜増減するが、最高用量は1日120mgまでとする。",
+        "〈常染色体優性多発性のう胞腎〉CYP3A4阻害剤との併用は避けることが望ましい。やむを得ず併用する場合は、下表を参照し、本剤の用量調節を行うこと。（表：弱い又は中等度のCYP3A4阻害剤との併用時は通常用量の1/2量、強力なCYP3A4阻害剤との併用時は通常用量の1/4量）"
+      ]
+    },
+    {
+      "indication": {
+        "name": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制",
+        "original_text": "腎容積が既に増大しており、かつ、腎容積の増大速度が速い常染色体優性多発性のう胞腎の進行抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "1日120mg",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 120,
+        "max": 120,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "1日120mg（朝90mg、夕方30mg）と1週間以上の間隔を空けて段階的に増量する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 120,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "最高用量は1日120mgまでとする。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "忍容性に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈常染色体優性多発性のう胞腎〉通常、成人にはトルバプタンとして1日60mgを2回（朝45mg、夕方15mg）に分けて経口投与を開始する。1日60mgの用量で1週間以上投与し、忍容性がある場合には、1日90mg（朝60mg、夕方30mg）、1日120mg（朝90mg、夕方30mg）と1週間以上の間隔を空けて段階的に増量する。なお、忍容性に応じて適宜増減するが、最高用量は1日120mgまでとする。",
+        "〈常染色体優性多発性のう胞腎〉CYP3A4阻害剤との併用は避けることが望ましい。やむを得ず併用する場合は、下表を参照し、本剤の用量調節を行うこと。（表：弱い又は中等度のCYP3A4阻害剤との併用時は通常用量の1/2量、強力なCYP3A4阻害剤との併用時は通常用量の1/4量）"
+      ]
+    }
   ]
 }

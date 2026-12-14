@@ -45,6 +45,59 @@
   "unclear": [
     "小児の量の記載がない。用法及び用量は成人の量（1日1.5～2.25g）のみで、小児については「1日体重1kg当たり60mgをこえてはならない」という上限だけが書かれているため dose_type は none にした。",
     "要判断：小児の上限（1日60mg/kg）は none の entry の max_dose.per_day_mg_per_kg に入れた。上限だけで用量がない薬をどう扱うか（none のままか、上限の確認だけに使うか）はユーザーの判断が必要。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。成分量（メトカルバモールとして1日1.5～2.25g）を mg に書き換えて 1500～2250mg とした（g→mg の単位の書き換えのみ）。",
+    "adult_reference：用法及び用量の「ただし、小児は1日体重1kg当たり60mgをこえてはならない」は小児の上限で成人の量ではないため、成人量の entry の max_dose には入れず peds_notes に書いた（entries 側の扱いは既存の「要判断」のまま）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "運動器疾患に伴う有痛性痙縮（腰背痛症、頸肩腕症候群、肩関節周囲炎、変形性脊椎症など）",
+        "original_text": "運動器疾患に伴う有痛性痙縮（腰背痛症、頸肩腕症候群、肩関節周囲炎、変形性脊椎症など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1500,
+        "max": 2250,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "メトカルバモールとして、通常成人1日1.5～2.25gを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等に対しては治療上の有益性が危険性を上回ると判断される場合にのみ投与すること。用法及び用量：小児は1日体重1kg当たり60mgをこえてはならない（上限のみの記載）。",
+      "source_quotes": [
+        "メトカルバモールとして、通常成人1日1.5～2.25gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。 ／ ただし、小児は1日体重1kg当たり60mgをこえてはならない。"
+      ]
+    }
   ]
 }
