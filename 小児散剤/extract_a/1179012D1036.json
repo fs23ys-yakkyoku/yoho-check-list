@@ -36,6 +36,108 @@
     "用法及び用量の心身症・自律神経失調症の量は成人（1日15～30mg）のみで、小児用量の記載はない。",
     "【要確認】「麻酔前投薬の場合は、就寝前または手術前にクロチアゼパムとして10～15mgを経口投与する。」は対象（成人・小児）の記載がない。小児にどの量を使うかも書かれていないため、小児用量の記載なし（dose_type none）とした。小児に適用してよいかはユーザーの判断が必要。",
     "1つのXMLにリーゼ錠5mg・10mgと顆粒10%が入っている。組成は CompositionForBrand の ref（BRD_Drug3）で対象商品と照らした。",
-    "「用量は患者の年齢、症状により決定するが」は成人の用量の前置きで、小児の量は書かれていないため adjust は null にした。"
+    "「用量は患者の年齢、症状により決定するが」は成人の用量の前置きで、小児の量は書かれていないため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。麻酔前投薬の量（10～15mg）は1日量の記載がなく「就寝前または手術前に」の1回の量として per:\"dose\" にした。麻酔前投薬の文には「成人」の語がないため label は「対象の記載なし（成人量として扱う）」にした。",
+    "adult_reference：「用量は患者の年齢、症状により決定するが」は成人1日15～30mgの文の前置きのため、心身症・自律神経失調症の entry の adjust に書いた。麻酔前投薬の文にもかかるかは原文から決められないため、麻酔前投薬の adjust は null にした。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "心身症（消化器疾患、循環器疾患）における身体症候ならびに不安・緊張・心気・抑うつ・睡眠障害、自律神経失調症におけるめまい・肩こり・食欲不振",
+        "original_text": "心身症（消化器疾患、循環器疾患）における身体症候ならびに不安・緊張・心気・抑うつ・睡眠障害 ／ 下記疾患におけるめまい・肩こり・食欲不振 自律神経失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15,
+        "max": 30,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人にはクロチアゼパムとして1日15～30mgを1日3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "用量は患者の年齢、症状により決定する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "用量は患者の年齢、症状により決定するが、通常成人にはクロチアゼパムとして1日15～30mgを1日3回に分けて経口投与する。 ／ 麻酔前投薬の場合は、就寝前または手術前にクロチアゼパムとして10～15mgを経口投与する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "麻酔前投薬",
+        "original_text": "麻酔前投薬"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 15,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "就寝前または手術前に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "麻酔前投薬の場合は、就寝前または手術前にクロチアゼパムとして10～15mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "用量は患者の年齢、症状により決定するが、通常成人にはクロチアゼパムとして1日15～30mgを1日3回に分けて経口投与する。 ／ 麻酔前投薬の場合は、就寝前または手術前にクロチアゼパムとして10～15mgを経口投与する。"
+      ]
+    }
   ]
 }

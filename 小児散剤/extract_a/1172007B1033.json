@@ -35,6 +35,116 @@
   "unclear": [
     "用法及び用量は成人（1日6～24mg、精神科領域1日6～48mg）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにトリラホン錠2mg・4mg・8mgと散1％が入っている。組成は CompositionForBrand の ref（BRD_Drug4）で対象商品と照らした。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。用法及び用量は効能で分けて書かれていないため、3つの効能を1つの indication にした。「精神科領域において用いる場合」の量（1日6～48mg）は条件 kind:\"other\" の別の entry にした（どの効能が精神科領域に当たるかは原文に書かれていない）。分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症、術前・術後の悪心・嘔吐、メニエル症候群（眩暈、耳鳴）",
+        "original_text": "統合失調症、術前・術後の悪心・嘔吐、メニエル症候群（眩暈、耳鳴）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 6,
+        "max": 24,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ペルフェナジンとして、通常成人1日6～24mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ペルフェナジンとして、通常成人1日6～24mgを分割経口投与する。精神科領域において用いる場合には、通常成人1日6～48mgを分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "統合失調症、術前・術後の悪心・嘔吐、メニエル症候群（眩暈、耳鳴）",
+        "original_text": "統合失調症、術前・術後の悪心・嘔吐、メニエル症候群（眩暈、耳鳴）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 6,
+        "max": 48,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日6～48mgを分割経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "精神科領域において用いる場合",
+          "text": "精神科領域において用いる場合には、通常成人1日6～48mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ペルフェナジンとして、通常成人1日6～24mgを分割経口投与する。精神科領域において用いる場合には、通常成人1日6～48mgを分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

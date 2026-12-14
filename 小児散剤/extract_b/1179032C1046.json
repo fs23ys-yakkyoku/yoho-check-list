@@ -1,0 +1,106 @@
+{
+  "yj_code": "1179032C1046",
+  "product_name": "バルネチール細粒50%",
+  "ingredient": "スルトプリド塩酸塩",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中、スルトプリド塩酸塩をスルトプリドとして 500mg含有"
+  },
+  "strength_basis": "スルトプリドとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "躁病、統合失調症の興奮及び幻覚・妄想状態",
+        "original_text": "躁病、統合失調症の興奮及び幻覚・妄想状態"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "スルトプリドとして、通常、成人1日300～600mgを分割経口投与する。",
+        "なお、年齢・症状により適宜増減するが、1日1,800mgまで増量することができる。",
+        "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "躁病、統合失調症の興奮及び幻覚・妄想状態",
+        "original_text": "躁病、統合失調症の興奮及び幻覚・妄想状態"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 1800,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、年齢・症状により適宜増減するが、1日1,800mgまで増量することができる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "スルトプリドとして、通常、成人1日300～600mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減",
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "スルトプリドとして、通常、成人1日300～600mgを分割経口投与する。",
+        "なお、年齢・症状により適宜増減するが、1日1,800mgまで増量することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/バルネチール細粒５０％/672173_1179032C1046_6_04.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人1日300～600mg」のみ）。",
+    "「1日1,800mgまで増量することができる」を成人量（参考）の1日量の上限（per_day_mg 1800）とした。",
+    "分割の回数は原文に書かれていない（「分割経口投与する」）ため divisions の min・max は null。",
+    "含量は組成の「1g中、スルトプリド塩酸塩をスルトプリドとして500mg含有」。用量もスルトプリドとして。",
+    "XMLにはバルネチール錠50・バルネチール錠100・バルネチール錠200も含まれる。対象のバルネチール細粒50%の記載のみ使用。"
+  ]
+}

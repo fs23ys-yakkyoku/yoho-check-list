@@ -35,6 +35,119 @@
   "unclear": [
     "1つのXMLに錠25mg・50mg、細粒10%が入っている。含量は細粒10%（CompositionForBrand ref=BRD_Drug3）を使った。",
     "用法及び用量は成人（1日75～150mg）のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。2つの効能で量が同じ（1日75～150mg、3回分割）のため1つの entry にまとめた。",
+    "adult_reference：「パーキンソニズムに伴うジスキネジアの患者では、1日1回、25mgから投与を開始することが望ましい」を別の entry（dose_stage「初回量」、条件 kind:\"other\"）にした。「望ましい」の記載。この患者の開始後の量は1日75～150mgの entry のとおりか、原文に書き分けはない。",
+    "adult_reference：用法及び用量に関連する注意の高齢者の「低用量（例えば1回25mg、1日1～2回）から投与を開始する」は「例えば」の例示のため entry にせず、source_quotes に原文を残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "脳梗塞後遺症に伴う攻撃的行為、精神興奮、徘徊、せん妄の改善、特発性ジスキネジア及びパーキンソニズムに伴うジスキネジア",
+        "original_text": "脳梗塞後遺症に伴う攻撃的行為、精神興奮、徘徊、せん妄の改善 ／ 特発性ジスキネジア及びパーキンソニズムに伴うジスキネジア"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 75,
+        "max": 150,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "チアプリドとして、通常成人1日75～150mgを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "チアプリドとして、通常成人1日75～150mgを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。 ／ パーキンソニズムに伴うジスキネジアの患者では、1日1回、25mgから投与を開始することが望ましい。",
+        "本剤は、主として腎臓から排泄されるが、高齢者では腎機能が低下していることが多いため、低用量（例えば1回25mg、1日1～2回）から投与を開始するなど慎重に投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "特発性ジスキネジア及びパーキンソニズムに伴うジスキネジア",
+        "original_text": "特発性ジスキネジア及びパーキンソニズムに伴うジスキネジア"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 25,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回、25mgから投与を開始することが望ましい"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "チアプリドとして、通常成人1日75～150mgを3回に分割経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "パーキンソニズムに伴うジスキネジアの患者",
+          "text": "パーキンソニズムに伴うジスキネジアの患者では、1日1回、25mgから投与を開始することが望ましい。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "チアプリドとして、通常成人1日75～150mgを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。 ／ パーキンソニズムに伴うジスキネジアの患者では、1日1回、25mgから投与を開始することが望ましい。"
+      ]
+    }
   ]
 }

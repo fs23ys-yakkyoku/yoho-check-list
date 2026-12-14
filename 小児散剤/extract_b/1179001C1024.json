@@ -1,0 +1,105 @@
+{
+  "yj_code": "1179001C1024",
+  "product_name": "アモキサン細粒10％",
+  "ingredient": "アモキサピン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "有効成分 ／ （含量） 1g中 日局　アモキサピン　100mg"
+  },
+  "strength_basis": "アモキサピンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "うつ病・うつ状態",
+        "original_text": "うつ病・うつ状態"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。 効能又は効果に関連する注意：24歳以下の患者で自殺念慮、自殺企図のリスクが増加するとの報告がある。",
+      "source_quotes": [
+        "アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。",
+        "小児等を対象とした臨床試験は実施していない。",
+        "抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、本剤の投与にあたっては、リスクとベネフィットを考慮すること。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "うつ病・うつ状態",
+        "original_text": "うつ病・うつ状態"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 75,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": null,
+        "text": "1～数回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 300,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。 効能又は効果に関連する注意：24歳以下の患者で自殺念慮、自殺企図のリスクが増加するとの報告がある。",
+      "source_quotes": [
+        "アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。",
+        "抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、本剤の投与にあたっては、リスクとベネフィットを考慮すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アモキサン細粒１０％/672212_1179001C1024_3_02.xml",
+    "revision": "2021-11"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量のみ）。 用法及び用量に「成人」の語はないが、小児の量として書かれていないため成人量として扱った（2026-12-14 ユーザー確認の決まり）。",
+    "1日の上限は、原文の最大の数値（症状が特に重篤な場合の1日300mg）を per_day_mg に入れた。効果不十分の場合は1日量150mg。条件つきの2つの量のどちらを上限とするかは要判断。",
+    "「適宜増減」の記載はないため adjust は null。",
+    "XMLにはアモキサンカプセル10mg・25mg・50mgも含まれる。対象の細粒10％の記載のみ使用。"
+  ]
+}

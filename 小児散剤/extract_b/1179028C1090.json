@@ -1,0 +1,102 @@
+{
+  "yj_code": "1179028C1090",
+  "product_name": "ブロムペリドール細粒1%「アメル」",
+  "ingredient": "ブロムペリドール",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中、ブロムペリドール 10mgを含有する。"
+  },
+  "strength_basis": "ブロムペリドールとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。（小児等の項）",
+      "source_quotes": [
+        "ブロムペリドールとして、通常成人1日3～18mgを経口投与する。なお、年齢、症状により適宜増減するが、1日36mgまで増量することができる。",
+        "錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 18,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 36,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、年齢、症状により適宜増減するが、1日36mgまで増量することができる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ブロムペリドールとして、通常成人1日3～18mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。（小児等の項）",
+      "source_quotes": [
+        "ブロムペリドールとして、通常成人1日3～18mgを経口投与する。なお、年齢、症状により適宜増減するが、1日36mgまで増量することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ブロムペリドール細粒１％「アメル」/672173_1179028C1090_2_04.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量のみ）。",
+    "「1日36mgまで増量することができる」を1日量の上限（per_day_mg 36）とした。分割回数の記載はない。",
+    "XMLにはブロムペリドール錠1mg・3mg・6mg「アメル」も含まれる。対象の細粒1%の記載のみ使用。"
+  ]
+}

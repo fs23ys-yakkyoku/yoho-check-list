@@ -36,6 +36,60 @@
   "unclear": [
     "用法及び用量は成人（初期用量1日50～100mg、1日200mgまで漸増）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにスルモンチール錠10mg・25mgと散10％が入っている。組成は CompositionForBrand の ref（BRD_Drug3）で対象商品と照らした。",
-    "用法及び用量の「なお、年齢、症状により適宜減量する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜減量する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。原文の「1日50～100mgを初期用量とし」を dose_stage「初回量」の entry にした。漸増後の量は「1日200mgまで」と上の端しか書かれていないため、維持量の entry は作っていない。",
+    "adult_reference：「1日200mgまで漸増」と「まれに300mgまで増量することもある」のどちらを1日量の上限とするか原文から決められないため、max_dose.per_day_mg は null にし、text に原文を書いた。分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "精神科領域におけるうつ病・うつ状態",
+        "original_text": "精神科領域におけるうつ病・うつ状態"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 50,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1日200mgまで漸増し、分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日200mgまで漸増し、分割経口投与する。 ／ まれに300mgまで増量することもある。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはトリミプラミンとして1日50～100mgを初期用量とし、1日200mgまで漸増し、分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。効能又は効果に関連する注意：抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、リスクとベネフィットを考慮すること。",
+      "source_quotes": [
+        "通常、成人にはトリミプラミンとして1日50～100mgを初期用量とし、1日200mgまで漸増し、分割経口投与する。 ／ まれに300mgまで増量することもある。 ／ なお、年齢、症状により適宜減量する。",
+        "抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、本剤の投与にあたっては、リスクとベネフィットを考慮すること。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,102 @@
+{
+  "yj_code": "1172014B1033",
+  "product_name": "レボトミン散10%",
+  "ingredient": "レボメプロマジンマレイン酸塩",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "（1g中） ／ 日局 レボメプロマジンマレイン酸塩 135.3mg レボメプロマジンとして 100mgに相当"
+  },
+  "strength_basis": "レボメプロマジンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症、躁病、うつ病における不安・緊張",
+        "original_text": "統合失調症、躁病、うつ病における不安・緊張"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "レボメプロマジンとして、通常成人1日25～200mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症、躁病、うつ病における不安・緊張",
+        "original_text": "統合失調症、躁病、うつ病における不安・緊張"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "レボメプロマジンとして、通常成人1日25～200mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "レボメプロマジンとして、通常成人1日25～200mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レボトミン散１０％/400315_1172014B1033_2_20.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量のみ）。",
+    "用量が「レボメプロマジンとして」のため、含量はマレイン酸塩の量ではなくレボメプロマジンとしての量を入れた。",
+    "XMLにはレボトミン錠5mg・25mg・50mg、散50%、顆粒10%も含まれる。組成の1g中の記載が3つあり（135.3mg/100mg、677mg/500mg、135mg/100mg）、商品の並び順と剤形（散剤・散剤・顆粒剤）から1つ目を散10%として使用した。"
+  ]
+}

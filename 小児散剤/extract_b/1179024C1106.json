@@ -1,0 +1,102 @@
+{
+  "yj_code": "1179024C1106",
+  "product_name": "ゾテピン細粒10％「タカタ」",
+  "ingredient": "ゾテピン",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ ゾテピン 100mg"
+  },
+  "strength_basis": "ゾテピンとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。",
+        "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 75,
+        "max": 150,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 450,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ゾテピン細粒１０％「タカタ」/400186_1179024C1106_1_03.xml",
+    "revision": "2024-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量のみ）。",
+    "「1日450mgまで増量することができる」を1日量の上限（per_day_mg 450）とした。",
+    "XMLにはゾテピン細粒50％「タカタ」、錠25mg・50mg・100mg「タカタ」も含まれる。1g中100mgの記載を細粒10%として使用した。"
+  ]
+}

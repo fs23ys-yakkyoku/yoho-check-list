@@ -36,6 +36,60 @@
   "unclear": [
     "【要確認】用法及び用量は「アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。…」で、対象（成人・小児）の記載がない。小児に使える用量と原文が書いているとは言えないため、小児用量の記載なし（dose_type none）とした。小児に適用してよいかはユーザーの判断が必要。",
     "1つのXMLにアモキサンカプセル10mg・25mg・50mgと細粒10％が入っている。組成は CompositionForBrand の ref（BRD_Drug4）で対象商品と照らした。",
-    "用法及び用量に「適宜増減」の記載はない。"
+    "用法及び用量に「適宜増減」の記載はない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。原文に「成人」の語はないため、条件の label は「対象の記載なし（成人量として扱う）」にした。「1～数回」は divisions の min 1、max null とした。",
+    "adult_reference：「効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある」は患者の状態による増量の上の端で、通常量の範囲ではないため別の entry にせず、max_dose.text に原文を書いた。条件つきの記載のため per_day_mg は null。「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "うつ病・うつ状態",
+        "original_text": "うつ病・うつ状態"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 75,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": null,
+        "text": "1～数回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。効能又は効果に関連する注意：抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、リスクとベネフィットを考慮すること。",
+      "source_quotes": [
+        "アモキサピンとして、1日25～75mgを1～数回に分割経口投与する。効果不十分と判断される場合には1日量150mg、症状が特に重篤な場合には1日300mgまで増量することもある。",
+        "抗うつ剤の投与により、24歳以下の患者で、自殺念慮、自殺企図のリスクが増加するとの報告があるため、本剤の投与にあたっては、リスクとベネフィットを考慮すること。"
+      ]
+    }
   ]
 }

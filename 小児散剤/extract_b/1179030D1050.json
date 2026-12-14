@@ -1,0 +1,103 @@
+{
+  "yj_code": "1179030D1050",
+  "product_name": "クロフェクトン顆粒10%",
+  "ingredient": "クロカプラミン塩酸塩水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "（1g中）日局 クロカプラミン塩酸塩水和物 100mg"
+  },
+  "strength_basis": "クロカプラミン塩酸塩水和物として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人に対し、1日量クロカプラミン塩酸塩水和物として30～150mgを3回に分けて経口投与する。",
+        "なお、症状、年齢に応じて適宜増減する。",
+        "錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 150,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人に対し、1日量クロカプラミン塩酸塩水和物として30～150mgを3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状、年齢に応じて適宜増減",
+      "peds_notes": "錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人に対し、1日量クロカプラミン塩酸塩水和物として30～150mgを3回に分けて経口投与する。",
+        "なお、症状、年齢に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クロフェクトン顆粒１０％/400315_1179030D1050_2_15.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人に対し」のみ）。",
+    "成人量（参考）の上限は原文に書かれていないため null。"
+  ]
+}

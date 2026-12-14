@@ -35,6 +35,107 @@
   "unclear": [
     "用法及び用量は成人（1日0.75～2.25mgから始め、維持量1日3～6mg）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにハロペリドール錠1.5mg「ツルハラ」と細粒1%「ツルハラ」が入っている。組成は CompositionForBrand の ref（BRD_Drug2）で対象商品と照らした。",
-    "用法及び用量の「なお、年齢・症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢・症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。「1日0.75～2.25mgから始め（からはじめ）、徐々に増量する」を dose_stage「初回量」、「維持量として1日3～6mg」を「維持量」の entry にした。分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症、そう病",
+        "original_text": "統合失調症、そう病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.75,
+        "max": 2.25,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "からはじめ、徐々に増量する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ハロペリドールとして、通常成人1日0.75～2.25mg からはじめ、徐々に増量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。過量投与：小児では血圧上昇があらわれたとの報告もある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mg からはじめ、徐々に増量する。維持量として1日3～6mg を経口投与する。 ／ なお、年齢・症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "統合失調症、そう病",
+        "original_text": "統合失調症、そう病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 6,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "維持量として1日3～6mg を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。過量投与：小児では血圧上昇があらわれたとの報告もある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mg からはじめ、徐々に増量する。維持量として1日3～6mg を経口投与する。 ／ なお、年齢・症状により適宜増減する。"
+      ]
+    }
   ]
 }

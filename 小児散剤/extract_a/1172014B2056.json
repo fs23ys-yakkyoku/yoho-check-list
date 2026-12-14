@@ -35,6 +35,58 @@
   "unclear": [
     "用法及び用量は成人（1日25～200mg）のみで、小児用量の記載はないため dose_type は none にした。",
     "1つのXMLにヒルナミン錠（5mg）・（25mg）・（50mg）、散50％、細粒10%が入っている。組成は CompositionForBrand の ref（BRD_Drug4）で対象商品と照らした。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。用法及び用量は効能で分けて書かれていないため、3つの効能を1つの indication にした。分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症、躁病、うつ病における不安・緊張",
+        "original_text": "統合失調症 ／ 躁病 ／ うつ病における不安・緊張"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはレボメプロマジンとして1日25～200mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：幼児、小児では錐体外路症状、特にジスキネジアが起こりやすい。小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはレボメプロマジンとして1日25～200mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

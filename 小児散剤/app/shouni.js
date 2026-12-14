@@ -97,7 +97,7 @@
   // 添付文書の数値はそのまま出す（0.025 を 0.03 に丸めない）。計算結果は num（小数第2位まで）。
   const numx = (x) => (x == null || !Number.isFinite(x) ? '—' : String(+x.toPrecision(6)));
   const perJa = (p) => (p === 'day' ? '1日' : p === 'dose' ? '1回' : '');
-  const divText = (dv) => (dv && dv.min ? (dv.min === dv.max ? `${dv.min}` : `${dv.min}〜${dv.max}`) : '');
+  const divText = (dv) => (dv && dv.min && dv.max ? (dv.min === dv.max ? `${dv.min}` : `${dv.min}〜${dv.max}`) : '');
   /** 添付文書の用量そのもの（入力に当てはまる区分だけ） */
   function doseRule(e, res) {
     const d = e.dose || {};
@@ -172,7 +172,7 @@
     else if (res.perDay && cy) tiles.push(tile('1日の成分量', `${cy}/日`));
     if ((res.caps || []).length) tiles.push(tile('上限（添付文書）', res.caps.map((c) => (/\/kg/.test(c.label) ? `${c.label}（＝${num(c.mg)}${U}）` : c.label)).join('、')));
     const dt = divText(dv);
-    if (dt || dv.text) tiles.push(tile('投与', dt ? `1日${dt}回` : '回数の記載なし', dv.text ? `原文：${dv.text}` : ''));
+    if (dt || dv.text) tiles.push(tile('投与', dt ? `1日${dt}回` : dv.min ? `1日${dv.min}回以上` : '回数の記載なし', dv.text ? `原文：${dv.text}` : ''));
     const f = formula(e, res, st, inp.w);
     if (f) tiles.push(tile('計算式（監査用）', f, '', true));
     h += `<div class="shtis">${tiles.join('')}</div>`;

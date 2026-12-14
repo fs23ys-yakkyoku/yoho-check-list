@@ -36,6 +36,109 @@
     "1つのXMLにアリピプラゾール内用液3mg分包「タカタ」・アリピプラゾール内用液6mg分包「タカタ」・アリピプラゾール内用液12mg分包「タカタ」が入っている。組成は CompositionForBrand の ref（BRD_Drug3）で対象商品「アリピプラゾール内用液6mg分包「タカタ」」と照らした。",
     "含量の value は、組成「1包（6mL）中アリピプラゾール 6.0mg」から 6.0÷6 で計算した1mLあたりの量（1mg/mL。丸めていない）。原文に1mLあたりの記載はなく、抽出仕様（2026-12-13 追記）に従ってこの組成の記載から計算した。",
     "用法及び用量はすべての効能で「通常、成人には」の記載のみで、小児用量の記載はないため dose_type は none にした。",
-    "用法及び用量の「年齢、症状により適宜増減」等は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、症状により適宜増減」等は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。統合失調症は原文の「開始用量」「維持用量」を dose_stage「初回量」「維持量」の entry にした（どちらも1日量）。「1日量は30mgを超えないこと」は max_dose.per_day_mg に入れた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 6,
+        "max": 12,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1回又は2回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 30,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日量は30mgを超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはアリピプラゾールとして1日6～12mgを開始用量、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはアリピプラゾールとして1日6～12mgを開始用量、1日6～24mgを維持用量とし、1回又は2回に分けて経口投与する。なお、年齢、症状により適宜増減するが、1日量は30mgを超えないこと。",
+        "本剤が定常状態に達するまでに約2週間を要するため、2週間以内に増量しないことが望ましい。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 6,
+        "max": 24,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1回又は2回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 30,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "1日量は30mgを超えないこと。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "1日6～24mgを維持用量とし、1回又は2回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはアリピプラゾールとして1日6～12mgを開始用量、1日6～24mgを維持用量とし、1回又は2回に分けて経口投与する。なお、年齢、症状により適宜増減するが、1日量は30mgを超えないこと。",
+        "本剤が定常状態に達するまでに約2週間を要するため、2週間以内に増量しないことが望ましい。"
+      ]
+    }
   ]
 }

@@ -35,6 +35,107 @@
   "unclear": [
     "用法及び用量は成人（皮膚科領域・神経症）のみで、小児用量の記載はないため dose_type は none にした。",
     "用量はヒドロキシジンパモ酸塩としての量が主で、ヒドロキシジン塩酸塩としての量が括弧で併記されている。含量は主の基準（ヒドロキシジンパモ酸塩）で書いた。",
-    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。量は含量と同じ基準のヒドロキシジンパモ酸塩としての量を書いた（括弧のヒドロキシジン塩酸塩としての量は使っていない）。用法及び用量の「皮膚科領域」は効能又は効果の「蕁麻疹、皮膚疾患に伴う瘙痒（湿疹・皮膚炎、皮膚瘙痒症）」に当たるとして indication.name に書いた（original_text に「皮膚科領域」を残した）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "蕁麻疹、皮膚疾患に伴う瘙痒（湿疹・皮膚炎、皮膚瘙痒症）",
+        "original_text": "皮膚科領域（効能又は効果：蕁麻疹、皮膚疾患に伴う瘙痒（湿疹・皮膚炎、皮膚瘙痒症））"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 85,
+        "max": 128,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "皮膚科領域には、ヒドロキシジンパモ酸塩として、通常成人1日85～128mg（ヒドロキシジン塩酸塩として50～75mg）を2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "皮膚科領域には、ヒドロキシジンパモ酸塩として、通常成人1日85～128mg（ヒドロキシジン塩酸塩として50～75mg）を2～3回に分割経口投与する。 ／ 神経症における不安・緊張・抑うつには、ヒドロキシジンパモ酸塩として、通常成人1日128～255mg（ヒドロキシジン塩酸塩として75～150mg）を3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "神経症における不安・緊張・抑うつ",
+        "original_text": "神経症における不安・緊張・抑うつ"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 128,
+        "max": 255,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "神経症における不安・緊張・抑うつには、ヒドロキシジンパモ酸塩として、通常成人1日128～255mg（ヒドロキシジン塩酸塩として75～150mg）を3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "皮膚科領域には、ヒドロキシジンパモ酸塩として、通常成人1日85～128mg（ヒドロキシジン塩酸塩として50～75mg）を2～3回に分割経口投与する。 ／ 神経症における不安・緊張・抑うつには、ヒドロキシジンパモ酸塩として、通常成人1日128～255mg（ヒドロキシジン塩酸塩として75～150mg）を3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

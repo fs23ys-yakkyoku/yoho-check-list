@@ -1,0 +1,2802 @@
+{
+ "_説明": "フェーズ3 b2_T3（/home/claude/work/p3/b2_T3.txt の25品目：オランザピン細粒1% 10品目、アリピプラゾール散・細粒・内用液 15品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b1_T1.json・expected_phase2_*.json と同じ（_説明 を参照）。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし）。unit は perDay・perDose の単位（成分量 mg）。同じ効能・同じ型で量が2つある用量は doseMin・doseMax で選ぶ。_用法 は人が見るための目印で run_tests.js は使わない。",
+ "strength": {
+  "1179044C1022": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1030": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1049": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1065": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1073": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1081": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1090": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1138": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1146": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179044C1154": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045B1021": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045B1030": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045B1056": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045B1072": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045C1027": {
+   "value": 10,
+   "unit": "mg_per_g"
+  },
+  "1179045S1021": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S2052": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S3059": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S2079": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S3075": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S2036": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S3032": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S4039": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S2060": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  },
+  "1179045S3067": {
+   "value": 1,
+   "unit": "mg_per_mL"
+  }
+ },
+ "cases": [
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1022",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1030",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1049",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1065",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1073",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1081",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1090",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1138",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1146",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    10
+   ],
+   "perDose": [
+    5,
+    10
+   ],
+   "_用法": "開始（5～10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "統合失調症",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "維持量（10mg 1日1回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "躁症状の改善",
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "10mg 1日1回で開始",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 5,
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "開始（5mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "うつ症状の改善",
+   "doseMin": 10,
+   "perDay": [
+    10,
+    10
+   ],
+   "perDose": [
+    10,
+    10
+   ],
+   "_用法": "増量後（10mg 1日1回、就寝前）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179044C1154",
+   "adult": true,
+   "ind": "抗悪性腫瘍剤",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "_用法": "5mg 1日1回（他の制吐剤と併用）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045B1072",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045B1072",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045B1072",
+   "adult": true,
+   "ind": "躁症状",
+   "doseMin": 12,
+   "perDay": [
+    12,
+    24
+   ],
+   "perDose": [
+    12,
+    24
+   ],
+   "_用法": "12～24mg 1日1回",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045B1072",
+   "adult": true,
+   "ind": "うつ病",
+   "perDay": [
+    3,
+    3
+   ],
+   "perDose": [
+    3,
+    3
+   ],
+   "_用法": "3mg 1日1回",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S2036",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S2036",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S2036",
+   "adult": true,
+   "ind": "躁症状",
+   "doseMin": 12,
+   "perDay": [
+    12,
+    24
+   ],
+   "perDose": [
+    12,
+    24
+   ],
+   "_用法": "12～24mg 1日1回",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S3032",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S3032",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S3032",
+   "adult": true,
+   "ind": "躁症状",
+   "doseMin": 12,
+   "perDay": [
+    12,
+    24
+   ],
+   "perDose": [
+    12,
+    24
+   ],
+   "_用法": "12～24mg 1日1回",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S4039",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S4039",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "ind": "統合失調症",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S4039",
+   "adult": true,
+   "ind": "躁症状",
+   "doseMin": 12,
+   "perDay": [
+    12,
+    24
+   ],
+   "perDose": [
+    12,
+    24
+   ],
+   "_用法": "12～24mg 1日1回",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045C1027",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045C1027",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S2060",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S2060",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S3067",
+   "adult": true,
+   "doseMax": 12,
+   "perDay": [
+    6,
+    12
+   ],
+   "perDose": [
+    3,
+    12
+   ],
+   "_用法": "開始用量（1日6～12mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045S3067",
+   "adult": true,
+   "doseMax": 24,
+   "perDay": [
+    6,
+    24
+   ],
+   "perDose": [
+    3,
+    24
+   ],
+   "_用法": "維持用量（1日6～24mg、1回又は2回）",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg"
+  },
+  {
+   "yj": "1179045B1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.11,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1030",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.11,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1030",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1030",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1056",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     0.11,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1056",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     0.1,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.09,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.5,
+     "mL",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045B1056",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.6,
+     "g",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S1021",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2052",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2052",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2052",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3059",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3059",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3059",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2079",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2079",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S2079",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3075",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 1,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    1
+   ],
+   "perDose": [
+    1,
+    1
+   ],
+   "_用法": "開始用量 1日1mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3075",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量 1日1～15mg 1日1回",
+   "rx": [
+    [
+     1,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.1,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "mL",
+     "day",
+     "below"
+    ],
+    [
+     15,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "error"
+    ]
+   ]
+  },
+  {
+   "yj": "1179045S3075",
+   "ind": "易刺激性",
+   "type": "fixed",
+   "doseMax": 15,
+   "w": 50,
+   "age": 215,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1,
+    15
+   ],
+   "perDose": [
+    1,
+    15
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "維持用量（17歳11か月）",
+   "rx": [
+    [
+     15,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     16,
+     "mL",
+     "day",
+     "above"
+    ]
+   ]
+  }
+ ],
+ "_根拠": {
+  "1179044C1022": "ジプレキサ細粒1%。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1030": "オランザピン細粒1%「DSEP」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1049": "オランザピン細粒1%「アメル」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1065": "オランザピン細粒1%「サワイ」（XMLは錠と共通）。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1073": "オランザピン細粒1%「トーワ」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1081": "オランザピン細粒1%「日医工」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1090": "オランザピン細粒1%「ニプロ」（XMLは錠・OD錠と共通）。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1138": "オランザピン細粒1%「杏林」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1146": "オランザピン細粒1%「タカタ」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179044C1154": "オランザピン細粒1%「日新」。成人量だけ（小児等は臨床試験なし）。〈統合失調症〉5～10mg 1日1回で開始、維持量10mg 1日1回（1日20mgまで）。〈躁症状〉10mg 1日1回で開始（1日20mgまで）。〈うつ症状〉5mg 1日1回で開始し10mg 1日1回に増量、就寝前（1日20mgまで）。〈抗悪性腫瘍剤投与に伴う消化器症状〉5mg 1日1回（1日10mgまで）。1g中オランザピン10mg。",
+  "1179045B1021": "エビリファイ散1%（XMLは錠と共通）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1g中アリピプラゾール10mg。",
+  "1179045B1030": "アリピプラゾール散1%「アメル」（XMLは錠と共通。散1%は4効能すべて）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1g中10mg。",
+  "1179045B1056": "アリピプラゾール散1%「トーワ」（XMLは錠と共通。散1%は4効能すべて）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1g中10mg。",
+  "1179045S1021": "エビリファイ内用液0.1%。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1mL中1mg。",
+  "1179045S2052": "アリピプラゾール内用液3mg分包「サワイ」（1mg・6mg・12mg分包と共通のXML）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1包（3mL）中3mg＝1mL中1mg。",
+  "1179045S3059": "アリピプラゾール内用液6mg分包「サワイ」（共通XML）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1包（6mL）中6mg＝1mL中1mg。",
+  "1179045S2079": "アリピプラゾール内用液3mg分包「トーワ」（1mg・6mg・12mg分包と共通のXML）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1包（3mL）中3mg＝1mL中1mg。",
+  "1179045S3075": "アリピプラゾール内用液6mg分包「トーワ」（共通XML）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量とし1日1回（増量幅は1日最大3mg、1日15mgまで）。効能関連注意「原則として6歳以上18歳未満の患者に使用」。ほかの3効能は成人量。1包（6mL）中6mg＝1mL中1mg。",
+  "1179045B1072": "アリピプラゾール散1%「ニプロ」（XMLは錠・OD錠と共通）。易刺激性の効能なし。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。〈躁症状〉成人12～24mg 1日1回、開始用量は24mg（1日30mgまで）。〈うつ病・うつ状態〉成人3mg 1日1回（増量幅3mg、1日15mgまで）。1g中10mg。",
+  "1179045S2036": "アリピプラゾール内用液分包3mg「ニプロ」（3品目共通のXML）。効能は統合失調症・躁症状だけ。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。〈躁症状〉成人12～24mg 1日1回、開始用量は24mg（1日30mgまで）。1包（3mL）中3mg＝1mL中1mg。",
+  "1179045S3032": "アリピプラゾール内用液分包6mg「ニプロ」（3品目共通のXML）。効能は統合失調症・躁症状だけ。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。〈躁症状〉成人12～24mg 1日1回、開始用量は24mg（1日30mgまで）。1包（6mL）中6mg＝1mL中1mg。",
+  "1179045S4039": "アリピプラゾール内用液分包12mg「ニプロ」（3品目共通のXML）。効能は統合失調症・躁症状だけ。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。〈躁症状〉成人12～24mg 1日1回、開始用量は24mg（1日30mgまで）。1包（12mL）中12mg＝1mL中1mg。",
+  "1179045C1027": "アリピプラゾール細粒1%「タカタ」。効能は統合失調症だけ（効能の見出しなし）。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。1g中10mg。",
+  "1179045S2060": "アリピプラゾール内用液3mg分包「タカタ」（3mg・6mg・12mg分包と共通のXML）。効能は統合失調症だけ。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。1包（3mL）中3.0mg＝1mL中1mg。",
+  "1179045S3067": "アリピプラゾール内用液6mg分包「タカタ」（3mg・6mg・12mg分包と共通のXML）。効能は統合失調症だけ。小児等は臨床試験なし。〈統合失調症〉成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回（1日30mgまで）。1包（6mL）中6.0mg＝1mL中1mg。"
+ },
+ "_あいまい": [
+  "[p3-2組目 T3] 全般：根拠は xml_text/<YJ>.txt の原文だけ（25品目ともXMLあり、PDFは使っていない）。オランザピン細粒10品目は4効能とも「通常、成人には」の量だけで、小児等は「臨床試験は実施していない」なので小児用量なし（成人量（参考）のケースだけ）。アリピプラゾールは「小児期の自閉スペクトラム症に伴う易刺激性」の効能がある8品目を小児用量あり、ない7品目を小児用量なしとした。",
+  "[p3-2組目 T3] アリピプラゾールの易刺激性（1179045B1021・B1030・B1056・S1021・S2052・S3059・S2079・S3075）：用法及び用量に「成人」「小児」の語はないが、効能名が「小児期の」で第12章の「小児の病気の用量」に当たるとみて小児用量（fixed）にした。成人量だけの他の3効能は小児の entry にならない読みで、この8品目は小児用量があるので成人量（参考）のケースは作っていない。成人量しかない効能の not_applicable ケースも作っていない（指示どおり）。",
+  "[p3-2組目 T3] 易刺激性の年齢：効能又は効果に関連する注意の「原則として6歳以上18歳未満の患者に使用すること」を年齢の条件（age_weight_conditions）にするかは決められないので、6歳0か月（72か月）と17歳11か月（215か月）の範囲内だけをケースにし、71か月・216か月の out_of_scope は作っていない。用法及び用量に「小児」「幼児」などの対象名がないので、age_label_only は warn にも noWarn にも入れていない。小児等の項の「6歳未満の幼児を対象とした…臨床試験は実施していない」は投与しない条件ではないので contra は期待していない。",
+  "[p3-2組目 T3] 易刺激性の量：「1日1mgを開始用量、1日1～15mgを維持用量」の2つを別の entry と読み、doseMax（1／15、1日量の最大）で選んだ（開始用量も維持用量も最小は1mgなので doseMin では選べない）。dt（初回量・維持量）は付けていない。1つの entry（1～15mg）にまとめて抽出されると doseMax 1 のケースは合わない。「1日量は15mgを超えないこと」は維持用量の上側と同じ値なので、範囲の中では cap が出ない（noWarn cap）ことだけを見た。「増量幅は1日量として最大3mg」はケースにしていない（前回量との比較が要るため）。量は体重によらない。1日1回なので perDose は perDay と同じ。",
+  "[p3-2組目 T3] 単位の取り違え：散1%（10mg/g）は 15g（15mg のつもりの g）を above、mL を error。内用液（1mg/mL）は g を error。内用液分包は「1包（3mL）中3mg」などから1mLあたり1mgに直した（丸めの必要なし）。包の単位での処方はケースにしていない（包の重さ・容量が品目で違い、含量は1mLあたりで書くため）。",
+  "[p3-2組目 T3] 1179045S2052・S3059（サワイ）、1179045S2079・S3075（トーワ）：XMLは1mg・3mg・6mg・12mg分包の共通で、効能の記載が分包の規格で分かれていないので、3mg・6mg分包も易刺激性の効能があると読んだ。一方 1179045S2036・S3032・S4039（ニプロ分包）と S2060・S3067（タカタ分包）、C1027（タカタ細粒）は効能に易刺激性がない。1179045B1072（ニプロ散）は効能の記載が〈…散1%「ニプロ」…〉で統合失調症・躁症状・うつ病の3つ（易刺激性なし）。",
+  "[p3-2組目 T3] アリピプラゾール成人量〈統合失調症〉：「1日6～12mgを開始用量、1日6～24mgを維持用量とし、1回又は2回に分けて」を2つの entry と読み、doseMax（12／24、1日量の最大）で選んだ（最小はどちらも6mg）。1回量は 3～12mg・3～24mg（1日量÷2～1日量÷1）。dt は付けていない。「1日量は30mgを超えない」は adult ケースでは確かめていない。C1027・S2060・S3067 は効能が1つで見出しがないので ind を付けていない。",
+  "[p3-2組目 T3] アリピプラゾール成人量〈躁症状〉：「12～24mgを1日1回…開始用量は24mg」。12～24mg を doseMin 12 で選んだ。開始用量24mgを別の entry にするかは決められないので、24mg のケースは作っていない（別に抽出されても doseMin 12 で通常量だけが選ばれる）。",
+  "[p3-2組目 T3] オランザピン成人量：〈統合失調症〉の開始（5～10mg）と維持量（10mg）、〈うつ症状〉の開始（5mg）と増量後（10mg）を、それぞれ doseMin（5／10）で選んだ。dt は付けていない（増量後の10mgを維持量と呼ぶかは原文にない）。〈躁症状〉の「10mgを1日1回経口投与により開始」は量が1つなので選び分けなし。どれも1日1回なので perDose は perDay と同じ。〈うつ症状〉の「就寝前」は回数を変えない。1日20mg（制吐は10mg）の上限は adult ケースでは確かめていない。",
+  "[p3-2組目 T3] オランザピンの ind：効能又は効果は「双極性障害における躁症状及びうつ症状の改善」の1つだが、用法及び用量は〈躁症状の改善〉〈うつ症状の改善〉に分かれているので、ind「躁症状の改善」「うつ症状の改善」で選んだ。効能名を「…躁症状及びうつ症状の改善」のまま両方の entry に付けて抽出されると、どちらの ind にも一致しない（そのときは ind の直しが要る）。制吐の効能は ind「抗悪性腫瘍剤」で選んだ。",
+  "[p3-2組目 T3] 含量：オランザピン細粒は「1g中オランザピン10mg」（サワイ・ニプロのXMLは錠と共通で、細粒の組成の行を使った）。アリピプラゾール散・細粒は「1g中10mg」（エビリファイ散・アメル・トーワ・ニプロのXMLは錠と共通）。"
+ ]
+}

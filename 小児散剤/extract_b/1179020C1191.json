@@ -1,0 +1,152 @@
+{
+  "yj_code": "1179020C1191",
+  "product_name": "セレネース細粒1％",
+  "ingredient": "ハロペリドール",
+  "strength": {
+    "value": 10,
+    "unit": "mg_per_g",
+    "source_text": "1g中日局ハロペリドール 10mg"
+  },
+  "strength_basis": "ハロペリドールとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "統合失調症、躁病",
+        "original_text": "統合失調症、躁病"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mgから始め、徐々に増量する。 ／ 維持量として1日3～6mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症、躁病",
+        "original_text": "統合失調症、躁病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "初回量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.75,
+        "max": 2.25,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "からはじめ、徐々に増量する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ハロペリドールとして、通常成人1日0.75～2.25mgから始め、徐々に増量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mgから始め、徐々に増量する。 ／ 維持量として1日3～6mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "統合失調症、躁病",
+        "original_text": "統合失調症、躁病"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "維持量",
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 6,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "維持量として1日3～6mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児に抗精神病薬を投与した場合、錐体外路症状、特にジスキネジアが起こりやすいとの報告がある。",
+      "source_quotes": [
+        "ハロペリドールとして、通常成人1日0.75～2.25mgから始め、徐々に増量する。 ／ 維持量として1日3～6mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セレネース細粒１％/400093_1179020C1191_1_23.xml",
+    "revision": "2026-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人の量のみ）。",
+    "成人量は初めの量（1日0.75～2.25mgから始め、徐々に増量）と維持量（1日3～6mg）を dose_stage「初回量」「維持量」で分けた。分割回数の記載はない。",
+    "維持量の文には「成人」の語がないが、前の文の「通常成人」に続く文として成人とした。",
+    "XMLにはセレネース錠0.75mg・1mg・1.5mg・3mgも含まれる。対象の細粒1％の記載のみ使用。"
+  ]
+}

@@ -1,0 +1,2820 @@
+{
+  "_説明": "フェーズ3 b2_T4（/home/claude/work/p3/b2_T4.txt の25品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b1_T1.json と同じ（_説明 を参照）。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし）。unit は perDay・perDose の単位（mg は成分量、配合剤の g は製剤量）。perDose・perDay が null のものは「出せない」ことを期待し、キーを書いていないものは確かめない。同じ効能・同じ型の量が2つ以上あるときは grp・dt・doseMin・doseMax のどれかで1つに選ぶ。rx の量は製剤量（g・mL）を含量から手で換算したもの。_用法 は人が見るための目印で run_tests.js は使わない。",
+  "strength": {
+    "1179045S4055": {
+      "value": 1,
+      "unit": "mg_per_mL"
+    },
+    "1179045S5027": {
+      "value": 1,
+      "unit": "mg_per_mL"
+    },
+    "1179045S4071": {
+      "value": 1,
+      "unit": "mg_per_mL"
+    },
+    "1179045S5035": {
+      "value": 1,
+      "unit": "mg_per_mL"
+    },
+    "1179045S4063": {
+      "value": 1,
+      "unit": "mg_per_mL"
+    },
+    "1179048B1025": {
+      "value": 20,
+      "unit": "mg_per_g"
+    },
+    "1179048B1033": {
+      "value": 20,
+      "unit": "mg_per_g"
+    },
+    "1179048B1041": {
+      "value": 20,
+      "unit": "mg_per_g"
+    },
+    "1179048B1050": {
+      "value": 20,
+      "unit": "mg_per_g"
+    },
+    "1179050S1022": {
+      "value": 4,
+      "unit": "mg_per_mL"
+    },
+    "1179050S1030": {
+      "value": 4,
+      "unit": "mg_per_mL"
+    },
+    "1179050S1049": {
+      "value": 4,
+      "unit": "mg_per_mL"
+    },
+    "1179050S1057": {
+      "value": 4,
+      "unit": "mg_per_mL"
+    },
+    "1180101D1037": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180105D1035": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180107D1107": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180107D1115": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180107D1123": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180107D1158": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1180108D1039": {
+      "value": null,
+      "unit": "mg_per_g"
+    },
+    "1190004C1025": {
+      "value": 100,
+      "unit": "mg_per_g"
+    },
+    "1190004C1106": {
+      "value": 100,
+      "unit": "mg_per_g"
+    },
+    "1190012C1020": {
+      "value": 5,
+      "unit": "mg_per_g"
+    },
+    "1190012C1046": {
+      "value": 5,
+      "unit": "mg_per_g"
+    },
+    "1190012R1022": {
+      "value": 10,
+      "unit": "mg_per_g"
+    }
+  },
+  "cases": [
+    {
+      "yj": "1179045S4055",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        1
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "doseMax": 1,
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          1.5,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.5,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          1,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "開始用量"
+    },
+    {
+      "yj": "1179045S4055",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          15,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S4055",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 50,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S5027",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        1
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "doseMax": 1,
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          1.5,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.5,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          1,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "開始用量"
+    },
+    {
+      "yj": "1179045S5027",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          15,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S5027",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 50,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S4071",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        1
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "doseMax": 1,
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          1.5,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.5,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          1,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "開始用量"
+    },
+    {
+      "yj": "1179045S4071",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          15,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S4071",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 50,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S5035",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        1
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "doseMax": 1,
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          1.5,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.5,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          1,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "開始用量"
+    },
+    {
+      "yj": "1179045S5035",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          1,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          0.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          15,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          15,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S5035",
+      "ind": "自閉",
+      "type": "fixed",
+      "w": 50,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        1,
+        15
+      ],
+      "perDose": [
+        1,
+        15
+      ],
+      "doseMax": 15,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179045S4063",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        6,
+        12
+      ],
+      "perDose": [
+        3,
+        12
+      ],
+      "doseMax": 12,
+      "_用法": "開始用量"
+    },
+    {
+      "yj": "1179045S4063",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        6,
+        24
+      ],
+      "perDose": [
+        3,
+        24
+      ],
+      "doseMax": 24,
+      "_用法": "維持用量"
+    },
+    {
+      "yj": "1179048B1025",
+      "dt": "初回量",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "rx": [
+        [
+          0.2,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          0.11,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.09,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1回2mg 1日2回より開始"
+    },
+    {
+      "yj": "1179048B1025",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          0.4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.8,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.81,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          0.39,
+          "g",
+          "day",
+          "below"
+        ],
+        [
+          16,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1025",
+      "type": "fixed",
+      "w": 60,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1033",
+      "dt": "初回量",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "rx": [
+        [
+          0.2,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          0.11,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.09,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1回2mg 1日2回より開始"
+    },
+    {
+      "yj": "1179048B1033",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          0.4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.8,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.81,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          0.39,
+          "g",
+          "day",
+          "below"
+        ],
+        [
+          16,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1033",
+      "type": "fixed",
+      "w": 60,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1041",
+      "dt": "初回量",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "rx": [
+        [
+          0.2,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          0.11,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.09,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1回2mg 1日2回より開始"
+    },
+    {
+      "yj": "1179048B1041",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          0.4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.8,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.81,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          0.39,
+          "g",
+          "day",
+          "below"
+        ],
+        [
+          16,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1041",
+      "type": "fixed",
+      "w": 60,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1050",
+      "dt": "初回量",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "rx": [
+        [
+          0.2,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          0.11,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.09,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1回2mg 1日2回より開始"
+    },
+    {
+      "yj": "1179048B1050",
+      "type": "fixed",
+      "w": 40,
+      "age": 144,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "rx": [
+        [
+          0.4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.8,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          0.81,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          0.39,
+          "g",
+          "day",
+          "below"
+        ],
+        [
+          16,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          16,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          1,
+          "mL",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179048B1050",
+      "type": "fixed",
+      "w": 60,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        8,
+        16
+      ],
+      "perDose": [
+        4,
+        8
+      ],
+      "doseMax": 16,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持量"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMax": 0.5,
+      "rx": [
+        [
+          2.5,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          2.6,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          2.4,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          2.5,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1日0.5mg/kgより開始"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        24,
+        36
+      ],
+      "perDose": [
+        12,
+        18
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap",
+        "age_label_only"
+      ],
+      "rx": [
+        [
+          6,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9.1,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          5.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          4.5,
+          "mL",
+          "dose",
+          "in"
+        ],
+        [
+          4.6,
+          "mL",
+          "dose",
+          "above"
+        ],
+        [
+          36,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持 1日1.2～1.8mg/kg"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 66.6,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        79.92,
+        119.88
+      ],
+      "perDose": [
+        39.96,
+        59.94
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgの手前）"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 66.7,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        80.04,
+        120.06
+      ],
+      "perDose": [
+        40.02,
+        60.03
+      ],
+      "doseMax": 1.8,
+      "warn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgを超える）"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 215,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        60,
+        90
+      ],
+      "perDose": [
+        30,
+        45
+      ],
+      "doseMax": 1.8,
+      "_用法": "17歳11か月"
+    },
+    {
+      "yj": "1179050S1022",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 216,
+      "status": "out_of_scope",
+      "_用法": "18歳（18歳以上は1日40mg開始・80～120mgの別の量）"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMax": 0.5,
+      "rx": [
+        [
+          2.5,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          2.6,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          2.4,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          2.5,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1日0.5mg/kgより開始"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        24,
+        36
+      ],
+      "perDose": [
+        12,
+        18
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap",
+        "age_label_only"
+      ],
+      "rx": [
+        [
+          6,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9.1,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          5.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          4.5,
+          "mL",
+          "dose",
+          "in"
+        ],
+        [
+          4.6,
+          "mL",
+          "dose",
+          "above"
+        ],
+        [
+          36,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持 1日1.2～1.8mg/kg"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 66.6,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        79.92,
+        119.88
+      ],
+      "perDose": [
+        39.96,
+        59.94
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgの手前）"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 66.7,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        80.04,
+        120.06
+      ],
+      "perDose": [
+        40.02,
+        60.03
+      ],
+      "doseMax": 1.8,
+      "warn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgを超える）"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 215,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        60,
+        90
+      ],
+      "perDose": [
+        30,
+        45
+      ],
+      "doseMax": 1.8,
+      "_用法": "17歳11か月"
+    },
+    {
+      "yj": "1179050S1030",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 216,
+      "status": "out_of_scope",
+      "_用法": "18歳（18歳以上は1日40mg開始・80～120mgの別の量）"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMax": 0.5,
+      "rx": [
+        [
+          2.5,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          2.6,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          2.4,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          2.5,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1日0.5mg/kgより開始"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        24,
+        36
+      ],
+      "perDose": [
+        12,
+        18
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap",
+        "age_label_only"
+      ],
+      "rx": [
+        [
+          6,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9.1,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          5.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          4.5,
+          "mL",
+          "dose",
+          "in"
+        ],
+        [
+          4.6,
+          "mL",
+          "dose",
+          "above"
+        ],
+        [
+          36,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持 1日1.2～1.8mg/kg"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 66.6,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        79.92,
+        119.88
+      ],
+      "perDose": [
+        39.96,
+        59.94
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgの手前）"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 66.7,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        80.04,
+        120.06
+      ],
+      "perDose": [
+        40.02,
+        60.03
+      ],
+      "doseMax": 1.8,
+      "warn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgを超える）"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 215,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        60,
+        90
+      ],
+      "perDose": [
+        30,
+        45
+      ],
+      "doseMax": 1.8,
+      "_用法": "17歳11か月"
+    },
+    {
+      "yj": "1179050S1049",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 216,
+      "status": "out_of_scope",
+      "_用法": "18歳（18歳以上は1日40mg開始・80～120mgの別の量）"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMax": 0.5,
+      "rx": [
+        [
+          2.5,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          2.6,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          2.4,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          2.5,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "1日0.5mg/kgより開始"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 20,
+      "age": 72,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        24,
+        36
+      ],
+      "perDose": [
+        12,
+        18
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap",
+        "age_label_only"
+      ],
+      "rx": [
+        [
+          6,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "mL",
+          "day",
+          "in"
+        ],
+        [
+          9.1,
+          "mL",
+          "day",
+          "above"
+        ],
+        [
+          5.9,
+          "mL",
+          "day",
+          "below"
+        ],
+        [
+          4.5,
+          "mL",
+          "dose",
+          "in"
+        ],
+        [
+          4.6,
+          "mL",
+          "dose",
+          "above"
+        ],
+        [
+          36,
+          "mg",
+          "day",
+          "in"
+        ],
+        [
+          9,
+          "g",
+          "day",
+          "error"
+        ]
+      ],
+      "_用法": "維持 1日1.2～1.8mg/kg"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 66.6,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        79.92,
+        119.88
+      ],
+      "perDose": [
+        39.96,
+        59.94
+      ],
+      "doseMax": 1.8,
+      "noWarn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgの手前）"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 66.7,
+      "age": 200,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        80.04,
+        120.06
+      ],
+      "perDose": [
+        40.02,
+        60.03
+      ],
+      "doseMax": 1.8,
+      "warn": [
+        "cap"
+      ],
+      "_用法": "維持（上限120mgを超える）"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 215,
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        60,
+        90
+      ],
+      "perDose": [
+        30,
+        45
+      ],
+      "doseMax": 1.8,
+      "_用法": "17歳11か月"
+    },
+    {
+      "yj": "1179050S1057",
+      "type": "mg_per_kg_day",
+      "w": 50,
+      "age": 216,
+      "status": "out_of_scope",
+      "_用法": "18歳（18歳以上は1日40mg開始・80～120mgの別の量）"
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 11,
+      "age": 23,
+      "status": "out_of_scope"
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 12,
+      "age": 24,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        3,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "rx": [
+        [
+          1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          1.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.9,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          3,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          4.1,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          2.9,
+          "g",
+          "day",
+          "below"
+        ],
+        [
+          1,
+          "mL",
+          "dose",
+          "error"
+        ],
+        [
+          45,
+          "mg",
+          "dose",
+          "error"
+        ]
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 18,
+      "age": 59,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        3,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 18,
+      "age": 60,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        6,
+        8
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "rx": [
+        [
+          2,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          2.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          1.9,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          8,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          8.1,
+          "g",
+          "day",
+          "above"
+        ]
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 25,
+      "age": 107,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        6,
+        8
+      ],
+      "perDose": [
+        2,
+        2
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 25,
+      "age": 108,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        9,
+        12
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "rx": [
+        [
+          3,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          3.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          12,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          8.9,
+          "g",
+          "day",
+          "below"
+        ]
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 40,
+      "age": 155,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        9,
+        12
+      ],
+      "perDose": [
+        3,
+        3
+      ]
+    },
+    {
+      "yj": "1180101D1037",
+      "type": "age_table",
+      "w": 40,
+      "age": 156,
+      "status": "out_of_scope"
+    },
+    {
+      "yj": "1180105D1035",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        3,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180107D1107",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180107D1115",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180107D1123",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180107D1158",
+      "adult": true,
+      "type": "fixed",
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 11,
+      "age": 23,
+      "status": "out_of_scope"
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 12,
+      "age": 24,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ],
+      "warn": [
+        "contra"
+      ],
+      "contraFirst": true,
+      "rx": [
+        [
+          1,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          1.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          0.9,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          4,
+          "g",
+          "day",
+          "in"
+        ],
+        [
+          4.1,
+          "g",
+          "day",
+          "above"
+        ],
+        [
+          1,
+          "mL",
+          "dose",
+          "error"
+        ],
+        [
+          25,
+          "mg",
+          "dose",
+          "error"
+        ]
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 18,
+      "age": 59,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        4,
+        4
+      ],
+      "perDose": [
+        1,
+        1
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 18,
+      "age": 60,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        8,
+        8
+      ],
+      "perDose": [
+        2,
+        2
+      ],
+      "warn": [
+        "contra"
+      ],
+      "rx": [
+        [
+          2,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          2.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          1.9,
+          "g",
+          "dose",
+          "below"
+        ],
+        [
+          8,
+          "g",
+          "day",
+          "in"
+        ]
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 25,
+      "age": 107,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        8,
+        8
+      ],
+      "perDose": [
+        2,
+        2
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 25,
+      "age": 108,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        12,
+        12
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "rx": [
+        [
+          3,
+          "g",
+          "dose",
+          "in"
+        ],
+        [
+          3.1,
+          "g",
+          "dose",
+          "above"
+        ],
+        [
+          12,
+          "g",
+          "day",
+          "in"
+        ]
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 35,
+      "age": 143,
+      "status": "ok",
+      "unit": "g",
+      "perDay": [
+        12,
+        12
+      ],
+      "perDose": [
+        3,
+        3
+      ]
+    },
+    {
+      "yj": "1180108D1039",
+      "type": "age_table",
+      "w": 35,
+      "age": 144,
+      "status": "out_of_scope"
+    },
+    {
+      "yj": "1190004C1025",
+      "adult": true,
+      "ind": "脳梗塞",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        75,
+        150
+      ],
+      "perDose": [
+        25,
+        50
+      ],
+      "doseMin": 75
+    },
+    {
+      "yj": "1190004C1025",
+      "adult": true,
+      "ind": "パーキンソニズム",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        25,
+        25
+      ],
+      "perDose": [
+        25,
+        25
+      ],
+      "doseMin": 25,
+      "_用法": "パーキンソニズムに伴うジスキネジアの開始（望ましい）"
+    },
+    {
+      "yj": "1190004C1106",
+      "adult": true,
+      "ind": "脳梗塞",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        75,
+        150
+      ],
+      "perDose": [
+        25,
+        50
+      ],
+      "doseMin": 75
+    },
+    {
+      "yj": "1190004C1106",
+      "adult": true,
+      "ind": "パーキンソニズム",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        25,
+        25
+      ],
+      "perDose": [
+        25,
+        25
+      ],
+      "doseMin": 25,
+      "_用法": "パーキンソニズムに伴うジスキネジアの開始（望ましい）"
+    },
+    {
+      "yj": "1190012C1020",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012C1020",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        5,
+        5
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMin": 5,
+      "_用法": "1～2週間後"
+    },
+    {
+      "yj": "1190012C1020",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "高度"
+    },
+    {
+      "yj": "1190012C1020",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012C1020",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "5mgで4週間以上後"
+    },
+    {
+      "yj": "1190012C1046",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012C1046",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        5,
+        5
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMin": 5,
+      "_用法": "1～2週間後"
+    },
+    {
+      "yj": "1190012C1046",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "高度"
+    },
+    {
+      "yj": "1190012C1046",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012C1046",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "5mgで4週間以上後"
+    },
+    {
+      "yj": "1190012R1022",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012R1022",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        5,
+        5
+      ],
+      "perDose": [
+        5,
+        5
+      ],
+      "doseMin": 5,
+      "_用法": "1～2週間後"
+    },
+    {
+      "yj": "1190012R1022",
+      "adult": true,
+      "ind": "アルツハイマー型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "高度"
+    },
+    {
+      "yj": "1190012R1022",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        3,
+        3
+      ],
+      "perDose": [
+        3,
+        3
+      ],
+      "doseMin": 3,
+      "_用法": "開始"
+    },
+    {
+      "yj": "1190012R1022",
+      "adult": true,
+      "ind": "レビー小体型認知症における",
+      "type": "fixed",
+      "status": "ok",
+      "unit": "mg",
+      "perDay": [
+        10,
+        10
+      ],
+      "perDose": [
+        10,
+        10
+      ],
+      "doseMin": 10,
+      "_用法": "5mgで4週間以上後"
+    }
+  ],
+  "_根拠": {
+    "1179045S4055": "アリピプラゾール内用液12mg分包「サワイ」（XMLは1mg・3mg・6mg分包と共通）。〈小児期の自閉スペクトラム症に伴う易刺激性〉1日1mgを開始用量、1日1～15mgを維持用量、1日1回、1日量は15mgを超えない。効能関連注意に「原則として6歳以上18歳未満」。ほかの3効能は成人量だけ。1包（1mL）中1mg～1包（12mL）中12mgで、どれも1mLあたり1mg。",
+    "1179045S5027": "アリピプラゾール内用液1mg分包「サワイ」。1179045S4055と同じXML・同じ用量。1mLあたり1mg。",
+    "1179045S4071": "アリピプラゾール内用液12mg分包「トーワ」（XMLは1mg・3mg・6mg分包と共通）。サワイと同じ4効能・同じ用量。1包（1mL）中1mg～1包（12mL）中12mgで1mLあたり1mg。",
+    "1179045S5035": "アリピプラゾール内用液1mg分包「トーワ」。1179045S4071と同じXML・同じ用量。1mLあたり1mg。",
+    "1179045S4063": "アリピプラゾール内用液12mg分包「タカタ」（XMLは3mg・6mg分包と共通）。効能は統合失調症だけ。成人1日6～12mgを開始用量、1日6～24mgを維持用量、1回又は2回に分けて、1日量30mgを超えない。小児等は臨床試験なし。1包（3mL）中3.0mg～1包（12mL）中12.0mgで1mLあたり1mg。",
+    "1179048B1025": "ロナセン散2%（XMLは錠と共通）。統合失調症。小児：1回2mg 1日2回食後より開始、維持量1日8～16mgを2回に分けて、1日量16mgを超えない（成人は1回4mgより開始、維持8～16mg、上限24mg）。効能関連注意「原則として12歳以上」。1g中ブロナンセリン20mg。",
+    "1179048B1033": "ブロナンセリン散2%「DSPB」。ロナセンと同じ用量（文面同一）。1g中20mg。",
+    "1179048B1041": "ブロナンセリン散2%「アメル」。ロナセンと同じ用量。1g中20mg。",
+    "1179048B1050": "ブロナンセリン散2%「サワイ」。ロナセンと同じ用量。1g中20mg。",
+    "1179050S1022": "ストラテラ内用液0.4%。AD/HD。〈18歳未満〉1日0.5mg/kgより開始、その後0.8mg/kg、さらに1.2mg/kgまで増量した後、1日1.2～1.8mg/kgで維持、いずれも1日2回、1日量は1.8mg/kg又は120mgのいずれか少ない量を超えない。〈18歳以上〉1日40mgより開始、80mgまで増量後80～120mgで維持（1日1～2回）、上限120mg。1mL中アトモキセチン塩酸塩4.6mg（アトモキセチンとして4mg）、用量はアトモキセチンとして。",
+    "1179050S1030": "アトモキセチン内用液0.4%「トーワ」。ストラテラと同じ用量。1mL中アトモキセチンとして4mg。",
+    "1179050S1049": "アトモキセチン内用液0.4%「ニプロ」。ストラテラと同じ用量。1mL中アトモキセチンとして4mg。",
+    "1179050S1057": "アトモキセチン内用液0.4%「JG」。ストラテラと同じ用量。1mL中アトモキセチンとして4mg。",
+    "1180101D1037": "小児用ペレックス配合顆粒。1回2～4歳は1g、5～8歳は2g、9～12歳は3gを1日3～4回。配合剤（1g中サリチルアミド45mg・アセトアミノフェン25mg・無水カフェイン5mg・クロルフェニラミンマレイン酸塩0.5mg）。小児等：15歳未満の水痘・インフルエンザは投与しないことを原則とする。禁忌に年齢の条件なし。",
+    "1180105D1035": "ペレックス配合顆粒。成人1回1gを1日3～4回。配合剤（1g中サリチルアミド270mg・アセトアミノフェン150mg・無水カフェイン30mg・クロルフェニラミンマレイン酸塩3mg）。小児の量の記載なし。",
+    "1180107D1107": "サラザック配合顆粒。成人1回1gを1日4回。配合剤（1g中サリチルアミド270mg・アセトアミノフェン150mg・無水カフェイン60mg・プロメタジンメチレンジサリチル酸塩13.5mg）。禁忌に2歳未満の乳幼児。小児の量の記載なし。",
+    "1180107D1115": "セラピナ配合顆粒。成人1回1gを1日4回。配合剤（1g中サリチルアミド270mg・アセトアミノフェン150mg・無水カフェイン60mg・プロメタジンメチレンジサリチル酸塩13.5mg）。禁忌に2歳未満の乳幼児。小児の量の記載なし。",
+    "1180107D1123": "トーワチーム配合顆粒。成人1回1gを1日4回。配合剤（1g中サリチルアミド270mg・アセトアミノフェン150mg・無水カフェイン60mg・プロメタジンメチレンジサリチル酸塩13.5mg）。禁忌に2歳未満の乳幼児。小児の量の記載なし。",
+    "1180107D1158": "マリキナ配合顆粒。成人1回1gを1日4回。配合剤（1g中サリチルアミド270mg・アセトアミノフェン150mg・無水カフェイン60mg・プロメタジンメチレンジサリチル酸塩13.5mg）。禁忌に2歳未満の乳幼児。小児の量の記載なし。",
+    "1180108D1039": "幼児用PL配合顆粒。2～4歳1回1g、5～8歳1回2g、9～11歳1回3g、いずれも1日4回。配合剤（1g中サリチルアミド45mg・アセトアミノフェン25mg・無水カフェイン10mg・プロメタジンメチレンジサリチル酸塩2.25mg）。禁忌・小児等に2歳未満の乳幼児（投与しないこと）。2歳以上の水痘・インフルエンザは投与しないことを原則とする。",
+    "1190004C1025": "グラマリール細粒10%（XMLは錠と共通）。チアプリドとして成人1日75～150mgを3回に分割（2効能共通）。パーキンソニズムに伴うジスキネジアの患者では1日1回25mgから開始することが望ましい。小児等は臨床試験なし。1g中チアプリド塩酸塩111.1mg（チアプリドとして100mg）、用量はチアプリドとして。",
+    "1190004C1106": "チアプリド細粒10%「サワイ」（XMLは錠と共通）。チアプリドとして成人1日75～150mgを3回に分割（2効能共通）。パーキンソニズムに伴うジスキネジアの患者では1日1回25mgから開始することが望ましい。小児等は臨床試験なし。1g中チアプリド塩酸塩111.1mg（チアプリドとして100mg）、用量はチアプリドとして。",
+    "1190012C1020": "アリセプト細粒0.5%（XMLは錠と共通）。〈アルツハイマー型認知症〉成人1日1回3mgから開始、1～2週間後に5mg、高度では5mgで4週間以上後に10mg。〈レビー小体型認知症〉1日1回3mgから開始、1～2週間後に5mg、5mgで4週間以上後に10mg（5mgまで減量可）。小児等は臨床試験なし。1g中ドネペジル塩酸塩5mg。",
+    "1190012C1046": "ドネペジル塩酸塩細粒0.5%「サワイ」（XMLは錠と共通）。〈アルツハイマー型認知症〉成人1日1回3mgから開始、1～2週間後に5mg、高度では5mgで4週間以上後に10mg。〈レビー小体型認知症〉1日1回3mgから開始、1～2週間後に5mg、5mgで4週間以上後に10mg（5mgまで減量可）。小児等は臨床試験なし。1g中ドネペジル塩酸塩5mg。",
+    "1190012R1022": "アリセプトドライシロップ1%。〈アルツハイマー型認知症〉成人1日1回3mgから開始、1～2週間後に5mg、高度では5mgで4週間以上後に10mg。〈レビー小体型認知症〉1日1回3mgから開始、1～2週間後に5mg、5mgで4週間以上後に10mg（5mgまで減量可）。小児等は臨床試験なし。1g中ドネペジル塩酸塩10mg。"
+  },
+  "_あいまい": [
+    "アリピプラゾール内用液（サワイ・トーワの4品目）：〈小児期の自閉スペクトラム症に伴う易刺激性〉は用法及び用量に「小児」「成人」の語がないが、効能名が「小児期の」なので第12章の小児の病気として小児用量の entry と読んだ。ほかの3効能（統合失調症・双極性障害・うつ病）は成人量だけなので、この商品は成人量（参考）のケースを作っていない。開始用量1日1mg（doseMax 1）と維持用量1日1～15mg（doseMax 15）を doseMax で選ぶ（開始用量1mgは維持量の min と同じなので doseMin では選べない）。上限1日15mgは維持量の最大と同じで cap は作れない。",
+    "アリピプラゾール内用液（サワイ・トーワ）：効能関連注意の「原則として6歳以上18歳未満の患者に使用すること」を年齢の条件（72以上216か月未満）として entry に付けるかは決められないので、年齢の境目（71／72か月、215／216か月）のケースは作らず、6歳・16歳8か月の範囲内だけにした。年齢の数値は用法及び用量にないが、効能関連注意の数値を条件にすれば age_label_only は出ない。どちらとも決められないので warn・noWarn に age_label_only を入れていない。",
+    "アリピプラゾール内用液：組成は1包（1mL）中1mg・（3mL）中3mg・（6mL）中6mg・（12mL）中12mgで、どの分包も1mLあたり1mgなので、含量を 1mg/mL とした（第12章の「1包（0.5g）中」と同じ割り算）。単位は mL・mg とし、包はケースにしていない。「1mg分包」「12mg分包」の商品で含量は同じ。",
+    "アリピプラゾール内用液6mg分包「タカタ」のXML（1179045S4063 に使われているもの。12mg分包「タカタ」を含む）は効能が統合失調症だけで、小児等は「臨床試験は実施していない」。小児の量の記載がないので成人量（参考）だけにした。開始用量（1日6～12mg）と維持用量（1日6～24mg）は min が同じなので doseMax（12／24）で選ぶ。「1回又は2回」から1回量を3～12mg・3～24mgとした。1日30mgの上限は adult ケースでは確かめていない。",
+    "ブロナンセリン散2%（4品目）：小児の量は「1回2mg、1日2回…より開始」と「維持量として1日8～16mg」。開始量は dt「初回量」で選び、維持量は doseMax 16 で選んだ（開始量の dose を1回量2mgと書くか1日量4mgと書くかで doseMin・doseMax が変わるため開始量は dt にした）。dt を付けない抽出だと開始量のケースは選べない。維持量の min は8で、開始量の4とは別。1日量16mgの上限は維持量の最大と同じで cap は作れない。",
+    "ブロナンセリン散2%：用法及び用量は「小児には」だけで年齢の数値がないが、効能関連注意に「原則として12歳以上の患者に使用すること」がある。これを年齢の条件（144か月以上）にするかで age_label_only の有無と143か月以下の扱いが変わるので、ケースは144か月以上だけにし、age_label_only は warn・noWarn のどちらにも入れていない。小児の上の年齢（何歳までが小児か）も書かれていない。",
+    "アトモキセチン内用液0.4%（4品目）：〈18歳未満〉を年齢の条件（216か月未満）と読み、215か月 ok、216か月は mg_per_kg_day の entry が条件外（out_of_scope）とした。18歳以上の量（1日40mg開始・80～120mg維持）は fixed なので type の絞り込みでは入らない。年齢の数値があるので age_label_only は出ない（noWarn）と期待した。",
+    "アトモキセチン内用液：段階が「開始0.5mg/kg → 0.8mg/kg → 1.2mg/kgまで増量 → 1.2～1.8mg/kg で維持」の4つあり、dose_stage は初回量・維持量しかないので、開始（doseMax 0.5）と維持（doseMax 1.8）だけをケースにし、途中の0.8mg/kg・1.2mg/kg の段階はケースにしていない（entry にするかどうか不明）。dt は付けず doseMax で選ぶ。上限「1.8mg/kg 又は120mg のいずれか少ない量」は、維持量の最大1.8mg/kg が120mgに届く66.67kgで分かれるので、66.6kg（119.88mg）で cap なし、66.7kg（120.06mg）で cap ありとした。開始量0.5mg/kgの entry に同じ上限が付いても届かない。",
+    "アトモキセチン内用液：含量は「1mL中アトモキセチン塩酸塩4.6mg（アトモキセチンとして4mg）」で、用量が「アトモキセチンとして」なので 4mg/mL にした。原文の mL/kg の併記（0.125mL/kg など）は使っていない。「6歳未満の患者における有効性及び安全性は確立していない」（効能関連注意）は投与しない条件でも年齢の条件でもないとみて、6歳未満のケースは作っていない。",
+    "小児用ペレックス配合顆粒：「1回2～4歳は1g、5～8歳は2g、9～12歳は3gを1日3～4回」を製剤量（g）の age_table と読み、「～」の決まりで2～4歳＝24以上60未満、5～8歳＝60以上108未満、9～12歳＝108以上156か月未満とした。23・156か月は表の外（out_of_scope）。配合剤なので含量 null、単位は g、mg・mL の処方は error とした（2339177B1038 と同じ）。小児等の「15歳未満の水痘、インフルエンザ患者…投与しないことを原則とする」は病気の条件なので contra の期待は入れていない（第12章で contraindications_peds に入れてよいとされている）。",
+    "幼児用PL配合顆粒：「2～4歳1回1g、5～8歳1回2g、9～11歳1回3g、1日4回」を age_table と読み、9～11歳＝108以上144か月未満、144か月は表の外とした。禁忌の「2歳未満の乳幼児」は PL配合顆粒（1180107D1131）と同じく年齢によらず原文を出す（_説明）と読み、24か月・60か月の ok のケースに warn contra を、24か月に contraFirst を入れた。contra を年齢に当てはまるとき（2歳未満）だけ出す作りだと合わない。23か月は表の外なので out_of_scope だけを見た（contra は確かめていない）。2歳以上の水痘・インフルエンザの「原則投与しない」は contra の期待に入れていない。",
+    "PL配合顆粒の後発4品目（サラザック・セラピナ・トーワチーム・マリキナ）とペレックス配合顆粒：用法及び用量は成人量だけなので成人量（参考）のケースだけにした（単位 g、含量 null）。後発4品目の禁忌「2歳未満の乳幼児」は、adult ケースでは年齢を使わず、また成人量しかない商品の小児の欄（none）を確かめるケースは作らない決まり（2026-12-14 ユーザー確認）なので、1180107D1131 のような none＋contra のケースは作っていない。",
+    "チアプリド細粒10%（2品目）：成人量「1日75～150mgを3回に分割」は2効能共通。ind「脳梗塞」と doseMin 75 で選ぶ（効能ごとに entry を分けても1つにまとめても選べる）。「パーキンソニズムに伴うジスキネジアの患者では、1日1回、25mgから投与を開始することが望ましい」を開始量の別の entry（1日25mg、1回）と読み、ind「パーキンソニズム」と doseMin 25 で選ぶ。「望ましい」の文を entry にしない抽出だとこのケースは合わない。高齢者の「1回25mg、1日1～2回」（用法関連注意の例示）はケースにしていない。含量はチアプリドとして100mg/g。",
+    "ドネペジル（細粒0.5%2品目・DS1%）：効能又は効果は「アルツハイマー型認知症及びレビー小体型認知症における…」の1行だが、用法及び用量は〈アルツハイマー型…〉〈レビー小体型…〉に分かれているので、効能ごとの entry と読み、ind「アルツハイマー型認知症における」「レビー小体型認知症における」で選ぶ。効能名を1行の効能（両方を含む名前）で書くと、アルツハイマーのケースは entry が見つからず、レビーのケースは使える entry が2個になって合わない。3mg・5mg・10mg を別の entry（1日1回の fixed）と読み doseMin で選んだ（5～10mg のように1つにまとめると合わない）。レビーの5mg（途中の段階）はケースにしていない。「3mg／日は有効用量ではない」は扱いを変えていない。",
+    "ドネペジル：細粒0.5%の用法及び用量にある「（参考）細粒：…0.6g…1.0g…2.0g」は、組成（1g中ドネペジル塩酸塩5mg）から計算すると3mg＝0.6g、5mg＝1.0g、10mg＝2.0g で成分量と合う。期待値は成分量 mg で作った。DS1%は「本剤0.3g」などの併記で、1g中10mg と合う。",
+    "全般：根拠は xml_text/<YJ>.txt だけ（25品目ともXMLあり、PDFは使っていない）。小児用量あり14品目（アリピプラゾール4・ブロナンセリン4・アトモキセチン4・小児用ペレックス・幼児用PL）、小児用量なし11品目（アリピプラゾール「タカタ」・ペレックス・PL後発4・チアプリド2・ドネペジル3）。小児用量ありの商品は、成人量しかない効能・成人の量（アリピプラゾールの統合失調症など、ブロナンセリン・アトモキセチンの成人量）を entry にしない読みで、成人量（参考）のケースは作っていない。"
+  ]
+}

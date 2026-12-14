@@ -1,0 +1,105 @@
+{
+  "yj_code": "1180105D1035",
+  "product_name": "ペレックス配合顆粒",
+  "ingredient": "サリチルアミド、アセトアミノフェン、無水カフェイン、クロルフェニラミンマレイン酸塩",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 サリチルアミド 270mg ／ アセトアミノフェン 150mg ／ 無水カフェイン 30mg ／ クロルフェニラミンマレイン酸塩 3mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "感冒もしくは上気道炎に伴う症状の改善及び緩和",
+        "original_text": "感冒もしくは上気道炎に伴う下記症状の改善及び緩和 鼻汁、鼻閉、咽・喉頭痛、咳、痰、頭痛、関節痛、筋肉痛、発熱"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [
+        "15歳未満の水痘、インフルエンザ患者：投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。"
+      ],
+      "adjust": null,
+      "peds_notes": "15歳未満の水痘、インフルエンザ患者は投与しないことを原則とする（米国でサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある）。",
+      "source_quotes": [
+        "通常、成人1回1gを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "15歳未満の水痘、インフルエンザ患者 投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。サリチル酸系製剤の使用実態は我が国と異なるものの、米国においてサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "感冒もしくは上気道炎に伴う症状の改善及び緩和",
+        "original_text": "感冒もしくは上気道炎に伴う下記症状の改善及び緩和 鼻汁、鼻閉、咽・喉頭痛、咳、痰、頭痛、関節痛、筋肉痛、発熱"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回1gを1日3～4回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [
+        "15歳未満の水痘、インフルエンザ患者：投与しないことを原則とするが、やむを得ず投与する場合には、慎重に投与し、投与後の患者の状態を十分に観察すること。"
+      ],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "15歳未満の水痘、インフルエンザ患者は投与しないことを原則とする（米国でサリチル酸系製剤とライ症候群との関連性を示す疫学調査報告がある）。（成人量は製剤量（g）で書かれている。配合剤のため成分量には直さない。）",
+      "source_quotes": [
+        "通常、成人1回1gを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ペレックス配合顆粒/400107_1180105D1035_1_14.xml",
+    "revision": "2026-08"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。"
+  ]
+}

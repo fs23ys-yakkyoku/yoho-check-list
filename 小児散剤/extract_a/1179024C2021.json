@@ -36,6 +36,58 @@
     "1つのXMLにロドピン錠25mg・50mg・100mg、細粒10%・50%が入っている。含量は対象商品（CompositionForBrand ref=BRD_Drug5）の記載を使った。",
     "用法及び用量は成人1日75～150mgのみで、小児用量の記載はないため dose_type は none にした。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "XMLのファイル名（171911_1179024C1033_4_09.xml）のYJコードは同じXMLに入っている別の商品のもの。"
+    "XMLのファイル名（171911_1179024C1033_4_09.xml）のYJコードは同じXMLに入っている別の商品のもの。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。「1日450mgまで増量することができる」を max_dose.per_day_mg 450 にした。分割回数は書かれていないため divisions の数値は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "統合失調症",
+        "original_text": "統合失調症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 75,
+        "max": 150,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": 450,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ゾテピンとして、通常成人1日75～150mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減するが、1日450mgまで増量することができる。"
+      ]
+    }
   ]
 }
