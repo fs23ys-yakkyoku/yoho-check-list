@@ -25,6 +25,7 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | 糖尿病の配合剤一覧（掲示用） | `配合剤・吸入薬一覧/output/掲示用_糖尿病_配合剤一覧.pdf` | 調剤・鑑査 | 2026-12-08 |
 | 吸入薬の用法早見表（掲示用） | `配合剤・吸入薬一覧/output/掲示用_吸入薬_用法早見表.pdf`（1枚版は `_1枚版.pdf`） | 調剤・鑑査 | 2026-12-01 |
 | 店舗採用の配合剤一覧（67項目） | `配合剤・吸入薬一覧/output/店舗採用_配合剤一覧.pdf` | 確認用 | 2026-12-12 |
+| オーソライズドジェネリック（AG）一覧（採用46品目・全95品目、ジェネリック名順） | 「鑑査用 資料まとめ」の「AG」タブ（元データは `AG一覧/ag_list.json`） | 調剤・鑑査 | 2026-12-04 |
 | 用法早見表（内服・画面版、公開） | https://fs23ys-yakkyoku.github.io/yoho-hayamihyo/ | PC・スマホ | 2026-12-13 |
 | 特殊条件チェッカー（Webページ） | https://fs23ys-yakkyoku.github.io/tokushu-checker/ | 処方鑑査 | ― |
 | 鑑査用 資料まとめ（薬から引く・処方チェック。Webページ） | https://fs23ys-yakkyoku.github.io/yoho-check-list/ （元は `docs/`。資料を直したら `python docs/build_data.py` で作り直す） | 鑑査台のPC | 2026-12-13 |

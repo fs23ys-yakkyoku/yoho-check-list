@@ -156,6 +156,21 @@ def main():
             print('小児散剤 shouni_data.json を読めない：', e)
     shiryo['PEDS'] = peds
 
+    # AG（オーソライズドジェネリック）一覧：AG一覧/ag_list.json。採用しているAGは、採用薬の名前で「薬から引く」の1枚につなぐ。
+    agp = os.path.join(ROOT, 'AG一覧', 'ag_list.json')
+    if os.path.exists(agp):
+        ag = json.load(open(agp, encoding='utf-8'))
+        byname = {nfkc(q['n']): k for k, q in enumerate(shiryo['P'])}
+        AG, miss = [], []
+        for it in ag['items']:
+            o = {k: it[k] for k in ('ag', 'ya', 'sen', 'head', 'adopted', 'sen_adopted', 'new', 'note') if k in it}
+            pi = [byname[nfkc(n)] for n in it.get('adopted_names', []) if nfkc(n) in byname]
+            if pi: o['pi'] = pi
+            elif it.get('adopted'): miss.append(it['ag'])
+            AG.append(o)
+        shiryo['AG'] = {'asof': ag['asof'], 'items': AG}
+        print(f'AG一覧 {len(AG)} 品目（採用 {sum(1 for x in AG if x["adopted"])}）', '採用薬につながらないもの:', miss)
+
     # ---------- 出力
     for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
         out = os.path.join(DIST, app)
