@@ -34,6 +34,60 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人のみ）ため dose_type は none にした。",
-    "含量の value は、組成「1本（32mL）中 日局硫酸バリウム8g」から 8000mg÷32mL で計算した値（1mLあたり250mg）。原文に1mLあたりの記載はない。"
+    "含量の value は、組成「1本（32mL）中 日局硫酸バリウム8g」から 8000mg÷32mL で計算した値（1mLあたり250mg）。原文に1mLあたりの記載はない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：量は「本剤1回32mL（硫酸バリウムとして8g）」と製剤量・成分量の併記なので成分量 8000mg で書いた。「検査前日から毎食後に3回」は回数3として divisions に書いた（1日あたりの回数かどうかは原文のまま text に残した）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "腸内容物の標識による大腸コンピューター断層撮像の補助",
+        "original_text": "腸内容物の標識による大腸コンピューター断層撮像の補助"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 8000,
+        "max": 8000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "検査前日から毎食後に3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、本剤1回32mL（硫酸バリウムとして8g）を検査前日から毎食後に3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、本剤1回32mL（硫酸バリウムとして8g）を検査前日から毎食後に3回経口投与する。",
+        "本剤の適用に際しては、本剤服用前の非標識の残便を排泄し、また、硫酸バリウムの速やかな排泄を促すため、日常の排便状況に応じて緩下剤等を併用すること。 ／ 本剤の投与タイミングは、検査の時間、食事と検査の間隔等に応じて決定すること。"
+      ]
+    }
   ]
 }

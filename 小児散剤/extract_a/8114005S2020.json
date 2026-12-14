@@ -36,6 +36,110 @@
     "1つのXMLにオプソ内服液5mgと10mgが入っている。組成は CompositionForBrand ref=BRD_Drug2（オプソ内服液10mg 8114005S2020）の「1包5mL中 モルヒネ塩酸塩水和物 10mg」を使った。",
     "含量の value は、組成「1包5mL中 10mg」から 10÷5 で計算した値（1mLあたり2mg）。原文に1mLあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
     "小児の量の記載がない（用法及び用量は成人の量のみ。用法及び用量に関連する注意の「1回5～10mgから開始」などにも小児の記載はない）ため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量に関連する注意の「初めてモルヒネ製剤として本剤を使用する場合」「1回5～10mgから開始し」を、dose_stage「開始」（原文の語。原文に「初回」はない）、条件 kind:\"other\" の entry にした。この文には対象（成人など）の記載がないため年齢の条件は入れていない。同じXMLのオプソ内服液5mg（8114005S1024、前の組）はこの段階を「初回量」と書いているので、そろえるかは確認してほしい。",
+    "adult_reference：臨時追加投与（レスキュー・ドーズ）の「定時投与中のモルヒネ経口製剤の1日量の1/6量を目安」は決まった量ではないため entry にしていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "中等度から高度の疼痛を伴う各種癌における鎮痛",
+        "original_text": "中等度から高度の疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 120,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 6,
+        "max": 6,
+        "text": "1日6回に分割し経口投与する。1日量を6分割して使用する場合には、4時間ごとの定時に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはモルヒネ塩酸塩水和物として1日30～120mgを1日6回に分割し経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では、呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "通常、成人にはモルヒネ塩酸塩水和物として1日30～120mgを1日6回に分割し経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "1日量を6分割して使用する場合には、4時間ごとの定時に経口投与すること。 ／ ただし、深夜の睡眠を妨げないように就寝前の投与は2回分を合わせて投与することもできる。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "中等度から高度の疼痛を伴う各種癌における鎮痛",
+        "original_text": "中等度から高度の疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "開始",
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 5,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "定時投与時。1回5～10mgから開始し、鎮痛効果及び副作用の発現状況を観察しながら、用量調節を行う"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "初めてモルヒネ製剤として本剤を使用する場合",
+          "text": "初めてモルヒネ製剤として本剤を使用する場合"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では、呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "定時投与時 ／ 初めてモルヒネ製剤として本剤を使用する場合 ／ 1回5～10mgから開始し、鎮痛効果及び副作用の発現状況を観察しながら、用量調節を行うこと。"
+      ]
+    }
   ]
 }

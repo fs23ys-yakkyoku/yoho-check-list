@@ -1,0 +1,102 @@
+{
+  "yj_code": "8112001A1034",
+  "product_name": "アヘン末「第一三共」",
+  "ingredient": "アヘン末",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ アヘン末（日局） 1g ／ あへんを均質な粉末とし、これにバレイショデンプンを加えたもの"
+  },
+  "strength_basis": "アヘン末として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制、激しい疼痛時における鎮痛・鎮静・鎮痙、激しい咳嗽発作における鎮咳",
+        "original_text": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制 ／ 激しい疼痛時における鎮痛・鎮静・鎮痙 ／ 激しい咳嗽発作における鎮咳"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "〈アヘン末〉 通常、成人には、1回30mg、1日100mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制、激しい疼痛時における鎮痛・鎮静・鎮痙、激しい咳嗽発作における鎮咳",
+        "original_text": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制 ／ 激しい疼痛時における鎮痛・鎮静・鎮痙 ／ 激しい咳嗽発作における鎮咳"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 30,
+        "max": 30,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1回30mg、1日100mgを経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、1回30mg、1日100mgを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "〈アヘン末〉 通常、成人には、1回30mg、1日100mgを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アヘン散「第一三共」/430574_8112001A1034_2_01.xml",
+    "revision": "2025-04"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項は新生児・乳児の注意だけで量の記載なし。",
+    "XMLにはアヘン散「第一三共」も含まれる。〈アヘン末〉の用量と、アヘン末の組成（1g中アヘン末1g）を使った。含量は1g＝1000mgとして1000mg/gと書いた（用量がアヘン末の量で書かれているため、アヘン末として）。",
+    "成人量は「1回30mg、1日100mg」で、1日量÷1回量が整数にならず回数の記載もない。1回量30mgを dose に入れ、1日100mgは divisions.text に原文で残した（上限の記載ではないため max_dose には入れていない。divisions の回数は null）。",
+    "モルヒネとしての量は組成・用量とも書かれていない（アヘン末の量だけ）。"
+  ]
+}

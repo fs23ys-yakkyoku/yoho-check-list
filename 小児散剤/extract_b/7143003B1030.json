@@ -1,0 +1,102 @@
+{
+  "yj_code": "7143003B1030",
+  "product_name": "芳香散",
+  "ingredient": "ケイヒ末・ショウキョウ末・サンショウ末（配合剤）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.2g中 ／ 日本薬局方ケイヒ末　　　　0.588g ／ 日本薬局方ショウキョウ末　0.588g ／ 日本薬局方サンショウ末　　0.024g"
+  },
+  "strength_basis": "記載どおり（配合剤。用量は製剤量）",
+  "entries": [
+    {
+      "indication": {
+        "name": "食欲不振（食欲減退）、胃部・腹部膨満感、消化不良、胃弱、食べ過ぎ（過食）、飲み過ぎ（過飲）、胸やけ、もたれ（胃もたれ）、胸つかえ、はきけ（むかつき、胃のむかつき、二日酔、悪酔のむかつき、嘔気、悪心）嘔吐",
+        "original_text": "食欲不振（食欲減退）、胃部・腹部膨満感、消化不良、胃弱、食べ過ぎ（過食）、飲み過ぎ（過飲）、胸やけ、もたれ（胃もたれ）、胸つかえ、はきけ（むかつき、胃のむかつき、二日酔、悪酔のむかつき、嘔気、悪心）嘔吐。"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人（15歳以上）1回0.4gを1日3回食間または食前に服用する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "食欲不振（食欲減退）、胃部・腹部膨満感、消化不良、胃弱、食べ過ぎ（過食）、飲み過ぎ（過飲）、胸やけ、もたれ（胃もたれ）、胸つかえ、はきけ（むかつき、胃のむかつき、二日酔、悪酔のむかつき、嘔気、悪心）嘔吐",
+        "original_text": "食欲不振（食欲減退）、胃部・腹部膨満感、消化不良、胃弱、食べ過ぎ（過食）、飲み過ぎ（過飲）、胸やけ、もたれ（胃もたれ）、胸つかえ、はきけ（むかつき、胃のむかつき、二日酔、悪酔のむかつき、嘔気、悪心）嘔吐。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.4,
+        "max": 0.4,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食間または食前に服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 180,
+          "min_inclusive": true,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人（15歳以上）",
+          "text": "通常成人（15歳以上）1回0.4gを1日3回食間または食前に服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人（15歳以上）1回0.4gを1日3回食間または食前に服用する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/芳香散/370042_7143003B1030_1_02.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人（15歳以上）」のみ）。小児等の項はXMLにない。",
+    "配合剤（ケイヒ末・ショウキョウ末・サンショウ末）で1つの成分量に決められないため、含量は null。用量は製剤量（1回0.4g）で書かれている。",
+    "成人量の対象は「成人（15歳以上）」と書かれているので、age の min 180か月（以上）にし、label は原文のまま。",
+    "適宜増減の記載はない。"
+  ]
+}

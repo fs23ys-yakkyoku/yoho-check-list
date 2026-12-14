@@ -34,6 +34,110 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は「通常成人」の標準量のみ）ため dose_type は none にした。",
-    "含量の value は、組成「100g中に日局硫酸バリウム 99.1g」から 100gあたりの量を1gあたりに直して計算した値（1gあたり991mg）。原文に1gあたりの記載はない。"
+    "含量の value は、組成「100g中に日局硫酸バリウム 99.1g」から 100gあたりの量を1gあたりに直して計算した値（1gあたり991mg）。原文に1gあたりの記載はない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量（mL）は本剤に水を加えて作った懸濁液の量で、本剤（散）の量（g）でも硫酸バリウムの量でもない。原文の数値と単位（mL）をそのまま basis「製剤量」で書いた（ソリタ-T配合顆粒の溶解液の mL と同じ扱い）。懸濁液の量から本剤の g への換算は原文にない（濃度にも幅がある）。",
+    "adult_reference：検査1回の量なので per:\"dose\"。回数の記載はないので divisions の min・max は null。表の「硫酸バリウム濃度（w/v%）」は label・source_quotes に残した。",
+    "adult_reference：表の検査部位（食道、胃・十二指腸）ごとに entry を分けた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "食道・胃・十二指腸二重造影撮影（食道・二重造影、硫酸バリウム濃度200～240w/v%）",
+        "original_text": "食道・胃・十二指腸二重造影撮影"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 30,
+        "max": 50,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "その適量を経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は以下に示す量を標準とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "本剤100gに対し水18～26mLを加えて200w/v％～240w/v％の濃度の懸濁液とし、その適量を経口投与する。 ／ 通常成人は以下に示す量を標準とする。 ／ | 検査部位 | 検査方法 | 硫酸バリウム濃度（w/v%） | 用量（mL） | ／ | 食道 | 二重造影 | 200～240 | 30～50 | ／ | 胃・十二指腸 | 二重造影 | 200～240 | 200～300 |"
+      ]
+    },
+    {
+      "indication": {
+        "name": "食道・胃・十二指腸二重造影撮影（胃・十二指腸・二重造影、硫酸バリウム濃度200～240w/v%）",
+        "original_text": "食道・胃・十二指腸二重造影撮影"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 200,
+        "max": 300,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "その適量を経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は以下に示す量を標準とする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "本剤100gに対し水18～26mLを加えて200w/v％～240w/v％の濃度の懸濁液とし、その適量を経口投与する。 ／ 通常成人は以下に示す量を標準とする。 ／ | 検査部位 | 検査方法 | 硫酸バリウム濃度（w/v%） | 用量（mL） | ／ | 食道 | 二重造影 | 200～240 | 30～50 | ／ | 胃・十二指腸 | 二重造影 | 200～240 | 200～300 |"
+      ]
+    }
   ]
 }

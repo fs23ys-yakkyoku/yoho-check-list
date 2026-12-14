@@ -1,0 +1,70 @@
+{
+  "yj_code": "6131008C1033",
+  "product_name": "ユナシン細粒小児用10%",
+  "ingredient": "スルタミシリントシル酸塩水和物",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局　スルタミシリントシル酸塩水和物 100mg（力価）"
+  },
+  "strength_basis": "スルタミシリンとして（力価）（組成は「スルタミシリントシル酸塩水和物 100mg（力価）」）",
+  "entries": [
+    {
+      "indication": {
+        "name": "適応症（効能共通）",
+        "original_text": "〈適応菌種〉 ／ スルバクタム/アンピシリンに感性のブドウ球菌属、レンサ球菌属、肺炎球菌、腸球菌属、大腸菌、プロテウス・ミラビリス、インフルエンザ菌 ／ 〈適応症〉 ／ 表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、肺膿瘍、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、中耳炎、副鼻腔炎"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 15,
+        "max": 30,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常小児に対しスルタミシリンとして、1日量15～30mg（力価）/kgとし、これを3回に分割して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "低出生体重児及び新生児を対象とした臨床試験は実施していない。咽頭・喉頭炎、扁桃炎、急性気管支炎、中耳炎、副鼻腔炎には「抗微生物薬適正使用の手引き」を参照し抗菌薬投与の必要性を判断（効能又は効果に関連する注意）。",
+      "source_quotes": [
+        "通常小児に対しスルタミシリンとして、1日量15～30mg（力価）/kgとし、これを3回に分割して経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ユナシン細粒小児用１０％/672212_6131008C1033_3_04.xml",
+    "revision": "2025-09"
+  },
+  "unclear": [
+    "用量は「スルタミシリンとして」、組成は「スルタミシリントシル酸塩水和物 100mg（力価）」。力価表示なので同じ基準と読み、含量100を入れた（換算はしていない）。",
+    "対象は「小児」で年齢の数値の区切りは書かれていない（label のみ）。"
+  ]
+}

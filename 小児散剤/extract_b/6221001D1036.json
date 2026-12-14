@@ -1,0 +1,102 @@
+{
+  "yj_code": "6221001D1036",
+  "product_name": "アルミノニッパスカルシウム顆粒99%",
+  "ingredient": "アルミノパラアミノサリチル酸カルシウム水和物",
+  "strength": {
+    "value": 990,
+    "unit": "mg_per_g",
+    "source_text": "（1g中）アルミノパラアミノサリチル酸カルシウム水和物 0.99g ／ カルメロースナトリウム"
+  },
+  "strength_basis": "アルミノパラアミノサリチル酸カルシウムとして（組成は「アルミノパラアミノサリチル酸カルシウム水和物 0.99g」）",
+  "entries": [
+    {
+      "indication": {
+        "name": "肺結核及びその他の結核症",
+        "original_text": "〈適応菌種〉 ／ パラアミノサリチル酸に感性の結核菌 ／ 〈適応症〉 ／ 肺結核及びその他の結核症"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人には、アルミノパラアミノサリチル酸カルシウムとして1日量10～15gを2～3回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。 ／ なお、他の抗結核薬と併用することが望ましい。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アルミノニッパスカルシウム顆粒９９％/400315_6221001D1036_1_05.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項はXMLにない。",
+    "成人量は「1日量10～15g」（アルミノパラアミノサリチル酸カルシウムとして）。同じ成分量の単位の換算だけをして10000～15000mgとした。",
+    "用量は「アルミノパラアミノサリチル酸カルシウムとして」、組成は「アルミノパラアミノサリチル酸カルシウム水和物 0.99g」（水和物）。名前の違いは「水和物」の有無だけで、組成にほかの基準の量はないので、同じものとして含量 990 mg/g を入れた（換算はしていない）。要確認。",
+    "「なお、他の抗結核薬と併用することが望ましい。」は source_quotes に残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "肺結核及びその他の結核症",
+        "original_text": "〈適応菌種〉 ／ パラアミノサリチル酸に感性の結核菌 ／ 〈適応症〉 ／ 肺結核及びその他の結核症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10000,
+        "max": 15000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人には、アルミノパラアミノサリチル酸カルシウムとして1日量10～15gを2～3回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。 ／ なお、他の抗結核薬と併用することが望ましい。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人には、アルミノパラアミノサリチル酸カルシウムとして1日量10～15gを2～3回に分けて経口投与する。 ／ 年齢、症状により適宜増減する。 ／ なお、他の抗結核薬と併用することが望ましい。"
+      ]
+    }
+  ]
+}

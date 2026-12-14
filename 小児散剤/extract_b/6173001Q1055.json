@@ -1,0 +1,72 @@
+{
+  "yj_code": "6173001Q1055",
+  "product_name": "ハリゾンシロップ100mg/mL",
+  "ingredient": "アムホテリシンB",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中　日局　アムホテリシンB 100mg（力価）"
+  },
+  "strength_basis": "アムホテリシンBとして（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "消化管におけるカンジダ異常増殖",
+        "original_text": "消化管におけるカンジダ異常増殖"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 50,
+        "max": 100,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 4,
+        "text": "1日2～4回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常小児に対し1回0.5～1mL〔アムホテリシンBとして50～100mg（力価）〕を1日2～4回食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常小児に対し1回0.5～1mL〔アムホテリシンBとして50～100mg（力価）〕を1日2～4回食後経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ハリゾンシロップ１００ｍｇ／ｍＬ/670109_6173001Q1055_1_06.xml",
+    "revision": "2023-07"
+  },
+  "unclear": [
+    "用法及び用量は製剤量（1回0.5～1mL）と成分量（アムホテリシンBとして50～100mg（力価））の併記なので成分量を入れた。",
+    "対象は「小児」とだけ書かれ、年齢の区切りはない（label のみ。判断は薬剤師）。体重・年齢による量の違いは書かれていない。",
+    "用法及び用量に「適宜増減」の記載はない（adjust は null）。",
+    "小児等の項はXMLにない。"
+  ]
+}

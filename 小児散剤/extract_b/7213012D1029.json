@@ -1,0 +1,51 @@
+{
+  "yj_code": "7213012D1029",
+  "product_name": "バルギン発泡顆粒",
+  "ingredient": "炭酸水素ナトリウム・酒石酸（配合剤）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "本剤1g中、日局 炭酸水素ナトリウム 460mg ／ 本剤1g中、日局 酒石酸 420mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "胃および十二指腸の透視・撮影の造影補助",
+        "original_text": "胃および十二指腸の透視・撮影の造影補助"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "診断上の有益性が危険性を上回ると判断された場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "透視開始に際して、造影剤投与開始直前あるいは投与開始後、年齢、胃内容積の個人差、造影の体位に応じて、約100～400mLの炭酸ガスの発生量に相当する量を、少量の水または、造影剤と共に経口投与する。"
+      ]
+    }
+  ],
+  "adult_reference": [],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/バルギン発泡顆粒/200343_7213012D1029_2_02.xml",
+    "revision": "2023-03"
+  },
+  "unclear": [
+    "小児用量の記載なし。用法及び用量は成人・小児の区別がなく、量は「約100～400mLの炭酸ガスの発生量に相当する量」で、本剤（g）や成分量（mg）の数値がない。そのため adult_reference は [] にした（ガスの量から本剤の量に直すことはしていない）。",
+    "原文の「年齢、胃内容積の個人差、造影の体位に応じて」は小児の量ではない。小児等の項は「診断上の有益性が危険性を上回ると判断された場合にのみ投与」「臨床試験は実施していない」。",
+    "配合剤（炭酸水素ナトリウム・酒石酸）で1つの成分量に決められないため、含量は null。"
+  ]
+}

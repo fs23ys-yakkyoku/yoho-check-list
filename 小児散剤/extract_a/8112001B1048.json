@@ -35,6 +35,59 @@
   "unclear": [
     "用法及び用量は製剤量（1回0.3g、1日1g）で書かれ、「○○として」の成分量の基準がない。含量は組成の「1g中 アヘン末 0.1g」を100mg/gとして書いた（計算はしていない）。モルヒネの含量は「0.90～1.10%含有」の幅の記載で、どの量に対する割合かも組成の表からは読み切れないため使っていない。",
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量は製剤量（g）の記載のため basis を「製剤量」にした。「1回0.3g、1日1g」と1回量と1日量が書かれ、回数の記載はなく、1日量÷1回量も整数にならない（3.33…）ため、1回量 0.3g を dose に入れ、divisions の min・max は null にした（前の組のホミカエキス散と同じ扱い）。「1日1g」は上限としては書かれていないため max_dose には入れず、divisions.text に原文を残した。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制、激しい疼痛時における鎮痛・鎮静・鎮痙、激しい咳嗽発作における鎮咳",
+        "original_text": "激しい下痢症状の改善及び手術後等の腸管蠕動運動の抑制 ／ 激しい疼痛時における鎮痛・鎮静・鎮痙 ／ 激しい咳嗽発作における鎮咳"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.3,
+        "max": 0.3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1回0.3g、1日1gを経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、1回0.3g、1日1gを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "通常、成人には、1回0.3g、1日1gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

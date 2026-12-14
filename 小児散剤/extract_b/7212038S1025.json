@@ -1,0 +1,105 @@
+{
+  "yj_code": "7212038S1025",
+  "product_name": "コロンフォート内用懸濁液25%",
+  "ingredient": "硫酸バリウム",
+  "strength": {
+    "value": 250,
+    "unit": "mg_per_mL",
+    "source_text": "1本（32mL）中　日局硫酸バリウム8g"
+  },
+  "strength_basis": "硫酸バリウムとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "腸内容物の標識による大腸コンピューター断層撮像の補助",
+        "original_text": "腸内容物の標識による大腸コンピューター断層撮像の補助"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、本剤1回32mL（硫酸バリウムとして8g）を検査前日から毎食後に3回経口投与する。",
+        "本剤の適用に際しては、本剤服用前の非標識の残便を排泄し、また、硫酸バリウムの速やかな排泄を促すため、日常の排便状況に応じて緩下剤等を併用すること。 ／ 本剤の投与タイミングは、検査の時間、食事と検査の間隔等に応じて決定すること。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "腸内容物の標識による大腸コンピューター断層撮像の補助",
+        "original_text": "腸内容物の標識による大腸コンピューター断層撮像の補助"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 8000,
+        "max": 8000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "検査前日から毎食後に3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には、本剤1回32mL（硫酸バリウムとして8g）を検査前日から毎食後に3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等には、診断上の有益性が危険性を上回ると判断される場合にのみ投与すること。本剤投与の際にはX線照射を伴う。小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には、本剤1回32mL（硫酸バリウムとして8g）を検査前日から毎食後に3回経口投与する。",
+        "本剤の適用に際しては、本剤服用前の非標識の残便を排泄し、また、硫酸バリウムの速やかな排泄を促すため、日常の排便状況に応じて緩下剤等を併用すること。 ／ 本剤の投与タイミングは、検査の時間、食事と検査の間隔等に応じて決定すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/コロンフォート内用懸濁液２５％/670137_7212038S1025_1_03.xml",
+    "revision": "2021-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項は「診断上の有益性が危険性を上回ると判断される場合にのみ投与」「臨床試験は実施していない」。",
+    "含量は組成「1本（32mL）中 硫酸バリウム8g」から 8000mg÷32mL＝250mg/mL を計算して入れた。",
+    "成人量は「本剤1回32mL（硫酸バリウムとして8g）」と成分量・製剤量の併記なので、成分量 8000mg（1回）を入れた。",
+    "「検査前日から毎食後に3回」は divisions（3回）と text に残した。検査前日だけの投与で、1日量の記載ではない。",
+    "適宜増減の記載はない。"
+  ]
+}

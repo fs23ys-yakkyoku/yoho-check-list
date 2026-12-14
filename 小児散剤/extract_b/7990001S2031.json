@@ -1,0 +1,113 @@
+{
+  "yj_code": "7990001S2031",
+  "product_name": "D−ソルビトール内用液65%「マルイシ」",
+  "ingredient": "D-ソルビトール",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_mL",
+    "source_text": "100mL中　日局D-ソルビトール液（70%） 118.1g"
+  },
+  "strength_basis": "D-ソルビトールとして（組成は「日局D-ソルビトール液（70%）」）",
+  "entries": [
+    {
+      "indication": {
+        "name": "経口的栄養補給、消化管のX線造影時の便秘の防止、消化管のX線造影の迅速化",
+        "original_text": "経口的栄養補給 ／ 消化管のX線造影時の便秘の防止 ／ 消化管のX線造影の迅速化"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈経口的栄養補給〉 ／ 必要量を経口投与する。 ／ 〈消化管のX線造影時の便秘の防止、消化管のX線造影の迅速化〉 ／ X線造影剤に添加して経口投与する。添加量はX線造影剤中の硫酸バリウム100gに対してD-ソルビトールとして10～20gとする。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "消化管のX線造影時の便秘の防止、消化管のX線造影の迅速化",
+        "original_text": "経口的栄養補給 ／ 消化管のX線造影時の便秘の防止 ／ 消化管のX線造影の迅速化"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10000,
+        "max": 20000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "X線造影剤に添加して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "X線造影剤に添加して経口投与する。添加量はX線造影剤中の硫酸バリウム100gに対してD-ソルビトールとして10～20gとする。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "X線造影剤中の硫酸バリウム100gに対して",
+          "text": "X線造影剤に添加して経口投与する。添加量はX線造影剤中の硫酸バリウム100gに対してD-ソルビトールとして10～20gとする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈消化管のX線造影時の便秘の防止、消化管のX線造影の迅速化〉 ／ X線造影剤に添加して経口投与する。添加量はX線造影剤中の硫酸バリウム100gに対してD-ソルビトールとして10～20gとする。",
+        "投与量あたりの製剤量 ／ |  | D-ソルビトール | 本剤 | ／ | 硫酸バリウム100g | 10～20g | 12～24mL |"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/Ｄ-ソルビトール内用液６５％「マルイシ」/730119_7990001S2031_1_06.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児用量の記載なし。用法及び用量は成人・小児の区別がなく、小児の病気の記載もない。小児等の項はXMLにない。",
+    "【要判断】X線造影の効能の量は「硫酸バリウム100gに対してD-ソルビトールとして10～20g」で、患者1人あたりの決まった量ではなく、造影剤の硫酸バリウムの量に対する添加量。成分量 10000～20000mg を fixed で入れ、「X線造影剤中の硫酸バリウム100gに対して」を age_weight_conditions の kind:\"other\" に入れた（硫酸バリウムが100gでなければこの量にはならない）。per:\"dose\" は便宜上。",
+    "経口的栄養補給は「必要量を経口投与する」で量の記載がないので、成人量の entry にしていない。",
+    "含量：用量は「D-ソルビトールとして」だが、組成は「100mL中 日局D-ソルビトール液（70%）118.1g」で、D-ソルビトールとしての量が書かれていないため null にした（換算していない）。用法及び用量に関連する注意の表に「D-ソルビトール10～20g＝本剤12～24mL」がある（製剤量の換算に使うかはユーザーの判断）。",
+    "適宜増減の記載はない。"
+  ]
+}

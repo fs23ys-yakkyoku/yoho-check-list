@@ -34,6 +34,60 @@
   },
   "unclear": [
     "小児の量の記載がない（「1回1瓶」で、成人・小児の区別も小児の量も書かれていない）ため dose_type は none にした。",
-    "含量の value は、組成「1瓶（10mL）中 ベンチロミド 500mg」から 500mg÷10mL で計算した値（1mLあたり50mg）。原文に1mLあたりの記載はない。"
+    "含量の value は、組成「1瓶（10mL）中 ベンチロミド 500mg」から 500mg÷10mL で計算した値（1mLあたり50mg）。原文に1mLあたりの記載はない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は「一般に…1回1瓶」で「成人」と書かれていないため label は「対象の記載なし（成人量として扱う）」。",
+    "adult_reference：量は「1回1瓶」と瓶で書かれているので basis「製剤量」・単位「瓶」のまま書いた（アミユーの「包」と同じ扱い）。組成は「1瓶（10mL）中 ベンチロミド 500mg」だが、用法及び用量に mg・mL の記載はないので換算していない。画面が単位「瓶」を扱えるかは確認してほしい。検査は1回だけで回数の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "膵外分泌機能検査",
+        "original_text": "膵外分泌機能検査"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 1,
+        "unit": "瓶",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "早朝空腹時に採尿後1回1瓶を200mL以上の水とともに服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "一般に早朝空腹時に採尿後1回1瓶を200mL以上の水とともに服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "一般に早朝空腹時に採尿後1回1瓶を200mL以上の水とともに服用する。利尿をはかる目的で服用から約1時間後に最低約200mLの水を飲用させるが、それ以後については水分を自由にとらせてかまわない。 ／ 検査開始より、3時間以上経過した場合の食事は自由にとらせて良い。 ／ 尿は、服用から6時間までの全尿を採尿する。 ／ （成績は服用後6時間までの総尿中のPABA排泄率（%）で表示する。）"
+      ]
+    }
   ]
 }

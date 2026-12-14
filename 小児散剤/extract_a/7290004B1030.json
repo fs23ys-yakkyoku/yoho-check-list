@@ -35,6 +35,110 @@
   },
   "unclear": [
     "含量の value は、組成「1包（3g）中 クエン酸鉄アンモニウム 600mg」から 600÷3 で計算した値（1gあたり200mg）。原文に1gあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
-    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。"
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：量は成分量と包数の併記なので成分量（mg）で書いた。検査1回の量なので per:\"dose\"、回数の記載はないので divisions の min・max は null。",
+    "adult_reference：消化管造影の「必要に応じて1,200mg（2包）まで増量する」は増量の上限として max_dose.per_dose_mg 1200 に入れ、原文を text に残した（adjust は null）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "消化管（胃、十二指腸、空腸）造影",
+        "original_text": "〈消化管（胃、十二指腸、空腸）造影〉"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 600,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "300mLの水に溶かし経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": 1200,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "なお、必要に応じて1,200mg（2包）まで増量する。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはクエン酸鉄アンモニウムとして600mg（1包）を300mLの水に溶かし経口投与する。なお、必要に応じて1,200mg（2包）まで増量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈消化管（胃、十二指腸、空腸）造影〉 ／ 通常、成人にはクエン酸鉄アンモニウムとして600mg（1包）を300mLの水に溶かし経口投与する。なお、必要に応じて1,200mg（2包）まで増量する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胆道膵管撮影時の消化管陰性造影",
+        "original_text": "〈胆道膵管撮影時の消化管陰性造影〉"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1200,
+        "max": 1200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "150mLの水に溶かし経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはクエン酸鉄アンモニウムとして1,200mg（2包）を150mLの水に溶かし経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈胆道膵管撮影時の消化管陰性造影〉 ／ 通常、成人にはクエン酸鉄アンモニウムとして1,200mg（2包）を150mLの水に溶かし経口投与する。",
+        "〈胆道膵管撮影時の消化管陰性造影〉 ／ 1.5T（磁場強度）以上のMRI機器を使用しT_E（エコー時間）500msec以上の条件で撮像することが望ましい（第Ⅲ相試験における撮像条件）。"
+      ]
+    }
   ]
 }

@@ -35,6 +35,127 @@
   },
   "unclear": [
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。"
+    "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量が〈検査当日に投与する場合〉と〈検査前日と当日に分けて2回投与する場合〉に分かれているため、条件 kind:\"other\" の2つの entry にした。量は製剤量（mL）で basis「製剤量」。dose には最初に投与する480mLを書き、そのあとの「排泄液が透明になるまで本剤240mLあたり15分かけて投与」は回数・量が決まらないため entry にせず divisions.text に原文を残した。2つ目の entry の dose_stage は原文の語「検査前日」、1つ目は段階の語がないため null。",
+    "adult_reference：「合計960mLまで」は mL の上限のため max_dose の mg の項目には入れず text に原文を書いた。配合剤で含量 value は null のまま。「適宜増減」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "大腸内視鏡検査時の前処置における腸管内容物の排除",
+        "original_text": "大腸内視鏡検査時の前処置における腸管内容物の排除"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 480,
+        "max": 480,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "480mLを30分かけて経口投与し、投与後に水又はお茶約1Lを1時間かけて飲用する。以降、排泄液が透明になるまで本剤240mLあたり15分かけて投与し、投与後に水又はお茶約500mLを飲用する。検査開始予定時間の約3時間以上前から投与を開始する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "本剤の投与量は合計960mLまでとする"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には本剤480mLを30分かけて経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "検査当日に投与する場合",
+          "text": "〈検査当日に投与する場合〉"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。警告：腸管内圧上昇による腸管穿孔、ショック、アナフィラキシー等（成人・小児の区別なし）。",
+      "source_quotes": [
+        "〈検査当日に投与する場合〉通常、成人には本剤480mLを30分かけて経口投与する。本剤480mLを投与した後、水又はお茶約1Lを1時間かけて飲用する。以降、排泄液が透明になるまで本剤240mLあたり15分かけて投与し、投与後に水又はお茶約500mLを飲用するが、本剤の投与量は合計960mLまでとする。なお、検査前日の夕食後は絶食（水分摂取は可）とし、検査開始予定時間の約3時間以上前から投与を開始する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "大腸内視鏡検査時の前処置における腸管内容物の排除",
+        "original_text": "大腸内視鏡検査時の前処置における腸管内容物の排除"
+      },
+      "dose_type": "fixed",
+      "dose_stage": "検査前日",
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 480,
+        "max": 480,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "検査前日に480mLを30分かけて経口投与し、投与後に水又はお茶約1Lを1時間かけて飲用する。検査当日は、検査開始予定時間の約2時間以上前から、排泄液が透明になるまで本剤240mLあたり15分かけて投与し、投与後に水又はお茶約500mLを飲用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "本剤の投与量は前日から合計960mLまでとする"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には検査前日に、本剤480mLを30分かけて経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "検査前日と当日に分けて2回投与する場合",
+          "text": "〈検査前日と当日に分けて2回投与する場合〉"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。警告：腸管内圧上昇による腸管穿孔、ショック、アナフィラキシー等（成人・小児の区別なし）。",
+      "source_quotes": [
+        "〈検査前日と当日に分けて2回投与する場合〉通常、成人には検査前日に、本剤480mLを30分かけて経口投与する。本剤480mLを投与した後、水又はお茶約1Lを1時間かけて飲用する。検査当日は、検査開始予定時間の約2時間以上前から、排泄液が透明になるまで本剤240mLあたり15分かけて投与し、投与後に水又はお茶約500mLを飲用するが、本剤の投与量は前日から合計960mLまでとする。なお、検査前日の夕食は投与開始の3時間以上前に終了し、夕食後は絶食（水分摂取は可）とする。"
+      ]
+    }
   ]
 }

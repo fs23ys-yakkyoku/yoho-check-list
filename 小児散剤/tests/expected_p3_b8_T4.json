@@ -1,0 +1,5309 @@
+{
+ "_説明": "フェーズ3 b8_T4（/home/claude/work/p3/b8_T4.txt の25品目）の境界値テストの期待値。計算ロジック（app/）や抽出結果（extract_a/b・approved・review）を見ずに、添付文書の原文（小児散剤/xml_text/。25品目とも xml_text あり）だけから手で作ったもの。形と読み方は tests/expected.json・expected_p3_b7_T1〜T4.json と同じ。小児用量のあるケースは年齢（月）・体重（kg）つき、小児用量の記載がない商品は adult: true（成人量（参考）adult_reference、年齢・体重なし）。unit は perDay・perDose の単位（mg は成分量、マヴィレットは包）。perDay・perDose のキーを書いていないものは確かめない。上限（cap）のケースの perDose・perDay は上限で切らない量。同じ効能・同じ型の量が2つ以上あるときは ind・doseMin・doseMax・grp で1つに選ぶ。rx の量は製剤量（g・mL）を含量から手で換算したもの（含量 null の品目は mg だけ in/above/below、g・mL は error）。1日1回の量は1日量（perDay）で、perDose は perDay と同じ。単回投与（ゾフルーザ）は perDose だけ。_用法 は人が見るための目印で run_tests.js は使わない。",
+ "strength": {
+  "6241013S2029": {
+   "value": 25,
+   "unit": "mg_per_mL"
+  },
+  "6241018C1020": {
+   "value": 100,
+   "unit": "mg_per_g"
+  },
+  "6250002D1024": {
+   "value": 400,
+   "unit": "mg_per_g"
+  },
+  "6250002D1164": {
+   "value": 400,
+   "unit": "mg_per_g"
+  },
+  "6250002D1199": {
+   "value": 400,
+   "unit": "mg_per_g"
+  },
+  "6250002D1202": {
+   "value": 400,
+   "unit": "mg_per_g"
+  },
+  "6250002Q3045": {
+   "value": 80,
+   "unit": "mg_per_mL"
+  },
+  "6250002R1048": {
+   "value": 800,
+   "unit": "mg_per_g"
+  },
+  "6250019D1046": {
+   "value": 500,
+   "unit": "mg_per_g"
+  },
+  "6250021R1024": {
+   "value": 30,
+   "unit": "mg_per_g"
+  },
+  "6250021R1032": {
+   "value": 30,
+   "unit": "mg_per_g"
+  },
+  "6250021R1040": {
+   "value": 30,
+   "unit": "mg_per_g"
+  },
+  "6250025R1022": {
+   "value": 416.6666666666667,
+   "unit": "mg_per_g"
+  },
+  "6250047D1021": {
+   "value": 20,
+   "unit": "mg_per_g"
+  },
+  "6250048D1026": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "6250048D2022": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "6250101S1035": {
+   "value": null,
+   "unit": "mg_per_mL"
+  },
+  "6250113D1020": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "6290002R1027": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "6290002R2023": {
+   "value": null,
+   "unit": "mg_per_g"
+  },
+  "6290004S1044": {
+   "value": 10,
+   "unit": "mg_per_mL"
+  },
+  "6290006S1027": {
+   "value": 150,
+   "unit": "mg_per_mL"
+  },
+  "6290006S1035": {
+   "value": 150,
+   "unit": "mg_per_mL"
+  },
+  "6290100D1070": {
+   "value": 80,
+   "unit": "mg_per_g"
+  },
+  "6290100D1088": {
+   "value": 80,
+   "unit": "mg_per_g"
+  }
+ },
+ "cases": [
+  {
+   "yj": "6241013S2029",
+   "adult": true,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    500,
+    500
+   ],
+   "perDose": [
+    500,
+    500
+   ],
+   "_用法": "成人1回500mgを1日1回（決まり5で1日量。1回量も同じ）"
+  },
+  {
+   "yj": "6241018C1020",
+   "adult": true,
+   "doseMin": 50,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    100,
+    100
+   ],
+   "perDose": [
+    50,
+    50
+   ],
+   "_用法": "成人1回50mgを1日2回（1回100mg 1日1回・効果不十分の1回100mg 1日2回はケースにしない）"
+  },
+  {
+   "yj": "6290004S1044",
+   "adult": true,
+   "ind": "予防",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    200,
+    200
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "_用法": "深在性真菌症の予防 成人20mL（200mg）1日1回"
+  },
+  {
+   "yj": "6290004S1044",
+   "adult": true,
+   "ind": "ヒストプラスマ",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    200,
+    200
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "_用法": "真菌血症…ヒストプラスマ症 成人20mL（200mg）1日1回"
+  },
+  {
+   "yj": "6290006S1027",
+   "adult": true,
+   "doseMin": 750,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1500,
+    1500
+   ],
+   "perDose": [
+    750,
+    750
+   ],
+   "_用法": "治療 成人1回5mL（750mg）1日2回"
+  },
+  {
+   "yj": "6290006S1027",
+   "adult": true,
+   "ind": "発症抑制",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1500,
+    1500
+   ],
+   "perDose": [
+    1500,
+    1500
+   ],
+   "_用法": "発症抑制 成人1回10mL（1500mg）1日1回"
+  },
+  {
+   "yj": "6290006S1035",
+   "adult": true,
+   "doseMin": 750,
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1500,
+    1500
+   ],
+   "perDose": [
+    750,
+    750
+   ],
+   "_用法": "治療 成人1回5mL（750mg）1日2回"
+  },
+  {
+   "yj": "6290006S1035",
+   "adult": true,
+   "ind": "発症抑制",
+   "type": "fixed",
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1500,
+    1500
+   ],
+   "perDose": [
+    1500,
+    1500
+   ],
+   "_用法": "発症抑制 成人1回10mL（1500mg）1日1回"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.48,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2.85,
+     "g",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1024",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.48,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2.85,
+     "g",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1164",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.48,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2.85,
+     "g",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1199",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.48,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     3.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     3.15,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2.85,
+     "g",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002D1202",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.5,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     2.6,
+     "mL",
+     "dose",
+     "above"
+    ],
+    [
+     2.4,
+     "mL",
+     "dose",
+     "below"
+    ],
+    [
+     10.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     2.5,
+     "g",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     3.75,
+     "mL",
+     "dose",
+     "in"
+    ],
+    [
+     15.0,
+     "mL",
+     "day",
+     "in"
+    ],
+    [
+     15.75,
+     "mL",
+     "day",
+     "above"
+    ],
+    [
+     14.25,
+     "mL",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002Q3045",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    792,
+    792
+   ],
+   "perDose": [
+    198,
+    198
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 1回20mg/kg 1日4回（9.9kg）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.25,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.26,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.24,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     200,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.25,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg で1回200mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    808,
+    808
+   ],
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "単純疱疹 10.1kg で1回202mg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    200,
+    200
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "造血幹細胞移植…発症抑制 10kg 1回200mg"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10.1,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    202,
+    202
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "発症抑制 10.1kg（1回最高200mgを超える）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回800mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1200,
+    1200
+   ],
+   "perDose": [
+    300,
+    300
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.375,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.5,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.575,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.425,
+     "g",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回300mg 1日4回"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    802,
+    802
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "水痘 40.1kg（1回最高800mgを超える）"
+  },
+  {
+   "yj": "6250002R1048",
+   "ind": "性器ヘルペス",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3200,
+    3200
+   ],
+   "perDose": [
+    800,
+    800
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "性器ヘルペスの再発抑制（体重40kg以上に限る）40kg で1回800mg、1回最高200mgを超える"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    742.5,
+    742.5
+   ],
+   "perDose": [
+    247.5,
+    247.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.495,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.47,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     1.485,
+     "g",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg未満 1回25mg/kg 1日3回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    500,
+    500
+   ],
+   "perDose": [
+    250,
+    250
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     250,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.5,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "単純疱疹 10kg以上 1回25mg/kg 1日2回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1000,
+    1000
+   ],
+   "perDose": [
+    500,
+    500
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 20kg 1回500mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "単純疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 20.1,
+   "age": 60,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    502.5,
+    502.5
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "単純疱疹 20.1kg（1回最高500mgを超える）"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    742.5,
+    742.5
+   ],
+   "perDose": [
+    247.5,
+    247.5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "発症抑制 10kg未満 1日3回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "発症抑制",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    500,
+    500
+   ],
+   "perDose": [
+    250,
+    250
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "発症抑制 10kg以上 1日2回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    3000,
+    3000
+   ],
+   "perDose": [
+    1000,
+    1000
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40kg 1回1000mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "帯状疱疹",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    1002.5,
+    1002.5
+   ],
+   "warn": [
+    "cap"
+   ],
+   "_用法": "帯状疱疹 40.1kg（1回最高1000mgを超える）"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "水痘",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1125,
+    1125
+   ],
+   "perDose": [
+    375,
+    375
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.25,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     2.36,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     2.14,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     0.75,
+     "g",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "水痘 15kg 1回375mg 1日3回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "性器ヘルペスの再発抑制",
+   "type": "fixed",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    500,
+    500
+   ],
+   "perDose": [
+    500,
+    500
+   ],
+   "noWarn": [
+    "other_condition"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ]
+   ],
+   "_用法": "性器ヘルペスの再発抑制 体重40kg以上の小児 1回500mg 1日1回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "性器ヘルペスの再発抑制",
+   "type": "fixed",
+   "w": 39.9,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "39.9kg は体重40kg以上の外"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "性器ヘルペス",
+   "grp": "HIV",
+   "type": "fixed",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    1000,
+    1000
+   ],
+   "perDose": [
+    500,
+    500
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "_用法": "HIV感染症の患者（CD4 100/mm^3以上）1回500mg 1日2回"
+  },
+  {
+   "yj": "6250019D1046",
+   "ind": "性器ヘルペス",
+   "grp": "HIV",
+   "type": "fixed",
+   "w": 39.9,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "HIV の量も体重40kg以上の小児の文の中"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    60,
+    60
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1.0,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "治療 幼小児 1回2mg/kg 1日2回（15kg）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.5kg で1回75mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 4,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    24,
+    24
+   ],
+   "perDose": [
+    12,
+    12
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.4,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.45,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.35,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.8,
+     "g",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "治療 新生児、乳児 1回3mg/kg 1日2回（4kg）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25kg で1回75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25.1,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.3,
+    75.3
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25.1kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    30
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "予防 幼小児 1回2mg/kg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 37.5kg で75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1024",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "予防 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    60,
+    60
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1.0,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "治療 幼小児 1回2mg/kg 1日2回（15kg）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.5kg で1回75mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 4,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    24,
+    24
+   ],
+   "perDose": [
+    12,
+    12
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.4,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.45,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.35,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.8,
+     "g",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "治療 新生児、乳児 1回3mg/kg 1日2回（4kg）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25kg で1回75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25.1,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.3,
+    75.3
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25.1kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    30
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "予防 幼小児 1回2mg/kg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 37.5kg で75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1032",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "予防 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    60,
+    60
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     30,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     1.0,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "治療 幼小児 1回2mg/kg 1日2回（15kg）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.5kg で1回75mg（1回最高用量ちょうど）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 2,
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 幼小児 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 4,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    24,
+    24
+   ],
+   "perDose": [
+    12,
+    12
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.4,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.45,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.35,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.8,
+     "g",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "治療 新生児、乳児 1回3mg/kg 1日2回（4kg）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    150
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25kg で1回75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "治療",
+   "doseMin": 3,
+   "type": "mg_per_kg_dose",
+   "w": 25.1,
+   "age": 11,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.3,
+    75.3
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "治療 新生児、乳児 25.1kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 48,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    30
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "予防 幼小児 1回2mg/kg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.5,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    75,
+    75
+   ],
+   "perDose": [
+    75,
+    75
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 37.5kg で75mg（ちょうど）"
+  },
+  {
+   "yj": "6250021R1040",
+   "ind": "予防",
+   "type": "mg_per_kg_dose",
+   "w": 37.6,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    75.2,
+    75.2
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "予防 37.6kg（1回最高75mgを超える）"
+  },
+  {
+   "yj": "6250025R1022",
+   "ind": "先天性",
+   "type": "mg_per_kg_dose",
+   "w": 5,
+   "age": 1,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    160,
+    160
+   ],
+   "perDose": [
+    80,
+    80
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.192,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.2,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.18,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     0.384,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     80,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.192,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "症候性先天性CMV 新生児及び乳児 1回16mg/kg 1日2回（5kg）"
+  },
+  {
+   "yj": "6250025R1022",
+   "ind": "先天性",
+   "type": "mg_per_kg_dose",
+   "w": 3,
+   "age": 0,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    96,
+    96
+   ],
+   "perDose": [
+    48,
+    48
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "3kg・0か月 1回48mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    9.9,
+    9.9
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.495,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.52,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.47,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     9.9,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     0.495,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "治療 12歳未満・10kg未満 1mg/kg 単回（9.9kg）"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "mg_per_kg_dose",
+   "w": 10,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "10kg は「10kg未満」の外"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "mg_per_kg_dose",
+   "w": 9.9,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "12歳（144か月）は「12歳未満の小児」の外"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "weight_table",
+   "w": 9.9,
+   "age": 12,
+   "status": "out_of_scope",
+   "_用法": "9.9kg は体重の表（10kg以上）の外"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "weight_table",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.5,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     0.6,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.4,
+     "g",
+     "dose",
+     "below"
+    ]
+   ],
+   "_用法": "治療 12歳未満 10kg以上20kg未満 10mg（予防の表に20kg未満の行はない）"
+  },
+  {
+   "yj": "6250047D1021",
+   "type": "weight_table",
+   "w": 19.9,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    10,
+    10
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 12歳未満 19.9kg 10mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 20,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    20,
+    20
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     1.0,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     0.9,
+     "g",
+     "dose",
+     "below"
+    ],
+    [
+     20,
+     "mg",
+     "dose",
+     "in"
+    ]
+   ],
+   "_用法": "治療 12歳未満 20kg以上40kg未満 20mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 39.9,
+   "age": 143,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    20,
+    20
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 12歳未満 39.9kg 20mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 40,
+   "age": 143,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    40,
+    40
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 12歳未満 40kg以上 40mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 30,
+   "age": 143,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    20,
+    20
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 11歳11か月・30kg 20mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 30,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    40,
+    40
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 12歳・30kg は「成人及び12歳以上の小児」80kg未満 40mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 79.9,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    40,
+    40
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 12歳以上 79.9kg 40mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "治療",
+   "type": "weight_table",
+   "w": 80,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     4.0,
+     "g",
+     "dose",
+     "in"
+    ],
+    [
+     4.2,
+     "g",
+     "dose",
+     "above"
+    ],
+    [
+     3.8,
+     "g",
+     "dose",
+     "below"
+    ]
+   ],
+   "_用法": "治療 12歳以上 80kg以上 80mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "予防",
+   "type": "weight_table",
+   "w": 19.9,
+   "age": 100,
+   "status": "out_of_scope",
+   "_用法": "予防の12歳未満は20kg以上だけ"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "予防",
+   "type": "weight_table",
+   "w": 20,
+   "age": 100,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    20,
+    20
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 12歳未満 20kg以上40kg未満 20mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "予防",
+   "type": "weight_table",
+   "w": 40,
+   "age": 143,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    40,
+    40
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 12歳未満 40kg以上 40mg"
+  },
+  {
+   "yj": "6250047D1021",
+   "ind": "予防",
+   "type": "weight_table",
+   "w": 80,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 12歳以上 80kg以上 80mg"
+  },
+  {
+   "yj": "6250048D1026",
+   "type": "weight_table",
+   "w": 4.9,
+   "age": 3,
+   "status": "out_of_scope",
+   "_用法": "4.9kg は表（5kg以上）の外（併用なし・ありとも）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    80,
+    80
+   ],
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 5kg以上7.5kg未満 80mg 1日1回（5kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 7.4,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    80,
+    80
+   ],
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 5kg以上7.5kg未満 80mg 1日1回（7.4kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 7.5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     120,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     130,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "シクロスポリンの併用なし 7.5kg以上15kg未満 120mg 1日1回（7.5kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 14.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 7.5kg以上15kg未満 120mg 1日1回（14.9kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 15,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 15kg以上30kg未満 240mg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 15kg以上30kg未満 240mg 1日1回（29.9kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 30,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    480,
+    480
+   ],
+   "perDose": [
+    480,
+    480
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 30kg以上 480mg 1日1回（30kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    40,
+    40
+   ],
+   "perDose": [
+    40,
+    40
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 5kg以上7.5kg未満 40mg 1日1回（5kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 7.5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    60,
+    60
+   ],
+   "perDose": [
+    60,
+    60
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     60,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     70,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "シクロスポリンの併用あり 7.5kg以上15kg未満 60mg 1日1回（7.5kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 15,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 15kg以上30kg未満 120mg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250048D1026",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 30,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 30kg以上 240mg 1日1回（30kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "type": "weight_table",
+   "w": 4.9,
+   "age": 3,
+   "status": "out_of_scope",
+   "_用法": "4.9kg は表（5kg以上）の外（併用なし・ありとも）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    80,
+    80
+   ],
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 5kg以上7.5kg未満 80mg 1日1回（5kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 7.4,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    80,
+    80
+   ],
+   "perDose": [
+    80,
+    80
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 5kg以上7.5kg未満 80mg 1日1回（7.4kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 7.5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     120,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     130,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "シクロスポリンの併用なし 7.5kg以上15kg未満 120mg 1日1回（7.5kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 14.9,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 7.5kg以上15kg未満 120mg 1日1回（14.9kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 15,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 15kg以上30kg未満 240mg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 15kg以上30kg未満 240mg 1日1回（29.9kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用なし",
+   "type": "weight_table",
+   "w": 30,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    480,
+    480
+   ],
+   "perDose": [
+    480,
+    480
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用なし 30kg以上 480mg 1日1回（30kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    40,
+    40
+   ],
+   "perDose": [
+    40,
+    40
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 5kg以上7.5kg未満 40mg 1日1回（5kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 7.5,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    60,
+    60
+   ],
+   "perDose": [
+    60,
+    60
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     60,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     70,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     50,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "シクロスポリンの併用あり 7.5kg以上15kg未満 60mg 1日1回（7.5kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 15,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 15kg以上30kg未満 120mg 1日1回（15kg）"
+  },
+  {
+   "yj": "6250048D2022",
+   "grp": "併用あり",
+   "type": "weight_table",
+   "w": 30,
+   "age": 84,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    240,
+    240
+   ],
+   "perDose": [
+    240,
+    240
+   ],
+   "warn": [
+    "other_condition"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "シクロスポリンの併用あり 30kg以上 240mg 1日1回（30kg）"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 6.9,
+   "age": 6,
+   "status": "out_of_scope",
+   "_用法": "6.9kg は7kg以上の外"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 7,
+   "age": 6,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    168,
+    168
+   ],
+   "perDose": [
+    84,
+    84
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     84,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     90,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     80,
+     "mg",
+     "dose",
+     "below"
+    ],
+    [
+     1.05,
+     "mL",
+     "dose",
+     "error"
+    ]
+   ],
+   "_用法": "7kg以上15kg未満 1回12mg/kg（ロピナビル）1日2回（7kg）"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 14.9,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    357.6,
+    357.6
+   ],
+   "perDose": [
+    178.8,
+    178.8
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "14.9kg 1回12mg/kg"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 15,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    300
+   ],
+   "perDose": [
+    150,
+    150
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     150,
+     "mg",
+     "dose",
+     "in"
+    ],
+    [
+     160,
+     "mg",
+     "dose",
+     "above"
+    ],
+    [
+     140,
+     "mg",
+     "dose",
+     "below"
+    ]
+   ],
+   "_用法": "15kg以上40kg以下 1回10mg/kg（15kg）"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    800,
+    800
+   ],
+   "perDose": [
+    400,
+    400
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "40kg 1回400mg（最大投与量ちょうど）"
+  },
+  {
+   "yj": "6250101S1035",
+   "type": "mg_per_kg_dose",
+   "w": 40.1,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "40.1kg は「40kg以下」の外"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 12,
+   "age": 35,
+   "status": "out_of_scope",
+   "_用法": "2歳11か月は3歳以上の外"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 11.9,
+   "age": 36,
+   "status": "out_of_scope",
+   "_用法": "11.9kg は表（12kg以上）の外"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 12,
+   "age": 36,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    3,
+    3
+   ],
+   "perDose": [
+    3,
+    3
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     3,
+     "包",
+     "day",
+     "in"
+    ],
+    [
+     4,
+     "包",
+     "day",
+     "above"
+    ],
+    [
+     2,
+     "包",
+     "day",
+     "below"
+    ],
+    [
+     3,
+     "g",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "12kg以上20kg未満 3包 1日1回"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 19.9,
+   "age": 60,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    3,
+    3
+   ],
+   "perDose": [
+    3,
+    3
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "19.9kg 3包"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 20,
+   "age": 60,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "20kg以上30kg未満 4包"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 29.9,
+   "age": 100,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    4,
+    4
+   ],
+   "perDose": [
+    4,
+    4
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "29.9kg 4包"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 30,
+   "age": 100,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "30kg以上45kg未満 5包"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 44.9,
+   "age": 143,
+   "status": "ok",
+   "unit": "包",
+   "perDay": [
+    5,
+    5
+   ],
+   "perDose": [
+    5,
+    5
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "44.9kg・11歳11か月 5包"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 45,
+   "age": 143,
+   "status": "out_of_scope",
+   "_用法": "45kg は体重45kg未満の外"
+  },
+  {
+   "yj": "6250113D1020",
+   "type": "weight_table",
+   "w": 30,
+   "age": 144,
+   "status": "out_of_scope",
+   "_用法": "12歳は12歳未満の外"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "カンジダ症",
+   "doseMax": 3,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    30
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     30,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     33,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     27,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "カンジダ症 3mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "カンジダ症",
+   "doseMax": 3,
+   "type": "mg_per_kg_day",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "カンジダ症 40kg 120mg"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "クリプトコッカス症",
+   "doseMax": 6,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    60
+   ],
+   "perDose": [
+    30,
+    60
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     45,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     66,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     27,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "クリプトコッカス症 3～6mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     120,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     130,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "深在性真菌症の予防 12mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 33.3,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    399.6,
+    399.6
+   ],
+   "perDose": [
+    399.6,
+    399.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 33.3kg 399.6mg（1日400mg以下）"
+  },
+  {
+   "yj": "6290002R1027",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 33.4,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400.8,
+    400.8
+   ],
+   "perDose": [
+    400.8,
+    400.8
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "予防 33.4kg 400.8mg（1日400mgを超える）"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "カンジダ症",
+   "doseMax": 3,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    30
+   ],
+   "perDose": [
+    30,
+    30
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     30,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     33,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     27,
+     "mg",
+     "day",
+     "below"
+    ],
+    [
+     1,
+     "g",
+     "day",
+     "error"
+    ],
+    [
+     1,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "カンジダ症 3mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "カンジダ症",
+   "doseMax": 3,
+   "type": "mg_per_kg_day",
+   "w": 40,
+   "age": 144,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "カンジダ症 40kg 120mg"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "クリプトコッカス症",
+   "doseMax": 6,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    30,
+    60
+   ],
+   "perDose": [
+    30,
+    60
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     45,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     66,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     27,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "クリプトコッカス症 3～6mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 12,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    120
+   ],
+   "perDose": [
+    120,
+    120
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     120,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     130,
+     "mg",
+     "day",
+     "above"
+    ],
+    [
+     110,
+     "mg",
+     "day",
+     "below"
+    ]
+   ],
+   "_用法": "深在性真菌症の予防 12mg/kg 1日1回（10kg）"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 33.3,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    399.6,
+    399.6
+   ],
+   "perDose": [
+    399.6,
+    399.6
+   ],
+   "warn": [
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "予防 33.3kg 399.6mg（1日400mg以下）"
+  },
+  {
+   "yj": "6290002R2023",
+   "ind": "予防",
+   "type": "mg_per_kg_day",
+   "w": 33.4,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    400.8,
+    400.8
+   ],
+   "perDose": [
+    400.8,
+    400.8
+   ],
+   "warn": [
+    "age_label_only",
+    "cap"
+   ],
+   "_用法": "予防 33.4kg 400.8mg（1日400mgを超える）"
+  },
+  {
+   "yj": "6290100D1070",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    200
+   ],
+   "perDose": [
+    37.5,
+    66.66666666666667
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     2.6,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.8,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     175,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.0,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "ニューモシスチス肺炎の治療 トリメトプリム1日15～20mg/kgを3～4回（10kg）"
+  },
+  {
+   "yj": "6290100D1070",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    400
+   ],
+   "perDose": [
+    75,
+    133.33333333333334
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 20kg"
+  },
+  {
+   "yj": "6290100D1070",
+   "doseMin": 4,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    40,
+    80
+   ],
+   "perDose": [
+    20,
+    40
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.45,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     60,
+     "mg",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "発症抑制 トリメトプリム1日4～8mg/kgを2回（10kg）"
+  },
+  {
+   "yj": "6290100D1070",
+   "doseMin": 4,
+   "type": "mg_per_kg_day",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    240
+   ],
+   "perDose": [
+    60,
+    120
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "発症抑制 30kg"
+  },
+  {
+   "yj": "6290100D1088",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    150,
+    200
+   ],
+   "perDose": [
+    37.5,
+    66.66666666666667
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     2.0,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     2.6,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     1.8,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     175,
+     "mg",
+     "day",
+     "in"
+    ],
+    [
+     2.0,
+     "mL",
+     "day",
+     "error"
+    ]
+   ],
+   "_用法": "ニューモシスチス肺炎の治療 トリメトプリム1日15～20mg/kgを3～4回（10kg）"
+  },
+  {
+   "yj": "6290100D1088",
+   "doseMin": 15,
+   "type": "mg_per_kg_day",
+   "w": 20,
+   "age": 72,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    300,
+    400
+   ],
+   "perDose": [
+    75,
+    133.33333333333334
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "治療 20kg"
+  },
+  {
+   "yj": "6290100D1088",
+   "doseMin": 4,
+   "type": "mg_per_kg_day",
+   "w": 10,
+   "age": 24,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    40,
+    80
+   ],
+   "perDose": [
+    20,
+    40
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "rx": [
+    [
+     0.75,
+     "g",
+     "day",
+     "in"
+    ],
+    [
+     1.1,
+     "g",
+     "day",
+     "above"
+    ],
+    [
+     0.45,
+     "g",
+     "day",
+     "below"
+    ],
+    [
+     60,
+     "mg",
+     "day",
+     "in"
+    ]
+   ],
+   "_用法": "発症抑制 トリメトプリム1日4～8mg/kgを2回（10kg）"
+  },
+  {
+   "yj": "6290100D1088",
+   "doseMin": 4,
+   "type": "mg_per_kg_day",
+   "w": 30,
+   "age": 120,
+   "status": "ok",
+   "unit": "mg",
+   "perDay": [
+    120,
+    240
+   ],
+   "perDose": [
+    60,
+    120
+   ],
+   "warn": [
+    "contra",
+    "age_label_only"
+   ],
+   "noWarn": [
+    "cap"
+   ],
+   "_用法": "発症抑制 30kg"
+  }
+ ],
+ "_根拠": {
+  "6241013S2029": "レボフロキサシン内用液250mg「トーワ」。組成「1mL中 日局 レボフロキサシン水和物 25.62mg（レボフロキサシンとして25mg）」→ 用量と同じ「レボフロキサシンとして」25mg/mL。用法及び用量「通常、成人にはレボフロキサシンとして1回500mgを1日1回経口投与する。なお、疾患・症状に応じて適宜減量する。…腸チフス、パラチフスについては、レボフロキサシンとして1回500mgを1日1回14日間経口投与する。」禁忌〈炭疽等の重篤な疾患以外〉「小児等」、小児等〈炭疽等の重篤な疾患以外〉「投与しないこと。小児等を対象とした臨床試験は実施していない。」〈炭疽等の重篤な疾患〉「治療上の有益性を考慮して投与すること。」小児用量の記載なし。",
+  "6241018C1020": "グレースビット細粒10%（XMLは錠50mgと共通）。組成「細粒1g中 シタフロキサシン水和物 106.6mg（シタフロキサシンとして100mg）」→ 100mg/g。用法及び用量「通常、成人に対してシタフロキサシンとして1回50mgを1日2回又は1回100mgを1日1回経口投与する。なお、効果不十分と思われる症例には、シタフロキサシンとして1回100mgを1日2回経口投与することができる。」禁忌「小児等」、小児等「投与しないこと。小児等を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "6250002D1024": "ゾビラックス顆粒40%。組成「1g中 日局アシクロビル 400mg」→ 400mg/g。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250002D1164": "アシクロビル顆粒40％「サワイ」。組成「1g中 日局アシクロビル 400mg」→ 400mg/g。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250002D1199": "アシクロビル顆粒40%「トーワ」。組成「1g中 日局アシクロビル 400mg」→ 400mg/g。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250002D1202": "アシクロビル顆粒40％「タカタ」。組成「1g中 日局アシクロビル 400mg」→ 400mg/g。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250002Q3045": "アシクロビルシロップ8%「タカタ」。組成「1mL中 日局 アシクロビル 80mg」→ 80mg/mL。用法は「1回0.25mL（アシクロビルとして20mg）」のように mL と mg の併記なので成分量 mg。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250002R1048": "アシクロビルDS80％「サワイ」。組成「1g中 日局アシクロビル 800mg」→ 800mg/g。用法及び用量［小児］〈単純疱疹〉〈造血幹細胞移植における単純ヘルペスウイルス感染症（単純疱疹）の発症抑制〉〈性器ヘルペスの再発抑制〉「通常、小児には体重1kg当たり1回アシクロビルとして20mgを1日4回経口投与する。ただし、1回最高用量は200mgとする。」〈帯状疱疹〉〈水痘〉「…1回20mgを1日4回…ただし、1回最高用量は800mgとする。」「なお、年齢、症状により適宜増減する。」効能関連注意〈水痘〉「16歳以上の水痘に対する本剤の使用経験はない。」〈性器ヘルペスの再発抑制〉「体重40kg以上に限り投与すること。」小児等「低出生体重児及び新生児を対象とした臨床試験は実施していない。」［成人］の量（1回200mg・800mg 1日5回）は小児用量のある商品の成人量なので entry にならない読み。",
+  "6250019D1046": "バラシクロビル顆粒50%「トーワ」（xml_text は各行が2回ずつ出ているが中身は1つ）。組成「1g中 バラシクロビル塩酸塩水和物 556.21mg（バラシクロビルとして500mg）」→ 用量と同じ「バラシクロビルとして」500mg/g。［小児］〈単純疱疹〉〈…発症抑制〉「通常、体重10kg未満の小児には体重1kg当たり…1回25mgを1日3回、体重10kg以上の小児には…1回25mgを1日2回…ただし、1回最高用量は500mgとする。」〈帯状疱疹〉〈水痘〉「通常、小児には体重1kg当たり…1回25mgを1日3回…ただし、1回最高用量は1000mgとする。」〈性器ヘルペスの再発抑制〉「通常、体重40kg以上の小児にはバラシクロビルとして1回500mgを1日1回…なお、HIV感染症の患者（CD4リンパ球数100/mm^3以上）には…1回500mgを1日2回経口投与する。」小児等「低出生体重児、新生児又は乳児を対象とした臨床試験は実施していない。」",
+  "6250021R1024": "タミフルドライシロップ3％。組成「1g中 オセルタミビルリン酸塩 39.4mg（オセルタミビルとして30mg）」→ 30mg/g。用法及び用量〈治療〉小児「通常、オセルタミビルとして以下の1回用量を1日2回、5日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg） ／ 新生児、乳児の場合：3mg/kg（ドライシロップ剤として100mg/kg）」〈予防〉小児「通常、オセルタミビルとして以下の1回用量を1日1回、10日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg）」。関連注意の国外の体重群別固定用量は「（参考）」。小児等「低出生体重児又は2週齢未満の新生児…臨床試験は実施していない。」",
+  "6250021R1032": "オセルタミビルDS3%「サワイ」。組成「1g中 オセルタミビルリン酸塩 39.4mg（オセルタミビルとして30mg）」→ 30mg/g。用法及び用量〈治療〉小児「通常、オセルタミビルとして以下の1回用量を1日2回、5日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg） ／ 新生児、乳児の場合：3mg/kg（ドライシロップ剤として100mg/kg）」〈予防〉小児「通常、オセルタミビルとして以下の1回用量を1日1回、10日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg）」。関連注意の国外の体重群別固定用量は「（参考）」。小児等「低出生体重児又は2週齢未満の新生児…臨床試験は実施していない。」",
+  "6250021R1040": "オセルタミビルDS3%「トーワ」。組成「1g中 オセルタミビルリン酸塩 39.4mg（オセルタミビルとして30mg）」→ 30mg/g。用法及び用量〈治療〉小児「通常、オセルタミビルとして以下の1回用量を1日2回、5日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg） ／ 新生児、乳児の場合：3mg/kg（ドライシロップ剤として100mg/kg）」〈予防〉小児「通常、オセルタミビルとして以下の1回用量を1日1回、10日間…ただし、1回最高用量はオセルタミビルとして75mgとする。 ／ 幼小児の場合：2mg/kg（ドライシロップ剤として66.7mg/kg）」。関連注意の国外の体重群別固定用量は「（参考）」。小児等「低出生体重児又は2週齢未満の新生児…臨床試験は実施していない。」",
+  "6250025R1022": "バリキサドライシロップ5000mg（XMLは錠450mgと共通）。組成「1瓶、12.0g中 バルガンシクロビル塩酸塩 5.51g（1瓶、12.0g中 バルガンシクロビルとして 5.00g）」→ 5000mg÷12.0g＝416.666…mg/g（計算、丸めない）。用法及び用量〈症候性先天性サイトメガロウイルス感染症〉「通常、新生児及び乳児にはバルガンシクロビルとして1回16mg/kgを1日2回、経口投与する。」〈臓器移植…発症抑制〉小児「次式により算出した投与量を1日1回…ただし、1日用量として900mgを超えないこと。…投与量（mg）＝7×体表面積（m^2）×推定糸球体ろ過量」。〈サイトメガロウイルス感染症〉は成人だけ。",
+  "6250047D1021": "ゾフルーザ顆粒2%分包（XMLは錠10mg・20mgと共通）。組成「1包（0.5g）中 バロキサビル マルボキシル 10mg」→ 10÷0.5＝20mg/g（計算）。用法及び用量「通常、以下の用量を単回経口投与する。」表：治療 成人及び12歳以上の小児 80kg以上 80mg／80kg未満 40mg、12歳未満の小児 40kg以上 40mg／20kg以上40kg未満 20mg／10kg以上20kg未満 10mg／10kg未満 顆粒50mg/kg（1mg/kg）。予防 成人及び12歳以上の小児 80kg以上 80mg／80kg未満 40mg、12歳未満の小児 40kg以上 40mg／20kg以上40kg未満 20mg（20kg未満の行なし）。警告・効能関連注意「体重20kg未満の小児…他の抗インフルエンザウイルス薬の使用を考慮した上で…特に慎重に検討すること」。小児等「低出生体重児又は新生児を対象とした臨床試験は実施していない。」",
+  "6250048D1026": "プレバイミス顆粒分包20mg（XMLは錠240mg・顆粒20mg・120mgと共通）。組成「1包中 レテルモビル 20mg」で1包の重さの記載なし → 含量 null。用法及び用量「通常、小児にはレテルモビルとして以下の用量を1日1回経口投与する。」表：シクロスポリンの併用なし 30kg以上 480mg／15kg以上30kg未満 240mg／7.5kg以上15kg未満 120mg／5kg以上7.5kg未満 80mg、併用あり 240mg／120mg／60mg／40mg。小児等〈臓器移植〉「小児等を対象とした臨床試験は実施していない。」",
+  "6250048D2022": "プレバイミス顆粒分包120mg（XMLは錠240mg・顆粒20mg・120mgと共通）。組成「1包中 レテルモビル 120mg」で1包の重さの記載なし → 含量 null。用法及び用量「通常、小児にはレテルモビルとして以下の用量を1日1回経口投与する。」表：シクロスポリンの併用なし 30kg以上 480mg／15kg以上30kg未満 240mg／7.5kg以上15kg未満 120mg／5kg以上7.5kg未満 80mg、併用あり 240mg／120mg／60mg／40mg。小児等〈臓器移植〉「小児等を対象とした臨床試験は実施していない。」",
+  "6250101S1035": "カレトラ配合内用液。組成「1mL中 ロピナビル80mg・リトナビル20mg」の配合剤で、用量も「ロピナビル・リトナビルとして」の併記なので含量は1つに決めず null。用法及び用量「通常、小児には、体重7kg以上15kg未満で1kgあたり12mg・3mg、15kg以上40kg以下で1kgあたり10mg・2.5mgを1日2回食後に経口投与する。最大投与量は400mg・100mg（5mL）1日2回投与とする。」小児等「6ヵ月未満の乳児を対象とした臨床試験は実施していない。…」量はロピナビルの mg と読む。",
+  "6250113D1020": "マヴィレット配合顆粒小児用。組成「1包中 グレカプレビル水和物（無水物として）50mg、ピブレンタスビル 20mg」の配合剤で1包の重さもないので含量 null。用法及び用量（2つの効能区分とも同じ量、投与期間だけ違う）「通常、3歳以上12歳未満かつ体重45kg未満の小児には、グレカプレビル及びピブレンタスビルとして下記の体重別の用量を1回量とし、1日1回…12kg以上20kg未満：3包（グレカプレビルとして150mg及びピブレンタスビルとして60mg） ／ 20kg以上30kg未満：4包（…200mg及び…80mg） ／ 30kg以上45kg未満：5包（…250mg及び…100mg）」。小児等「3歳未満の幼児等を対象とした…臨床試験は実施していない。」",
+  "6290002R1027": "ジフルカンドライシロップ350mg（XMLは350mg・1400mgと共通）。組成「1瓶中 日局 フルコナゾール 0.350g（1.400g）」で1瓶の重さ・懸濁後の量の記載なし → 含量 null。用法及び用量の表 小児「〈カンジダ症〉通常、小児にはフルコナゾールとして3mg/kgを1日1回経口投与する。〈クリプトコッカス症〉通常、小児にはフルコナゾールとして3～6mg/kgを1日1回経口投与する。なお、重症又は難治性真菌感染症の場合には、1日量として12mg/kgまで増量できる。〈造血幹細胞移植患者における深在性真菌症の予防〉小児には、フルコナゾールとして12mg/kgを1日1回経口投与する。なお、患者の状態に応じて適宜減量する。ただし、1日量として400mgを超えないこと。」新生児「生後14日までの新生児には…小児と同じ用量を72時間毎に投与する。生後15日以降の新生児には…48時間毎に投与する。」",
+  "6290002R2023": "ジフルカンドライシロップ1400mg（XMLは350mg・1400mgと共通）。組成「1瓶中 日局 フルコナゾール 0.350g（1.400g）」で1瓶の重さ・懸濁後の量の記載なし → 含量 null。用法及び用量の表 小児「〈カンジダ症〉通常、小児にはフルコナゾールとして3mg/kgを1日1回経口投与する。〈クリプトコッカス症〉通常、小児にはフルコナゾールとして3～6mg/kgを1日1回経口投与する。なお、重症又は難治性真菌感染症の場合には、1日量として12mg/kgまで増量できる。〈造血幹細胞移植患者における深在性真菌症の予防〉小児には、フルコナゾールとして12mg/kgを1日1回経口投与する。なお、患者の状態に応じて適宜減量する。ただし、1日量として400mgを超えないこと。」新生児「生後14日までの新生児には…小児と同じ用量を72時間毎に投与する。生後15日以降の新生児には…48時間毎に投与する。」",
+  "6290004S1044": "イトラコナゾール内用液1%「VTRS」。組成「容量 140mL」「1瓶中 日局 イトラコナゾール 1.4g」→ 1400mg÷140mL＝10mg/mL（計算。用法の「20mL（イトラコナゾールとして200mg）」とも合う）。用法及び用量〈真菌感染症〉「真菌血症…ヒストプラスマ症 通常、成人には20mL（イトラコナゾールとして200mg）を1日1回空腹時に経口投与する。なお、年齢、症状により適宜増減する。ただし、1回量の最大は20mL、1日量の最大は40mLとする。」「口腔咽頭カンジダ症、食道カンジダ症 通常、成人には20mL（イトラコナゾールとして200mg）を1日1回空腹時に経口投与する。」〈…深在性真菌症の予防〉「通常、成人には20mL（イトラコナゾールとして200mg）を1日1回…ただし、1回量の最大は20mL、1日量の最大は40mLとする。」小児等「小児等を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "6290006S1027": "サムチレール内用懸濁液15%。組成「1包（5mL）中 アトバコン750mg」→ 750÷5＝150mg/mL（計算）。用法及び用量〈ニューモシスチス肺炎の治療〉「通常、成人には1回5mL（アトバコンとして750mg）を1日2回21日間、食後に経口投与する。」〈ニューモシスチス肺炎の発症抑制〉「通常、成人には1回10mL（アトバコンとして1500mg）を1日1回、食後に経口投与する。」小児等「小児等を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "6290006S1035": "アトバコン内用懸濁液15%「サワイ」。組成「1包（5mL）中 アトバコン750mg」→ 750÷5＝150mg/mL（計算）。用法及び用量〈ニューモシスチス肺炎の治療〉「通常、成人には1回5mL（アトバコンとして750mg）を1日2回21日間、食後に経口投与する。」〈ニューモシスチス肺炎の発症抑制〉「通常、成人には1回10mL（アトバコンとして1500mg）を1日1回、食後に経口投与する。」小児等「小児等を対象とした臨床試験は実施していない。」小児用量の記載なし。",
+  "6290100D1070": "ダイフェン配合顆粒（XMLは錠と共通）。組成「1g中 スルファメトキサゾール 400mg トリメトプリム 80mg」。小児の量が「トリメトプリムとして」なので含量は同じ基準のトリメトプリム 80mg/g と読んだ。用法及び用量〈ニューモシスチス肺炎の治療及び発症抑制〉（1）治療「通常、小児にはトリメトプリムとして1日量15～20mg/kgを3～4回に分割し、経口投与する。ただし、年齢、症状に応じて適宜増減する。」（2）発症抑制「通常、小児にはトリメトプリムとして1日量4～8mg/kgを2回に分割し、連日又は週3日経口投与する。」（バクタは同じ量を表で書いている）。〈一般感染症〉は成人だけ。禁忌「低出生体重児、新生児」、小児等「低出生体重児、新生児には投与しないこと。」関連注意「小児の用法・用量については、国内外の各種ガイドライン等、最新の情報を参考にして投与すること。」",
+  "6290100D1088": "バクタ配合顆粒（XMLは錠と共通）。組成「1g中 スルファメトキサゾール 400mg トリメトプリム 80mg」。小児の量が「トリメトプリムとして」なので含量は同じ基準のトリメトプリム 80mg/g と読んだ。用法及び用量〈ニューモシスチス肺炎の治療及び発症抑制〉（1）治療「通常、小児にはトリメトプリムとして1日量15～20mg/kgを3～4回に分割し、経口投与する。ただし、年齢、症状に応じて適宜増減する。」（2）発症抑制「通常、小児にはトリメトプリムとして1日量4～8mg/kgを2回に分割し、連日又は週3日経口投与する。」（バクタは同じ量を表で書いている）。〈一般感染症〉は成人だけ。禁忌「低出生体重児、新生児」、小児等「低出生体重児、新生児には投与しないこと。」関連注意「小児の用法・用量については、国内外の各種ガイドライン等、最新の情報を参考にして投与すること。」"
+ },
+ "_あいまい": [
+  "[p3-8組目 T4] 全般：根拠は xml_text/<YJ>.txt の原文だけ（25品目とも xml_text あり、PDFは使っていない）。小児用量ありと読んだのは19品目（アシクロビル6・バラシクロビル顆粒・オセルタミビルDS 3・バリキサDS・ゾフルーザ顆粒・プレバイミス顆粒2・カレトラ・マヴィレット・ジフルカンDS 2・ダイフェン／バクタ配合顆粒）、小児用量なし（成人量（参考）adult: true）は6品目（レボフロキサシン内用液・グレースビット細粒・イトラコナゾール内用液・アトバコン内用懸濁液2）。成人量のケースは前の組と同じく rx を付けていない。小児用量のある商品の成人の量（アシクロビルの1日5回など）は entry にならない読み。上限はすべて「1回最高用量」などの上限ちょうどの体重（cap なし）と、その0.1kg上（cap あり）で確かめた。cap のときも perDose・perDay は上限で切らない量（前例のバルトレックス・カロナールと同じ）。",
+  "[p3-8組目 T4] アシクロビル6品目（ゾビラックス顆粒40%・顆粒40%「サワイ」「トーワ」「タカタ」・シロップ8%「タカタ」・DS80%「サワイ」）：小児の量は5つの効能とも「体重1kg当たり1回20mgを1日4回」の mg_per_kg_dose で、1回最高用量が単純疱疹・発症抑制・性器ヘルペス 200mg（10kg で届く）、帯状疱疹・水痘 800mg（40kg で届く）。効能ごとの entry と読み ind で選んだ（「単純疱疹」は名前がちょうど同じ entry を選ぶ。単純疱疹と発症抑制、帯状疱疹と水痘を1つの entry にまとめる抽出でも部分一致で1つに決まる）。「小児」に年齢の数値がないので age_label_only を期待した（前例のアルタット・ロペミン）。迷った点：〈性器ヘルペスの再発抑制〉の効能関連注意「体重40kg以上に限り投与すること」を体重の条件にするか投与しない条件にするかが決まらないので、40kg（ok、1回800mgで最高200mgを超えるので cap）だけを作り、39.9kg のケースは作っていない。シロップは「1回0.25mL（アシクロビルとして20mg）」の併記なので成分量 mg。「16歳以上の水痘に対する本剤の使用経験はない」は年齢の条件ではない読み。",
+  "[p3-8組目 T4] バラシクロビル顆粒50%「トーワ」（6250019D1046）：前例のバルトレックス顆粒（6250019D1020）の期待値と同じ読み（単純疱疹・発症抑制は体重10kg未満 1日3回／10kg以上 1日2回の2つの entry、帯状疱疹・水痘は1日3回、1回最高500mg・1000mg）。性器ヘルペスの再発抑制は「体重40kg以上の小児」1回500mg 1日1回（決まり5で1日量500mg）と、HIV感染症の患者（CD4 100/mm^3以上）の1回500mg 1日2回（kind:other、other_condition）の2つ。HIV の entry は grp「HIV」で選んだ（条件の label に HIV が入る前提）。HIV でない方は ind「性器ヘルペスの再発抑制」の名前がちょうど同じ entry で選ぶので、HIV の entry の効能名が同じ名前だと「使える entry が2個」になる（前例のバルトレックスは HIV の entry の効能名を別にしていた）。xml_text は各行が2回ずつ出ている（読み取りの重なり）が、量の読みには影響しない。",
+  "[p3-8組目 T4] オセルタミビルDS3% 3品目：〈治療〉の小児の量は「幼小児の場合：2mg/kg」「新生児、乳児の場合：3mg/kg」の1回量（1日2回）で、年齢の数値の区切りがないので年齢では選べず、doseMin（2／3）で選び age_label_only を期待した。〈予防〉は「以下の1回用量を1日1回…幼小児の場合：2mg/kg」で、原文が「1回用量」なので決まり5の後半どおり mg_per_kg_dose と読んだ（perDay＝perDose）。mg_per_kg_day と書く抽出だと予防のケースは type が合わない。治療と予防は ind「治療」「予防」で選ぶので、効能名に〈治療〉〈予防〉の区別が入る前提（効能又は効果の原文「A型又はB型インフルエンザウイルス感染症及びその予防」をそのまま両方の名前にすると「予防」が両方に当たる）。1回最高75mg は 2mg/kg で37.5kg、3mg/kg で25kg に届く。関連注意の国外の体重群別固定用量は「（参考）」なので entry にしない読み。",
+  "[p3-8組目 T4] バリキサドライシロップ5000mg（6250025R1022）：含量は組成「1瓶、12.0g中 バルガンシクロビルとして 5.00g」から 5000÷12＝416.666…mg/g と計算した（決まり6。xml_text に懸濁後の濃度は見当たらないので、実際の mL の処方には使えない）。小児の量として作ったのは〈症候性先天性サイトメガロウイルス感染症〉「新生児及び乳児…1回16mg/kgを1日2回」だけ（ind「先天性」、age_label_only を期待）。〈臓器移植…発症抑制〉の小児の量は「7×体表面積×推定糸球体ろ過量」の式で、抽出仕様どおりどの dose_type にも当てはめない読みなのでケースにしていない（1日900mgの上限もこの式の量の上限）。〈サイトメガロウイルス感染症〉は成人だけ。",
+  "[p3-8組目 T4] ゾフルーザ顆粒2%分包（6250047D1021）：ここが一番迷った点。用法及び用量は効能（治療・予防）×年齢（成人及び12歳以上の小児／12歳未満の小児）×体重の表で、単回投与。年齢の条件つきの weight_table（治療・予防それぞれ12歳以上と12歳未満の4つ）と、治療の12歳未満・10kg未満の「1mg/kg」を年齢・体重の条件つきの mg_per_kg_dose と読んだ。行ごとに体重の条件つきの fixed にする抽出だと type が合わない。単回なので perDose だけを確かめ、perDay は確かめていない。20kg未満は治療の表にしか行がないので ind なし、20kg以上は治療と予防の量が同じなので ind「治療」「予防」で選んだ（オセルタミビルと同じく効能名に治療・予防の区別が入る前提）。10kg未満の行と 9.9kg の表の外（out_of_scope）は、表の外の体重を out_of_scope にする作り（前例メキニスト）を前提にした。警告の「体重20kg未満の小児…特に慎重に検討」は投与しない条件ではない。",
+  "[p3-8組目 T4] プレバイミス顆粒分包20mg・120mg：含量は「1包中 レテルモビル 20mg（120mg）」で1包の重さがないので null（rx は mg だけ in/above/below、g・mL は error）。小児の量は体重の表を1日1回（決まり5で1日量、perDose も同じ）で、シクロスポリンの併用なし／ありの2つの weight_table と読み、併用ありは kind:other の条件（other_condition）と読んだ。2つの表は年齢・体重では選び分けられないので grp「併用なし」「併用あり」で選んだ。迷った点：併用なしの表に「シクロスポリンの併用なし」の label が付かない抽出だと grp「併用なし」のケースは当てはまる entry がなくなる（4.9kg の out_of_scope は grp なしで両方の表の外を見る）。成人の480mg（併用時240mg）は小児用量のある商品の成人量なので entry にならない読み。「小児」に年齢の数値はないが条件は体重で書かれているので age_label_only は決めていない（イグザレルトの前例）。",
+  "[p3-8組目 T4] カレトラ配合内用液（6250101S1035）：配合剤（1mL中 ロピナビル80mg・リトナビル20mg）で、用量も「12mg・3mg」のように2成分の併記なので含量 null と読んだ（デュオドーパの前例）。ロピナビルとしての 80mg/mL と書く抽出だと含量が合わず、mL の処方も error でなく判定される。量はロピナビルの mg（7kg以上15kg未満 1回12mg/kg、15kg以上40kg以下 1回10mg/kg、1日2回）を mg_per_kg_dose として、6.9／7／14.9／15／40／40.1kg で確かめた。最大投与量（1回400mg）は 40kg ちょうどで届くだけなので cap ありのケースは作れない（40.1kg は「40kg以下」の外）。小児等の「6ヵ月未満の乳児…臨床試験は実施していない」は投与しない条件ではない。",
+  "[p3-8組目 T4] マヴィレット配合顆粒小児用（6250113D1020）：配合剤で1包の重さもないので含量 null。量は「3包（グレカプレビルとして150mg及びピブレンタスビルとして60mg）」のように包と2成分の mg の併記なので、1つの成分量に決められず製剤量の包（unit「包」、モビコールの前例）の weight_table（12～20kg 3包、20～30kg 4包、30～45kg 5包、1日1回で perDay＝perDose）と、年齢の条件 3歳以上12歳未満（36以上144か月未満）・体重45kg未満と読んだ。迷った点：①グレカプレビルの mg で書く抽出だと unit・量が合わない。②体重の条件つきの fixed 3つにする抽出だと type が合わない。③2つの効能区分（セログループ1・2のC型慢性肝炎／それ以外）は量が同じで投与期間だけ違うので1つの entry と読み ind を付けていない（2つの entry に分ける抽出だと「使える entry が2個」になる）。",
+  "[p3-8組目 T4] ジフルカンドライシロップ350mg・1400mg：含量は「1瓶中 フルコナゾール 0.350g（1.400g）」で瓶の重さも懸濁後の量もないので null（rx は mg だけ、g・mL は error）。小児の量は〈カンジダ症〉3mg/kg、〈クリプトコッカス症〉3～6mg/kg、〈予防〉12mg/kg、いずれも1日1回（決まり5で mg_per_kg_day、perDose も同じ）。「重症又は難治性…1日量として12mg/kgまで増量できる」は条件つきの上限で、別の entry（kind:other）にする抽出もありうるので、カンジダ症・クリプトコッカス症は doseMax（3／6）で選んだ。「ただし、1日量として400mgを超えないこと」は少なくとも予防の量の上限と読み、33.3kg（399.6mg、cap なし）／33.4kg（400.8mg、cap あり）で確かめた（カンジダ症・クリプトコッカス症にもかかる読みでも、作った体重では400mgに届かない）。新生児の「72時間毎」「48時間毎」は1日量にならず、生後14日・15日の境目も月の数値にしにくいので、新生児の entry ができても選ばれないよう12か月以上のケースだけにした。「小児」に年齢の数値がないので age_label_only を期待した。",
+  "[p3-8組目 T4] ダイフェン配合顆粒・バクタ配合顆粒：配合剤だが小児の量が「トリメトプリムとして」なので、抽出仕様の「含量は用量と同じ基準」どおりトリメトプリム 80mg/g と読んだ（配合剤として null にする抽出だと含量が合わず、g の処方も error になる）。治療（1日15～20mg/kg、3～4回）と発症抑制（1日4～8mg/kg、2回）は効能名が1つ（「ニューモシスチス肺炎の治療及び発症抑制」）でも名前の分け方が決まらないので doseMin（15／4）で選んだ。治療の1回量は1日量÷4～÷3（10kg で37.5～66.67mg）。禁忌・小児等の「低出生体重児、新生児」は投与しない条件として contraindications_peds に入る読みで、前例（ロペミン・PL）どおり年齢によらず contra が出ることを期待した（年齢は24か月以上だけで作った）。「小児の用法・用量については…ガイドライン等…を参考に」は量を変えない注意。〈一般感染症〉は成人だけの効能で entry にならない読み。",
+  "[p3-8組目 T4] 成人量（参考）の6品目：レボフロキサシン内用液250mg「トーワ」は「1回500mgを1日1回」を1日量500mg（1回量も同じ）とし、腸チフス・パラチフスの「1回500mgを1日1回14日間」は同じ量なので1つの entry にまとまる読みで ind を付けていない（別の entry にすると「使える entry が2個」）。含量は「レボフロキサシンとして25mg」（水和物の25.62mgではない）。グレースビット細粒10%は「1回50mgを1日2回又は1回100mgを1日1回」をファモチジンの前例どおり1回量の違う2つの entry と読み、doseMin 50（1日100mg）だけを確かめた（1回100mg 1日1回と、効果不十分の1回100mg 1日2回は doseMin が同じ100になるのでケースにしていない）。イトラコナゾール内用液1%「VTRS」は含量を「容量 140mL」「1瓶中 1.4g」から 10mg/mL と計算し、3つの量はどれも200mg 1日1回なので ind「予防」「ヒストプラスマ」で選んだ（効能名に適応症の全文が入ると「ヒストプラスマ」が2つの entry に当たりうる）。アトバコン2品目は「1包（5mL）中 750mg」から 150mg/mL と計算し、治療（1回750mg 1日2回）は doseMin 750、発症抑制（1回1500mg 1日1回）は ind「発症抑制」で選んだ。小児等の禁忌（レボフロキサシン・グレースビットの「小児等」）は成人量のケースでは確かめていない。"
+ ]
+}

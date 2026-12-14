@@ -1,0 +1,101 @@
+{
+  "yj_code": "8114004C3028",
+  "product_name": "モルヒネ硫酸塩水和物徐放細粒分包10mg「フジモト」",
+  "ingredient": "モルヒネ硫酸塩水和物",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ モルヒネ硫酸塩水和物 20mg ／ 1包（0.5g）中 ／ モルヒネ硫酸塩水和物 10mg"
+  },
+  "strength_basis": "モルヒネ硫酸塩水和物として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "激しい疼痛を伴う各種癌における鎮痛",
+        "original_text": "激しい疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "モルヒネ硫酸塩水和物として、通常、成人1日20～120mgを2回に分割経口投与する。 ／ なお、初回量は10mgとすることが望ましい。 ／ 症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "激しい疼痛を伴う各種癌における鎮痛",
+        "original_text": "激しい疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 120,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "2回に分割経口投与"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "モルヒネ硫酸塩水和物として、通常、成人1日20～120mgを2回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減",
+      "peds_notes": "新生児、乳児では低用量から投与を開始するなど患者の状態を観察しながら、慎重に投与すること。新生児、乳児では呼吸抑制の感受性が高い。",
+      "source_quotes": [
+        "モルヒネ硫酸塩水和物として、通常、成人1日20～120mgを2回に分割経口投与する。 ／ なお、初回量は10mgとすることが望ましい。 ／ 症状に応じて適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/モルヒネ硫酸塩水和物徐放細粒分包１０ｍｇ「フジモト」/670142_8114004C3028_1_05.xml",
+    "revision": "2026-08"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。小児等の項は新生児・乳児の注意だけで量の記載なし。",
+    "XMLにはモルヒネ硫酸塩水和物徐放細粒分包30mg「フジモト」も含まれる。対象商品の組成（1g中20mg）を使った。",
+    "用法及び用量の「なお、初回量は10mgとすることが望ましい」は「〜が望ましい」の記載なので、別の段階の entry にせず source_quotes に残した。"
+  ]
+}

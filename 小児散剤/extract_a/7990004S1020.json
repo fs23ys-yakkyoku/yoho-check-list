@@ -35,6 +35,59 @@
   "unclear": [
     "含量の value は、組成「1シリンジ（20mL）中 l-メントール 160mg」から 160÷20 で計算した値（1mLあたり8mg）。原文に1mLあたりの記載はない（ユーザー指示 2026-12-13 により計算）。",
     "小児の量の記載がない（成人・小児の区別のない記載）ため dose_type は none にした。",
-    "経口投与ではなく内視鏡の鉗子口から胃内に散布する薬。"
+    "経口投与ではなく内視鏡の鉗子口から胃内に散布する薬。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は「本剤20mL（l-メントールとして160mg）」と製剤量と成分量の併記のため、成分量 160mg を書いた。対象（成人など）の記載がないため label は「対象の記載なし（成人量として扱う）」。経口投与ではなく内視鏡の鉗子口から胃内に散布する。1回の検査での量で、回数の記載はないため divisions の min・max は null。「適宜増減」の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "上部消化管内視鏡時の胃蠕動運動の抑制",
+        "original_text": "上部消化管内視鏡時の胃蠕動運動の抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 160,
+        "max": 160,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。グルコース-6-リン酸脱水素酵素（G-6-PD）欠乏のある新生児等にl-メントール外用剤等を使用したところ、溶血、黄疸を起こしたとの報告がある。",
+      "source_quotes": [
+        "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+      ]
+    }
   ]
 }

@@ -37,6 +37,62 @@
     "1つのXMLにオキシコドン内服液2.5mg・5mg・10mg・20mg「日本臓器」が入っている。組成は CompositionForBrand ref=BRD_Drug1（オキシコドン内服液2.5mg「日本臓器」 8119002S1027）の記載を使った。",
     "含量の value は、組成「1包中 無水物として2.5mg」「液量 1包中 2.5mL」から 2.5÷2.5 で計算した値（1mLあたり1mg）。用量と同じ基準（オキシコドン塩酸塩（無水物）として）の量を使った（ユーザー指示 2026-12-13 により計算）。組成の「濃度 1mg/mL」の記載と一致する（1mg/mL がどの基準の濃度かは書かれていない）。",
     "小児の量の記載がない（用法及び用量は成人の量のみ。用法及び用量に関連する注意の初回投与量・レスキュー量にも小児の記載はない）ため dose_type は none にした。",
-    "用法及び用量の「症状に応じて適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「症状に応じて適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量に関連する注意の初回投与「オピオイド鎮痛薬を使用していない患者には…10～20mgを1日投与量とすることが望ましい」は「望ましい」の記載のため、決まり4に従って別の entry にせず source_quotes に残した。同じ成分の前の組（オキノーム散2.5mg 8119002B2023）はこれを dose_stage「初回量」の entry にしているので、そろえ方は確認してほしい。",
+    "adult_reference：臨時追加投与（1日量の1/8～1/4）とモルヒネ製剤からの変更（1日投与量の2/3量）は決まった量ではないため entry にしていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "中等度から高度の疼痛を伴う各種癌における鎮痛",
+        "original_text": "中等度から高度の疼痛を伴う各種癌における鎮痛"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 80,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 4,
+        "max": 4,
+        "text": "4回に分割経口投与する。1日量を4分割して使用する場合には、6時間ごとの定時に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはオキシコドン塩酸塩（無水物）として1日10～80mgを4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じて適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはオキシコドン塩酸塩（無水物）として1日10～80mgを4回に分割経口投与する。 ／ なお、症状に応じて適宜増減する。",
+        "本剤の1日量を4分割して使用する場合には、6時間ごとの定時に経口投与すること。",
+        "オピオイド鎮痛薬を使用していない患者には、疼痛の程度に応じてオキシコドン塩酸塩として10～20mgを1日投与量とすることが望ましい。"
+      ]
+    }
   ]
 }

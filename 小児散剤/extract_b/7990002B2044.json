@@ -1,0 +1,104 @@
+{
+  "yj_code": "7990002B2044",
+  "product_name": "ガスチーム散4万単位／g",
+  "ingredient": "プロナーゼ",
+  "strength": {
+    "value": null,
+    "unit": null,
+    "source_text": "0.5g中 ／ プロナーゼ 20,000単位"
+  },
+  "strength_basis": "プロナーゼとして（単位）",
+  "entries": [
+    {
+      "indication": {
+        "name": "胃内視鏡検査における胃内粘液の溶解除去",
+        "original_text": "胃内視鏡検査における胃内粘液の溶解除去"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "検査15～30分前に、プロナーゼとして20,000単位を炭酸水素ナトリウム1gとともに約50～80mLの水に溶かし、経口投与する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃内視鏡検査における胃内粘液の溶解除去",
+        "original_text": "胃内視鏡検査における胃内粘液の溶解除去"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 20000,
+        "max": 20000,
+        "unit": "単位",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "検査15～30分前に、炭酸水素ナトリウム1gとともに約50～80mLの水に溶かし、経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "検査15～30分前に、プロナーゼとして20,000単位を炭酸水素ナトリウム1gとともに約50～80mLの水に溶かし、経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "検査15～30分前に、プロナーゼとして20,000単位を炭酸水素ナトリウム1gとともに約50～80mLの水に溶かし、経口投与する。",
+        "本剤は酸性条件下では不安定であるため、炭酸水素ナトリウム1gを同時に投与すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ガスチーム散４万単位／ｇ/530169_7990002B2044_1_04.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "小児用量の記載なし。用法及び用量は成人・小児の区別がなく（「プロナーゼとして20,000単位」）、小児の病気の記載もないので、成人量（対象の記載なし）として adult_reference に書いた。小児等の項はXMLにない。",
+    "含量は単位（0.5g中20,000単位。1gあたりなら40,000単位）で、アプリの使える単位（mg_per_g など）にないため null にした。",
+    "成人量は単位のまま（成分量・単位「単位」）で入れた。",
+    "炭酸水素ナトリウム1gを同時に投与すること（用法及び用量に関連する注意）は source_quotes と divisions.text に残した。",
+    "適宜増減の記載はない。"
+  ]
+}

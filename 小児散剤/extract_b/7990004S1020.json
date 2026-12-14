@@ -1,0 +1,103 @@
+{
+  "yj_code": "7990004S1020",
+  "product_name": "ミンクリア内用散布液0.8%",
+  "ingredient": "l-メントール",
+  "strength": {
+    "value": 8.0,
+    "unit": "mg_per_mL",
+    "source_text": "1シリンジ（20mL）中 ／ 日局 l-メントール 160mg"
+  },
+  "strength_basis": "l-メントールとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "上部消化管内視鏡時の胃蠕動運動の抑制",
+        "original_text": "上部消化管内視鏡時の胃蠕動運動の抑制"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。G-6-PD欠乏のある新生児等にl-メントール外用剤等を使用したところ、溶血、黄疸を起こしたとの報告がある。",
+      "source_quotes": [
+        "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "上部消化管内視鏡時の胃蠕動運動の抑制",
+        "original_text": "上部消化管内視鏡時の胃蠕動運動の抑制"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 160,
+        "max": 160,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした有効性及び安全性を指標とした臨床試験は実施していない。G-6-PD欠乏のある新生児等にl-メントール外用剤等を使用したところ、溶血、黄疸を起こしたとの報告がある。",
+      "source_quotes": [
+        "通常、本剤20mL（l-メントールとして160mg）を内視鏡の鉗子口より胃幽門前庭部に行きわたるように散布する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ミンクリア内用散布液０．８％/670109_7990004S1020_3_03.xml",
+    "revision": "2025-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、本剤20mL」で成人・小児の区別なし。効能に小児の病気の記載もない）。小児等の項は臨床試験未実施と、G-6-PD欠乏の新生児等への l-メントール外用剤等での溶血・黄疸の報告だけ。",
+    "含量は組成「1シリンジ（20mL）中 l-メントール 160mg」から1mLあたりを計算した（160÷20＝8。販売名の0.8%とも一致）。",
+    "用量は「本剤20mL（l-メントールとして160mg）」と製剤量と成分量の併記なので成分量160mgを入れた。",
+    "経口投与ではなく内視鏡の鉗子口から胃内に散布する薬。回数の記載はないので divisions の回数は null。",
+    "対象に「成人」と書かれていないので label は「対象の記載なし（成人量として扱う）」。"
+  ]
+}

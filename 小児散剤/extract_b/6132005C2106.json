@@ -1,0 +1,71 @@
+{
+  "yj_code": "6132005C2106",
+  "product_name": "セファクロル細粒20%「日医工」",
+  "ingredient": "セファクロル",
+  "strength": {
+    "value": 200,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ セファクロル ／ 200mg（力価）"
+  },
+  "strength_basis": "セファクロルとして（力価）",
+  "entries": [
+    {
+      "indication": {
+        "name": "表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症、外傷・熱傷及び手術創等の二次感染、乳腺炎、咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病変の二次感染、膀胱炎、腎盂腎炎、麦粒腫、中耳炎、歯周組織炎、歯冠周囲炎、顎炎、猩紅熱",
+        "original_text": "〈適応菌種〉 ／ 本剤に感性のブドウ球菌属、レンサ球菌属、肺炎球菌、大腸菌、クレブシエラ属、プロテウス・ミラビリス、インフルエンザ菌 ／ 〈適応症〉 ／ 表在性皮膚感染症、深在性皮膚感染症、リンパ管・リンパ節炎、慢性膿皮症 ／ 外傷・熱傷及び手術創等の二次感染、乳腺炎 ／ 咽頭・喉頭炎、扁桃炎、急性気管支炎、肺炎、慢性呼吸器病変の二次感染 ／ 膀胱炎、腎盂腎炎 ／ 麦粒腫 ／ 中耳炎 ／ 歯周組織炎、歯冠周囲炎、顎炎 ／ 猩紅熱"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 40,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼小児",
+          "text": "通常、幼小児にはセファクロルとして体重kgあたり1日20～40mg（力価）を3回に分割して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、体重、症状等に応じ適宜増減",
+      "peds_notes": "小児等の項はXMLにない。咽頭・喉頭炎、扁桃炎、急性気管支炎、中耳炎には「抗微生物薬適正使用の手引き」を参照し抗菌薬投与の必要性を判断（効能又は効果に関連する注意）。",
+      "source_quotes": [
+        "通常、幼小児にはセファクロルとして体重kgあたり1日20～40mg（力価）を3回に分割して経口投与する。 ／ なお、年齢、体重、症状等に応じ適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/セファクロル細粒１０％「日医工」/530169_6132005C1231_1_07.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "対象は「幼小児」で年齢の数値の区切りは書かれていない（label のみ）。",
+    "XMLにはセファクロル細粒10%「日医工」（6132005C1231）と20%「日医工」（6132005C2106）の2つが入っている。組成は商品の並び順どおり 10%＝1g中100mg（力価）、20%＝1g中200mg（力価）と読んだ。用法及び用量は共通。",
+    "小児等の項はXMLにない。"
+  ]
+}
