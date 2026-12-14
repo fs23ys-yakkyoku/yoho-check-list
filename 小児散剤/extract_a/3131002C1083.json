@@ -36,6 +36,108 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
     "1つのXMLに錠20mgと細粒10%が入っている。細粒10%（ref=BRD_Drug2）の組成を使った。",
-    "改訂年月：XMLの改訂日は「2023-06 第1版」（id=\"前回\"）の1件だけで、「今回」の記載がない（xml_text では「読めない」）。revision はこの 2023-06 を入れた。確認が必要。"
+    "改訂年月：XMLの改訂日は「2023-06 第1版」（id=\"前回\"）の1件だけで、「今回」の記載がない（xml_text では「読めない」）。revision はこの 2023-06 を入れた。確認が必要。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：高コレステロール血症とそれ以外の効能で量が違うため2つに分けた。最初の「通常、成人1日5～20mg」は効能名が書かれていないため、高コレステロール血症以外の効能の量とした（確認が必要）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ビタミンB_2欠乏症の予防及び治療、ビタミンB_2の欠乏又は代謝障害が関与すると推定される場合（口角炎、口唇炎、舌炎、脂漏性湿疹、結膜炎、びまん性表層角膜炎）、ビタミンB_2の需要が増大し、食事からの摂取が不十分な際の補給",
+        "original_text": "ビタミンB_2欠乏症の予防及び治療。 下記疾患のうち、ビタミンB_2の欠乏又は代謝障害が関与すると推定される場合。 口角炎、口唇炎、舌炎、脂漏性湿疹、結膜炎、びまん性表層角膜炎 ビタミンB_2の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時等）。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "リボフラビン酪酸エステルとして、通常、成人1日5～20mgを2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "リボフラビン酪酸エステルとして、通常、成人1日5～20mgを2～3回に分割経口投与する。 ／ 高コレステロール血症には、通常、成人1日60～120mgを2～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "高コレステロール血症",
+        "original_text": "高コレステロール血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 60,
+        "max": 120,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "高コレステロール血症には、通常、成人1日60～120mgを2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "リボフラビン酪酸エステルとして、通常、成人1日5～20mgを2～3回に分割経口投与する。 ／ 高コレステロール血症には、通常、成人1日60～120mgを2～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

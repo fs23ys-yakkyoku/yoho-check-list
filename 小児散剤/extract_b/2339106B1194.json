@@ -1,0 +1,101 @@
+{
+  "yj_code": "2339106B1194",
+  "product_name": "センブリ・重曹散「ヨシダ」",
+  "ingredient": "センブリ末、炭酸水素ナトリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1000g 中 ／ 日局センブリ末 30g ／ 日局炭酸水素ナトリウム 700g ／ バレイショデンプン"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1 回0.5 ～ 1.0g、1 日3 回経口投与する。なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1 日3 回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1 回0.5 ～ 1.0g、1 日3 回経口投与する。なお、年令、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年令、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1 回0.5 ～ 1.0g、1 日3 回経口投与する。なお、年令、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/センブリ・重曹散「ヨシダ」/830039_2339106B1194_1_05.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。小児等の項はXMLにない。",
+    "配合剤（センブリ末・炭酸水素ナトリウム）のため含量を1つの値に決められない（strength.value は null。組成は1000g中で書かれている）。",
+    "成人量は製剤量（g）の1回量で書かれている。"
+  ]
+}

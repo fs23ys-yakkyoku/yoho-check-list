@@ -1,0 +1,103 @@
+{
+  "yj_code": "2339181B1034",
+  "product_name": "M・M配合散",
+  "ingredient": "サナルミン、ビオヂアスターゼ、炭酸水素ナトリウム、沈降炭酸カルシウム、チョウジ末、ケイヒ末、ショウキョウ末、オウレン末、ウイキョウ末、サンショウ末、カンゾウ末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.3g中 ／ サナルミン 400mg ／ ビオヂアスターゼ 100mg ／ 日本薬局方炭酸水素ナトリウム 300mg ／ 日本薬局方沈降炭酸カルシウム 200mg ／ 日本薬局方チョウジ末 10mg ／ 日本薬局方ケイヒ末 74.5mg ／ 日本薬局方ショウキョウ末 24.5mg ／ 日本薬局方オウレン末 50mg ／ 日本薬局方ウイキョウ末 20mg ／ 日本薬局方サンショウ末 1mg ／ 日本薬局方カンゾウ末 119.5mg ／ l-メントール"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ ○食欲不振 ／ ○胃部不快感 ／ ○胃もたれ ／ ○嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回1.3gあて、1日3回服用する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ ○食欲不振 ／ ○胃部不快感 ／ ○胃もたれ ／ ○嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1.3,
+        "max": 1.3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "1回1.3gあて、1日3回服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回1.3gあて、1日3回服用する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/Ｍ・Ｍ配合散/530113_2339181B1034_1_05.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「1回1.3gあて、1日3回服用する。」のみで、成人・小児の区別が書かれていない。小児の病気の効能ではない）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量（参考）は対象の記載がないため label を「対象の記載なし（成人量として扱う）」とした。適宜増減の記載はない。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。組成は1.3g中で書かれている。"
+  ]
+}

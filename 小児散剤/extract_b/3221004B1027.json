@@ -1,0 +1,103 @@
+{
+  "yj_code": "3221004B1027",
+  "product_name": "ヨウレチン散0.02％",
+  "ingredient": "ヨウ素レシチン",
+  "strength": {
+    "value": 200,
+    "unit": "μg_per_g",
+    "source_text": "1g中　ヨウ素レシチン 3.1mg ヨウ素量 200μg"
+  },
+  "strength_basis": "ヨウ素として",
+  "entries": [
+    {
+      "indication": {
+        "name": "ヨード不足による甲状腺腫・甲状腺機能低下症、中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症、小児気管支喘息、喘息様気管支炎",
+        "original_text": "ヨード不足による甲状腺腫、ヨード不足による甲状腺機能低下症 ／ 中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症 ／ 小児気管支喘息、喘息様気管支炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨウ素として、通常成人1日300～600μgを1日2～3回に分割経口投与する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ヨード不足による甲状腺腫・甲状腺機能低下症、中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症、小児気管支喘息、喘息様気管支炎",
+        "original_text": "ヨード不足による甲状腺腫、ヨード不足による甲状腺機能低下症 ／ 中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症 ／ 小児気管支喘息、喘息様気管支炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300,
+        "max": 600,
+        "unit": "μg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ヨウ素として、通常成人1日300～600μgを1日2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨウ素として、通常成人1日300～600μgを1日2～3回に分割経口投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ヨウレチン散０．０２％/400021_3221004F2025_1_02.xml",
+    "revision": "2024-04"
+  },
+  "unclear": [
+    "小児用量の記載なし。効能に「小児気管支喘息」があるが、用法及び用量は「通常成人」の量だけで小児の量がないため none にした。要確認。",
+    "用量は「ヨウ素として」μg で書かれているので、含量も組成のヨウ素量 200μg（1g中）で μg_per_g にした。",
+    "適宜増減の記載はないため adjust は null。",
+    "XMLにはヨウレチン錠「100」も含まれる。散の組成（1g中ヨウ素量200μg）を使った。"
+  ]
+}

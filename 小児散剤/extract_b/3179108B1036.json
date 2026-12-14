@@ -1,0 +1,103 @@
+{
+  "yj_code": "3179108B1036",
+  "product_name": "ビタメジン配合散",
+  "ingredient": "ベンフォチアミン・ピリドキシン塩酸塩・シアノコバラミン（配合剤）",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ベンフォチアミン 138.3mg（チアミン塩化物塩酸塩として 100mg） ／ ピリドキシン塩酸塩（日局） 100mg ／ シアノコバラミン（日局） 1,000μg"
+  },
+  "strength_basis": "配合剤（製剤量で記載）",
+  "entries": [
+    {
+      "indication": {
+        "name": "ビタミン類の補給、ビタミン類の欠乏又は代謝障害が関与すると推定される神経痛・筋肉痛・関節痛・末梢神経炎・末梢神経麻痺",
+        "original_text": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦など） ／ 下記疾患のうち、本剤に含まれるビタミン類の欠乏又は代謝障害が関与すると推定される場合 神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ビタメジン配合散〉 通常成人1日0.75〜1.0gを経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ビタミン類の補給、ビタミン類の欠乏又は代謝障害が関与すると推定される神経痛・筋肉痛・関節痛・末梢神経炎・末梢神経麻痺",
+        "original_text": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦など） ／ 下記疾患のうち、本剤に含まれるビタミン類の欠乏又は代謝障害が関与すると推定される場合 神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 0.75,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": null
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "〈ビタメジン配合散〉 通常成人1日0.75〜1.0gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ビタメジン配合散〉 通常成人1日0.75〜1.0gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/ビタメジン配合カプセルＢ２５/530258_3179108B1036_2_03.xml",
+    "revision": "2023-05"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "配合剤のため含量は1つの値に決められず null（組成は source_text に原文）。成人量は製剤量（g）で書いた。",
+    "成人量に分割回数の記載がないため divisions は null。",
+    "XMLにはビタメジン配合カプセルB25・B50も含まれる。〈ビタメジン配合散〉の量を使った。"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "yj_code": "2359005S1313",
+  "product_name": "ピコスルファートナトリウム内用液0.75%「ツルハラ」",
+  "ingredient": "ピコスルファートナトリウム水和物",
+  "strength": {
+    "value": 7.5,
+    "unit": "mg_per_mL",
+    "source_text": "1mL中 ピコスルファートナトリウム水和物 7.5mg ／ パラオキシ安息香酸メチル、パラオキシ安息香酸プロピル、D-ソルビトール"
+  },
+  "strength_basis": "ピコスルファートナトリウム水和物として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "各種便秘症",
+        "original_text": "各種便秘症"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": null,
+              "min_inclusive": null,
+              "max": 6,
+              "max_inclusive": true,
+              "label": "6ヵ月以下"
+            },
+            "per": "day",
+            "min": 2,
+            "max": 2,
+            "basis": "製剤量",
+            "unit": "滴"
+          },
+          {
+            "age": {
+              "min": 7,
+              "min_inclusive": true,
+              "max": 13,
+              "max_inclusive": false,
+              "label": "7～12ヵ月"
+            },
+            "per": "day",
+            "min": 3,
+            "max": 3,
+            "basis": "製剤量",
+            "unit": "滴"
+          },
+          {
+            "age": {
+              "min": 12,
+              "min_inclusive": true,
+              "max": 48,
+              "max_inclusive": false,
+              "label": "1～3才"
+            },
+            "per": "day",
+            "min": 6,
+            "max": 6,
+            "basis": "製剤量",
+            "unit": "滴"
+          },
+          {
+            "age": {
+              "min": 48,
+              "min_inclusive": true,
+              "max": 84,
+              "max_inclusive": false,
+              "label": "4～6才"
+            },
+            "per": "day",
+            "min": 7,
+            "max": 7,
+            "basis": "製剤量",
+            "unit": "滴"
+          },
+          {
+            "age": {
+              "min": 84,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "7～15才"
+            },
+            "per": "day",
+            "min": 10,
+            "max": 10,
+            "basis": "製剤量",
+            "unit": "滴"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "小児に対しては1日1回"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "小児に対しては1日1回、次の基準で経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈各種便秘症〉 通常、成人に対して1日1回10～15滴（0.67～1.0mL）を経口投与する。 ／ 小児に対しては1日1回、次の基準で経口投与する。",
+        "| 用量＼年齢 | 6ヵ月以下 | 7～12ヵ月 | 1～3才 | 4～6才 | 7～15才 |",
+        "| 滴数 ／ （mL） | 2 ／ （0.13） | 3 ／ （0.20） | 6 ／ （0.40） | 7 ／ （0.46） | 10 ／ （0.67） |",
+        "なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ピコスルファートナトリウム内用液０．７５％「ツルハラ」/460028_2359005S1313_1_03.xml",
+    "revision": "2023-08"
+  },
+  "unclear": [
+    "小児の量は滴数と mL が併記されており、滴（製剤量・単位「滴」）で入れた。",
+    "「6ヵ月以下」は max 6か月を含む、「7～12ヵ月」は「〜」の決まりで7か月以上13か月未満（満12か月の終わりまで）とした。このため6か月を超え7か月未満の間が空き、「7～12ヵ月」（13か月未満）と「1～3才」（12か月以上）が12か月台で重なる。原文の区切りのまま。",
+    "「1～3才」は12か月以上48か月未満、「4～6才」は48か月以上84か月未満、「7～15才」は84か月以上192か月未満とした（label は原文のまま）。",
+    "術後排便補助、造影剤（硫酸バリウム）投与後の排便促進、手術前における腸管内容物の排除、大腸検査（X線・内視鏡）前処置における腸管内容物の排除は成人の用量のみのため entry にしない。"
+  ]
+}

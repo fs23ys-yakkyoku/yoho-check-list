@@ -35,6 +35,108 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに末1％と錠1mgが入っている。末1％（ref=BRD_Drug1）の組成を使った。"
+    "1つのXMLに末1％と錠1mgが入っている。末1％（ref=BRD_Drug1）の組成を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量の〈白血球減少症〉〈脱毛症〉ごとに2つに分けた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "放射線による白血球減少症",
+        "original_text": "放射線による白血球減少症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3,
+        "max": 6,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2〜3回に分けて食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人には、タマサキツヅラフジ抽出アルカロイドとして、1日3〜6mgを2〜3回に分けて食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈白血球減少症〉 通常成人には、タマサキツヅラフジ抽出アルカロイドとして、1日3〜6mgを2〜3回に分けて食後経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "円形脱毛症・粃糠性脱毛症",
+        "original_text": "円形脱毛症・粃糠性脱毛症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1.5,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2〜3回に分けて食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人には、タマサキツヅラフジ抽出アルカロイドとして、1日1.5〜2mgを2〜3回に分けて食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈脱毛症〉 通常成人には、タマサキツヅラフジ抽出アルカロイドとして、1日1.5〜2mgを2〜3回に分けて食後経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

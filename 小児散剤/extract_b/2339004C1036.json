@@ -1,0 +1,73 @@
+{
+  "yj_code": "2339004C1036",
+  "product_name": "ミルラクト細粒50%",
+  "ingredient": "β-ガラクトシダーゼ（ペニシリウム）",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局 β-ガラクトシダーゼ（ペニシリウム） 0.5g（5000単位）"
+  },
+  "strength_basis": "記載どおり（1g中0.5g（5000単位））",
+  "entries": [
+    {
+      "indication": {
+        "name": "乳児の乳糖不耐により生ずる消化不良の改善",
+        "original_text": "乳児の乳糖不耐により生ずる消化不良の改善 ／ ・一次性乳糖不耐症 ／ ・二次性乳糖不耐症 ／ 単一症候性下痢症、急性消化不良症、感冒性下痢症、白色便性下痢症、慢性下痢症、未熟児・新生児の下痢"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.25,
+        "max": 0.5,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "少量の水又はお湯（50℃以上にならないこと）で溶解し、哺乳時に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "乳児",
+          "text": "〈乳児の乳糖不耐により生じる消化不良の改善〉 通常、1回0.25〜0.5gを少量の水又はお湯（50℃以上にならないこと）で溶解し、哺乳時に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。用量は製剤量（g）で書かれている。50℃以上では酵素力価が低下するため溶解温度に注意。",
+      "source_quotes": [
+        "〈乳児の乳糖不耐により生じる消化不良の改善〉 通常、1回0.25〜0.5gを少量の水又はお湯（50℃以上にならないこと）で溶解し、哺乳時に経口投与する。",
+        "本剤は50℃以上では酵素力価が低下するため、溶解温度に注意すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ミルラクト細粒５０％/400186_2339004C1036_2_05.xml",
+    "revision": "2023-03"
+  },
+  "unclear": [
+    "対象「乳児」は原文に年齢の数値の境界がないため、min/max は null にして label に「乳児」と書いた（効能「乳児の乳糖不耐により生ずる消化不良の改善」の用量）。効能の原文には「未熟児・新生児の下痢」も含まれる。",
+    "用量「1回0.25〜0.5g」は「○○として」の記載がなく製剤量とみて basis を製剤量にした（成分量に直していない）。含量は組成の「1g中 0.5g（5000単位）」を 500mg/g とした。",
+    "1日の回数は書かれていない（「哺乳時」に投与）。divisions の回数は null。",
+    "「経管栄養食、経口流動食など摂取時の乳糖不耐により生ずる下痢などの改善」は成人・小児の区別がなく、量も「摂取乳糖量10gに対して1g」で小児の量の記載ではないため entry にしなかった（原文：〈経管栄養食、経口流動食等摂取時の乳糖不耐により生じる下痢等の改善〉 通常、摂取乳糖量10gに対して1gを食餌と共に投与する。症状により増減する。）。"
+  ]
+}

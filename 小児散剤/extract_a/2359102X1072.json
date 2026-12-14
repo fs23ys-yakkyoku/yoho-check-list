@@ -36,6 +36,59 @@
     "含量：有効成分がセンナとセンナジツの2つで、1つの値に決められないため value は null にし、組成を source_text に書いた。",
     "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
-    "禁忌（過敏症、急性腹症・痙攣性便秘、重症の硬結便、電解質失調への大量投与）は小児に限った条件ではないため contraindications_peds には入れていない。"
+    "禁忌（過敏症、急性腹症・痙攣性便秘、重症の硬結便、電解質失調への大量投与）は小児に限った条件ではないため contraindications_peds には入れていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量「1回0.5～1.0g」は製剤量（g）の記載のため basis を「製剤量」にした。有効成分が2つ（センナ・センナジツ）で成分量では書かれていない。2つの効能の量は同じなので1つにまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "便秘（ただし、痙攣性便秘は除く）、駆虫剤投与後の下剤",
+        "original_text": "便秘（ただし、痙攣性便秘は除く） ／ 駆虫剤投与後の下剤"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1日1～2回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1回0.5～1.0gを1日1～2回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。授乳婦の項に「乳児に下痢がみられたとの報告がある」（授乳中の投与についての記載）。",
+      "source_quotes": [
+        "通常成人1回0.5～1.0gを1日1～2回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,103 @@
+{
+  "yj_code": "2349101D1245",
+  "product_name": "マーレッジ懸濁用配合DS",
+  "ingredient": "乾燥水酸化アルミニウムゲル、水酸化マグネシウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局 乾燥水酸化アルミニウムゲル 448mg（酸化アルミニウムとして 224mg） ／ 水酸化マグネシウム 400mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患における制酸作用と症状の改善（胃・十二指腸潰瘍、胃炎、上部消化管機能異常）",
+        "original_text": "下記疾患における制酸作用と症状の改善 ／ 胃・十二指腸潰瘍、胃炎、上部消化管機能異常"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人には1日1.6g～4.8gを数回に分割し、本品1gに対し用時約10mLの水に懸濁して経口投与するか、または、そのまま経口投与する。なお、年齢・症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患における制酸作用と症状の改善（胃・十二指腸潰瘍、胃炎、上部消化管機能異常）",
+        "original_text": "下記疾患における制酸作用と症状の改善 ／ 胃・十二指腸潰瘍、胃炎、上部消化管機能異常"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1.6,
+        "max": 4.8,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "数回に分割"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人には1日1.6g～4.8gを数回に分割し、本品1gに対し用時約10mLの水に懸濁して経口投与するか、または、そのまま経口投与する。なお、年齢・症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人には1日1.6g～4.8gを数回に分割し、本品1gに対し用時約10mLの水に懸濁して経口投与するか、または、そのまま経口投与する。なお、年齢・症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/マーレッジ懸濁用配合ＤＳ/480235_2349101D1245_1_08.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人には」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量「1日1.6～4.8g」は「本品1gに対し約10mLの水」とあるので製剤量（g）とした。回数は「数回に分割」のため数値は空。",
+    "配合剤（乾燥水酸化アルミニウムゲル・水酸化マグネシウム）のため含量を1つの値に決められない（strength.value は null）。"
+  ]
+}

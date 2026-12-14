@@ -37,6 +37,60 @@
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
     "含量の value は組成「1g中 日局乳酸カルシウム水和物 1g」を mg に直した値（1gあたり1000mg）。",
     "効能に「発育期におけるカルシウム補給」があるが、用法及び用量は成人の量のみで小児の量は書かれていない。",
-    "禁忌（高カルシウム血症、腎結石、重篤な腎不全）は小児に限った条件ではないため contraindications_peds には入れていない。"
+    "禁忌（高カルシウム血症、腎結石、重篤な腎不全）は小児に限った条件ではないため contraindications_peds には入れていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用量「乳酸カルシウム水和物として1回1g」は成分量なので、g を mg に書き換えて 1000mg にした（単位の書き換えのみ。原末なので製剤量も同じ1g）。",
+    "adult_reference：効能に「発育期におけるカルシウム補給」があるが、量は成人の量だけである（小児の量に直していない）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "低カルシウム血症に起因するテタニーの改善、妊婦・産婦の骨軟化症におけるカルシウム補給、発育期におけるカルシウム補給",
+        "original_text": "低カルシウム血症に起因する下記症候の改善テタニー ／ 下記代謝性骨疾患におけるカルシウム補給妊婦・産婦の骨軟化症 ／ 発育期におけるカルシウム補給"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1000,
+        "max": 1000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 5,
+        "text": "1日2～5回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "乳酸カルシウム水和物として、通常成人1回1gを1日2～5回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験を実施していない。重要な基本的注意：長期投与により血中及び尿中カルシウムが高値になることがあるので、長期投与する場合には定期的に血中又は尿中カルシウムを検査することが望ましい。",
+      "source_quotes": [
+        "乳酸カルシウム水和物として、通常成人1回1gを1日2～5回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

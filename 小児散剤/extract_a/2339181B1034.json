@@ -34,6 +34,59 @@
   },
   "unclear": [
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
-    "用法及び用量は「1回1.3gあて、1日3回服用する。」のみで、成人・小児の区別が書かれておらず、小児の量の記載がないため dose_type は none にした（2026-12-13 ユーザー指示）。"
+    "用法及び用量は「1回1.3gあて、1日3回服用する。」のみで、成人・小児の区別が書かれておらず、小児の量の記載がないため dose_type は none にした（2026-12-13 ユーザー指示）。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用法及び用量は「1回1.3gあて、1日3回服用する。」だけで「成人」と書かれていないため、条件の label は「対象の記載なし（成人量として扱う）」にした。用量は製剤量（g）の記載のため basis を「製剤量」にした。配合剤のため含量は null のまま。「適宜増減」の記載はないため adjust は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ○食欲不振 ○胃部不快感 ○胃もたれ ○嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1.3,
+        "max": 1.3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回服用する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "1回1.3gあて、1日3回服用する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "1回1.3gあて、1日3回服用する。"
+      ]
+    }
   ]
 }

@@ -34,6 +34,59 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
-    "「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能による量の違いはないため1つにまとめた。回数の記載はないため divisions の min・max は null。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "効能又は効果のすべて（ニコチン酸欠乏症の予防及び治療 など）",
+        "original_text": "（1）ニコチン酸欠乏症の予防及び治療（ペラグラなど）、ニコチン酸の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時など） （2）下記の疾患のうちニコチン酸の欠乏又は代謝障害が関与すると推定される場合 ／ 口角炎、口内炎、舌炎、接触皮膚炎、急・慢性湿疹、光線過敏性皮膚炎、メニエル症候群、末梢循環障害（レイノー病、四肢冷感、凍瘡、凍傷）、耳鳴、難聴 ／ （2）の適応（効能又は効果）に対して、効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ニコチン酸アミドとして通常成人 1日 25～200mg を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ニコチン酸アミドとして通常成人 1日 25～200mg を経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

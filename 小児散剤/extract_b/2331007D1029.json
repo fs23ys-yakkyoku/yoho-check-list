@@ -1,0 +1,109 @@
+{
+  "yj_code": "2331007D1029",
+  "product_name": "リパクレオン顆粒300mg分包",
+  "ingredient": "パンクレリパーゼ",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1包中 ／ パンクレリパーゼ 300mg ／ 活性値（FIP単位）1包中 ／ リパーゼ：20,000～32,000 ／ アミラーゼ：17,000～30,000 ／ プロテアーゼ：1,120～1,980"
+  },
+  "strength_basis": "パンクレリパーゼとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "膵外分泌機能不全における膵消化酵素の補充",
+        "original_text": "膵外分泌機能不全における膵消化酵素の補充"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "低出生体重児、新生児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、パンクレリパーゼとして1回600mgを1日3回、食直後に経口投与する。 ／ なお、患者の状態に応じて、適宜増減する。",
+        "用法及び用量の調整に際しては、患者の年齢、体重、食事量、食事内容、食事回数等を考慮すること。",
+        "非代償期の慢性膵炎、膵切除、膵嚢胞線維症等を原疾患とする膵外分泌機能不全により、脂肪便等の症状を呈する患者に投与すること。",
+        "低出生体重児、新生児を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "膵外分泌機能不全における膵消化酵素の補充",
+        "original_text": "膵外分泌機能不全における膵消化酵素の補充"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 600,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回、食直後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、パンクレリパーゼとして1回600mgを1日3回、食直後に経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "患者の状態に応じて、適宜増減",
+      "peds_notes": "低出生体重児、新生児を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、パンクレリパーゼとして1回600mgを1日3回、食直後に経口投与する。 ／ なお、患者の状態に応じて、適宜増減する。",
+        "用法及び用量の調整に際しては、患者の年齢、体重、食事量、食事内容、食事回数等を考慮すること。",
+        "非代償期の慢性膵炎、膵切除、膵嚢胞線維症等を原疾患とする膵外分泌機能不全により、脂肪便等の症状を呈する患者に投与すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "特殊条件/input/pmda_xml/リパクレオンカプセル１５０ｍｇ/671450_2331007D1029_3_03.xml",
+    "revision": "2025-03"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は成人・小児の区別がなく「通常、パンクレリパーゼとして1回600mg」だけで、小児の量の記載がない）。",
+    "【要判断】効能又は効果に関連する注意に「膵嚢胞線維症等を原疾患とする」とあるが、添付文書に小児の病気（乳児・小児・小児期発症など）とは書かれていないため、小児の病気の効能として entry にはしなかった（CLAUDE.md 第12章）。小児等の項は「低出生体重児、新生児を対象とした臨床試験は実施していない」だけ。",
+    "「用法及び用量の調整に際しては、患者の年齢、体重、食事量…を考慮すること」は数値がないため source_quotes に残した。",
+    "含量：組成は1包あたり（パンクレリパーゼ300mg）で、1包の重さが書かれていないため1gあたりの量を計算できず null にした。",
+    "成人量（参考）の対象は原文に「成人」と書かれていないため label は「対象の記載なし（成人量として扱う）」とした。",
+    "XMLにはリパクレオンカプセル150mgも含まれる。組成は対象の顆粒300mg分包を使った。"
+  ]
+}

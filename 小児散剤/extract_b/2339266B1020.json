@@ -1,0 +1,100 @@
+{
+  "yj_code": "2339266B1020",
+  "product_name": "つくしA・M配合散",
+  "ingredient": "炭酸水素ナトリウム、炭酸マグネシウム、沈降炭酸カルシウム、乾燥水酸化アルミニウムゲル、ジアスメン、ケイヒ末、ニガキ末、ショウキョウ末、ウイキョウ末、カンゾウ末、オウバク末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.3g中 ／ 日局 炭酸水素ナトリウム 600.0mg ／ 日局 炭酸マグネシウム 120.0mg ／ 日局 沈降炭酸カルシウム 300.0mg ／ 日局 乾燥水酸化アルミニウムゲル 70.0mg ／ ジアスメン 10.8mg ／ 日局 ケイヒ末 20.0mg ／ 日局 ニガキ末 10.0mg ／ 日局 ショウキョウ末 10.0mg ／ 日局 ウイキョウ末 10.0mg ／ 日局 カンゾウ末 100.0mg ／ 日局 オウバク末 9.5mg ／ ハッカ油、バレイショデンプン"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。用法及び用量に「小児には年齢に応じて減量する。」とあるが、量の記載はない。",
+      "source_quotes": [
+        "通常、成人には1回1.0～1.3gを1日3回食後に経口投与する。 ／ なお、症状に応じ適宜増量する。小児には年齢に応じて減量する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1.0,
+        "max": 1.3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後に経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には1回1.0～1.3gを1日3回食後に経口投与する。 ／ なお、症状に応じ適宜増量する。小児には年齢に応じて減量する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状に応じ適宜増量",
+      "peds_notes": "小児等の項はXMLにない。用法及び用量に「小児には年齢に応じて減量する。」とあるが、量の記載はない。",
+      "source_quotes": [
+        "通常、成人には1回1.0～1.3gを1日3回食後に経口投与する。 ／ なお、症状に応じ適宜増量する。小児には年齢に応じて減量する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/つくしＡ・Ｍ配合散/400022_2339266B1020_2_03.xml",
+    "revision": "2022-11"
+  },
+  "unclear": [
+    "【要判断】用法及び用量に「小児には年齢に応じて減量する。」とあるが、小児の量・比の数値が書かれていないため小児用量の記載なし（none）とした。成人量から小児量は作っていない。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。組成は1.3g中で書かれている。"
+  ]
+}

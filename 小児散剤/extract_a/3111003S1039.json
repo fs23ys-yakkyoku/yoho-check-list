@@ -36,6 +36,109 @@
     "小児の量の記載がない（用法及び用量は「通常成人」の滴数のみ）。dose_type は none にした。",
     "効能の補給の対象に「乳幼児」が挙がっているが、乳幼児の量は書かれておらず、小児の病気の効能とも書かれていないため entry にしていない（ユーザーの確認が必要）。",
     "「なお、年齢により適宜減量する」「なお、年齢・症状により適宜増減する」は成人の用量に続く記載のため adjust は null。",
-    "含量は用量と同じ基準（ビタミンA単位）では mg でないため value は null にした。組成は source_text に書いた。"
+    "含量は用量と同じ基準（ビタミンA単位）では mg でないため value は null にした。組成は source_text に書いた。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は「補給の目的」「治療の目的」で分けて書かれているため2つにした。indication.name は原文の語にし、original_text には対応すると思われる効能を書いた（対応は原文に書かれていない。確認が必要）。",
+    "adult_reference：用量は滴で書かれているため、第12章のユーザー指示（滴は製剤量・単位「滴」のまま、成分量と併記されていても滴）により basis「製剤量」・unit「滴」で入れた。併記のビタミンA単位は source_quotes に残した。回数の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "補給の目的",
+        "original_text": "ビタミンAの需要が増大し、食事からの摂取が、不十分な際の補給（妊産婦、授乳婦、乳幼児、消耗性疾患など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 2,
+        "max": 4,
+        "unit": "滴",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "補給の目的には、通常成人、1日2～4滴（ビタミンAとして、2,000～4,000ビタミンA単位）を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。過量投与：急性症は成人にはまれで大多数乳幼児である（小児では急性脳水腫に起因する嘔吐、不眠、嗜眠、興奮、大泉門膨隆など。慢性症の主症状も小児で記載あり）。",
+      "source_quotes": [
+        "補給の目的には、通常成人、1日2～4滴（ビタミンAとして、2,000～4,000ビタミンA単位）を経口投与する。なお、年齢により適宜減量する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "治療の目的",
+        "original_text": "ビタミンA欠乏症の予防および治療（夜盲症、結膜乾燥症、角膜乾燥症、角膜軟化症）、角化性皮膚疾患（ビタミンAの欠乏または代謝障害が関与すると推定される場合）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 3,
+        "max": 100,
+        "unit": "滴",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "治療の目的には、通常成人、1日3～100滴（ビタミンAとして、3,000～100,000ビタミンA単位）を経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。過量投与：急性症は成人にはまれで大多数乳幼児である（小児では急性脳水腫に起因する嘔吐、不眠、嗜眠、興奮、大泉門膨隆など。慢性症の主症状も小児で記載あり）。",
+      "source_quotes": [
+        "治療の目的には、通常成人、1日3～100滴（ビタミンAとして、3,000～100,000ビタミンA単位）を経口投与する。なお、年齢・症状により適宜増減する。"
+      ]
+    }
   ]
 }

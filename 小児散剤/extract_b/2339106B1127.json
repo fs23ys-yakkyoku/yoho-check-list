@@ -1,0 +1,101 @@
+{
+  "yj_code": "2339106B1127",
+  "product_name": "センブリ・重曹散「東海」",
+  "ingredient": "センブリ末、炭酸水素ナトリウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "100g中 ／ 日局センブリ末 3g ／ 日局炭酸水素ナトリウム 70g"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1回0.5g～1.0g、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回0.5g～1.0g、1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。（成人量は製剤量（g）で書かれている。配合剤のため成分量には直さない。）",
+      "source_quotes": [
+        "通常、成人1回0.5g～1.0g、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/センブリ・重曹散「東海」/480034_2339106B1127_1_05.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。小児等の項はXMLにない。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。",
+    "禁忌（ナトリウム摂取制限を必要とする患者、ヘキサミンを投与中の患者）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

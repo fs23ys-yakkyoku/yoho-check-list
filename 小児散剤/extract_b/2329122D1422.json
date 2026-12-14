@@ -1,0 +1,101 @@
+{
+  "yj_code": "2329122D1422",
+  "product_name": "マナミンGA配合顆粒",
+  "ingredient": "アズレンスルホン酸ナトリウム水和物、L-グルタミン",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ アズレンスルホン酸ナトリウム水和物 3mg L-グルタミン 990mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人1日1.5～2.0gを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 1.5,
+        "max": 2.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日1.5～2.0gを3～4回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。（成人量は製剤量（g）で書かれている。配合剤のため成分量には直さない。）",
+      "source_quotes": [
+        "通常成人1日1.5～2.0gを3～4回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/マナミンＧＡ配合顆粒/460028_2329122D1422_1_04.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「臨床試験は実施していない」。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。"
+  ]
+}

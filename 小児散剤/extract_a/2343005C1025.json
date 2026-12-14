@@ -36,6 +36,59 @@
     "含量：組成は「1g中 日局 乾燥水酸化アルミニウムゲル細粒 1g」で、用量の基準（乾燥水酸化アルミニウムゲルとして）の量が書かれていないため value は null にした（細粒1gを乾燥水酸化アルミニウムゲル1gとみなす換算はしていない）。",
     "用法及び用量は成人の量だけで、小児の量の記載がないため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
-    "禁忌「透析療法を受けている患者」は小児に限った条件ではないため contraindications_peds には入れていない。"
+    "禁忌「透析療法を受けている患者」は小児に限った条件ではないため contraindications_peds には入れていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用法及び用量は「乾燥水酸化アルミニウムゲルとして」の量のため basis を「成分量」にし、g を mg に書き換えた（1～3g→1000～3000mg。単位の書き換えのみ）。含量が null のため製剤量には直せない（細粒1gを乾燥水酸化アルミニウムゲル1gとみなす換算はしていない）。「数回」は数値でないため divisions の min・max は null。2つの効能は量が同じなので1つにまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃・十二指腸潰瘍、胃炎（急・慢性胃炎、薬剤性胃炎を含む）、上部消化管機能異常（神経性食思不振、いわゆる胃下垂症、胃酸過多症を含む）における制酸作用と症状の改善、尿中燐排泄増加に伴う尿路結石の発生予防",
+        "original_text": "下記疾患における制酸作用と症状の改善 胃・十二指腸潰瘍、胃炎（急・慢性胃炎、薬剤性胃炎を含む）、上部消化管機能異常（神経性食思不振、いわゆる胃下垂症、胃酸過多症を含む） ／ 尿中燐排泄増加に伴う尿路結石の発生予防"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 1000,
+        "max": 3000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "数回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "乾燥水酸化アルミニウムゲルとして、通常成人1日1～3gを数回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "乾燥水酸化アルミニウムゲルとして、通常成人1日1～3gを数回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

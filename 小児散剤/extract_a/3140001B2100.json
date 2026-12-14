@@ -34,6 +34,59 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
-    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能による量の違いはないため1つにまとめた。回数「1〜数回」は上限が数値でないため divisions の max は null（アモキサンの例と同じ）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "効能又は効果のすべて（ビタミンC欠乏症の予防及び治療 など）",
+        "original_text": "（1）ビタミンC欠乏症の予防及び治療（壊血病、メルレル・バロー病） ／ （2）ビタミンCの需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時など） ／ （3）下記疾患のうち、ビタミンCの欠乏又は代謝障害が関与すると推定される場合 ／ ・毛細管出血（鼻出血、歯肉出血、血尿など） ／ ・薬物中毒 ／ ・副腎皮質機能障害 ／ ・骨折時の骨基質形成・骨癒合促進 ／ ・肝斑・雀卵斑・炎症後の色素沈着 ／ ・光線過敏性皮膚炎 ／ （3）の適応に対して、効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 50,
+        "max": 2000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": null,
+        "text": "1〜数回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "アスコルビン酸として、通常成人1日50〜2,000mgを1〜数回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "アスコルビン酸として、通常成人1日50〜2,000mgを1〜数回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

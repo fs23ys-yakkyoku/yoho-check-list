@@ -1,0 +1,105 @@
+{
+  "yj_code": "2391002C1037",
+  "product_name": "カイトリル細粒0.4％",
+  "ingredient": "グラニセトロン塩酸塩",
+  "strength": {
+    "value": 4.0,
+    "unit": "mg_per_g",
+    "source_text": "0.5g分包中 ／ グラニセトロン塩酸塩 2.23mg ／ グラニセトロンとして 2mg"
+  },
+  "strength_basis": "グラニセトロンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）",
+        "original_text": "抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはグラニセトロンとして1回2mgを1日1回経口投与する。なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）",
+        "original_text": "抗悪性腫瘍剤（シスプラチン等）投与及び放射線照射に伴う消化器症状（悪心、嘔吐）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはグラニセトロンとして1回2mgを1日1回経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはグラニセトロンとして1回2mgを1日1回経口投与する。なお、年齢、症状により適宜増減する。",
+        "本剤を抗悪性腫瘍剤の投与に伴う消化器症状（悪心、嘔吐）に対して使用する場合は、抗悪性腫瘍剤の投与1時間前に投与し、癌化学療法の各クールにおける本剤の投与期間は6日間を目安とする。",
+        "本剤を放射線照射に伴う消化器症状（悪心、嘔吐）に対して使用する場合は、放射線照射の1時間前に投与する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カイトリル細粒０．４％/431010_2391002C1037_2_04.xml",
+    "revision": "2023-04"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "含量は組成の「0.5g分包中 グラニセトロンとして 2mg」から1gあたりを計算した（2÷0.5＝4.0mg/g）。",
+    "成人量は「1回2mgを1日1回」と1回量で書かれているので per:\"dose\" にした。",
+    "XMLにはカイトリル錠1mg・2mgも含まれる。"
+  ]
+}

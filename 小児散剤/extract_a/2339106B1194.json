@@ -37,6 +37,59 @@
     "組成は1000g中の記載。配合剤のため1gあたりの計算はしていない。",
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "禁忌（ナトリウム摂取制限を必要とする患者、ヘキサミン投与中の患者）は小児に限った条件ではないため contraindications_peds には入れていない。"
+    "禁忌（ナトリウム摂取制限を必要とする患者、ヘキサミン投与中の患者）は小児に限った条件ではないため contraindications_peds には入れていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量は製剤量（g）の記載のため basis を「製剤量」にした。配合剤のため含量は null のまま（製剤量の g をそのまま出す）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.5,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1 回0.5 ～ 1.0g、1 日3 回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年令、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1 回0.5 ～ 1.0g、1 日3 回経口投与する。なお、年令、症状により適宜増減する。"
+      ]
+    }
   ]
 }

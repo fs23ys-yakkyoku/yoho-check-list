@@ -1,0 +1,104 @@
+{
+  "yj_code": "2590007C1025",
+  "product_name": "バップフォー細粒2%",
+  "ingredient": "プロピベリン塩酸塩",
+  "strength": {
+    "value": 20,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ プロピベリン塩酸塩 20mg"
+  },
+  "strength_basis": "プロピベリン塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患又は状態における頻尿、尿失禁（神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎））、過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁",
+        "original_text": "下記疾患又は状態における頻尿、尿失禁 ／ 神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎） ／ 過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。 ／ 年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患又は状態における頻尿、尿失禁（神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎））、過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁",
+        "original_text": "下記疾患又は状態における頻尿、尿失禁 ／ 神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎） ／ 過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。 ／ 年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。 ／ 年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。",
+        "20mgを1日1回投与で効果不十分であり、かつ安全性に問題がない場合に増量を検討すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/バップフォー細粒２％/400107_2590007C1025_1_09.xml",
+    "revision": "2021-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人には」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量は「20mgを1日1回」なので1日量（per:\"day\"）で書いた。",
+    "「効果不十分の場合は、20mgを1日2回まで増量できる」は条件つきの増量なので、上限の数値・別の entry にせず max_dose.text に残した。",
+    "XMLにはバップフォー錠10・錠20も含まれる。"
+  ]
+}

@@ -36,6 +36,167 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
     "1つのXMLに錠5mgと散10mg/gが入っている。含量は CompositionForBrand の ref（BRD_Drug2＝散10mg/g）の記載を使った。",
-    "効能に「新生児の低プロトロンビン血症」があるが、用法及び用量は成人の量と「新生児出血の予防には母体に対し10mg」のみで、新生児・小児に投与する量は書かれていない。"
+    "効能に「新生児の低プロトロンビン血症」があるが、用法及び用量は成人の量と「新生児出血の予防には母体に対し10mg」のみで、新生児・小児に投与する量は書かれていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：「通常成人1日5～15mg」「新生児出血の予防には母体に対し10mg」「薬剤投与中におこる低プロトロンビン血症等には20～50mg」で3つに分けた。後の2つには「1日」と書かれていないが、同じ文の続きとして1日量（per:\"day\"）にした（確認が必要）。回数は「分割経口投与する」だけで数値がないため divisions の min・max は null。",
+    "adult_reference：「新生児出血の予防には母体に対し10mg」は新生児ではなく母体に投与する量。対象を kind:\"other\"、label「母体」にした。新生児・小児に投与する量ではない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ビタミンK欠乏症の予防及び治療（新生児出血の予防・薬剤投与中におこる低プロトロンビン血症等以外）、ビタミンK欠乏が推定される出血",
+        "original_text": "ビタミンK欠乏症の予防及び治療 ／ ・各種薬剤（クマリン系抗凝血薬、サリチル酸、抗生物質など）投与中におこる低プロトロンビン血症 ／ ・胆道及び胃腸障害に伴うビタミンKの吸収障害 ／ ・新生児の低プロトロンビン血症 ／ ・肝障害に伴う低プロトロンビン血症 ／ ビタミンK欠乏が推定される出血"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 5,
+        "max": 15,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "フィトナジオンとして、通常成人1日5～15mg、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "フィトナジオンとして、通常成人1日5～15mg、新生児出血の予防には母体に対し10mg、薬剤投与中におこる低プロトロンビン血症等には20～50mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "新生児出血の予防",
+        "original_text": "新生児の低プロトロンビン血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 10,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "母体",
+          "text": "新生児出血の予防には母体に対し10mg、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "フィトナジオンとして、通常成人1日5～15mg、新生児出血の予防には母体に対し10mg、薬剤投与中におこる低プロトロンビン血症等には20～50mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "薬剤投与中におこる低プロトロンビン血症等",
+        "original_text": "各種薬剤（クマリン系抗凝血薬、サリチル酸、抗生物質など）投与中におこる低プロトロンビン血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 50,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "分割経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "フィトナジオンとして、通常成人1日5～15mg、"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "薬剤投与中におこる低プロトロンビン血症等",
+          "text": "薬剤投与中におこる低プロトロンビン血症等には20～50mgを分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "フィトナジオンとして、通常成人1日5～15mg、新生児出血の予防には母体に対し10mg、薬剤投与中におこる低プロトロンビン血症等には20～50mgを分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

@@ -1,0 +1,102 @@
+{
+  "yj_code": "2359106B1022",
+  "product_name": "複方甘草散「スズ」",
+  "ingredient": "カンゾウ末、センナ末、ウイキョウ末、イオウ",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日本薬局方カンゾウ末 150㎎ ／ 日本薬局方センナ末 150㎎ ／ 日本薬局方ウイキョウ末 100㎎ ／ 日本薬局方イオウ 100㎎ ／ 日本薬局方白糖 500㎎"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "緩下剤、常習便秘",
+        "original_text": "緩下剤、常習便秘"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "成人1回2g、1日量6gとする。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "緩下剤、常習便秘",
+        "original_text": "緩下剤、常習便秘"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 2,
+        "max": 2,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "成人1回2g、1日量6gとする（回数は1日量6g÷1回量2gの3回）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "成人1回2g、1日量6gとする。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "成人1回2g、1日量6gとする。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/複方甘草散「スズ」/370042_2359106B1022_1_04.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「成人1回2g、1日量6gとする。」のみ）。小児等の項はXMLにない。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。",
+    "成人量（参考）は製剤量（g）だけで書かれているので basis 製剤量・単位 g で書いた。1日量6gは上限としては書かれていないため max_dose には入れず、回数は1日量÷1回量の3回とした（1日の回数そのものは書かれていない）。",
+    "「適宜増減」の記載はないため adjust は null。"
+  ]
+}

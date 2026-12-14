@@ -1,0 +1,102 @@
+{
+  "yj_code": "2329107D1100",
+  "product_name": "レスポリックス配合顆粒",
+  "ingredient": "ジサイクロミン塩酸塩、乾燥水酸化アルミニウムゲル、酸化マグネシウム",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ ジサイクロミン塩酸塩5mg ／ 乾燥水酸化アルミニウムゲル400mg ／ 酸化マグネシウム200mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人1回1～2gを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 1,
+        "max": 2,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "1日3～4回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回1～2gを1日3～4回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。（成人量は製剤量（g）で書かれている。配合剤のため成分量には直さない。）",
+      "source_quotes": [
+        "通常、成人1回1～2gを1日3～4回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レスポリックス配合顆粒/460028_2329107D1100_1_04.xml",
+    "revision": "2023-09"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。小児等の項は「臨床試験は実施していない」。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。",
+    "禁忌（閉塞隅角緑内障、前立腺肥大、重篤な心疾患、麻痺性イレウス、透析）は小児に限った条件ではないため contraindications_peds には入れていない。"
+  ]
+}

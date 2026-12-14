@@ -1,0 +1,101 @@
+{
+  "yj_code": "3132002B1034",
+  "product_name": "ニコチン酸アミド散10%「ゾンネ」",
+  "ingredient": "ニコチン酸アミド",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ （日局）ニコチン酸アミド　100㎎"
+  },
+  "strength_basis": "ニコチン酸アミドとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "ニコチン酸欠乏症の予防及び治療、ニコチン酸の補給、ニコチン酸の欠乏又は代謝障害が関与すると推定される疾患",
+        "original_text": "（1）ニコチン酸欠乏症の予防及び治療（ペラグラなど）、ニコチン酸の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時など） ／ （2）下記の疾患のうちニコチン酸の欠乏又は代謝障害が関与すると推定される場合 ／ 口角炎、口内炎、舌炎、接触皮膚炎、急・慢性湿疹、光線過敏性皮膚炎、メニエル症候群、末梢循環障害（レイノー病、四肢冷感、凍瘡、凍傷）、耳鳴、難聴"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ニコチン酸アミドとして通常成人 1日 25～200mg を経口投与する。なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ニコチン酸欠乏症の予防及び治療、ニコチン酸の補給、ニコチン酸の欠乏又は代謝障害が関与すると推定される疾患",
+        "original_text": "（1）ニコチン酸欠乏症の予防及び治療（ペラグラなど）、ニコチン酸の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦、はげしい肉体労働時など） ／ （2）下記の疾患のうちニコチン酸の欠乏又は代謝障害が関与すると推定される場合 ／ 口角炎、口内炎、舌炎、接触皮膚炎、急・慢性湿疹、光線過敏性皮膚炎、メニエル症候群、末梢循環障害（レイノー病、四肢冷感、凍瘡、凍傷）、耳鳴、難聴"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 25,
+        "max": 200,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": null
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ニコチン酸アミドとして通常成人 1日 25～200mg を経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ニコチン酸アミドとして通常成人 1日 25～200mg を経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ニコチン酸アミド散１０％「ゾンネ」/390092_3132002B1034_2_07.xml",
+    "revision": "2024-09"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "成人量に分割回数の記載がないため divisions は null。"
+  ]
+}

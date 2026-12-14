@@ -35,6 +35,158 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠30mg・錠60mg・細粒20%が入っている。細粒20%（ref=BRD_Drug3）の組成を使った。"
+    "1つのXMLに錠30mg・錠60mg・細粒20%が入っている。細粒20%（ref=BRD_Drug3）の組成を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：通常（1日30～180mg）、血液疾患・弛緩性便秘（1日300～600mg）、高脂血症（1日600mg）で量が違うため3つに分けた。「通常、成人には…1日30～180mg」は効能名が書かれていないため、血液疾患・弛緩性便秘・高脂血症以外の効能の量とした（確認が必要）。",
+    "adult_reference：「1～3回に分けて」は文の上では「1日300～600mg」の直後にあるが、「1日30～180mg、…1日300～600mgを1～3回に分けて」と1つの文なので、1日30～180mg の回数も1～3回とした（確認が必要）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "パントテン酸欠乏症の予防および治療、パントテン酸の需要が増大し、食事からの摂取が不十分な際の補給、ストレプトマイシンおよびカナマイシンによる副作用の予防および治療、急・慢性湿疹",
+        "original_text": "(1)パントテン酸欠乏症の予防および治療 (2)パントテン酸の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、甲状腺機能亢進症、妊産婦、授乳婦など） (3)下記疾患のうち、パントテン酸の欠乏または代謝障害が関与すると推定される場合 高脂血症 弛緩性便秘 ストレプトマイシンおよびカナマイシンによる副作用の予防および治療 急・慢性湿疹 血液疾患の血小板数ならびに出血傾向の改善 なお、(3)の適応に対して、効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 30,
+        "max": 180,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはパンテチンとして1日30～180mg、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人にはパンテチンとして1日30～180mg、血液疾患、弛緩性便秘には1日300～600mgを1～3回に分けて経口投与する。高脂血症には1日600mgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "血液疾患の血小板数ならびに出血傾向の改善、弛緩性便秘",
+        "original_text": "血液疾患、弛緩性便秘"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "血液疾患、弛緩性便秘には1日300～600mgを1～3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人にはパンテチンとして1日30～180mg、血液疾患、弛緩性便秘には1日300～600mgを1～3回に分けて経口投与する。高脂血症には1日600mgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "高脂血症",
+        "original_text": "高脂血症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 600,
+        "max": 600,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "高脂血症には1日600mgを3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人にはパンテチンとして1日30～180mg、血液疾患、弛緩性便秘には1日300～600mgを1～3回に分けて経口投与する。高脂血症には1日600mgを3回に分けて経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

@@ -37,6 +37,60 @@
     "含量を原文どおり μg のまま書いた（組成の「ヨウ素量 200μg」（1g中）、用量の基準「ヨウ素として」と同じ。以前は 0.2mg/g に直していた）（2026-12-13 ユーザー指示「添付文書記載の正しいのを入れて」により直した）",
     "効能に「小児気管支喘息、喘息様気管支炎」があるが、用法及び用量は成人の量のみで小児の量は書かれていない。",
     "用法及び用量に「適宜増減」の記載はない。",
-    "1つのXMLに錠「100」と散0.02％が入っている。含量は CompositionForBrand の ref（BRD_Drug2＝散0.02％）の記載を使った。xml_text の出典XMLのファイル名は錠のYJコード（3221004F2025）。"
+    "1つのXMLに錠「100」と散0.02％が入っている。含量は CompositionForBrand の ref（BRD_Drug2＝散0.02％）の記載を使った。xml_text の出典XMLのファイル名は錠のYJコード（3221004F2025）。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能による量の違いはないため1つにまとめた。用量は μg で書かれているため μg のまま入れた（第12章）。strength も μg_per_g。用法及び用量に「適宜増減」の記載はない。",
+    "adult_reference：効能に「小児気管支喘息、喘息様気管支炎」があるが、用法及び用量は「通常成人」の量だけである（小児の量に直していない）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "ヨード不足による甲状腺腫、ヨード不足による甲状腺機能低下症、中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症、小児気管支喘息、喘息様気管支炎",
+        "original_text": "ヨード不足による甲状腺腫、ヨード不足による甲状腺機能低下症 ／ 中心性網膜炎、網膜出血、硝子体出血・混濁、網膜中心静脈閉塞症 ／ 小児気管支喘息、喘息様気管支炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300,
+        "max": 600,
+        "unit": "μg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ヨウ素として、通常成人1日300～600μgを1日2～3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "ヨウ素として、通常成人1日300～600μgを1日2～3回に分割経口投与する。"
+      ]
+    }
   ]
 }

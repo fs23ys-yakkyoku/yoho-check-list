@@ -1,0 +1,101 @@
+{
+  "yj_code": "2339226D1034",
+  "product_name": "ケイラーゼSA配合顆粒",
+  "ingredient": "ビオヂアスターゼ2000、ニューラーゼ、セルラーゼAP3、膵臓性消化酵素8AP、プロザイム6",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "本剤240mg中に次の成分・分量を含有する。 ／ ビオヂアスターゼ2000 5mg（胃溶性顆粒（類白色））／ ニューラーゼ 15mg（胃溶性顆粒（類白色））／ セルラーゼAP3 5mg（胃溶性顆粒（類白色））／ 膵臓性消化酵素8AP 40mg（腸溶性顆粒（褐色））／ プロザイム6 15mg（腸溶性顆粒（褐色））"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "消化異常症状の改善",
+        "original_text": "消化異常症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人は、1回240mgを1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "消化異常症状の改善",
+        "original_text": "消化異常症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 240,
+        "max": 240,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は、1回240mgを1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人は、1回240mgを1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ケイラーゼＳＡ配合顆粒/300185_2339226D1034_1_04.xml",
+    "revision": "2023-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人は」のみ）。小児等の項はXMLにない。",
+    "【要判断】成人量「1回240mg」は組成の「本剤240mg中」と同じく製剤の重さ（製剤量）と読んだ。basis を「製剤量」、単位を原文の「mg」のまま入れた（gに直すと0.24g）。",
+    "配合剤（消化酵素5種）のため含量を1つの値に決められない（strength.value は null）。組成は本剤240mg中で書かれている。"
+  ]
+}

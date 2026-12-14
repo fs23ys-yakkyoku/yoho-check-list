@@ -1,0 +1,101 @@
+{
+  "yj_code": "2329020C1020",
+  "product_name": "ガスロンN細粒0.8％",
+  "ingredient": "イルソグラジンマレイン酸塩",
+  "strength": {
+    "value": 8,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日本薬局方イルソグラジンマレイン酸塩 8mg"
+  },
+  "strength_basis": "イルソグラジンマレイン酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "胃潰瘍、下記疾患の胃粘膜病変の改善（急性胃炎、慢性胃炎の急性増悪期）",
+        "original_text": "胃潰瘍 ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人イルソグラジンマレイン酸塩として1日4mg（ガスロンN錠2mg：2錠、ガスロンN錠4mg：1錠、ガスロンN細粒0.8%：0.5g）を1～2回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃潰瘍、下記疾患の胃粘膜病変の改善（急性胃炎、慢性胃炎の急性増悪期）",
+        "original_text": "胃潰瘍 ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 4,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 2,
+        "text": "1～2回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人イルソグラジンマレイン酸塩として1日4mg（ガスロンN錠2mg：2錠、ガスロンN錠4mg：1錠、ガスロンN細粒0.8%：0.5g）を1～2回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。（成人量は成分量（1日4mg）と製剤量（細粒0.5g）の併記のため成分量を書いた。）",
+      "source_quotes": [
+        "通常成人イルソグラジンマレイン酸塩として1日4mg（ガスロンN錠2mg：2錠、ガスロンN錠4mg：1錠、ガスロンN細粒0.8%：0.5g）を1～2回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ガスロンＮ細粒０．８％/530263_2329020C1020_1_12.xml",
+    "revision": "2021-07"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項は「臨床試験は実施していない」。",
+    "XMLにはガスロンN錠2mg・4mgも含まれる。組成は対象の細粒0.8%（1g中8mg）を使った。"
+  ]
+}

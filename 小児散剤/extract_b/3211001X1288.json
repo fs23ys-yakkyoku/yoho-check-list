@@ -1,0 +1,102 @@
+{
+  "yj_code": "3211001X1288",
+  "product_name": "乳酸カルシウム水和物＜ハチ＞原末",
+  "ingredient": "乳酸カルシウム水和物",
+  "strength": {
+    "value": 1000,
+    "unit": "mg_per_g",
+    "source_text": "1g中　日局乳酸カルシウム水和物 1g"
+  },
+  "strength_basis": "乳酸カルシウム水和物として",
+  "entries": [
+    {
+      "indication": {
+        "name": "低カルシウム血症に起因するテタニーの改善、妊婦・産婦の骨軟化症におけるカルシウム補給、発育期におけるカルシウム補給",
+        "original_text": "低カルシウム血症に起因する下記症候の改善 ／ テタニー ／ 下記代謝性骨疾患におけるカルシウム補給 ／ 妊婦・産婦の骨軟化症 ／ 発育期におけるカルシウム補給"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験を実施していない。",
+      "source_quotes": [
+        "乳酸カルシウム水和物として、通常成人1回1gを1日2～5回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験を実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "低カルシウム血症に起因するテタニーの改善、妊婦・産婦の骨軟化症におけるカルシウム補給、発育期におけるカルシウム補給",
+        "original_text": "低カルシウム血症に起因する下記症候の改善 ／ テタニー ／ 下記代謝性骨疾患におけるカルシウム補給 ／ 妊婦・産婦の骨軟化症 ／ 発育期におけるカルシウム補給"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1000,
+        "max": 1000,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 5,
+        "text": "1日2～5回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "乳酸カルシウム水和物として、通常成人1回1gを1日2～5回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験を実施していない。",
+      "source_quotes": [
+        "乳酸カルシウム水和物として、通常成人1回1gを1日2～5回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/乳酸カルシウム水和物〈ハチ〉原末/480199_3211001X1288_1_02.xml",
+    "revision": "2023-03"
+  },
+  "unclear": [
+    "小児用量の記載なし。効能に「発育期におけるカルシウム補給」があるが、用法及び用量は「通常成人1回1g」だけで小児の量がないため none にした。要確認。",
+    "含量は組成「1g中 乳酸カルシウム水和物 1g」を 1000 mg_per_g とした。成人量の1回1gは1000mgにした。",
+    "禁忌（高カルシウム血症・腎結石・重篤な腎不全）は小児に限った条件ではないため contraindications_peds に入れていない。"
+  ]
+}

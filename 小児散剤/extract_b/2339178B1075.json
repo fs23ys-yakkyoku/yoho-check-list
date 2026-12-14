@@ -1,0 +1,116 @@
+{
+  "yj_code": "2339178B1075",
+  "product_name": "NIM配合散",
+  "ingredient": "ジアスターゼ、メタケイ酸アルミン酸マグネシウム、炭酸水素ナトリウム、沈降炭酸カルシウム、チョウジ末、ウイキョウ末、ケイヒ末、ショウキョウ末、オウレン末、サンショウ末、カンゾウ末",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1.3g中 ／ ジアスターゼ 100mg ／ メタケイ酸アルミン酸マグネシウム 400mg ／ 炭酸水素ナトリウム 300mg ／ 沈降炭酸カルシウム 200mg ／ チョウジ末 10mg ／ ウイキョウ末 20mg ／ ケイヒ末 74.5mg ／ ショウキョウ末 24.5mg ／ オウレン末 50mg ／ サンショウ末 1mg ／ カンゾウ末 118mg ／ l-メントール"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記消化器症状の改善（食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐）",
+        "original_text": "下記消化器症状の改善 ／ 食欲不振、胃部不快感、胃もたれ、嘔気・嘔吐"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": null,
+        "min": null,
+        "max": null,
+        "unit": null,
+        "bands": [
+          {
+            "age": {
+              "min": 96,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "15歳～8歳"
+            },
+            "per": "dose",
+            "min": 0.65,
+            "max": 0.65,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 60,
+              "min_inclusive": true,
+              "max": 96,
+              "max_inclusive": false,
+              "label": "7歳～5歳"
+            },
+            "per": "dose",
+            "min": 0.43333333333333335,
+            "max": 0.43333333333333335,
+            "basis": "製剤量",
+            "unit": "g"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 60,
+              "max_inclusive": false,
+              "label": "4歳～3歳"
+            },
+            "per": "dose",
+            "min": 0.21666666666666667,
+            "max": 0.21666666666666667,
+            "basis": "製剤量",
+            "unit": "g"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "（成人）1日3回食後に経口投与する。小児は「成人の1/2量」などを経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": 36,
+          "min_inclusive": true,
+          "max": 192,
+          "max_inclusive": false,
+          "label": "15歳～8歳／7歳～5歳／4歳～3歳",
+          "text": "通常成人1回1.3gを1日3回食後に経口投与する。 ／ 15歳～8歳は成人の1/2量、7歳～5歳は成人の1/3量、4歳～3歳は成人の1/6量を経口投与する。 ／ なお、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。小児量は成人の量（1回1.3g、1日3回）に対する比（15歳～8歳1/2、7歳～5歳1/3、4歳～3歳1/6）で書かれている。",
+      "source_quotes": [
+        "通常成人1回1.3gを1日3回食後に経口投与する。 ／ 15歳～8歳は成人の1/2量、7歳～5歳は成人の1/3量、4歳～3歳は成人の1/6量を経口投与する。 ／ なお、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ＮＩＭ配合散/530169_2339178B1075_1_04.xml",
+    "revision": "2023-05"
+  },
+  "unclear": [
+    "小児量は「成人の1/2量」「成人の1/3量」「成人の1/6量」と比で書かれており、成人1回量「1.3g」に比を掛けた製剤量を1回量として入れた（丸めていない：0.65g、0.4333…g、0.2166…g）。",
+    "【要判断】小児の回数は原文に書かれていない（成人は「1日3回食後」）。成人の量に比を掛ける書き方のため、回数は成人と同じ3回とした（1日量で比を掛けても同じ量になる）。",
+    "年齢は原文が大きい順（「15歳～8歳」）。「15歳～8歳」は96か月以上192か月未満、「7歳～5歳」は60か月以上96か月未満、「4歳～3歳」は36か月以上60か月未満とした（「〜」の決まり。label は原文のまま）。",
+    "3歳未満の量は書かれていない（投与しないとの記載もない）。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null）。組成は1.3g中で書かれている。"
+  ]
+}

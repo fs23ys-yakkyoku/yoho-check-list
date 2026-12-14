@@ -1,0 +1,102 @@
+{
+  "yj_code": "2333005B1104",
+  "product_name": "ホミカエキス散「ホエイ」",
+  "ingredient": "ホミカエキス",
+  "strength": {
+    "value": 100,
+    "unit": "mg_per_g",
+    "source_text": "1g中 日局 ホミカエキス 100mg 〔ストリキニーネ（C21H22N2O2：334.41）0.61～0.68％を含む〕"
+  },
+  "strength_basis": "ホミカエキスとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "苦味による唾液及び胃液の分泌促進",
+        "original_text": "苦味による唾液及び胃液の分泌促進"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項の記載なし（PDFに9.7 小児等の項がない）。",
+      "source_quotes": [
+        "通常、成人1回0.2g、1日0.5gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "苦味による唾液及び胃液の分泌促進",
+        "original_text": "苦味による唾液及び胃液の分泌促進"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "dose",
+        "min": 0.2,
+        "max": 0.2,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "1回0.2g、1日0.5gを経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1回0.2g、1日0.5gを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項の記載なし（PDFに9.7 小児等の項がない）。",
+      "source_quotes": [
+        "通常、成人1回0.2g、1日0.5gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pdf/730869_2333005B1104_3_05.pdf",
+    "revision": "2025-07"
+  },
+  "unclear": [
+    "根拠は XML ではなく添付文書PDF（2025年7月改訂 第4版。xml_text がないため）。",
+    "小児用量の記載なし（用法及び用量は「通常、成人」のみ）。PDFに小児等の項・禁忌の項はない。",
+    "成人量は「1回0.2g、1日0.5g」で、1日量÷1回量が整数にならず回数の記載もない。1回量（製剤量0.2g）を dose に入れ、1日0.5gは divisions.text に原文で残した（上限の記載ではないため max_dose には入れていない。divisions の回数は null）。",
+    "用量は製剤量（g）で書かれているため basis は製剤量にした（成分量に直していない）。"
+  ]
+}

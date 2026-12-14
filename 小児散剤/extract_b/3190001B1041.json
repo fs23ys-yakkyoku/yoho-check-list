@@ -1,0 +1,102 @@
+{
+  "yj_code": "3190001B1041",
+  "product_name": "ビオチン散0.2%「フソー」",
+  "ingredient": "ビオチン",
+  "strength": {
+    "value": 2,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局　ビオチン 2mg"
+  },
+  "strength_basis": "ビオチンとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "急・慢性湿疹、小児湿疹、接触皮膚炎、脂漏性湿疹、尋常性痤瘡",
+        "original_text": "急・慢性湿疹、小児湿疹、接触皮膚炎、脂漏性湿疹、尋常性痤瘡"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項の記載なし（XMLにない）。",
+      "source_quotes": [
+        "ビオチンとして、通常成人1日0.5～2mgを1～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "1日あたりの製剤量 ／ 散0.2% 1日投与量 0.25～1.0g"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "急・慢性湿疹、小児湿疹、接触皮膚炎、脂漏性湿疹、尋常性痤瘡",
+        "original_text": "急・慢性湿疹、小児湿疹、接触皮膚炎、脂漏性湿疹、尋常性痤瘡"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.5,
+        "max": 2,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ビオチンとして、通常成人1日0.5～2mgを1～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項の記載なし（XMLにない）。",
+      "source_quotes": [
+        "ビオチンとして、通常成人1日0.5～2mgを1～3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "1日あたりの製剤量 ／ 散0.2% 1日投与量 0.25～1.0g"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビオチン散０．２％「フソー」/670156_3190001B1041_1_08.xml",
+    "revision": "2026-10"
+  },
+  "unclear": [
+    "小児用量の記載なし。効能に「小児湿疹」があるが、用法及び用量は「通常成人」の量だけで小児の量がないため none にした（第12章の「小児の病気なら入れる」は成人・小児の区別がない場合の決まりで、ここは「成人」と書かれている）。要確認。",
+    "小児等の項はXMLにない。"
+  ]
+}

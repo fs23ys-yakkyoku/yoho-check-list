@@ -36,6 +36,59 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした（ユーザー指示「とにかく小児用量の記載がないものは書かなくていい」）。",
     "配合剤のため含量（strength）を1つの値に決められない。value は null にし、組成を source_text に書いた。",
     "用法及び用量の「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLにカプセルB25・カプセルB50・配合散が入っている。対象商品（BRD_Drug3＝ビタメジン配合散）の記載を使った。"
+    "1つのXMLにカプセルB25・カプセルB50・配合散が入っている。対象商品（BRD_Drug3＝ビタメジン配合散）の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：〈ビタメジン配合散〉の記載を使った。用量は製剤量（g）の記載のため basis を「製剤量」にした（配合剤）。回数の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給、神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺",
+        "original_text": "本剤に含まれるビタミン類の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、妊産婦、授乳婦など） ／ 下記疾患のうち、本剤に含まれるビタミン類の欠乏又は代謝障害が関与すると推定される場合 ／ 神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺 ／ 効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 0.75,
+        "max": 1.0,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "経口投与する（回数の記載なし）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日0.75〜1.0gを経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ビタメジン配合散〉 通常成人1日0.75〜1.0gを経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

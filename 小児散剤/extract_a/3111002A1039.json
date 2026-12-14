@@ -36,6 +36,110 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "用法及び用量の「年齢により適宜減量する」「年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "用量の基準はビタミンA単位（mg でない）。組成の「粉末ビタミンA 20mg」は用量と同じ基準ではないため、含量の value は null にした。",
-    "効能に「乳幼児」への補給が含まれるが、小児の量は書かれていない。"
+    "効能に「乳幼児」への補給が含まれるが、小児の量は書かれていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：用法及び用量は「補給の目的」「治療の目的」で分けて書かれているため2つにした。indication.name は原文の語（補給の目的・治療の目的）にし、original_text には対応すると思われる効能を書いた（効能と目的の対応は原文に書かれていない。確認が必要）。",
+    "adult_reference：用量は製剤量（0.2～0.4g など）と成分量（ビタミンAとして2,000～4,000ビタミンA単位）が併記されているため成分量を使い、単位は unit「単位」とした（原文は「ビタミンA単位」）。既存の strength は value null（mg_per_g）のため、このままでは製剤量（g）を計算できない。組成は「1g中 粉末ビタミンA 20mg（ビタミンAとして10,000ビタミンA単位）」で、製剤量で使うなら basis「製剤量」・unit「g」（補給1日0.2～0.4g、治療1日0.3～10g）とする書き方もある（strength は変えていない。ユーザーの判断）。",
+    "adult_reference：効能に「乳幼児」への補給があるが、量は成人の量だけである。妊娠3ヵ月以内などへの5,000IU/日以上の禁忌は小児の条件ではないため contraindications_peds には入れていない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "補給の目的",
+        "original_text": "ビタミンAの需要が増大し、食事からの摂取が不十分な際の補給（妊産婦、授乳婦、乳幼児、消耗性疾患など）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 2000,
+        "max": 4000,
+        "unit": "単位",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "補給の目的には、通常成人、1日0.2～0.4g（ビタミンAとして、2,000～4,000ビタミンA単位）を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢により適宜減量する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "補給の目的には、通常成人、1日0.2～0.4g（ビタミンAとして、2,000～4,000ビタミンA単位）を3回に分けて経口投与する。なお、年齢により適宜減量する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "治療の目的",
+        "original_text": "ビタミンA欠乏症の予防および治療（夜盲症、結膜乾燥症、角膜乾燥症、角膜軟化症）、角化性皮膚疾患（ビタミンAの欠乏または代謝障害が関与すると推定される場合）"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 3000,
+        "max": 100000,
+        "unit": "単位",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分けて経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "治療の目的には、通常成人、1日0.3～10g（ビタミンAとして、3,000～100,000ビタミンA単位）を3回に分けて経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "治療の目的には、通常成人、1日0.3～10g（ビタミンAとして、3,000～100,000ビタミンA単位）を3回に分けて経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

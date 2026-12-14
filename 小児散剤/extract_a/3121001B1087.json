@@ -34,6 +34,59 @@
   },
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
-    "「適宜増減」は成人の用量に続く記載のため adjust は null にした。"
+    "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：効能による量の違いはないため1つにまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "効能又は効果のすべて（ビタミンB_1欠乏症の予防及び治療 など）",
+        "original_text": "ビタミンB_1欠乏症の予防及び治療 ビタミンB_1の需要が増大し、食事からの摂取が不十分な際の補給（消耗性疾患、甲状腺機能亢進症、妊産婦、授乳婦、はげしい肉体労働時など） ウェルニッケ脳炎 脚気衝心 下記疾患のうち、ビタミンB_1の欠乏または代謝障害が関与すると推定される場合 ／ 神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺、心筋代謝障害 神経痛、筋肉痛・関節痛、末梢神経炎・末梢神経麻痺、心筋代謝障害に対して、効果がないのに月余にわたって漫然と使用すべきでない。"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 1,
+        "max": 10,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 3,
+        "text": "1日1～3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "チアミン塩化物塩酸塩として、通常、成人1回1～10mg、1日1～3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "チアミン塩化物塩酸塩として、通常、成人1回1～10mg、1日1～3回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

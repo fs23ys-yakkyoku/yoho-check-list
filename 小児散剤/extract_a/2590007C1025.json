@@ -36,6 +36,120 @@
   "unclear": [
     "小児の量の記載がない（用法及び用量は成人の量のみ）。dose_type は none にした。",
     "「適宜増減」は成人の用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠10・錠20・細粒2%が入っている。細粒2%（ref=BRD_Drug3）の組成を使った。用法及び用量は剤形の区別なく共通。"
+    "1つのXMLに錠10・錠20・細粒2%が入っている。細粒2%（ref=BRD_Drug3）の組成を使った。用法及び用量は剤形の区別なく共通。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。小児の量への換算はしていない。",
+    "adult_reference：「20mgを1日1回」は1日1回の薬なので1日量（per:\"day\"）20mg、回数1回で書いた（b5 の決まり5）。",
+    "adult_reference：「効果不十分の場合は、20mgを1日2回まで増量できる」は、条件（kind:\"other\"、label「効果不十分の場合」）つきの別の entry（1回20mg、1日2回）にした。1日量40mgは原文に書かれていないため、max_dose の数値には入れず text に原文を残した。この条件を別の entry にせず max_dose.text だけにする書き方もありうる（確認が必要）。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患又は状態における頻尿、尿失禁（神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎））、過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁",
+        "original_text": "下記疾患又は状態における頻尿、尿失禁 神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎） 過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 20,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 1,
+        "max": 1,
+        "text": "1日1回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "効果不十分の場合は、20mgを1日2回まで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。 ／ 年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。",
+        "20mgを1日1回投与で効果不十分であり、かつ安全性に問題がない場合に増量を検討すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "下記疾患又は状態における頻尿、尿失禁（神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎））、過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁",
+        "original_text": "下記疾患又は状態における頻尿、尿失禁 神経因性膀胱、神経性頻尿、不安定膀胱、膀胱刺激状態（慢性膀胱炎、慢性前立腺炎） 過活動膀胱における尿意切迫感、頻尿及び切迫性尿失禁"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 20,
+        "max": 20,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "効果不十分の場合は、20mgを1日2回まで増量できる。"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": "効果不十分の場合は、20mgを1日2回まで増量できる。"
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。"
+        },
+        {
+          "kind": "other",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "効果不十分の場合",
+          "text": "効果不十分の場合は、20mgを1日2回まで増量できる。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人にはプロピベリン塩酸塩として20mgを1日1回食後経口投与する。 ／ 年齢、症状により適宜増減するが、効果不十分の場合は、20mgを1日2回まで増量できる。",
+        "20mgを1日1回投与で効果不十分であり、かつ安全性に問題がない場合に増量を検討すること。"
+      ]
+    }
   ]
 }
