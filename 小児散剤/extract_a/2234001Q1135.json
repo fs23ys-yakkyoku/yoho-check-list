@@ -35,6 +35,59 @@
   "unclear": [
     "小児の量の記載がない。シロップの用法及び用量は「通常、1回5mL（ブロムヘキシン塩酸塩として1回4mg）、1日3回」で、成人・小児の区別が書かれていない（錠は「成人には」）。ユーザー指示（成人・小児の区別が書かれていない場合も含めて none）により dose_type は none にした。",
     "「なお、年齢・症状により適宜増減する」は小児の量の記載がない用量に続く記載のため adjust は null にした。",
-    "1つのXMLに錠4mg（2234001F1371）とシロップ0.08%（2234001Q1135）が入っている。含量は CompositionForBrand ref=BRD_Drug2（シロップ）の「1mL中 0.8mg」を使った。出典XMLは 特殊条件/ 側のファイル（ファイル名は錠のYJコード）。"
+    "1つのXMLに錠4mg（2234001F1371）とシロップ0.08%（2234001Q1135）が入っている。含量は CompositionForBrand ref=BRD_Drug2（シロップ）の「1mL中 0.8mg」を使った。出典XMLは 特殊条件/ 側のファイル（ファイル名は錠のYJコード）。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：〈ブロムヘキシン塩酸塩シロップ0.08%「トーワ」〉の記載を使った。原文は製剤量（1回5mL）と成分量（ブロムヘキシン塩酸塩として1回4mg）を併記しているため成分量を使った。シロップの用法及び用量には「成人」と書かれていない（錠は「成人には」）ため、条件の label は「対象の記載なし（成人量として扱う）」にした。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰（急性気管支炎、慢性気管支炎、肺結核、塵肺症、手術後）",
+        "original_text": "下記疾患の去痰 急性気管支炎、慢性気管支炎、肺結核、塵肺症、手術後"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 4,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "対象の記載なし（成人量として扱う）",
+          "text": "通常、1回5mL（ブロムヘキシン塩酸塩として1回4mg）、1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈ブロムヘキシン塩酸塩シロップ0.08%「トーワ」〉 ／ 通常、1回5mL（ブロムヘキシン塩酸塩として1回4mg）、1日3回経口投与する。 ／ なお、年齢・症状により適宜増減する。"
+      ]
+    }
   ]
 }

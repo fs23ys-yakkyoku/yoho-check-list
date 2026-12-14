@@ -1,0 +1,73 @@
+{
+  "yj_code": "2239001R1129",
+  "product_name": "アンブロキソール塩酸塩DS小児用1.5%「タカタ」",
+  "ingredient": "アンブロキソール塩酸塩",
+  "strength": {
+    "value": 15,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ アンブロキソール塩酸塩 15mg"
+  },
+  "strength_basis": "アンブロキソール塩酸塩として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰（急性気管支炎、気管支喘息）",
+        "original_text": "下記疾患の去痰 ／ 急性気管支炎、気管支喘息"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.9,
+        "max": 0.9,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分け、用時溶解して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼・小児",
+          "text": "通常、幼・小児に1日0.06g/kg（アンブロキソール塩酸塩として0.9mg/kg）を3回に分け、用時溶解して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減",
+      "peds_notes": "低出生体重児及び新生児を対象とした臨床試験は実施していない。（臨床試験の記載であり、投与しない条件ではない）",
+      "source_quotes": [
+        "通常、幼・小児に1日0.06g/kg（アンブロキソール塩酸塩として0.9mg/kg）を3回に分け、用時溶解して経口投与する。 ／ なお、年齢・症状により適宜増減する。",
+        "小児等：低出生体重児及び新生児を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アンブロキソール塩酸塩ＤＳ小児用１．５％「タカタ」/400186_2239001R1129_1_03.xml",
+    "revision": "2023-12"
+  },
+  "unclear": [
+    "対象は「幼・小児」で年齢の数値の区切りは書かれていない（label のみ）。",
+    "用法及び用量は製剤量（1日0.06g/kg）と成分量（アンブロキソール塩酸塩として0.9mg/kg）を併記しているため、成分量で書いた。",
+    "1回・1日の上限量、成人量を超えない旨の記載はない。",
+    "低出生体重児及び新生児は「臨床試験は実施していない」だけで、投与しない条件ではないため peds_notes に書いた。"
+  ]
+}

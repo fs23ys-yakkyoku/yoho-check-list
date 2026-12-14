@@ -1,0 +1,101 @@
+{
+  "yj_code": "2233004S1023",
+  "product_name": "クリアナール内用液8%",
+  "ingredient": "フドステイン",
+  "strength": {
+    "value": 80,
+    "unit": "mg_per_mL",
+    "source_text": "（1mL中） ／ 日局 フドステイン 80mg（8w/v%）"
+  },
+  "strength_basis": "フドステインとして",
+  "entries": [
+    {
+      "indication": {
+        "name": "以下の慢性呼吸器疾患における去痰（気管支喘息、慢性気管支炎、気管支拡張症、肺結核、塵肺症、肺気腫、非定型抗酸菌症、びまん性汎細気管支炎）",
+        "original_text": "以下の慢性呼吸器疾患における去痰 ／ 気管支喘息、慢性気管支炎、気管支拡張症、肺結核、塵肺症、肺気腫、非定型抗酸菌症、びまん性汎細気管支炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には1回5mL（フドステインとして400mg）を1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "小児等を対象とした臨床試験は実施していない。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "以下の慢性呼吸器疾患における去痰（気管支喘息、慢性気管支炎、気管支拡張症、肺結核、塵肺症、肺気腫、非定型抗酸菌症、びまん性汎細気管支炎）",
+        "original_text": "以下の慢性呼吸器疾患における去痰 ／ 気管支喘息、慢性気管支炎、気管支拡張症、肺結核、塵肺症、肺気腫、非定型抗酸菌症、びまん性汎細気管支炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 400,
+        "max": 400,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回食後経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人には1回5mL（フドステインとして400mg）を1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常、成人には1回5mL（フドステインとして400mg）を1日3回食後経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/クリアナール内用液８％/471825_2233004S1023_2_04.xml",
+    "revision": "2025-12"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「成人には1回5mL（フドステインとして400mg）」のみ）。小児等の項は「小児等を対象とした臨床試験は実施していない」。",
+    "成人量は製剤量（5mL）と成分量（400mg）の併記なので成分量を入れた。"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "yj_code": "2316003B1066",
+  "product_name": "レベニンS配合散",
+  "ingredient": "ラクトミン、ビフィズス菌",
+  "strength": {
+    "value": null,
+    "unit": "mg_per_g",
+    "source_text": "1g中ラクトミン（ストレプトコッカス・フェカリス菌散、ラクトバチルス・アシドフィルス菌散）2mg及びビフィズス菌（ビフィドバクテリウム・ロンガム菌散）4mg"
+  },
+  "strength_basis": "記載どおり（配合剤）",
+  "entries": [
+    {
+      "indication": {
+        "name": "腸内菌叢の異常による諸症状の改善",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈レベニンS配合散〉 通常成人1日3～6gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "腸内菌叢の異常による諸症状の改善",
+        "original_text": "腸内菌叢の異常による諸症状の改善"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 3,
+        "max": 6,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "〈レベニンS配合散〉 通常成人1日3～6gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈レベニンS配合散〉 通常成人1日3～6gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/レベニンＳ配合散/890016_2316003B1066_1_03.xml",
+    "revision": "2024-02"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項はXMLにない。",
+    "成人量（参考）は製剤量（g）で書かれている。",
+    "配合剤のため含量を1つの値に決められない（strength.value は null。組成は source_text に原文）。",
+    "XMLにはレベニンS配合錠も含まれる。対象の配合散の記載のみ使用。"
+  ]
+}

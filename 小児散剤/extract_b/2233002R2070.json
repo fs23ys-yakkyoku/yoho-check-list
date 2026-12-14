@@ -1,0 +1,73 @@
+{
+  "yj_code": "2233002R2070",
+  "product_name": "カルボシステインドライシロップ50%「NIG」",
+  "ingredient": "L-カルボシステイン",
+  "strength": {
+    "value": 500,
+    "unit": "mg_per_g",
+    "source_text": "1.0g中：L-カルボシステイン 500mg"
+  },
+  "strength_basis": "カルボシステインとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "〈小児〉去痰（上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核）、慢性副鼻腔炎の排膿、滲出性中耳炎の排液",
+        "original_text": "〈小児〉 〇下記疾患の去痰 ／ 上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核 〇慢性副鼻腔炎の排膿 〇滲出性中耳炎の排液"
+      },
+      "dose_type": "mg_per_kg_dose",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 10,
+        "max": 10,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "幼・小児",
+          "text": "通常、幼・小児にカルボシステインとして体重kg当たり1回10mg（本剤0.02g）を用時懸濁し、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常、幼・小児にカルボシステインとして体重kg当たり1回10mg（本剤0.02g）を用時懸濁し、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "〈成人〉 通常、成人にカルボシステインとして1回500mg（本剤1.0g）を用時懸濁し、1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/カルボシステインドライシロップ５０％「ＮＩＧ」/581120_2233002R2070_1_03.xml",
+    "revision": "2026-02"
+  },
+  "unclear": [
+    "対象は「幼・小児」で年齢の数値の区切りは書かれていない（label のみ）。",
+    "用量は成分量（体重kg当たり1回10mg）と製剤量（本剤0.02g）の併記なので成分量を入れた。",
+    "上限量（1回・1日の最大量、成人量を超えない旨）の記載はない。",
+    "〈成人〉の用量（1回500mg、1日3回）は成人の量のため entry にせず source_quotes に残した。〈成人〉の効能には滲出性中耳炎の排液はない。"
+  ]
+}

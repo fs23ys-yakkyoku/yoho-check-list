@@ -34,6 +34,59 @@
   },
   "unclear": [
     "小児の量の記載がない。用法及び用量は成人（1回0.2～0.4g、1日2～3回）のみのため dose_type は none にした。",
-    "用法及び用量の「年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。"
+    "用法及び用量の「年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：原文は製剤量（1回0.2～0.4g）と成分量（トリメトキノール塩酸塩水和物として2～4mg）を併記しているため成分量を使った。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患の気道閉塞性障害に基づく諸症状の緩解（気管支喘息、慢性気管支炎、塵肺症）",
+        "original_text": "下記疾患の気道閉塞性障害に基づく諸症状の緩解 気管支喘息、慢性気管支炎、塵肺症"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 2,
+        "max": 4,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "1日2～3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人は1回0.2～0.4g（トリメトキノール塩酸塩水和物として2～4mg）を1日2～3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "通常成人は1回0.2～0.4g（トリメトキノール塩酸塩水和物として2～4mg）を1日2～3回経口投与する。 ／ 年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

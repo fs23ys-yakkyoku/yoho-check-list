@@ -35,6 +35,59 @@
   "unclear": [
     "小児の量の記載がない。用法及び用量は成人（1日10～35mL）のみのため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
-    "含量の value は、組成「100mL中 セネガ 4g」から 4g＝4000mg ÷ 100mL で計算した値（1mLあたり40mg。丸めていない）。原文に1mLあたりの記載はない。用量はセネガとしての量ではなくシロップの製剤量（mL）で書かれているため、用量と同じ基準（「○○として」）の含量は組成にない。この値は生薬セネガの量で、計算には使えない可能性がある。"
+    "含量の value は、組成「100mL中 セネガ 4g」から 4g＝4000mg ÷ 100mL で計算した値（1mLあたり40mg。丸めていない）。原文に1mLあたりの記載はない。用量はセネガとしての量ではなくシロップの製剤量（mL）で書かれているため、用量と同じ基準（「○○として」）の含量は組成にない。この値は生薬セネガの量で、計算には使えない可能性がある。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用量はシロップの製剤量（mL）の記載のため basis を「製剤量」にし、1日10～35mL をそのまま書いた。含量（40mg/mL）は生薬セネガの量で、製剤量の計算に使えるかは上の含量の注意のとおり。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う喀痰喀出困難（急性気管支炎、感冒・上気道炎）",
+        "original_text": "下記疾患に伴う喀痰喀出困難 ／ 急性気管支炎、感冒・上気道炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 10,
+        "max": 35,
+        "unit": "mL",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人1日10～35mLを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "通常、成人1日10～35mLを3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

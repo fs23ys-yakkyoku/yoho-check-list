@@ -1,0 +1,101 @@
+{
+  "yj_code": "2329002D3063",
+  "product_name": "アルジオキサ顆粒25％「あすか」",
+  "ingredient": "アルジオキサ",
+  "strength": {
+    "value": 250,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 日局アルジオキサ 250mg"
+  },
+  "strength_basis": "アルジオキサとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "アルジオキサとして、通常成人1日300～400mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患における自覚症状及び他覚所見の改善（胃潰瘍、十二指腸潰瘍、胃炎）",
+        "original_text": "下記疾患における自覚症状及び他覚所見の改善 ／ 胃潰瘍、十二指腸潰瘍、胃炎"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 300,
+        "max": 400,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 4,
+        "text": "3～4回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "アルジオキサとして、通常成人1日300～400mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "アルジオキサとして、通常成人1日300～400mgを3～4回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/アルジオキサ顆粒５０％「あすか」/470007_2329002D3063_1_04.xml",
+    "revision": "2026-06"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項はXMLにない。",
+    "禁忌の「透析療法を受けている患者」は小児に限った条件ではないため contraindications_peds には入れていない。",
+    "XMLにはアルジオキサ錠100mg「あすか」と顆粒25％・50％「あすか」が入っている。組成の「1g中」は250mg・500mgの順（商品の順と同じ）で、販売名の%と合う方を使った。"
+  ]
+}

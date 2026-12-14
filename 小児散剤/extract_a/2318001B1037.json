@@ -38,6 +38,108 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
     "3つの効能とも成人の量のみ。",
-    "1つのXMLにガスコン錠40mg・錠80mg・散10%・ドロップ内用液2%が入っている。用法及び用量は剤形の区別なく共通。含量は CompositionForBrand ref=BRD_Drug3（ガスコン散10%）の記載を使った。"
+    "1つのXMLにガスコン錠40mg・錠80mg・散10%・ドロップ内用液2%が入っている。用法及び用量は剤形の区別なく共通。含量は CompositionForBrand ref=BRD_Drug3（ガスコン散10%）の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。「胃腸管内のガスに起因する腹部症状の改善」と「腹部X線検査時における腸内ガスの駆除」は量・回数が同じ（1日120～240mg、3回）ため1つにまとめ、X線検査の「検査3～4日前より」は divisions.text に書いた。胃内視鏡検査時は検査前の1回の投与（40～80mg）のため per を「dose」、回数は null にした。上限の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃腸管内のガスに起因する腹部症状の改善、腹部X線検査時における腸内ガスの駆除",
+        "original_text": "胃腸管内のガスに起因する腹部症状の改善 ／ 胃内視鏡検査時における胃内有泡性粘液の除去 ／ 腹部X線検査時における腸内ガスの駆除"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 120,
+        "max": 240,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "食後又は食間の3回に分割経口投与する（腹部X線検査時における腸内ガスの駆除は「検査3～4日前より」）"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "ジメチルポリシロキサンとして、通常成人1日120～240mgを食後又は食間の3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈胃腸管内のガスに起因する腹部症状の改善に使用する場合〉ジメチルポリシロキサンとして、通常成人1日120～240mgを食後又は食間の3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "〈腹部X線検査時における腸内ガスの駆除に使用する場合〉検査3～4日前よりジメチルポリシロキサンとして、通常成人1日120～240mgを食後又は食間の3回に分割経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "胃内視鏡検査時における胃内有泡性粘液の除去",
+        "original_text": "胃腸管内のガスに起因する腹部症状の改善 ／ 胃内視鏡検査時における胃内有泡性粘液の除去 ／ 腹部X線検査時における腸内ガスの駆除"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 40,
+        "max": 80,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "検査15～40分前にジメチルポリシロキサンとして、通常成人40～80mgを約10mLの水とともに経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "検査15～40分前にジメチルポリシロキサンとして、通常成人40～80mgを約10mLの水とともに経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈胃内視鏡検査時における胃内有泡性粘液の除去に使用する場合〉検査15～40分前にジメチルポリシロキサンとして、通常成人40～80mgを約10mLの水とともに経口投与する。 ／ なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

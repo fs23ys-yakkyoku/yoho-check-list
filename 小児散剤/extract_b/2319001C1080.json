@@ -1,0 +1,75 @@
+{
+  "yj_code": "2319001C1080",
+  "product_name": "ロペミン小児用細粒0.05%",
+  "ingredient": "ロペラミド塩酸塩",
+  "strength": {
+    "value": 0.5,
+    "unit": "mg_per_g",
+    "source_text": "（1g中） ／ ロペラミド塩酸塩0.5mg"
+  },
+  "strength_basis": "ロペラミド塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "急性下痢症",
+        "original_text": "急性下痢症"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.02,
+        "max": 0.04,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 3,
+        "text": "2～3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "ロペラミド塩酸塩として、通常、小児に1日0.02～0.04mg/kg（ロペミン小児用細粒0.05％として0.04～0.08g/kg）を2～3回に分割経口投与する。 ／ なお、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [
+        "低出生体重児、新生児及び6ヵ月未満の乳児［外国で、過量投与により、呼吸抑制、全身性痙攣、昏睡等の重篤な副作用の報告がある。］",
+        "6ヵ月以上2歳未満の乳幼児 治療上やむを得ないと判断される場合を除き、投与しないこと。外国で、過量投与により、中枢神経系障害、呼吸抑制、腸管壊死に至る麻痺性イレウスを起こしたとの報告がある。"
+      ],
+      "adjust": "症状により適宜増減",
+      "peds_notes": "長期連用での安全性が確立していないので、できるだけ短期の投与にとどめること。6ヵ月以上2歳未満の乳幼児には治療上やむを得ないと判断される場合を除き投与しない（外国で過量投与により中枢神経系障害、呼吸抑制、腸管壊死に至る麻痺性イレウスの報告）。低出生体重児、新生児及び6ヵ月未満の乳児は禁忌。",
+      "source_quotes": [
+        "ロペラミド塩酸塩として、通常、小児に1日0.02～0.04mg/kg（ロペミン小児用細粒0.05％として0.04～0.08g/kg）を2～3回に分割経口投与する。 ／ なお、症状により適宜増減する。",
+        "長期連用での安全性が確立していないので、できるだけ短期の投与にとどめること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ロペミン小児用細粒０．０５％/800155_2319001C1080_1_10.xml",
+    "revision": "2025-11"
+  },
+  "unclear": [
+    "対象は「小児」で、年齢の数値の区切りは書かれていない（label「小児」、min/max は null）。",
+    "禁忌の「低出生体重児、新生児及び6ヵ月未満の乳児」と、小児等の項の「6ヵ月以上2歳未満の乳幼児：治療上やむを得ないと判断される場合を除き、投与しないこと」を contraindications_peds に入れた（年齢の数値の条件にはしていない）。",
+    "用法及び用量は成分量（0.02～0.04mg/kg）と製剤量（0.04～0.08g/kg）の併記のため、成分量を入れた。"
+  ]
+}

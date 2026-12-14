@@ -37,6 +37,59 @@
     "用法及び用量の「なお、年齢、症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
     "用量は製剤量（g）で書かれ、「○○として」の記載はない。含量は組成の1g中の菌の量をそのまま書いた（strength_basis は「記載どおり」）。",
     "1つのXMLにレベニン散とレベニン錠が入っている。組成は CompositionForBrand ref=BRD_Drug1（レベニン散）、用法及び用量は〈レベニン散〉の記載を使った。",
-    "臨床成績に生後1ヵ月～10歳の患児での試験の記載があるが、投与量の記載はなく、用法及び用量でもないため使っていない。"
+    "臨床成績に生後1ヵ月～10歳の患児での試験の記載があるが、投与量の記載はなく、用法及び用量でもないため使っていない。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。用量は製剤量（g）の記載のため basis を「製剤量」、per を「day」（1日量）にした。上限の記載はない。",
+    "adult_reference：〈レベニン散〉の記載（1日3g）を使った。〈レベニン錠〉の1日3錠は対象外。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善 ／ ペニシリン系、セファロスポリン系、アミノグリコシド系、マクロライド系、テトラサイクリン系、ナリジクス酸",
+        "original_text": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善 ／ ペニシリン系、セファロスポリン系、アミノグリコシド系、マクロライド系、テトラサイクリン系、ナリジクス酸"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 3,
+        "max": 3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日3gを3回に分割経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "〈レベニン散〉通常成人1日3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
   ]
 }

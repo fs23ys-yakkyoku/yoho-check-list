@@ -1,0 +1,102 @@
+{
+  "yj_code": "2241003S1020",
+  "product_name": "サリパラ液",
+  "ingredient": "オウヒエキス",
+  "strength": {
+    "value": 33,
+    "unit": "mg_per_mL",
+    "source_text": "12mL中 ／ オウヒエキス 396mg"
+  },
+  "strength_basis": "オウヒエキスとして（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽及び喀痰喀出困難（急性気管支炎、肺炎、肺結核）",
+        "original_text": "下記疾患に伴う咳嗽及び喀痰喀出困難 ／ 急性気管支炎、肺炎、肺結核"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1回2～4mL（オウヒエキスとして66～132mg）を、1日3回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患に伴う咳嗽及び喀痰喀出困難（急性気管支炎、肺炎、肺結核）",
+        "original_text": "下記疾患に伴う咳嗽及び喀痰喀出困難 ／ 急性気管支炎、肺炎、肺結核"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 66,
+        "max": 132,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1回2～4mL（オウヒエキスとして66～132mg）を、1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1回2～4mL（オウヒエキスとして66～132mg）を、1日3回経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/サリパラ液/730119_2241003S1020_1_12.xml",
+    "revision": "2024-01"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。",
+    "含量は組成「12mL中オウヒエキス396mg」から 396mg÷12mL＝33mg/mL と計算した（抽出仕様の決まり）。",
+    "成人量（参考）は製剤量（1回2～4mL）と成分量（オウヒエキスとして66～132mg）を併記しているため、成分量で書いた。上限の記載はない。",
+    "禁忌（ジスルフィラム、シアナミド、カルモフール、プロカルバジン塩酸塩を投与中の患者）は小児に限った条件ではないため contraindications_peds に入れていない。"
+  ]
+}

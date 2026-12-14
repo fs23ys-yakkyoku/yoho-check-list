@@ -38,6 +38,161 @@
     "小児の量の記載がない（用法及び用量は成人の量のみ）ため dose_type は none にした。",
     "用法及び用量の「なお、年齢・症状により適宜増減する。」は成人の用量に続く記載のため adjust は null にした。",
     "すべての効能で成人の量のみ。用法及び用量に関連する注意は腎機能障害患者（クレアチニンクリアランス別）の投与量の表で、小児の量ではない。",
-    "1つのXMLにシメチジン錠200mg・錠400mg・細粒20%が入っている。含量は CompositionForBrand ref=BRD_Drug3（シメチジン細粒20%「ツルハラ」）の記載を使った。"
+    "1つのXMLにシメチジン錠200mg・錠400mg・細粒20%が入っている。含量は CompositionForBrand ref=BRD_Drug3（シメチジン細粒20%「ツルハラ」）の記載を使った。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。原文は1日量（1日800mg・400mg）で書かれているため per を「day」にした。効能ごとに分けた（胃潰瘍・十二指腸潰瘍と吻合部潰瘍などは量が同じ800mgだが、選べる回数が違う：前者は2回・4回・1回、後者は2回・4回）。",
+    "adult_reference：回数は「2回…また、4回に分割もしくは1回」のように飛び飛び（3回の記載はない）のため、divisions の min・max は範囲にせず null にし、text に原文を書いた。",
+    "adult_reference：上部消化管出血の「通常注射剤で治療を開始し、内服可能となった後は経口投与に切りかえる」は source_quotes に残した。用法及び用量に関連する注意の腎機能障害患者（クレアチニンクリアランス別）の表は entry にせず source_quotes に残した。上限の記載はない。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "胃潰瘍、十二指腸潰瘍",
+        "original_text": "胃潰瘍、十二指腸潰瘍、吻合部潰瘍、Zollinger-Ellison症候群、逆流性食道炎、上部消化管出血（消化性潰瘍、急性ストレス潰瘍、出血性胃炎による） ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 800,
+        "max": 800,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を4回（毎食後及び就寝前）に分割もしくは1回（就寝前）投与することもできる"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはシメチジンとして1日800mgを2回（朝食後及び就寝前）に分割して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈胃潰瘍、十二指腸潰瘍〉通常、成人にはシメチジンとして1日800mgを2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を4回（毎食後及び就寝前）に分割もしくは1回（就寝前）投与することもできる。なお、年齢・症状により適宜増減する。",
+        "腎機能障害患者では、血中濃度が持続するので、次の表を参考にして投与量を減ずるか投与間隔をあけて使用すること。 | クレアチニン ／ クリアランス | シメチジン投与量 | | 0～4mL/min | 1回200mg 1日1回（24時間間隔） | | 5～29mL/min | 1回200mg 1日2回（12時間間隔） | | 30～49mL/min | 1回200mg 1日3回（8時間間隔） | | 50mL/min以上 | 1回200mg 1日4回（6時間間隔） | 血液透析を受けている患者に投与する場合は、透析後に投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "吻合部潰瘍、Zollinger-Ellison症候群、逆流性食道炎、上部消化管出血（消化性潰瘍、急性ストレス潰瘍、出血性胃炎による）",
+        "original_text": "胃潰瘍、十二指腸潰瘍、吻合部潰瘍、Zollinger-Ellison症候群、逆流性食道炎、上部消化管出血（消化性潰瘍、急性ストレス潰瘍、出血性胃炎による） ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 800,
+        "max": 800,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を4回（毎食後及び就寝前）に分割して投与することもできる"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはシメチジンとして1日800mgを2回（朝食後及び就寝前）に分割して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈吻合部潰瘍、Zollinger-Ellison症候群、逆流性食道炎、上部消化管出血（消化性潰瘍、急性ストレス潰瘍、出血性胃炎による）〉通常、成人にはシメチジンとして1日800mgを2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を4回（毎食後及び就寝前）に分割して投与することもできる。なお、年齢・症状により適宜増減する。 ／ ただし、上部消化管出血の場合には、通常注射剤で治療を開始し、内服可能となった後は経口投与に切りかえる。",
+        "腎機能障害患者では、血中濃度が持続するので、次の表を参考にして投与量を減ずるか投与間隔をあけて使用すること。 | クレアチニン ／ クリアランス | シメチジン投与量 | | 0～4mL/min | 1回200mg 1日1回（24時間間隔） | | 5～29mL/min | 1回200mg 1日2回（12時間間隔） | | 30～49mL/min | 1回200mg 1日3回（8時間間隔） | | 50mL/min以上 | 1回200mg 1日4回（6時間間隔） | 血液透析を受けている患者に投与する場合は、透析後に投与すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善：急性胃炎、慢性胃炎の急性増悪期",
+        "original_text": "胃潰瘍、十二指腸潰瘍、吻合部潰瘍、Zollinger-Ellison症候群、逆流性食道炎、上部消化管出血（消化性潰瘍、急性ストレス潰瘍、出血性胃炎による） ／ 下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 急性胃炎、慢性胃炎の急性増悪期"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 400,
+        "max": 400,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": null,
+        "max": null,
+        "text": "2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を1回（就寝前）投与することもできる"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常、成人にはシメチジンとして1日400mgを2回（朝食後及び就寝前）に分割して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢・症状により適宜増減する",
+      "peds_notes": "小児等：小児等を対象とした臨床試験は実施していない。",
+      "source_quotes": [
+        "〈下記疾患の胃粘膜病変（びらん、出血、発赤、浮腫）の改善 ／ 　　急性胃炎、慢性胃炎の急性増悪期〉通常、成人にはシメチジンとして1日400mgを2回（朝食後及び就寝前）に分割して経口投与する。また、1日量を1回（就寝前）投与することもできる。なお、年齢・症状により適宜増減する。",
+        "腎機能障害患者では、血中濃度が持続するので、次の表を参考にして投与量を減ずるか投与間隔をあけて使用すること。 | クレアチニン ／ クリアランス | シメチジン投与量 | | 0～4mL/min | 1回200mg 1日1回（24時間間隔） | | 5～29mL/min | 1回200mg 1日2回（12時間間隔） | | 30～49mL/min | 1回200mg 1日3回（8時間間隔） | | 50mL/min以上 | 1回200mg 1日4回（6時間間隔） | 血液透析を受けている患者に投与する場合は、透析後に投与すること。"
+      ]
+    }
   ]
 }

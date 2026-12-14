@@ -1,0 +1,167 @@
+{
+  "yj_code": "2259002R1061",
+  "product_name": "ホクナリンドライシロップ0.1％小児用",
+  "ingredient": "ツロブテロール塩酸塩",
+  "strength": {
+    "value": 1,
+    "unit": "mg_per_g",
+    "source_text": "1g中　日局　ツロブテロール塩酸塩 1mg"
+  },
+  "strength_basis": "ツロブテロール塩酸塩として",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記疾患の気道閉塞性障害に基づく呼吸困難など諸症状の緩解（気管支喘息、急性気管支炎、慢性気管支炎、喘息性気管支炎、肺気腫、珪肺症、塵肺症）",
+        "original_text": "下記疾患の気道閉塞性障害に基づく呼吸困難など諸症状の緩解 ／ 気管支喘息、急性気管支炎、慢性気管支炎、喘息性気管支炎、肺気腫、珪肺症、塵肺症"
+      },
+      "dose_type": "mg_per_kg_day",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": 0.04,
+        "max": 0.04,
+        "unit": "mg/kg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "2回に分け、用時溶解して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児に対し、ドライシロップとして1日40mg/kg（ツロブテロール塩酸塩として0.04mg/kg）を2回に分け、用時溶解して経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "〈ホクナリンドライシロップ0.1%小児用〉 通常、小児に対し、ドライシロップとして、1日40mg/kg（ツロブテロール塩酸塩として0.04mg/kg）を2回に分け、用時溶解して経口投与する。ただし、年齢、症状により適宜増減する。なお、標準投与量は、通常、下記の用量を1日2回に分け、用時溶解して経口投与する。 | 年齢 | ドライシロップとして1日量 （ツロブテロール塩酸塩として1日量） | | 0.5～3歳未満 ／ 3～9歳未満 ／ 9～15歳 | 0.25～0.5g（0.25～0.5mg） ／ 0.5～1g（0.5～1mg） ／ 1～2g（1～2mg） |",
+        "〈気管支喘息〉気管支喘息治療における長期管理の基本は、吸入ステロイド剤等の抗炎症剤の使用であり、吸入ステロイド剤等により症状の改善が得られない場合、あるいは患者の重症度から吸入ステロイド剤等との併用による治療が適切と判断された場合にのみ、本剤と吸入ステロイド剤等を併用して使用すること。"
+      ]
+    },
+    {
+      "indication": {
+        "name": "下記疾患の気道閉塞性障害に基づく呼吸困難など諸症状の緩解（気管支喘息、急性気管支炎、慢性気管支炎、喘息性気管支炎、肺気腫、珪肺症、塵肺症）",
+        "original_text": "下記疾患の気道閉塞性障害に基づく呼吸困難など諸症状の緩解 ／ 気管支喘息、急性気管支炎、慢性気管支炎、喘息性気管支炎、肺気腫、珪肺症、塵肺症"
+      },
+      "dose_type": "age_table",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "day",
+        "min": null,
+        "max": null,
+        "unit": "mg",
+        "bands": [
+          {
+            "age": {
+              "min": 6,
+              "min_inclusive": true,
+              "max": 36,
+              "max_inclusive": false,
+              "label": "0.5～3歳未満"
+            },
+            "per": "day",
+            "min": 0.25,
+            "max": 0.5,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 36,
+              "min_inclusive": true,
+              "max": 108,
+              "max_inclusive": false,
+              "label": "3～9歳未満"
+            },
+            "per": "day",
+            "min": 0.5,
+            "max": 1,
+            "basis": "成分量",
+            "unit": "mg"
+          },
+          {
+            "age": {
+              "min": 108,
+              "min_inclusive": true,
+              "max": 192,
+              "max_inclusive": false,
+              "label": "9～15歳"
+            },
+            "per": "day",
+            "min": 1,
+            "max": 2,
+            "basis": "成分量",
+            "unit": "mg"
+          }
+        ]
+      },
+      "divisions": {
+        "min": 2,
+        "max": 2,
+        "text": "下記の用量を1日2回に分け、用時溶解して経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "小児",
+          "text": "通常、小児に対し、"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。年齢別の量は「標準投与量」として書かれている。",
+      "source_quotes": [
+        "〈ホクナリンドライシロップ0.1%小児用〉 通常、小児に対し、ドライシロップとして、1日40mg/kg（ツロブテロール塩酸塩として0.04mg/kg）を2回に分け、用時溶解して経口投与する。ただし、年齢、症状により適宜増減する。なお、標準投与量は、通常、下記の用量を1日2回に分け、用時溶解して経口投与する。 | 年齢 | ドライシロップとして1日量 （ツロブテロール塩酸塩として1日量） | | 0.5～3歳未満 ／ 3～9歳未満 ／ 9～15歳 | 0.25～0.5g（0.25～0.5mg） ／ 0.5～1g（0.5～1mg） ／ 1～2g（1～2mg） |",
+        "〈気管支喘息〉気管支喘息治療における長期管理の基本は、吸入ステロイド剤等の抗炎症剤の使用であり、吸入ステロイド剤等により症状の改善が得られない場合、あるいは患者の重症度から吸入ステロイド剤等との併用による治療が適切と判断された場合にのみ、本剤と吸入ステロイド剤等を併用して使用すること。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ホクナリンドライシロップ０．１％小児用/671450_2259002F1065_5_02.xml",
+    "revision": "2024-07"
+  },
+  "unclear": [
+    "対象は「小児」で年齢の区切りの記載がない（体重あたりの entry の age は label「小児」、min・max は null）。",
+    "体重あたり（1日0.04mg/kg）と年齢別の標準投与量の表が両方あるため、別の entry にした。用量は製剤量（mg/kg・g）と成分量の併記のため成分量で書いた。",
+    "表の「9～15歳」は「〜」の決まりで 108か月以上192か月未満（15歳の終わりまで）とした（label は原文のまま）。「0.5～3歳未満」は 6か月以上36か月未満。",
+    "小児等の項・用法及び用量に関連する注意はXMLにない。",
+    "XMLにはホクナリン錠1mg（成人1回1錠1日2回）も含まれる。対象のドライシロップ0.1%小児用の記載だけを使った。"
+  ]
+}

@@ -37,6 +37,60 @@
     "小児の量の記載がない。用法及び用量は成人（1回500mg、1日3回）のみのため dose_type は none にした。",
     "用法及び用量の「なお、年齢、症状により適宜増減する」は成人の用量に続く記載のため adjust は null にした。",
     "1つのXMLに錠250mg・錠500mg・細粒50%が入っている。含量は CompositionForBrand ref=BRD_Drug3（YJコード 2233002C1089 の細粒50%）の「1g 中 L-カルボシステイン 500mg」を使った。",
-    "改訂年月：XMLの DateOfPreparationOrRevision には PreparationOrRevision id=\"前回\"（2023-08 第1版）しかなく、id=\"今回\" がない（xml_text も「読めない」）。今回の改訂年月が決められないため revision は null にした。"
+    "改訂年月：XMLの DateOfPreparationOrRevision には PreparationOrRevision id=\"前回\"（2023-08 第1版）しかなく、id=\"今回\" がない（xml_text も「読めない」）。今回の改訂年月が決められないため revision は null にした。",
+    "adult_reference：用法及び用量の成人の量を参考として書いた（小児の量ではない）。",
+    "adult_reference：用法及び用量は成分量（L-カルボシステインとして1回500mg）で書かれているため成分量を使った。表の細粒50％「ツルハラ」の1回量1g は source_quotes に残した。2つの効能（去痰・排膿）は量が同じなので1つにまとめた。"
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記疾患の去痰（上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核）、慢性副鼻腔炎の排膿",
+        "original_text": "下記疾患の去痰 上気道炎（咽頭炎、喉頭炎）、急性気管支炎、気管支喘息、慢性気管支炎、気管支拡張症、肺結核 ／ 慢性副鼻腔炎の排膿"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "成分量",
+        "per": "dose",
+        "min": 500,
+        "max": 500,
+        "unit": "mg",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "1日3回経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "L-カルボシステインとして通常成人1回500mgを1日3回経口投与する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減する",
+      "peds_notes": "「小児等」の項はXMLにない。",
+      "source_quotes": [
+        "L-カルボシステインとして通常成人1回500mgを1日3回経口投与する。 ／ なお、年齢、症状により適宜増減する。",
+        "（表）｜1回量｜投与回数：カルボシステイン錠500㎎「ツルハラ」｜1錠｜1日3回経口投与、カルボシステイン錠250㎎「ツルハラ」｜2錠｜（同）、カルボシステイン細粒50％「ツルハラ」｜1g｜（同）"
+      ]
+    }
   ]
 }

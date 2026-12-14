@@ -1,0 +1,100 @@
+{
+  "yj_code": "2316004B1036",
+  "product_name": "ビオフェルミンR散",
+  "ingredient": "耐性乳酸菌",
+  "strength": {
+    "value": 6.0,
+    "unit": "mg_per_g",
+    "source_text": "1g中 ／ 耐性乳酸菌 6.0mg"
+  },
+  "strength_basis": "耐性乳酸菌として（記載どおり）",
+  "entries": [
+    {
+      "indication": {
+        "name": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善",
+        "original_text": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善 ／ ペニシリン系、セファロスポリン系、 ／ アミノグリコシド系、マクロライド系、 ／ テトラサイクリン系、ナリジクス酸"
+      },
+      "dose_type": "none",
+      "dose_stage": null,
+      "dose": null,
+      "divisions": null,
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [],
+      "contraindications_peds": [],
+      "adjust": null,
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "adult_reference": [
+    {
+      "indication": {
+        "name": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善",
+        "original_text": "下記抗生物質、化学療法剤投与時の腸内菌叢の異常による諸症状の改善 ／ ペニシリン系、セファロスポリン系、 ／ アミノグリコシド系、マクロライド系、 ／ テトラサイクリン系、ナリジクス酸"
+      },
+      "dose_type": "fixed",
+      "dose_stage": null,
+      "dose": {
+        "basis": "製剤量",
+        "per": "day",
+        "min": 3,
+        "max": 3,
+        "unit": "g",
+        "bands": null
+      },
+      "divisions": {
+        "min": 3,
+        "max": 3,
+        "text": "3回に分割経口投与する"
+      },
+      "max_dose": {
+        "per_dose_mg": null,
+        "per_day_mg": null,
+        "per_day_mg_per_kg": null,
+        "per_dose_mg_per_kg": null,
+        "per_dose_mg_per_m2": null,
+        "per_day_mg_per_m2": null,
+        "adult_dose_cap": false,
+        "adult_dose_text": null,
+        "text": null
+      },
+      "age_weight_conditions": [
+        {
+          "kind": "age",
+          "min": null,
+          "min_inclusive": null,
+          "max": null,
+          "max_inclusive": null,
+          "label": "成人",
+          "text": "通常成人1日3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+        }
+      ],
+      "contraindications_peds": [],
+      "adjust": "年齢、症状により適宜増減",
+      "peds_notes": "小児等の項はXMLにない。",
+      "source_quotes": [
+        "通常成人1日3gを3回に分割経口投与する。なお、年齢、症状により適宜増減する。"
+      ]
+    }
+  ],
+  "source": {
+    "xml_file": "小児散剤/input/pmda_xml/ビオフェルミンＲ散/650006_2316004B1036_1_10.xml",
+    "revision": "2023-10"
+  },
+  "unclear": [
+    "小児用量の記載なし（用法及び用量は「通常成人」のみ）。小児等の項はXMLにない。",
+    "成人量（参考）は製剤量（g）で書かれている。"
+  ]
+}
