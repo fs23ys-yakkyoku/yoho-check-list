@@ -26,6 +26,7 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | 吸入薬の用法早見表（掲示用） | `配合剤・吸入薬一覧/output/掲示用_吸入薬_用法早見表.pdf`（1枚版は `_1枚版.pdf`） | 調剤・鑑査 | 2026-12-01 |
 | 店舗採用の配合剤一覧（67項目） | `配合剤・吸入薬一覧/output/店舗採用_配合剤一覧.pdf` | 確認用 | 2026-12-12 |
 | オーソライズドジェネリック（AG）一覧（採用46品目・全95品目、ジェネリック名順） | 「鑑査用 資料まとめ」の「AG」タブ（元データは `AG一覧/ag_list.json`） | 調剤・鑑査 | 2026-12-04 |
+| 加算対象薬（加算1・3イ・自家製剤・減薬候補） | 「鑑査用 資料まとめ」の「薬から引く」④加算（元データは `加算対象薬/kasan_list.json`） | 鑑査・投薬 | 2026-12-17 |
 | 用法早見表（内服・画面版、公開） | https://fs23ys-yakkyoku.github.io/yoho-hayamihyo/ | PC・スマホ | 2026-12-13 |
 | 特殊条件チェッカー（Webページ） | https://fs23ys-yakkyoku.github.io/tokushu-checker/ | 処方鑑査 | ― |
 | 鑑査用 資料まとめ（薬から引く・処方チェック。Webページ） | https://fs23ys-yakkyoku.github.io/yoho-check-list/ （元は `docs/`。資料を直したら `python docs/build_data.py` で作り直す） | 鑑査台のPC | 2026-12-13 |
@@ -53,4 +54,5 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | `配合剤・吸入薬一覧/` | 配合剤（1日2錠以上・糖尿病・店舗採用）と吸入薬の用法一覧 | `配合剤・吸入薬一覧/README.md` |
 | `小児散剤/` | 小児用散剤の用量計算（添付文書XMLから抽出・承認したものだけを「鑑査用 資料まとめ」の最後のタブに出す。作業中） | `小児散剤/CLAUDE.md` |
 | `webapps/` | 処方チェックと資料まとめの2つのWebアプリ（1回のビルドで両方を作る） | `webapps/README.md` |
+| `加算対象薬/` | 加算対象薬リスト（Googleスプレッドシートから取り込み） | `加算対象薬/README.md` |
 | `checker/` | 特殊条件チェッカー（処方鑑査用Webページ、Firebase） | `checker/README.md`、`checker/CLAUDE.md`、`checker/手順書.md` |
