@@ -117,6 +117,11 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .kv dt{color:var(--mut)}.kv dd{margin:0}
 .pt{background:var(--redbg);color:var(--ink);border-left:4px solid var(--red);padding:7px 10px;margin-top:10px;font-size:14px;white-space:pre-line}
 .tk{border-top:1px solid var(--line);padding:10px 0}
+.tko{border-top:1px solid var(--line);margin-top:2px}
+.sec>h3+.tko{border-top:0}
+.tko>summary{cursor:pointer;padding:10px 0;font-weight:700;font-size:15px;color:var(--mut)}
+.tko>summary small{font-weight:500;font-size:13px;margin-left:8px}
+.tko[open]>summary{color:var(--ink)}
 .tk:first-of-type{border-top:0;padding-top:0}
 .tk .c{font-size:14px;color:var(--mut);margin:2px 0}
 .tk .s{font-size:15.5px;font-weight:700;margin:2px 0}
@@ -315,6 +320,8 @@ function search(){candT=[];
  if(terms.length>1){const seen=new Set();cands=[];for(const t of terms){for(const p of match(t).slice(0,8)){if(seen.has(p))continue;seen.add(p);cands.push(p);candT.push(t)}}return}
  cands=match(q).slice(0,80);
 }
+const TKO=["腎機能・肝機能","併用で用法変更","併用薬の減量","服用間隔","検査値・症状で休薬等","切り替え","漸増・漸減","その他"];
+const tkRank=r=>{const i=TKO.indexOf(r.t);return i<0?TKO.length-1:i};
 function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
 function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.toggle("noc",!on);if(!on)return;
  const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
@@ -342,8 +349,11 @@ function show(p){
  if(!u)u='<p class="none">用法早見表の対象外です（漢方・注射など）。</p>';
  s+=`<section class="sec" id="s1"><h3><span class="no">1</span>${tic(p.f==="外用"?"gaiyo":"naifuku")}用法</h3>${u}</section>`;
  /* ② 特殊条件 */
- const tk=(p.tk||[]).map(i=>D.TOK[i]);
- s+=`<section class="sec" id="s2"><h3><span class="no">2</span>${tic("tokushu")}特殊条件<small>${tk.length?tk.length+" 件":""}</small></h3>`+(tk.length?tk.map(r=>`<div class="tk">${plain(r.t)}${r.st?plain(r.st):""}${r.op?plain("手術・検査関連","var(--red)"):""}${r.ef?plain("効果判定"):""}<p class="c">${esc(r.c)}</p><p class="s">${esc(r.sm)}</p><details><summary>添付文書の原文（${esc(r.f)}）</summary><p>${esc(r.o)}</p></details></div>`).join(""):'<p class="none">特殊条件の注意はありません。</p>')+`</section>`;
+ const tk=(p.tk||[]).map(i=>D.TOK[i]).map((r,x)=>[r,x]).sort((a,b)=>tkRank(a[0])-tkRank(b[0])||a[1]-b[1]).map(a=>a[0]);
+ const tkMain=tk.filter(r=>r.t!=="その他"),tkEtc=tk.filter(r=>r.t==="その他");
+ const tkDiv=r=>`<div class="tk">${plain(r.t==="その他"?(r.st&&r.st!=="その他"?r.st:"その他"):r.t)}<p class="c">${esc(r.c)}</p><p class="s">${esc(r.sm)}</p><details><summary>添付文書の原文（${esc(r.f)}）</summary><p>${esc(r.o)}</p></details></div>`;
+ const tkSt=[...new Set(tkEtc.map(r=>r.st&&r.st!=="その他"?r.st:"その他"))];
+ s+=`<section class="sec" id="s2"><h3><span class="no">2</span>${tic("tokushu")}特殊条件<small>${tk.length?tk.length+" 件":""}</small></h3>`+(tk.length?tkMain.map(tkDiv).join("")+(tkEtc.length?`<details class="tko"><summary>その他 ${tkEtc.length} 件<small>${esc(tkSt.join("・"))}</small></summary>${tkEtc.map(tkDiv).join("")}</details>`:""):'<p class="none">特殊条件の注意はありません。</p>')+`</section>`;
  /* ③ 疾患禁忌 */
  let k="";const sb=subOf(p),KC=p.kc||(sb&&sb.kc),kp=p.kc?p:sb;
  if(KC){k=(sb?`<p class="rxsub" style="margin:0 0 8px">※ この規格は表にないため、<b>${esc(sb.n)}</b> の情報を出しています（同じ薬の別規格）。${pmda(p,sb)}</p>`:"")+`<div class="kg">${H.map((h,i)=>{const c=KC[i];return c?`<div class="kc ${c.lv}"><b>${c.lv}</b>${esc(h[0])}</div>`:`<div class="kc o"><b>－</b>${esc(h[0])}</div>`}).join("")}</div>`;
