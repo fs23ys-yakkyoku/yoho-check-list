@@ -171,6 +171,37 @@ def main():
         shiryo['AG'] = {'asof': ag['asof'], 'items': AG}
         print(f'AG一覧 {len(AG)} 品目（採用 {sum(1 for x in AG if x["adopted"])}）', '採用薬につながらないもの:', miss)
 
+    # 加算対象薬リスト：加算対象薬/kasan_list.json（元はGoogleスプレッドシート。make_kasan_json.py で作る）。
+    # 加算1（h）・加算3イ（r）・減薬候補（g）・自家製剤（j）を、採用薬の名前（加算1はYJコードも）で「薬から引く」の1枚につなぐ。
+    # 「アルプラゾラム、ロラゼパム… 等」「ヘパリン類似物質（全規格）」のようなまとめ書きの行は、成分名で当たる薬にもつなぐ。
+    kap = os.path.join(ROOT, '加算対象薬', 'kasan_list.json')
+    if os.path.exists(kap):
+        ka = json.load(open(kap, encoding='utf-8'))
+        byname = {nfkc(q['n']): k for k, q in enumerate(shiryo['P'])}
+        byyj = {}
+        for k, q in enumerate(shiryo['P']):
+            if q.get('yj'): byyj.setdefault(q['yj'], []).append(k)
+        KA = {'converted': ka.get('converted', ''), 'rules': ka.get('rules', [])}
+        for key in ('h', 'r', 'g', 'j'):
+            items, miss, groups = [], [], []
+            for it in ka[key]:
+                o = {k: v for k, v in it.items() if k != 'yj'}
+                k0 = byname.get(nfkc(it['n']))
+                pi = [k0] if k0 is not None else list(byyj.get(it.get('yj'), []))
+                if pi: o['pi'] = pi
+                elif '、' in it['n'] or '全規格' in it['n']: groups.append(o)
+                else: miss.append(it['n'])
+                items.append(o)
+            took = {i for o in items for i in o.get('pi', [])}
+            for o in groups:
+                toks = [re.sub(r'（.*?）|等', '', t).strip() for t in re.split('、', o['n'])]
+                pi = [k for k, q in enumerate(shiryo['P']) if k not in took and any(t and (nfkc(q['n']).startswith(nfkc(t)) or nfkc(t) in nfkc(q.get('gn', ''))) for t in toks)]
+                if pi: o['pi'] = pi
+                else: miss.append(o['n'])
+            KA[key] = items
+            print(f'加算対象薬 {key}: {len(items)} 行', 'つながらないもの:', miss)
+        shiryo['KA'] = KA
+
     # ---------- 出力
     for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
         out = os.path.join(DIST, app)

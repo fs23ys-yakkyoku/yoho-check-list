@@ -88,6 +88,7 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .mm i.x{background:var(--red);color:#fff;border-color:var(--red)}
 .mm i.y{background:var(--head);color:#fff;border-color:var(--head)}
 .mm i.ag{background:#4F8FCB;color:#fff;border-color:#4F8FCB}
+.mm i.ka{background:light-dark(#e8f1fa,#1d3347);color:#2f6ea8;border-color:#4F8FCB}
 .ce{padding:18px 14px;color:var(--mut);font-size:14px}
 .det{background:var(--pane);border:1px solid var(--line);border-radius:8px;min-height:60vh}
 .dh{padding:18px 22px 14px;border-bottom:3px solid var(--ink)}
@@ -123,6 +124,12 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .tko>summary small{font-weight:500;font-size:13px;margin-left:8px}
 .tko[open]>summary{color:var(--ink)}
 .tk:first-of-type{border-top:0;padding-top:0}
+.kab{border-top:1px solid var(--line);padding:10px 0}
+.sec>h3+.kab{border-top:0;padding-top:0}
+.kab h4{margin:0;font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.kab .row{font-size:12.5px;color:var(--mut);margin:2px 0 0}
+.kj{font-size:13px;font-weight:900;border-radius:4px;padding:1px 8px;border:1.5px solid currentColor}
+.kj.o{color:light-dark(#1d6b3a,#8fd6a8)}.kj.t{color:light-dark(#8a5a00,#f1d58a)}.kj.x{color:var(--mut)}.kj.q{color:var(--red)}
 .tk .c{font-size:14px;color:var(--mut);margin:2px 0}
 .tk .s{font-size:15.5px;font-weight:700;margin:2px 0}
 details{font-size:13.5px;margin-top:4px}
@@ -307,6 +314,7 @@ try{localStorage.removeItem("kansa-recent")}catch(e){}
  P.forEach(p=>{if(!p.kc){const sb=D.stemK[stemN(p.n)];if(sb)p.hasX=sb.hasX}});
  D.rev={tk:{},hk:{},ih:{},dm:{}};P.forEach(p=>{(p.tk||[]).forEach(i=>(D.rev.tk[i]??=p));(p.hk||[]).forEach(i=>(D.rev.hk[i]??=p));if(p.ih!=null)D.rev.ih[p.ih]??=p;if(p.dm!=null)D.rev.dm[p.dm]??=p});
  if(D.AG)D.AG.items.forEach(r=>(r.pi||[]).forEach(i=>{if(P[i])P[i].ag=r}));
+ if(D.KA)["h","r","g","j"].forEach(k=>D.KA[k].forEach(r=>(r.pi||[]).forEach(i=>{const p=P[i];if(p)((p.ka??={})[k]??=[]).push(r)})));
  $("#load").remove();if(D.built)$("#foot").textContent=`データ：${D.built} 作成（${D.commit||""}）。処方チェックと同じデータから作っています。`;route();
 }catch(e){$("#load").textContent="データを読み込めませんでした。ページを開き直してください。"}})();
 
@@ -322,13 +330,14 @@ function search(){candT=[];
 }
 const TKO=["腎機能・肝機能","併用で用法変更","併用薬の減量","服用間隔","検査値・症状で休薬等","切り替え","漸増・漸減","その他"];
 const tkRank=r=>{const i=TKO.indexOf(r.t);return i<0?TKO.length-1:i};
-function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
+const kaOn=(p,k)=>(p.ka&&p.ka[k]||[]).some(r=>/^[○△]/.test(r.j||""));
+function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(kaOn(p,"h"))t.push('<i class="ka">加算1</i>');if(kaOn(p,"r"))t.push('<i class="ka">加算3イ</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
 function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.toggle("noc",!on);if(!on)return;
  const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>(candT.length&&candT[i]!==candT[i-1]?`<span class="ch">「${esc(candT[i])}」</span>`:"")+`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${nmh(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
 }
 function welcome(){
- return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
+ return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li><li><b>加算</b>：特定薬剤管理指導加算1・3イ、自家製剤加算（粉砕）、服用薬剤調整支援料1（減薬候補）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
 }
 function show(p){
  sel=p;if(mode==="drug")setHash();if(!p){$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+welcome();return}
@@ -362,6 +371,20 @@ function show(p){
   if(kp.ci&&kp.ci.length)k+=`<details><summary>その他の禁忌（全文 ${kp.ci.length} 件）</summary>${kp.ci.map(x=>`<p>・${esc(x)}</p>`).join("")}</details>`}
  else{const g=gnOf(p);k=`<p class="none">疾患禁忌の表にはありません（在庫品だけを収録）。${g?`同じ成分の <button type="button" class="lk" data-n="${esc(g.n)}">${esc(g.n)}</button> は表にありますが、効能が違うことがあるため、ここには出していません。`:""}</p>`}
  s+=`<section class="sec" id="s3"><h3><span class="no">3</span>${tic("kinki")}疾患禁忌<small>8疾患の 禁・慎</small></h3>${k}</section>`;
+ /* ④ 加算 */
+ const KA=p.ka||{},kj=j=>`<span class="kj ${/^○/.test(j)?"o":/^△/.test(j)?"t":/^×/.test(j)?"x":"q"}">${esc(j)}</span>`,
+  kr=(l,v)=>v?`<dt>${l}</dt><dd>${esc(String(v).replace(/^[○△×]\s*/,""))}</dd>`:"",
+  kn0=r=>nz(r.n)!==nz(p.n)?`<p class="row">一覧の行：${esc(r.n)}</p>`:"",
+  kb=(t,r,dl)=>`<div class="kab"><h4>${t}${r.j?kj(r.j):""}</h4>${kn0(r)}${dl?`<dl class="kv">${dl}</dl>`:""}${r.pt?`<p class="pt">${esc(r.pt)}</p>`:""}</div>`;
+ let ka="";
+ (KA.h||[]).forEach(r=>ka+=kb("特定薬剤管理指導加算1（ハイリスク薬）",r,kr("区分",r.cat)+kr("○ 算定できる",r.ok)+kr("△ 要確認",r.chk)+kr("× 算定できない",r.ng)));
+ (KA.r||[]).forEach(r=>ka+=kb("特定薬剤管理指導加算3イ（RMP）",r,kr("患者向け資材",r.mat)));
+ (KA.j||[]).forEach(r=>ka+=kb("自家製剤加算（粉砕）",r,kr("粉砕できない理由",r.why)+kr("同じ成分の散剤など",r.pow)+kr("同じ成分の液剤",r.liq)));
+ (KA.g||[]).forEach(r=>ka+=kb("服用薬剤調整支援料1（減薬候補）",r,kr("分類",r.cat)+kr("狙い目の理由",r.why)+kr("提案の切り口",r.how)+kr("根拠",r.src)));
+ if(D.KA){if(!ka)ka='<p class="none">加算対象薬リストには載っていません。</p>';
+  if(D.KA.rules.length)ka+=`<details><summary>算定ルールの要点</summary>${D.KA.rules.map(x=>`<p><b>${esc(x[0])}</b>：${esc(x[1])}</p>`).join("")}</details>`;
+  ka+=`<p class="src">加算対象薬リスト（自店舗採用薬）より。${esc(D.KA.converted)} 取り込み</p>`;
+  s+=`<section class="sec" id="s4"><h3><span class="no">4</span>${tic("kasan")}加算<small>加算1・3イ・自家製剤・減薬候補</small></h3>${ka}</section>`}
  $("#det").innerHTML=s;
 }
 function drug(){search();ci=sel?cands.indexOf(sel):-1;
@@ -376,7 +399,7 @@ $("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();retu
 
 /* ---------- 資料の一覧 ---------- */
 /* タブの線アイコン（Lucide・ISCライセンス） */
-const TIC={"ag": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>", "naifuku": "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7\"/><path d=\"m8.5 8.5 7 7\"/>", "gaiyo": "<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7\"/>", "tokushu": "<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>", "kinki": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M4.929 4.929 19.07 19.071\"/>", "haigou": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>", "kyunyu": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "dm": "<path d=\"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2\"/><path d=\"M8.5 2h7\"/><path d=\"M14.5 16h-5\"/>", "shouni": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>"};
+const TIC={"kasan": "<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m9 8 3 3v7\"/><path d=\"m12 11 3-3\"/><path d=\"M9 12h6\"/><path d=\"M9 16h6\"/>", "ag": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>", "naifuku": "<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7\"/><path d=\"m8.5 8.5 7 7\"/>", "gaiyo": "<path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7\"/>", "tokushu": "<path d=\"M13 5h8\"/><path d=\"M13 12h8\"/><path d=\"M13 19h8\"/><path d=\"m3 17 2 2 4-4\"/><path d=\"m3 7 2 2 4-4\"/>", "kinki": "<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M4.929 4.929 19.07 19.071\"/>", "haigou": "<path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/>", "kyunyu": "<path d=\"M12.8 19.6A2 2 0 1 0 14 16H2\"/><path d=\"M17.5 8a2.5 2.5 0 1 1 2 4H2\"/><path d=\"M9.8 4.4A2 2 0 1 1 11 8H2\"/>", "dm": "<path d=\"M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2\"/><path d=\"M8.5 2h7\"/><path d=\"M14.5 16h-5\"/>", "shouni": "<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>"};
 const tic=k=>TIC[k]?`<svg class="tic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TIC[k]}</svg>`:"";
 const TABS=[["naifuku","用法（内服）"],["gaiyo","用法（外用）"],["tokushu","特殊条件"],["kinki","疾患禁忌"],["haigou","配合剤"],["kyunyu","吸入薬"],["dm","糖尿病"],["ag","AG"],["shouni",window.Shouni?"小児用量":"小児用量（外部）"]];
 const hit=(...xs)=>!q||xs.some(x=>nz(x).includes(q));
