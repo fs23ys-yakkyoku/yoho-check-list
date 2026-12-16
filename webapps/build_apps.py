@@ -202,6 +202,21 @@ def main():
             print(f'加算対象薬 {key}: {len(items)} 行', 'つながらないもの:', miss)
         shiryo['KA'] = KA
 
+    # 腎機能低下時の投与量一覧：腎機能/renal_list.json（学会の一覧 第39版・薬剤性腎障害GL2016 付表2 から採用薬分を書き写したもの）。
+    # 当たった採用薬は、名前で「薬から引く」の1枚につなぐ。
+    rnp = os.path.join(ROOT, '腎機能', 'renal_list.json')
+    if os.path.exists(rnp):
+        rn = json.load(open(rnp, encoding='utf-8'))
+        byname = {nfkc(q['n']): k for k, q in enumerate(shiryo['P'])}
+        RN, miss = [], []
+        for it in rn['items']:
+            o = {k: v for k, v in it.items() if k != 'adopted_names'}
+            o['pi'] = [byname[nfkc(n)] for n in it['adopted_names'] if nfkc(n) in byname]
+            miss += [n for n in it['adopted_names'] if nfkc(n) not in byname]
+            if o['pi']: RN.append(o)
+        shiryo['RN'] = {'sources': rn['sources'], 'items': RN}
+        print(f'腎機能 {len(RN)} 行', '採用薬につながらないもの:', sorted(set(miss)))
+
     # ---------- 出力
     for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
         out = os.path.join(DIST, app)
