@@ -87,6 +87,7 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .mm i{font-style:normal;font-size:11px;font-weight:700;border-radius:3px;padding:0 5px;background:var(--zeb);color:var(--mut);border:1px solid var(--line)}
 .mm i.x{background:var(--red);color:#fff;border-color:var(--red)}
 .mm i.y{background:var(--head);color:#fff;border-color:var(--head)}
+.mm i.ag{background:#4F8FCB;color:#fff;border-color:#4F8FCB}
 .ce{padding:18px 14px;color:var(--mut);font-size:14px}
 .det{background:var(--pane);border:1px solid var(--line);border-radius:8px;min-height:60vh}
 .dh{padding:18px 22px 14px;border-bottom:3px solid var(--ink)}
@@ -94,6 +95,9 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .dh p{margin:6px 0 0;color:var(--mut);font-size:14px}
 .dh .tg{margin-top:8px}
 .dh a{font-size:14px;color:var(--blue);margin-left:6px}
+.dh .agl{display:flex;align-items:center;gap:6px;margin:8px 0 0;color:#2f6ea8;font-weight:700;font-size:15px}
+.dh .agl .tic{width:18px;height:18px;flex:none}
+.dh .agl small{font-weight:500;color:var(--mut);font-size:13px}
 .al{display:flex;gap:10px;align-items:center;padding:10px 22px;font-weight:700;font-size:15px}
 .al.x{background:var(--red);color:#fff}
 .al.w{background:var(--redbg);color:var(--red)}
@@ -297,6 +301,7 @@ try{localStorage.removeItem("kansa-recent")}catch(e){}
  D.stemK={};D.gnK={};P.forEach(p=>{if(p.kc){D.stemK[stemN(p.n)]??=p;if(p.gn)D.gnK[nz(p.gn)]??=p}});
  P.forEach(p=>{if(!p.kc){const sb=D.stemK[stemN(p.n)];if(sb)p.hasX=sb.hasX}});
  D.rev={tk:{},hk:{},ih:{},dm:{}};P.forEach(p=>{(p.tk||[]).forEach(i=>(D.rev.tk[i]??=p));(p.hk||[]).forEach(i=>(D.rev.hk[i]??=p));if(p.ih!=null)D.rev.ih[p.ih]??=p;if(p.dm!=null)D.rev.dm[p.dm]??=p});
+ if(D.AG)D.AG.items.forEach(r=>(r.pi||[]).forEach(i=>{if(P[i])P[i].ag=r}));
  $("#load").remove();if(D.built)$("#foot").textContent=`データ：${D.built} 作成（${D.commit||""}）。処方チェックと同じデータから作っています。`;route();
 }catch(e){$("#load").textContent="データを読み込めませんでした。ページを開き直してください。"}})();
 
@@ -310,7 +315,7 @@ function search(){candT=[];
  if(terms.length>1){const seen=new Set();cands=[];for(const t of terms){for(const p of match(t).slice(0,8)){if(seen.has(p))continue;seen.add(p);cands.push(p);candT.push(t)}}return}
  cands=match(q).slice(0,80);
 }
-function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
+function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
 function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.toggle("noc",!on);if(!on)return;
  const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>(candT.length&&candT[i]!==candT[i-1]?`<span class="ch">「${esc(candT[i])}」</span>`:"")+`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${nmh(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
@@ -322,7 +327,7 @@ function show(p){
  sel=p;if(mode==="drug")setHash();if(!p){$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+welcome();return}
  const H=D.H,KX=p.kc||(subOf(p)||{}).kc,xs=H.map((h,i)=>KX&&KX[i]&&KX[i].lv==="禁"?h[0]:null).filter(Boolean);
  const form=p.form||p.rt||p.f||"";
- let s=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<header class="dh"><h2>${nmh(p.n)}</h2>${p.gn||p.cls?`<p>${esc(p.gn||"")}${p.gn&&p.cls?"　":""}${esc(p.cls||"")}</p>`:""}<div class="tg">${form?plain(form):""}${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">添付文書（PMDA）を開く</a>`:""}</div></header>`;
+ let s=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<header class="dh"><h2>${nmh(p.n)}</h2>${p.gn||p.cls?`<p>${esc(p.gn||"")}${p.gn&&p.cls?"　":""}${esc(p.cls||"")}</p>`:""}<div class="tg">${form?plain(form):""}${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">添付文書（PMDA）を開く</a>`:""}</div>${p.ag?`<p class="agl">${tic("ag")}AG（先発品：${esc(p.ag.sen)}）${p.ag.sen_adopted?"<small>先発も採用</small>":""}</p>`:""}</header>`;
  if(xs.length)s+=`<div class="al x">禁忌あり：${esc(xs.join("・"))}<button type="button" data-jump="s3">③を見る</button></div>`;
  const ih=p.ih!=null?D.INH[p.ih]:null;
  if(ih&&ih.star)s+=`<div class="al w">★ 過去に用法の見逃しがあった薬</div>`;
