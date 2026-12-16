@@ -100,6 +100,7 @@ table.t td.src2{font-size:12px;color:var(--mut);white-space:nowrap}
 .al button{margin-left:auto;border:1.5px solid currentColor;background:none;color:inherit;border-radius:5px;min-height:36px;padding:0 12px;cursor:pointer;font-weight:700;white-space:nowrap}
 .sec{padding:16px 22px 18px;border-top:1px solid var(--line)}
 .sec>h3{margin:0 0 10px;font-size:17px;font-weight:900;display:flex;align-items:center;gap:10px}
+.sec>h3 .tic{width:22px;height:22px;flex:none;color:#4F8FCB;margin-right:-4px}
 .sec>h3 .no{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--pane);font-size:14px;flex:none}
 .sec>h3 small{font-weight:400;font-size:13px;color:var(--mut)}
 .none{color:var(--mut);font-size:14px;margin:0}
@@ -334,10 +335,10 @@ function show(p){
   u+=`<div class="box"><h4>糖尿病の配合剤（${esc(r.g)}）</h4><p style="margin:0">${esc(r["主成分（1錠中）"])}</p><p class="us" style="font-size:18px"><span class="${n1?"r":""}">1日 ${esc(r["1日量（最大）"])}</span>　<span class="b">${esc(r["1日回数"])}</span>　${esc(r["タイミング"])}</p>${r["注意"]?`<p class="pt">${esc(r["注意"])}</p>`:""}${dups.length?`<details><summary>成分の重複チェック（${dups.length}）</summary>${dups.map(d=>`<p><b>${esc(d.a)}</b>：${esc(d.c)}</p>`).join("")}</details>`:""}</div>`}
  if(ih){u+=`<div class="box"><h4>吸入薬の標準用法（成人）</h4>${plain(ih.g,IHC[ih.g])}<p class="us" style="white-space:pre-line">${esc(ih.u)}</p><dl class="kv"><dt>主成分</dt><dd>${cmpH(ih.cmp)}</dd><dt>適応</dt><dd>${esc(ih.ind)}</dd><dt>1日吸入数</dt><dd>${esc(ih.day)}</dd><dt>1本の吸入数</dt><dd>${esc(ih.per)}</dd></dl>${ih.pt?`<p class="pt">${esc(ih.pt)}</p>`:""}</div>`}
  if(!u)u='<p class="none">用法早見表の対象外です（漢方・注射など）。</p>';
- s+=`<section class="sec" id="s1"><h3><span class="no">1</span>用法</h3>${u}</section>`;
+ s+=`<section class="sec" id="s1"><h3><span class="no">1</span>${tic(p.f==="外用"?"gaiyo":"naifuku")}用法</h3>${u}</section>`;
  /* ② 特殊条件 */
  const tk=(p.tk||[]).map(i=>D.TOK[i]);
- s+=`<section class="sec" id="s2"><h3><span class="no">2</span>特殊条件<small>${tk.length?tk.length+" 件":""}</small></h3>`+(tk.length?tk.map(r=>`<div class="tk">${plain(r.t)}${r.st?plain(r.st):""}${r.op?plain("手術・検査関連","var(--red)"):""}${r.ef?plain("効果判定"):""}<p class="c">${esc(r.c)}</p><p class="s">${esc(r.sm)}</p><details><summary>添付文書の原文（${esc(r.f)}）</summary><p>${esc(r.o)}</p></details></div>`).join(""):'<p class="none">特殊条件の注意はありません。</p>')+`</section>`;
+ s+=`<section class="sec" id="s2"><h3><span class="no">2</span>${tic("tokushu")}特殊条件<small>${tk.length?tk.length+" 件":""}</small></h3>`+(tk.length?tk.map(r=>`<div class="tk">${plain(r.t)}${r.st?plain(r.st):""}${r.op?plain("手術・検査関連","var(--red)"):""}${r.ef?plain("効果判定"):""}<p class="c">${esc(r.c)}</p><p class="s">${esc(r.sm)}</p><details><summary>添付文書の原文（${esc(r.f)}）</summary><p>${esc(r.o)}</p></details></div>`).join(""):'<p class="none">特殊条件の注意はありません。</p>')+`</section>`;
  /* ③ 疾患禁忌 */
  let k="";const sb=subOf(p),KC=p.kc||(sb&&sb.kc),kp=p.kc?p:sb;
  if(KC){k=(sb?`<p class="rxsub" style="margin:0 0 8px">※ この規格は表にないため、<b>${esc(sb.n)}</b> の情報を出しています（同じ薬の別規格）。${pmda(p,sb)}</p>`:"")+`<div class="kg">${H.map((h,i)=>{const c=KC[i];return c?`<div class="kc ${c.lv}"><b>${c.lv}</b>${esc(h[0])}</div>`:`<div class="kc o"><b>－</b>${esc(h[0])}</div>`}).join("")}</div>`;
@@ -345,7 +346,7 @@ function show(p){
   if(src)k+=`<details><summary>根拠（添付文書）</summary>${src}</details>`;
   if(kp.ci&&kp.ci.length)k+=`<details><summary>その他の禁忌（全文 ${kp.ci.length} 件）</summary>${kp.ci.map(x=>`<p>・${esc(x)}</p>`).join("")}</details>`}
  else{const g=gnOf(p);k=`<p class="none">疾患禁忌の表にはありません（在庫品だけを収録）。${g?`同じ成分の <button type="button" class="lk" data-n="${esc(g.n)}">${esc(g.n)}</button> は表にありますが、効能が違うことがあるため、ここには出していません。`:""}</p>`}
- s+=`<section class="sec" id="s3"><h3><span class="no">3</span>疾患禁忌<small>8疾患の 禁・慎</small></h3>${k}</section>`;
+ s+=`<section class="sec" id="s3"><h3><span class="no">3</span>${tic("kinki")}疾患禁忌<small>8疾患の 禁・慎</small></h3>${k}</section>`;
  $("#det").innerHTML=s;
 }
 function drug(){search();ci=sel?cands.indexOf(sel):-1;
