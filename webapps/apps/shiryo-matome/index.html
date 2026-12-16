@@ -215,14 +215,23 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .rsrc{display:inline-block;padding:1px 8px;border-radius:4px;font-weight:700;font-size:12.5px}
 .rsrc.jsnp{background:light-dark(#dce8f7,#22334d);color:light-dark(#0c2d5e,#dbe8ff)}.rsrc.jsn{background:light-dark(#e3efd5,#2c3a1d);color:light-dark(#2c4a0c,#e1f2c8)}
 .rnf b{color:var(--ink)}.rnf .kin{color:#fff;background:#c0392b;border-radius:3px;padding:0 5px}
-.rnb{margin:0;border-top:1px solid var(--line)}
-.rnb>div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px solid var(--line)}
-.rnb dt{font-weight:900;font-size:13.5px;line-height:1.5}
-.rnb dd{margin:0;white-space:pre-line;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
-.rnb .sh{display:block;font-size:12px;color:var(--mut)}
+.rax,.rbt{position:relative;margin-right:2px}
+.rax{height:18px;border-bottom:1px solid var(--line);margin-bottom:2px;font-size:11.5px;color:var(--mut)}
+.rax span{position:absolute;bottom:1px;transform:translateX(-50%);white-space:nowrap}.rax .hd{transform:none;text-align:center}
+.rb{padding:6px 0 4px;border-bottom:1px solid var(--line)}
+.rbt{height:14px}.rbt::before{content:"";position:absolute;inset:0;border-radius:3px;background:light-dark(#f2f4f3,#23272a)}
+.rbt i{position:absolute;top:0;bottom:0;border-radius:3px;background:light-dark(#cfe7dc,#24493b);border:1px solid light-dark(#5b9b80,#6fb597)}
+.rb.on .rbt i{background:light-dark(#4f9a78,#3f8f6b);border-color:light-dark(#1f5e44,#bfe6d4)}
+.rb.on .rbl{color:var(--ink)}.rb.on .rbl::after{content:"　← 入力した値";font-weight:700;color:light-dark(#1f5e44,#9fdcc0)}
+.rbl{margin:3px 0 0;font-size:12px;font-weight:700;color:var(--mut)}
+.rbx{margin:1px 0 0;white-space:pre-line;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+.rbx .sh{display:block;font-size:12px;color:var(--mut)}
+.rcc{position:sticky;top:var(--rtop,0px);z-index:4;background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px}
+.rcc input[type=range]{flex:1 1 160px;min-width:140px}.rcc b{min-width:4.5em;font-size:16px}
+.rcc button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);cursor:pointer}
+.rcc button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .rnc details{margin-top:6px;font-size:13.5px}.rnc details p{margin:4px 0;white-space:pre-line}
 .rnk{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:0 0 10px;font-size:13px;color:var(--mut);line-height:1.7}
-@media (max-width:560px){.rnb>div{grid-template-columns:1fr;gap:2px}}
 .cnt{font-size:14px;margin:0 0 8px}.cnt b{font-size:19px}
 .more{display:block;margin:12px auto;min-height:44px;padding:0 24px;border:1.5px solid var(--ink);background:var(--pane);border-radius:22px;cursor:pointer;font-weight:700}
 .ext{background:var(--pane);border:1px solid var(--line);border-radius:8px;padding:22px;max-width:760px}
@@ -425,6 +434,16 @@ const cic=l=>CIC[l]?`<svg class="cic" viewBox="0 0 24 24" fill="none" stroke="cu
 const chips=(id,opts,cur,multi)=>`<div class="chips" data-f="${id}">`+opts.map(([v,l])=>`<button class="chip" type="button" data-v="${esc(v)}" aria-pressed="${multi?cur.has(v):cur===v}">${cic(l)}${esc(l)}</button>`).join("")+"</div>";
 const tbl=(hd,body,n,all)=>`<p class="cnt"><b>${n}</b> 件${!all&&n>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="tblw"><table class="t"><thead><tr>${hd.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>`+(!all&&n>lim?`<button class="more" id="more" type="button">さらに表示（残り ${n-lim} 件）</button>`:"");
 const head=(t,p,d)=>`<div class="lh"><h2>${t}</h2><p>${p}</p>${d?`<span class="dt">${d}</span>`:""}</div>`;
+const RX=g=>(90-g)/90*80,RHD=82;
+const RAX=[60,30,15,0].map(v=>`<span style="left:${RX(v)}%">${v}</span>`).join("")+`<span class="hd" style="left:${RHD}%;width:${100-RHD}%">HD/PD</span>`;
+function rng(b){const h=/HD\/PD/.test(b),t=b.replace(/・?HD\/PD/,"");if(!t)return{h,a:null,l:null};
+ if(/〜/.test(t)&&!/常用量|30〜59|15〜29|<15/.test(t)){const[x,y]=t.split("〜");return{h,a:x==="正常"?90:+x,l:+y}}
+ const M={"常用量":[90,60],"30〜59":[60,30],"15〜29":[30,15],"<15":[15,0]},ps=t.split("・").map(x=>M[x]).filter(Boolean);
+ return{h,a:Math.max(...ps.map(p=>p[0])),l:Math.min(...ps.map(p=>p[1]))}}
+function rPos(g){const L=g.a==null?RHD:RX(g.a),R=g.h?100:RX(g.l);return `left:${L}%;width:${Math.max(R-L,1.5)}%`}
+function rOn(g,f){return f.hd?!!g.h:f.c!=null&&g.a!=null&&f.c<=g.a&&f.c>=g.l}
+function rApply(){const f=F.jin;$("#rccv").textContent=f.c==null?"未入力":f.c;$("#rchd").setAttribute("aria-pressed",f.hd);
+ document.querySelectorAll("#list .rb").forEach(e=>{const g={a:e.dataset.a===""?null:+e.dataset.a,l:+e.dataset.l,h:!!e.dataset.h};e.classList.toggle("on",rOn(g,f))})}
 const L={
 naifuku:{rows:()=>P.filter(p=>p.y&&p.f==="内服"&&hit(p.n,p.gn,p.y.u)),f:()=>({k:"all",kd:""}),
  view(rs){const f=F.naifuku;rs=rs.filter(p=>(f.k==="all"||gyo(p.n)===f.k)&&(!f.kd||p.y.k.includes(f.kd))).sort((a,b)=>kn(a.n).localeCompare(kn(b.n),"ja"));
@@ -435,18 +454,18 @@ gaiyo:{rows:()=>P.filter(p=>p.y&&p.f==="外用"&&hit(p.n,p.gn,p.y.u)),f:()=>({g:
 tokushu:{rows:()=>D.TOK.map((r,i)=>[r,i]).filter(([r])=>hit(r.p,r.g,r.c,r.sm,r.k)),f:()=>({t:"all"}),
  view(rs){const f=F.tokushu,ts=[...new Set(D.TOK.map(r=>r.t))];rs=rs.filter(([r])=>f.t==="all"||r.t===f.t||(f.t==="手術"&&r.op)||(f.t==="効果"&&r.ef));
   return head("特殊条件の注意","添付文書の特殊な条件の注意（状態が「採用中」の行）。行を押すとその薬の1枚を開きます。","2026年12月12日更新")+chips("t",[["all","すべて"],...ts.map(t=>[t,t]),["手術","手術・検査関連"],["効果","効果判定"]],f.t)+tbl(["行","対象の採用品／成分名","種類","条件","注意の要約","添付文書の原文"],(sl=>{const gc=gyoCells(sl,null,x=>x[0].p);return sl.map(([r,i],x)=>`<tr class="go${gc[x]?" gs":""}" data-tk="${i}">${gc[x]}<td class="nm">${nmh(r.p)}<small>${esc(r.g)}</small></td><td>${plain(r.t)}${r.st?`<br><small>${esc(r.st)}</small>`:""}</td><td>${esc(r.c)}</td><td><b>${esc(r.sm)}</b></td><td style="min-width:200px"><details><summary>${esc(r.f)||"原文"}</summary><p>${esc(r.o)}</p></details></td></tr>`).join("")})(rs.slice().sort((a,b)=>kn(a[0].p).localeCompare(kn(b[0].p),"ja")).slice(0,lim)),rs.length)}},
-jin:{rows:()=>(D.RN?D.RN.items:[]).map((r,i)=>[r,i]).filter(([r])=>hit(r.gn,r.br,...r.pi.map(i=>P[i].n))),f:()=>({s:"all",k:"all"}),
+jin:{rows:()=>(D.RN?D.RN.items:[]).map((r,i)=>[r,i]).filter(([r])=>hit(r.gn,r.br,...r.pi.map(i=>P[i].n))),f:()=>({s:"all",k:"all",c:null,hd:false}),
  view(rs){const f=F.jin,S=D.RN?D.RN.sources:{};rs=FL.jin(rs,f).sort((a,b)=>kn(P[a[0].pi[0]].n).localeCompare(kn(P[b[0].pi[0]].n),"ja")||(a[0].src==="jsnp"?-1:1)-(b[0].src==="jsnp"?-1:1));
   const sl=rs.slice(0,lim);let lg;
   return head("腎機能低下時の投与量（採用薬）","下の2つの資料のうち、採用薬に当たる薬の行を原本のまま載せています。薬の名前を押すと、その薬の1枚を開きます。","2026年12月16日作成")+
   chips("s",[["all","すべて"],["jsnp","学会の一覧（第39版）"],["jsn","GL2016 付表2"]],f.s)+chips("k",[["all","すべて"],...GYO.map(g=>[g,g==="他"?"英字・その他":g])],f.k)+
-  `<div class="rnk"><span class="rsrc jsnp">学会の一覧</span> ${esc(S.jsnp?.name)} ${esc(S.jsnp?.ed)}。欄の名前は原本の目盛り（${esc(S.jsnp?.unit)}）の位置で、高い方から「正常〜60」「60〜30」のように書いています。境目ちょうどの値の扱いは、欄の中の記載と原本で確かめてください。(添)＝添付文書、(EO)＝学会の委員会の提案。小児には使えません。<br><span class="rsrc jsn">GL2016 付表2</span> ${esc(S.jsn?.name)}（${esc(S.jsn?.ed)}）。欄の名前は原本の見出し（${esc(S.jsn?.unit)}）。重要度は ◎最重要・○重要・△要注意。古い資料なので、添付文書の最新の記載とあわせて確かめてください。</div>`+
-  `<p class="cnt"><b>${rs.length}</b> 件${rs.length>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="rnl">`+sl.map(([r,i])=>{const g=gyo(P[r.pi[0]].n),gs=g!==lg;lg=g;
+  `<div class="rnk">患者のCCrを動かすと、その値に当たる棒が濃くなります（「透析中」はHD/PDの欄）。境目ちょうどの値は両側の棒が濃くなるので、どちらに当たるかは欄の中の記載と原本で確かめてください。<br><span class="rsrc jsnp">学会の一覧</span> ${esc(S.jsnp?.name)} ${esc(S.jsnp?.ed)}。棒は原本の目盛り（${esc(S.jsnp?.unit)}）の上の位置で、欄の名前は高い方から「正常〜60」「60〜30」のように書いています。(添)＝添付文書、(EO)＝学会の委員会の提案。小児には使えません。<br><span class="rsrc jsn">GL2016 付表2</span> ${esc(S.jsn?.name)}（${esc(S.jsn?.ed)}）。欄の名前は原本の見出し（${esc(S.jsn?.unit)}）で、「常用量」の欄は目盛りの60より上に置いています。重要度は ◎最重要・○重要・△要注意。古い資料なので、添付文書の最新の記載とあわせて確かめてください。</div>`+
+  `<div class="rcc" id="rcc"><span>患者のCCr</span><input id="rccr" type="range" min="0" max="90" step="1" value="${f.c??60}" aria-label="患者のCCr（mL/min）"><b id="rccv">${f.c==null?"未入力":f.c}</b><button type="button" id="rchd" aria-pressed="${f.hd}">透析中</button><button type="button" id="rcx">解除</button></div>`+`<p class="cnt"><b>${rs.length}</b> 件${rs.length>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="rnl">`+sl.map(([r,i])=>{const g=gyo(P[r.pi[0]].n),gs=g!==lg;lg=g;
    const fl=[r.imp?`重要度 <b>${esc(r.imp)}</b>`:"",r.tou?`透析性 <b>${esc(r.tou)}</b>`:"",r.kin?`<span class="kin">禁忌 ${esc(r.kin)}</span>`:"",r.jin?`腎障害 <b>${esc(r.jin)}</b>`:""].filter(Boolean).join("　");
    return `<article class="rnc${gs?" gs":""}"><div class="rnh">${r.pi.map(k=>`<button type="button" data-rn="${k}">${esc(P[k].n)}</button>`).join("")}</div>`+
    `<div class="rnm"><span class="rsrc ${r.src}">${r.src==="jsnp"?`学会の一覧 p.${r.pg}`:`GL2016 付表2 No.${r.no}（p.${r.pg}）`}</span>${r.sec?`<span>${esc(r.sec)}</span>`:""}</div>`+
    `<div class="rnm">原本：<b style="color:var(--ink)">${esc(r.gn)}</b>（${esc(r.br.replace(/\n/g," "))}）</div>${fl?`<div class="rnm rnf">${fl}</div>`:""}`+
-   `<dl class="rnb">${r.bands.map(b=>`<div><dt>${esc(b.b)}</dt><dd>${esc(b.t)}${b.s?'<span class="sh">原本でほかの薬の行と共通の欄</span>':""}</dd></div>`).join("")}</dl>`+
+   `<div class="rax">${RAX}</div>${r.bands.map(b=>{const g=rng(b.b);return `<div class="rb${rOn(g,f)?" on":""}" data-a="${g.a??""}" data-l="${g.l??""}" data-h="${g.h?1:""}"><div class="rbt"><i style="${rPos(g)}"></i></div><p class="rbl">${esc(b.b)}</p><p class="rbx">${esc(b.t)}${b.s?'<span class="sh">原本でほかの薬の行と共通の欄</span>':""}</p></div>`}).join("")}`+
    (r.notes&&r.notes.length?`<details><summary>注記</summary>${r.notes.map(n=>`<p>${esc(n)}</p>`).join("")}</details>`:"")+`</article>`}).join("")+`</div>`+
    (rs.length>lim?`<button class="more" id="more" type="button">さらに表示（残り ${rs.length-lim} 件）</button>`:"")+
    `<p class="foot">出典：${esc(S.jsnp?.name)}（${esc(S.jsnp?.ed)}）<a href="${esc(S.jsnp?.url)}" target="_blank" rel="noopener">PDF</a>。学会は、引用・転載は改変せず出典を明記すること、改訂版が出た時点で旧版は失効することを求めています。${esc(S.jsn?.name)}（日本腎臓学会ほか、${esc(S.jsn?.ed)}）<a href="${esc(S.jsn?.url)}" target="_blank" rel="noopener">PDF</a>。採用薬は成分名と剤形で照合しています（配合剤・注射剤・徐放剤など剤形が違う行は載せていません）。</p>`}},
@@ -509,6 +528,8 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
   const drawS=()=>{cur=rxSug(x.value);sg.innerHTML=cur.map((p,k)=>`<button type="button" data-add="${p.i}"${k===0?' class="on"':""}>${esc(p.n)}${p.kc?"":'<small>表にない</small>'}</button>`).join("")};
   x.addEventListener("input",drawS);x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(cur[0])rxAdd(cur[0].i);else if(x.value.trim()){F.kinki.rxx.push(x.value.trim());x.value="";drawS();$("#rxl").innerHTML=rxList()}}else if(e.key==="Escape"){x.value="";drawS()}});
   if(F.kinki._focus){x.focus();F.kinki._focus=0}}
+ if(tab==="jin"&&$("#rccr")){const f=F.jin,r=$("#rccr");const st=()=>document.documentElement.style.setProperty("--rtop",($("#top")?.offsetHeight||0)+"px");st();if(!window._rtop){window._rtop=1;addEventListener("resize",st)}r.addEventListener("input",()=>{f.c=Math.round(+r.value);f.hd=false;rApply()});
+  $("#rchd").addEventListener("click",()=>{f.hd=!f.hd;rApply()});$("#rcx").addEventListener("click",()=>{f.c=null;f.hd=false;rApply()})}
  if(tab==="shouni"){const x=$("#list");if(window.Shouni&&D.PEDS)Shouni.bind(x);x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
