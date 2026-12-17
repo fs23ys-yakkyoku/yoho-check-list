@@ -123,6 +123,11 @@ ws.column_dimensions["A"].width = 14; ws.column_dimensions["B"].width = 120
 wb.save(OUT)
 
 # ---------- HTML ----------
+def seg(s):
+    """「／」で区切った名前は、区切りの位置で改行する（語の途中で切れないように）。"""
+    ps = s.split("／")
+    return "／<wbr>".join(f"<span class='nw'>{html.escape(x)}</span>" for x in ps) if len(ps) > 1 else html.escape(s)
+
 sections = []
 for cat, groups in DATA:
     n = sum(len(g[3]) for g in groups)
@@ -135,7 +140,7 @@ for cat, groups in DATA:
             def nm(s, a):
                 if not s:
                     return "<span class='none'>—</span>"
-                return f"<span class='ad'>●</span><b>{html.escape(s)}</b>" if a else f"<span class='na'>{html.escape(s)}</span>"
+                return f"<span class='ad'>●</span><b>{seg(s)}</b>" if a else f"<span class='na'>{seg(s)}</span>"
             comp = "<span class='pl'>＋</span>".join(
                 f"<span class='ci'>{html.escape(n)}" + (f"<span class='br'>（{html.escape(b)}）</span>" if b else "") + "</span>" for n, b in cs)
             dcls = "num" if len(dose) <= 4 else "nums"
@@ -146,7 +151,8 @@ for cat, groups in DATA:
                          f"<td class='tm{warn}'>{html.escape(tm)}</td></tr>")
         parts.append("</tbody>")
     parts.append("</table>")
-    cont = " class='cont'" if (cat == "外用" and any(c == "目薬" for c, _ in DATA)) else ""
+    # 目薬・外用は前の表に続けて載せる（改ページしない。2026-12-17 4枚に収めるため）
+    cont = " class='cont'" if (cat in ("目薬", "外用") and sections) else ""
     sections.append(f"<section{cont}>{''.join(parts)}</section>")
 
 page = f"""<!doctype html><html lang="ja"><meta charset="utf-8"><style>
@@ -169,6 +175,7 @@ table.m td {{ padding:3px 6px; border-top:1px solid rgba(0,0,0,.08); vertical-al
 tr.g td {{ color:#fff; font-weight:700; font-size:9.5pt; padding:2px 8px; }}
 td.s {{ font-size:9.5pt; width:17%; }}
 td.s .na {{ color:#999; }}
+.nw {{ white-space:nowrap; }}
 td.s .none {{ color:#bbb; }}
 .ad {{ color:#c0392b; margin-right:2px; }}
 td.cp {{ font-size:8.5pt; width:34%; line-height:1.3; }}
