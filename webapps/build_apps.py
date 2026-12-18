@@ -220,6 +220,21 @@ def main():
         shiryo['RN'] = {'sources': rn['sources'], 'items': RN}
         print(f'腎機能 {len(RN)} 行', '採用薬につながらないもの:', sorted(set(miss)))
 
+    # 一包化・粉砕の可否：一包化粉砕/ippoka_list.json（採用薬の内服分。電子添文XMLの記載から区分したもの）。
+    # 名前で「薬から引く」の1枚につなぐ。
+    ipp = os.path.join(ROOT, '一包化粉砕', 'ippoka_list.json')
+    if os.path.exists(ipp):
+        ipl = json.load(open(ipp, encoding='utf-8'))
+        byname = {nfkc(q['n']): k for k, q in enumerate(shiryo['P'])}
+        IP, miss = [], []
+        for it in ipl['items']:
+            o = {k: v for k, v in it.items() if k not in ('adopted_names', 'n', 'yj')}
+            o['pi'] = [byname[nfkc(n)] for n in it['adopted_names'] if nfkc(n) in byname]
+            miss += [n for n in it['adopted_names'] if nfkc(n) not in byname]
+            if o['pi']: IP.append(o)
+        shiryo['IP'] = {'made': ipl.get('made', ''), 'note': ipl.get('note', ''), 'items': IP}
+        print(f'一包化・粉砕 {len(IP)} 品目', '採用薬につながらないもの:', sorted(set(miss)))
+
     # ---------- 出力
     for app, data in (('syohou-check-list', syohou), ('shiryo-matome', shiryo)):
         out = os.path.join(DIST, app)
