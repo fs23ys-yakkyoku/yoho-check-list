@@ -467,7 +467,7 @@ function rCalc(v,sex){const n={},bad=new Set(),err=[];
  for(const[k,l,u,lo,hi]of RCF){const x=rNum(v[k]);if(x==null)continue;if(Number.isNaN(x)||x<lo||x>hi){bad.add(k);err.push(k==="age"&&x<18?"18歳未満には使えません（式が成人用です）。":`${l.replace(/（.*）/,"")}は ${lo}〜${hi} ${u} の範囲で入れてください。`);continue}n[k]=x}
  const fem=sex==="f",sx=sex==="m"||sex==="f",has=k=>n[k]!=null,res=[],hint=[];
  const bsa=has("wt")&&has("ht")?0.007184*n.wt**0.425*n.ht**0.725:null;
- if(has("cr")&&has("age")&&has("wt")&&sx)res.push({k:"ccr",l:"CCr（Cockcroft-Gault式）",v:(140-n.age)*n.wt/(72*n.cr)*(fem?0.85:1),u:"mL/min",lab:"患者のCCr"});
+ if(has("cr")&&has("age")&&has("wt")&&sx){const cg=c=>(140-n.age)*n.wt/(72*c)*(fem?0.85:1);res.push({k:"ccr",l:"CCr（入れたCrのまま）",v:cg(n.cr),u:"mL/min",lab:"患者のCCr"},{k:"ccr2",l:"CCr（Cr＋0.2で計算）",v:cg(n.cr+0.2),u:"mL/min",lab:"患者のCCr（Cr＋0.2）"})}
  let eg=null,eo="";if(has("eg")){eg=n.eg;eo="紙の値"}else if(has("cr")&&has("age")&&sx){eg=194*n.cr**-1.094*n.age**-0.287*(fem?0.739:1);eo="Crから計算"}
  if(eg!=null){if(bsa)res.push({k:"ieg",l:`個別eGFR（${eo}・体表面積で補正）`,v:eg*bsa/1.73,u:"mL/min",lab:"患者の個別eGFR"});res.push({k:"seg",l:`eGFR（${eo}・標準化）`,v:eg,u:"mL/min/1.73m²",lab:"患者のeGFR"})}
  if(!res.some(r=>r.k==="ccr")){const m=[["age","年齢"],["sex","性別"],["wt","体重"],["cr","血清Cr"]].filter(([k])=>k==="sex"?!sx:!has(k)&&!bad.has(k)).map(x=>x[1]);if(m.length)hint.push(`CCrを出すには、${m.join("・")}を入れてください。`)}
@@ -482,6 +482,7 @@ function rcSet(){const f=F.jin;if(!f)return;const o=rCalc(RC.v,RC.sex),u=rcUse(o
 function rcResHtml(o){const u=rcUse(o);let h="";
  h+=o.err.map(e=>`<p class="er">${esc(e)}</p>`).join("");
  h+=o.res.map(r=>{const on=RC.on&&u&&u.k===r.k;return `<div class="rcr${on?" on":""}"><span>${esc(r.l)}</span><b>${r1(r.v).toFixed(1)}</b><small>${esc(r.u)}</small><button type="button" data-ru="${r.k}" aria-pressed="${on}">${on?"この値で棒を表示中":"この値で棒を表示"}</button></div>`}).join("");
+ if(o.res.some(r=>r.k==="ccr2"))h+=`<p>CCrは2つ出しています。上は入れたCrのまま、下は酵素法で測ったCrに0.2を足して（Jaffe法の値に近づけて）計算した値です。</p>`;
  h+=o.hint.map(t=>`<p>${esc(t)}</p>`).join("");
  if(o.res.length)h+=`<p>推算値です。筋肉量が少ない人（高齢・低体重・寝たきりなど）では実際より高く出やすいので、原本の欄の記載とあわせて判断してください。</p>`;
  if(RC.on&&u&&r1(u.v)>90)h+=`<p>90を超えるので、棒は目盛りのいちばん右（90）で表示しています。</p>`;
@@ -495,12 +496,13 @@ function rcPanel(){const o=rCalc(RC.v,RC.sex);
  `<div class="rcres" id="rcres" aria-live="polite">${rcResHtml(o)}</div>`+
  `<details class="rcd"><summary>計算式と注意</summary><ul>`+
  `<li>CCr（Cockcroft-Gault式）＝（140－年齢）×体重(kg)÷（72×血清Cr）。女性は×0.85。単位は mL/min。</li>`+
+ `<li>CCr（Cr＋0.2で計算）＝同じ式の血清Crに、入れたCr＋0.2を使った値です。</li>`+
  `<li>eGFR（日本腎臓学会の推算式）＝194×Cr<sup>－1.094</sup>×年齢<sup>－0.287</sup>。女性は×0.739。単位は mL/min/1.73m²（体表面積1.73m²あたり）。eGFRの欄に紙の値を入れたときは、そちらを使います。</li>`+
  `<li>個別eGFR＝eGFR×体表面積÷1.73（mL/min）。体表面積はDuBois式（0.007184×体重<sup>0.425</sup>×身長<sup>0.725</sup>）。</li></ul>`+
  `<p><b>注意</b></p><ul>`+
  `<li>血清Crは筋肉量の影響を受けます。高齢・低体重・長期臥床・四肢の欠損など筋肉量が少ない人では、CCrもeGFRも実際より高く（腎機能が良く）出やすくなります。</li>`+
  `<li>肥満の人で実際の体重を使うと、CCrは高く出やすくなります。</li>`+
- `<li>Cockcroft-Gault式はJaffe法のCrで作られた式です。日本で多い酵素法のCrで計算すると、CCrは高めに出ることがあります。</li>`+
+ `<li>Cockcroft-Gault式はJaffe法のCrで作られた式です。日本で多い酵素法のCrはJaffe法より低めに出るため、そのまま入れるとCCrは高めに出ることがあります。そのため、酵素法のCrに0.2を足して計算した値も並べています。腎機能の一覧の【腎機能指標】にある eCCr の (J) はJaffe法、(E) は酵素法のCrを使ったCCrです。</li>`+
  `<li>標準化eGFRは体格をそろえた値です。固定用量（mg/回など）の薬で、体格が標準から大きく外れる人は、個別eGFR（mL/min）で見てください。</li>`+
  `<li>腎機能が急に変わっているとき（急性腎障害など）や透析中は、推算式は当てはまりません。18歳未満には使えません。</li>`+
  `</ul></details></div>`}
