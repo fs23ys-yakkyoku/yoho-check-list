@@ -432,8 +432,11 @@
   const ic = (k) => `<svg class="shic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
   const box = (id, val, attrs, label) => `<input id="${id}" class="shnum" type="text" ${attrs} value="${esc(val)}" aria-label="${label}" autocomplete="off">`;
 
-  function view() {
+  // o.yj を渡すと、その薬だけの計算を出す（「薬から引く」の1枚に入れる形。薬を探す欄は出さない）
+  function view(o) {
     load();
+    const one = o && o.yj;
+    if (one && S.yj !== one) { Object.assign(S, { rxv: '', rxu: '', rxp: '', rxt: '', ind: '' }); S.yj = one; }
     return `<div class="shb">医療従事者向け・添付文書に基づく計算。最終判断は薬剤師が行う</div>
 <div class="shbar" role="group" aria-label="患者さんの体重・年齢と日数">
  <div class="shf">${ic('w')}<span class="shlab">体重</span>${box('shw', S.w, 'inputmode="decimal" placeholder="0.0"', '体重（kg）')}<span class="shunit">kg</span></div>
@@ -444,9 +447,9 @@
 <div class="shg">
  <section class="shin">
   <h2>小児の散剤 用量計算</h2>
-  <p class="shmut">ユーザーが承認した薬だけが出ます（いまは試作の${S.data ? S.data.products.length : ''}品目）。入力は保存も送信もしません。</p>
+${one ? `  <p class="shmut">この薬の小児用量です（ユーザーが承認した薬）。入力は保存も送信もしません。</p>` : `  <p class="shmut">ユーザーが承認した薬だけが出ます（いまは試作の${S.data ? S.data.products.length : ''}品目）。入力は保存も送信もしません。</p>
   <label class="shl">薬（商品名・成分名。ひらがな可）<input id="shf" type="text" autocomplete="off" value="${esc(S.find)}" placeholder="例：かろなーる"></label>
-  <div id="shlist" class="shlist" role="listbox" aria-label="薬の候補"></div>
+  <div id="shlist" class="shlist" role="listbox" aria-label="薬の候補"></div>`}
   <fieldset class="shrx"><legend>${ic('p')}処方量（任意）</legend>
    <div class="shrxr">${box('shrv', S.rxv, 'inputmode="decimal" placeholder="0.00"', '処方量')}
    <select id="shru" aria-label="単位">${unitOptions()}</select>
@@ -461,6 +464,7 @@
 
   function drawList() {
     const el = root.querySelector('#shlist');
+    if (!el) return;
     if (!S.data) { el.innerHTML = ''; return; }
     const ms = matches();
     el.innerHTML = ms.length ? ms.slice(0, 40).map((p) => `<button type="button" role="option" data-yj="${p.yj_code}" aria-selected="${p.yj_code === S.yj}">${esc(p.product_name)}${p.adopted ? '<small>採用</small>' : ''}</button>`).join('') : '<p class="shmut">当たる薬がありません（承認済みの薬だけを収録）。</p>';
@@ -475,17 +479,18 @@
   function bind(el) {
     root = el;
     // 数字の欄は全角で打っても読めるようにする（１０．５ → 10.5）。表示はそのまま
-    const on = (id, k, f) => { const x = el.querySelector(id); x.addEventListener('input', () => { S[k] = k === 'find' ? x.value : x.value.normalize('NFKC').trim(); (f || drawResult)(); }); };
+    const on = (id, k, f) => { const x = el.querySelector(id); if (!x) return; x.addEventListener('input', () => { S[k] = k === 'find' ? x.value : x.value.normalize('NFKC').trim(); (f || drawResult)(); }); };
     on('#shf', 'find', drawList); on('#shw', 'w'); on('#shy', 'y'); on('#shm', 'm'); on('#shd', 'd'); on('#shrv', 'rxv'); on('#shrt', 'rxt');
     // 数字の欄で Enter を押したら次の欄へ（体重 → 歳 → か月 → 日数 → 薬）
-    const order = ['#shw', '#shy', '#shm', '#shd', '#shf'];
+    const order = ['#shw', '#shy', '#shm', '#shd', '#shf'].filter((id) => el.querySelector(id));
     order.slice(0, -1).forEach((id, i) => el.querySelector(id).addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); el.querySelector(order[i + 1]).focus(); } }));
     // 効能をしぼるボタン
     el.querySelector('#shres').addEventListener('click', (e) => { const b = e.target.closest('[data-ind]'); if (!b) return; S.ind = b.dataset.ind; drawResult(); });
     el.querySelector('#shru').addEventListener('change', (e) => { S.rxu = e.target.value; drawResult(); });
     el.querySelector('#shrp').addEventListener('change', (e) => { S.rxp = e.target.value; drawResult(); });
     // 薬を替えたら処方量は消す（前の薬の量で次の薬を判定しないため）。体重・年齢・日数は残す
-    el.querySelector('#shlist').addEventListener('click', (e) => {
+    const li = el.querySelector('#shlist');
+    if (li) li.addEventListener('click', (e) => {
       const b = e.target.closest('[data-yj]'); if (!b) return;
       if (S.yj !== b.dataset.yj) {
         Object.assign(S, { rxv: '', rxu: '', rxp: '', rxt: '', ind: '' });
