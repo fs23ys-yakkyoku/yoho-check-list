@@ -143,7 +143,7 @@ def main():
     # ---------- 資料まとめ用：今の docs/data.json と同じ形＋小児散剤の承認データ
     shiryo = dict(base)
     shiryo['built'] = built; shiryo['commit'] = commit
-    # 小児散剤：公開データ（第3-2節の項目だけ）は別ファイルのまま置き、タブを開いたときだけ読む。data.json には品目数だけ入れる。
+    # 小児散剤：公開データ（第3-2節の項目だけ）は別ファイルのまま置き、タブを開いたときだけ読む。data.json には品目数と、採用薬に当たる YJ コードだけ入れる。
     W = os.path.join(ROOT, '小児散剤')
     PEDS_FILES = [(os.path.join(W, 'approved', 'shouni_data.json'), 'shouni_data.json'),
                   (os.path.join(W, 'app', 'calc.js'), 'shouni_calc.js'),
@@ -151,7 +151,10 @@ def main():
     peds = None
     if all(os.path.exists(s) for s, _ in PEDS_FILES):
         try:
-            peds = {'products': len(json.load(open(PEDS_FILES[0][0], encoding='utf-8'))['products'])}
+            pr = json.load(open(PEDS_FILES[0][0], encoding='utf-8'))['products']
+            # 「薬から引く」の1枚に小児用量の計算を出すため、採用薬（P）にある YJ コードだけを入れる
+            pyj = {q.get('yj') for q in shiryo['P']}
+            peds = {'products': len(pr), 'yj': sorted({x['yj_code'] for x in pr if x.get('yj_code') in pyj})}
         except Exception as e:
             print('小児散剤 shouni_data.json を読めない：', e)
     shiryo['PEDS'] = peds
