@@ -27,6 +27,7 @@ PCでは `C:\GitHub\yoho-check-list\`（GitHub Desktop で `main` を選んで P
 | 店舗採用の配合剤一覧（64項目） | `配合剤・吸入薬一覧/output/店舗採用_配合剤一覧.pdf` | 確認用 | 2026-12-17 |
 | オーソライズドジェネリック（AG）一覧（採用46品目・全95品目、ジェネリック名順） | 「鑑査用 資料まとめ」の「AG」タブ（元データは `AG一覧/ag_list.json`） | 調剤・鑑査 | 2026-12-04 |
 | 加算対象薬（加算1・3イ・自家製剤・減薬候補） | 「鑑査用 資料まとめ」の「薬から引く」④加算（元データは `加算対象薬/kasan_list.json`） | 鑑査・投薬 | 2026-12-17 |
+| 一包化・粉砕の可否（内服、添付文書の記載から） | 「鑑査用 資料まとめ」の「一包化・粉砕」タブと「薬から引く」⑤（元データは `一包化粉砕/ippoka_list.json`） | 調剤・鑑査 | 2026-12-18 |
 | 用法早見表（内服・画面版、公開） | https://fs23ys-yakkyoku.github.io/yoho-hayamihyo/ | PC・スマホ | 2026-12-13 |
 | 特殊条件チェッカー（Webページ） | https://fs23ys-yakkyoku.github.io/tokushu-checker/ | 処方鑑査 | ― |
 | 鑑査用 資料まとめ（薬から引く・処方チェック。Webページ） | https://fs23ys-yakkyoku.github.io/yoho-check-list/ （元は `docs/`。資料を直したら `python docs/build_data.py` で作り直す） | 鑑査台のPC | 2026-12-13 |
