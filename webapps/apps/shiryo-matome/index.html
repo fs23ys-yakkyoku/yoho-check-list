@@ -240,7 +240,7 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .rsex{display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--mut)}.rsex div{display:flex;gap:4px}
 .rcal button{font:inherit;font-size:13px;min-height:34px;padding:2px 12px;border:1px solid var(--line);border-radius:17px;background:var(--bg);color:var(--ink);cursor:pointer}
 .rcal button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
-.rcres{margin:10px 0 0}.rcres p{margin:4px 0;font-size:13px;color:var(--mut)}.rcres p.er{color:var(--red);font-weight:700}
+.rcres{margin:10px 0 0}.rcres p{margin:4px 0;font-size:13px;color:var(--mut)}.rcres p.er{color:var(--red);font-weight:700}.rcres p.wn{color:var(--ink);background:var(--hl);padding:4px 8px;border-radius:6px;font-weight:700}
 .rcr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:4px 0;border-top:1px solid var(--line)}
 .rcr span{min-width:18em}.rcr b{font-size:19px;min-width:3.5em;text-align:right}.rcr small{color:var(--mut)}
 .rcr.on b{color:light-dark(#1f5e44,#9fdcc0)}
@@ -472,7 +472,8 @@ function rCalc(v,sex){const n={},bad=new Set(),err=[];
  if(eg!=null){if(bsa)res.push({k:"ieg",l:`個別eGFR（${eo}・体表面積で補正）`,v:eg*bsa/1.73,u:"mL/min",lab:"患者の個別eGFR"});res.push({k:"seg",l:`eGFR（${eo}・標準化）`,v:eg,u:"mL/min/1.73m²",lab:"患者のeGFR"})}
  if(!res.some(r=>r.k==="ccr")){const m=[["age","年齢"],["sex","性別"],["wt","体重"],["cr","血清Cr"]].filter(([k])=>k==="sex"?!sx:!has(k)&&!bad.has(k)).map(x=>x[1]);if(m.length)hint.push(`CCrを出すには、${m.join("・")}を入れてください。`)}
  if(eg!=null&&!bsa)hint.push("体重と身長を入れると、体格で補正した個別eGFR（mL/min）も出ます。");
- return{n,bad,err,res,hint,bsa}}
+ const lowcr=has("cr")&&n.cr<0.6&&res.some(r=>r.k==="ccr");
+ return{n,bad,err,res,hint,bsa,lowcr}}
 const r1=x=>Math.round(x*10)/10;
 function rcUse(o){return o.res.find(r=>r.k===RC.use)||o.res[0]||null}
 function rcSet(){const f=F.jin;if(!f)return;const o=rCalc(RC.v,RC.sex),u=rcUse(o);
@@ -482,6 +483,7 @@ function rcSet(){const f=F.jin;if(!f)return;const o=rCalc(RC.v,RC.sex),u=rcUse(o
 function rcResHtml(o){const u=rcUse(o);let h="";
  h+=o.err.map(e=>`<p class="er">${esc(e)}</p>`).join("");
  h+=o.res.map(r=>{const on=RC.on&&u&&u.k===r.k;return `<div class="rcr${on?" on":""}"><span>${esc(r.l)}</span><b>${r1(r.v).toFixed(1)}</b><small>${esc(r.u)}</small><button type="button" data-ru="${r.k}" aria-pressed="${on}">${on?"この値で棒を表示中":"この値で棒を表示"}</button></div>`}).join("");
+ if(o.lowcr)h+=`<p class="wn">血清Crが0.6未満です。CCrが高く出すぎているかもしれません（筋肉量が少ないとCrが低く出るため）。</p>`;
  if(o.res.some(r=>r.k==="ccr2"))h+=`<p>CCrは2つ出しています。上は入れたCrのまま、下は酵素法で測ったCrに0.2を足して（Jaffe法の値に近づけて）計算した値です。</p>`;
  h+=o.hint.map(t=>`<p>${esc(t)}</p>`).join("");
  if(o.res.length)h+=`<p>推算値です。筋肉量が少ない人（高齢・低体重・寝たきりなど）では実際より高く出やすいので、原本の欄の記載とあわせて判断してください。</p>`;
@@ -500,7 +502,7 @@ function rcPanel(){const o=rCalc(RC.v,RC.sex);
  `<li>eGFR（日本腎臓学会の推算式）＝194×Cr<sup>－1.094</sup>×年齢<sup>－0.287</sup>。女性は×0.739。単位は mL/min/1.73m²（体表面積1.73m²あたり）。eGFRの欄に紙の値を入れたときは、そちらを使います。</li>`+
  `<li>個別eGFR＝eGFR×体表面積÷1.73（mL/min）。体表面積はDuBois式（0.007184×体重<sup>0.425</sup>×身長<sup>0.725</sup>）。</li></ul>`+
  `<p><b>注意</b></p><ul>`+
- `<li>血清Crは筋肉量の影響を受けます。高齢・低体重・長期臥床・四肢の欠損など筋肉量が少ない人では、CCrもeGFRも実際より高く（腎機能が良く）出やすくなります。</li>`+
+ `<li>血清Crは筋肉量の影響を受けます。高齢・低体重・長期臥床・四肢の欠損など筋肉量が少ない人では、CCrもeGFRも実際より高く（腎機能が良く）出やすくなります。血清Crが0.6未満のときは、結果の下に注意を出します（計算はそのまま）。</li>`+
  `<li>肥満の人で実際の体重を使うと、CCrは高く出やすくなります。</li>`+
  `<li>Cockcroft-Gault式はJaffe法のCrで作られた式です。日本で多い酵素法のCrはJaffe法より低めに出るため、そのまま入れるとCCrは高めに出ることがあります。そのため、酵素法のCrに0.2を足して計算した値も並べています。腎機能の一覧の【腎機能指標】にある eCCr の (J) はJaffe法、(E) は酵素法のCrを使ったCCrです。</li>`+
  `<li>標準化eGFRは体格をそろえた値です。固定用量（mg/回など）の薬で、体格が標準から大きく外れる人は、個別eGFR（mL/min）で見てください。</li>`+
