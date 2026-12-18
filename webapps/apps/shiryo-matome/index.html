@@ -229,6 +229,8 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .rcc{position:sticky;top:var(--rtop,0px);z-index:4;background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px}
 .rcc input[type=range]{flex:1 1 160px;min-width:140px}.rcc b{min-width:4.5em;font-size:16px}
 .rcc button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);cursor:pointer}
+.sec .rcc{position:static}
+#dped .shg{grid-template-columns:1fr}
 .rcc button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
 .rnc details{margin-top:6px;font-size:13.5px}.rnc details p{margin:4px 0;white-space:pre-line}
 .rnk{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:0 0 10px;font-size:13px;color:var(--mut);line-height:1.7}
@@ -341,6 +343,8 @@ try{localStorage.removeItem("kansa-recent")}catch(e){}
  D.rev={tk:{},hk:{},ih:{},dm:{}};P.forEach(p=>{(p.tk||[]).forEach(i=>(D.rev.tk[i]??=p));(p.hk||[]).forEach(i=>(D.rev.hk[i]??=p));if(p.ih!=null)D.rev.ih[p.ih]??=p;if(p.dm!=null)D.rev.dm[p.dm]??=p});
  if(D.AG)D.AG.items.forEach(r=>(r.pi||[]).forEach(i=>{if(P[i])P[i].ag=r}));
  if(D.KA)["h","r","g","j"].forEach(k=>D.KA[k].forEach(r=>(r.pi||[]).forEach(i=>{const p=P[i];if(p)((p.ka??={})[k]??=[]).push(r)})));
+ if(D.RN){D.RN.items.forEach(r=>(r.pi||[]).forEach(i=>{const p=P[i];if(p)(p.rn??=[]).push(r)}));P.forEach(p=>{if(p.rn)p.rn.sort((a,b)=>(a.src==="jsnp"?0:1)-(b.src==="jsnp"?0:1))})}
+ D.pedY=new Set(D.PEDS&&D.PEDS.yj||[]);
  $("#load").remove();if(D.built)$("#foot").textContent=`データ：${D.built} 作成（${D.commit||""}）。処方チェックと同じデータから作っています。`;route();
 }catch(e){$("#load").textContent="データを読み込めませんでした。ページを開き直してください。"}})();
 
@@ -357,13 +361,13 @@ function search(){candT=[];
 const TKO=["腎機能・肝機能","併用で用法変更","併用薬の減量","服用間隔","検査値・症状で休薬等","切り替え","漸増・漸減","その他"];
 const tkRank=r=>{const i=TKO.indexOf(r.t);return i<0?TKO.length-1:i};
 const kaOn=(p,k)=>(p.ka&&p.ka[k]||[]).some(r=>/^[○△]/.test(r.j||""));
-function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(kaOn(p,"h"))t.push('<i class="ka">加算1</i>');if(kaOn(p,"r"))t.push('<i class="ka">加算3イ</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
+function marks(p){const t=[];if(p.y)t.push('<i class="y">用法</i>');if(p.ag)t.push('<i class="ag">AG</i>');if(kaOn(p,"h"))t.push('<i class="ka">加算1</i>');if(kaOn(p,"r"))t.push('<i class="ka">加算3イ</i>');if(p.hk)t.push("<i>配合</i>");if(p.ih!=null)t.push("<i>吸入</i>");if(p.dm!=null)t.push("<i>糖尿病</i>");if(p.tk)t.push(`<i>特殊 ${p.tk.length}</i>`);if(p.rn)t.push("<i>腎</i>");if(D.pedY.has(p.yj))t.push("<i>小児</i>");if(p.hasX)t.push('<i class="x">禁</i>');return t.join("")}
 function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.toggle("noc",!on);if(!on)return;
  const h=q?(cands.length?`候補 ${cands.length}${cands.length>=80?"+":""} 件`:"該当なし"):"薬の名前を入れてください";
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>(candT.length&&candT[i]!==candT[i-1]?`<span class="ch">「${esc(candT[i])}」</span>`:"")+`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${nmh(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
 }
 function welcome(){
- return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li><li><b>加算</b>：特定薬剤管理指導加算1・3イ、自家製剤加算（粉砕）、服用薬剤調整支援料1（減薬候補）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
+ return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li><li><b>加算</b>：特定薬剤管理指導加算1・3イ、自家製剤加算（粉砕）、服用薬剤調整支援料1（減薬候補）</li><li><b>腎機能</b>：腎臓病薬物療法学会の一覧・GL2016 付表2 の行（患者のCCrに当たる欄が濃くなる）</li><li><b>小児用量</b>：小児用量タブにある薬は、体重・年齢を入れて計算できる（ない薬はこの欄が出ません）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
 }
 function show(p){
  sel=p;if(mode==="drug")setHash();if(!p){$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+welcome();return}
@@ -411,8 +415,30 @@ function show(p){
   if(D.KA.rules.length)ka+=`<details><summary>算定ルールの要点</summary>${D.KA.rules.map(x=>`<p><b>${esc(x[0])}</b>：${esc(x[1])}</p>`).join("")}</details>`;
   ka+=`<p class="src">加算対象薬リスト（自店舗採用薬）より。${esc(D.KA.converted)} 取り込み</p>`;
   s+=`<section class="sec" id="s4"><h3><span class="no">4</span>${tic("kasan")}加算<small>加算1・3イ・自家製剤・減薬候補</small></h3>${ka}</section>`}
- $("#det").innerHTML=s;
+ s+=rnSec(p)+pedSec(p);
+ $("#det").innerHTML=s;const dp=$("#dped");if(dp)Shouni.bind(dp);
 }
+/* ⑤ 腎機能（腎機能タブと同じデータ。CCrの入力は腎機能タブと共通） */
+function rnSec(p){if(!D.RN)return "";const rs=p.rn||[],hd=`<h3><span class="no">5</span>${tic("jin")}腎機能<small>学会の一覧・GL2016 付表2</small></h3>`;
+ if(!rs.length){if(p.f!=="内服")return "";const g=p.gn?P.find(x=>x!==p&&x.rn&&nz(x.gn)===nz(p.gn)):null;
+  return `<section class="sec" id="s5">${hd}<p class="none">腎機能の2つの資料には、この薬の行がありません。②特殊条件と添付文書も確かめてください。${g?`同じ成分の <button type="button" class="lk" data-n="${esc(g.n)}">${esc(g.n)}</button> は載っていますが、剤形が違うことがあるため、ここには出していません。`:""}</p></section>`}
+ F.jin??=L.jin.f();const f=F.jin,S=D.RN.sources,hasP=rs.some(r=>r.src==="jsnp"),hasN=rs.some(r=>r.src==="jsn");
+ const card=r=>{const fl=[r.imp?`重要度 <b>${esc(r.imp)}</b>`:"",r.tou?`透析性 <b>${esc(r.tou)}</b>`:"",r.kin?`<span class="kin">禁忌 ${esc(r.kin)}</span>`:"",r.jin?`腎障害 <b>${esc(r.jin)}</b>`:""].filter(Boolean).join("　");
+  return `<article class="rnc"><div class="rnm"><span class="rsrc ${r.src}">${r.src==="jsnp"?`学会の一覧 p.${r.pg}`:`GL2016 付表2 No.${r.no}（p.${r.pg}）`}</span>${r.sec?`<span>${esc(r.sec)}</span>`:""}</div>`+
+  `<div class="rnm">原本：<b style="color:var(--ink)">${esc(r.gn)}</b>（${esc(r.br.replace(/\n/g," "))}）</div>${fl?`<div class="rnm rnf">${fl}</div>`:""}`+
+  `<div class="rax">${RAX}</div>${r.bands.map(b=>{const g=rng(b.b);return `<div class="rb${rOn(g,f)?" on":""}" data-a="${g.a??""}" data-l="${g.l??""}" data-h="${g.h?1:""}"><div class="rbt"><i style="${rPos(g)}"></i></div><p class="rbl">${esc(b.b)}</p><p class="rbx">${esc(b.t)}${b.s?'<span class="sh">原本でほかの薬の行と共通の欄</span>':""}</p></div>`}).join("")}`+
+  (r.notes&&r.notes.length?`<details><summary>注記</summary>${r.notes.map(n=>`<p>${esc(n)}</p>`).join("")}</details>`:"")+`</article>`};
+ return `<section class="sec" id="s5">${hd}<div class="rcc"><span>患者のCCr</span><input id="dccr" type="range" min="0" max="90" step="1" value="${f.c??60}" aria-label="患者のCCr（mL/min）"><b id="dccv">${f.c==null?"未入力":f.c}</b><button type="button" id="dchd" aria-pressed="${f.hd}">透析中</button><button type="button" id="dcx">解除</button></div>`+
+  `<div class="rnl">${rs.map(card).join("")}</div>`+
+  `<p class="src">CCrに当たる棒が濃くなります（境目ちょうどの値は両側が濃くなるので、欄の記載と原本で確かめてください）。${hasP?"(添)＝添付文書、(EO)＝学会の委員会の提案。":""}${hasN?"GL2016 は古い資料なので、添付文書の最新の記載とあわせて確かめてください。":""}小児には使えません。<br>出典：${hasP?`${esc(S.jsnp?.name)}（${esc(S.jsnp?.ed)}）<a href="${esc(S.jsnp?.url)}" target="_blank" rel="noopener">PDF</a>`:""}${hasP&&hasN?"、":""}${hasN?`${esc(S.jsn?.name)}（日本腎臓学会ほか、${esc(S.jsn?.ed)}）<a href="${esc(S.jsn?.url)}" target="_blank" rel="noopener">PDF</a>`:""}。原本の記載をそのまま載せています。</p></section>`}
+function dApply(){const f=F.jin,v=$("#dccv");if(!v)return;v.textContent=f.c==null?"未入力":f.c;$("#dchd").setAttribute("aria-pressed",f.hd);
+ document.querySelectorAll("#det .rb").forEach(e=>{const g={a:e.dataset.a===""?null:+e.dataset.a,l:+e.dataset.l,h:!!e.dataset.h};e.classList.toggle("on",rOn(g,f))})}
+/* ⑥ 小児用量（小児用量タブと同じ計算。体重・年齢などの入力はタブと共通で、保存も送信もしない） */
+function pedSec(p){if(!D.PEDS||!window.Shouni)return "";let b;
+ if(D.pedY.has(p.yj))b=`<div id="dped">${Shouni.view({yj:p.yj})}</div>`;
+ else{const gs=p.gn?P.filter(x=>x!==p&&D.pedY.has(x.yj)&&nz(x.gn)===nz(p.gn)):[];if(!gs.length)return "";
+  b=`<p class="none">小児用量の計算は、同じ成分の ${gs.slice(0,3).map(g=>`<button type="button" class="lk" data-n="${esc(g.n)}">${esc(g.n)}</button>`).join("・")} にあります。</p>`}
+ return `<section class="sec" id="s6"><h3><span class="no">6</span>${tic("shouni")}小児用量<small>添付文書に基づく計算</small></h3>${b}</section>`}
 function drug(){search();ci=sel?cands.indexOf(sel):-1;
  if(q&&cands.length&&ci<0){ci=0;show(cands[0])}
  else if(q&&!cands.length){sel=null;$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<div class="welcome"><h2>「${esc(qraw)}」に当たる薬はありません</h2><p>名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p></div>`}
@@ -420,7 +446,9 @@ function drug(){search();ci=sel?cands.indexOf(sel):-1;
  drawCand()}
 function pick(i){const p=P[i];if(!p)return;ci=-2;show(p);ci=cands.indexOf(p);drawCand();if(innerWidth<=860)$("#det").scrollIntoView({block:"start"});else window.scrollTo({top:0})}
 $("#cand").addEventListener("click",e=>{const b=e.target.closest(".ci");if(b)pick(+b.dataset.i)});
-$("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();return}const j=e.target.closest("[data-jump]");if(j){const t=document.getElementById(j.dataset.jump);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-$("#top").offsetHeight-8,behavior:"smooth"});return}
+$("#det").addEventListener("input",e=>{if(e.target.id==="dccr"){F.jin.c=Math.round(+e.target.value);F.jin.hd=false;dApply()}});
+$("#det").addEventListener("click",e=>{if(e.target.closest("#bk")){goBack();return}
+ if(e.target.id==="dchd"){F.jin.hd=!F.jin.hd;dApply();return}if(e.target.id==="dcx"){F.jin.c=null;F.jin.hd=false;dApply();return}const j=e.target.closest("[data-jump]");if(j){const t=document.getElementById(j.dataset.jump);window.scrollTo({top:t.getBoundingClientRect().top+scrollY-$("#top").offsetHeight-8,behavior:"smooth"});return}
  const r=e.target.closest("[data-n]");if(r){const p=P.find(x=>x.n===r.dataset.n);if(p)pick(p.i)}});
 
 /* ---------- 資料の一覧 ---------- */
