@@ -230,6 +230,21 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .rcc input[type=range]{flex:1 1 160px;min-width:140px}.rcc b{min-width:4.5em;font-size:16px}
 .rcc button{font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);cursor:pointer}
 .rcc button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.rcal{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin:0 0 10px;font-size:14px}
+.rcalh{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;margin:0 0 8px}.rcalh b{font-size:15px}.rcalh span{font-size:12.5px;color:var(--mut)}
+.rcalf{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:flex-end}
+.rcalf label{display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--mut)}
+.rcalf label span{display:flex;align-items:center;gap:4px;color:var(--ink);font-size:13px;white-space:nowrap}
+.rcalf input{width:5.2em;min-height:34px;font:inherit;font-size:16px;padding:2px 8px;border:1.5px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink)}
+.rcalf input.bad{border-color:var(--red)}
+.rsex{display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:var(--mut)}.rsex div{display:flex;gap:4px}
+.rcal button{font:inherit;font-size:13px;min-height:34px;padding:2px 12px;border:1px solid var(--line);border-radius:17px;background:var(--bg);color:var(--ink);cursor:pointer}
+.rcal button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.rcres{margin:10px 0 0}.rcres p{margin:4px 0;font-size:13px;color:var(--mut)}.rcres p.er{color:var(--red);font-weight:700}
+.rcr{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:4px 0;border-top:1px solid var(--line)}
+.rcr span{min-width:18em}.rcr b{font-size:19px;min-width:3.5em;text-align:right}.rcr small{color:var(--mut)}
+.rcr.on b{color:light-dark(#1f5e44,#9fdcc0)}
+.rcd{margin-top:8px;font-size:13px}.rcd ul{margin:4px 0;padding-left:1.3em;line-height:1.7}.rcd p{margin:4px 0}
 .rnc details{margin-top:6px;font-size:13.5px}.rnc details p{margin:4px 0;white-space:pre-line}
 .rnk{background:var(--pane);border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin:0 0 10px;font-size:13px;color:var(--mut);line-height:1.7}
 .cnt{font-size:14px;margin:0 0 8px}.cnt b{font-size:19px}
@@ -442,8 +457,55 @@ function rng(b){const h=/HD\/PD/.test(b),t=b.replace(/・?HD\/PD/,"");if(!t)retu
  return{h,a:Math.max(...ps.map(p=>p[0])),l:Math.min(...ps.map(p=>p[1]))}}
 function rPos(g){const L=g.a==null?RHD:RX(g.a),R=g.h?100:RX(g.l);return `left:${L}%;width:${Math.max(R-L,1.5)}%`}
 function rOn(g,f){return f.hd?!!g.h:f.c!=null&&g.a!=null&&f.c<=g.a&&f.c>=g.l}
-function rApply(){const f=F.jin;$("#rccv").textContent=f.c==null?"未入力":f.c;$("#rchd").setAttribute("aria-pressed",f.hd);
+function rApply(){const f=F.jin;$("#rccv").textContent=f.c==null?"未入力":f.over?"90以上":f.c;$("#rchd").setAttribute("aria-pressed",f.hd);const sl=$("#rccl");if(sl)sl.textContent=RC.on&&f.lab?f.lab:"患者のCCr";
  document.querySelectorAll("#list .rb").forEach(e=>{const g={a:e.dataset.a===""?null:+e.dataset.a,l:+e.dataset.l,h:!!e.dataset.h};e.classList.toggle("on",rOn(g,f))})}
+// 腎機能の計算（入れた値はページを閉じると消える。保存しない）
+const RC={v:{},sex:"",use:"",on:false};
+const RCF=[["age","年齢","歳",18,120],["wt","体重","kg",20,300],["cr","血清Cr","mg/dL",0.1,20],["eg","eGFR（紙にあれば）","mL/min/1.73m²",1,200],["ht","身長（任意）","cm",100,250]];
+function rNum(s){s=String(s??"").normalize("NFKC").replace(/[,\s]/g,"").trim();if(!s)return null;const k=Number(s);return Number.isFinite(k)?k:NaN}
+function rCalc(v,sex){const n={},bad=new Set(),err=[];
+ for(const[k,l,u,lo,hi]of RCF){const x=rNum(v[k]);if(x==null)continue;if(Number.isNaN(x)||x<lo||x>hi){bad.add(k);err.push(k==="age"&&x<18?"18歳未満には使えません（式が成人用です）。":`${l.replace(/（.*）/,"")}は ${lo}〜${hi} ${u} の範囲で入れてください。`);continue}n[k]=x}
+ const fem=sex==="f",sx=sex==="m"||sex==="f",has=k=>n[k]!=null,res=[],hint=[];
+ const bsa=has("wt")&&has("ht")?0.007184*n.wt**0.425*n.ht**0.725:null;
+ if(has("cr")&&has("age")&&has("wt")&&sx)res.push({k:"ccr",l:"CCr（Cockcroft-Gault式）",v:(140-n.age)*n.wt/(72*n.cr)*(fem?0.85:1),u:"mL/min",lab:"患者のCCr"});
+ let eg=null,eo="";if(has("eg")){eg=n.eg;eo="紙の値"}else if(has("cr")&&has("age")&&sx){eg=194*n.cr**-1.094*n.age**-0.287*(fem?0.739:1);eo="Crから計算"}
+ if(eg!=null){if(bsa)res.push({k:"ieg",l:`個別eGFR（${eo}・体表面積で補正）`,v:eg*bsa/1.73,u:"mL/min",lab:"患者の個別eGFR"});res.push({k:"seg",l:`eGFR（${eo}・標準化）`,v:eg,u:"mL/min/1.73m²",lab:"患者のeGFR"})}
+ if(!res.some(r=>r.k==="ccr")){const m=[["age","年齢"],["sex","性別"],["wt","体重"],["cr","血清Cr"]].filter(([k])=>k==="sex"?!sx:!has(k)&&!bad.has(k)).map(x=>x[1]);if(m.length)hint.push(`CCrを出すには、${m.join("・")}を入れてください。`)}
+ if(eg!=null&&!bsa)hint.push("体重と身長を入れると、体格で補正した個別eGFR（mL/min）も出ます。");
+ return{n,bad,err,res,hint,bsa}}
+const r1=x=>Math.round(x*10)/10;
+function rcUse(o){return o.res.find(r=>r.k===RC.use)||o.res[0]||null}
+function rcSet(){const f=F.jin;if(!f)return;const o=rCalc(RC.v,RC.sex),u=rcUse(o);
+ if(RC.on&&u){const v=r1(u.v);f.c=Math.min(v,90);f.over=v>90;f.hd=false;f.lab=u.lab;const r=$("#rccr");if(r)r.value=Math.round(f.c)}
+ else if(RC.on&&!u){f.c=null;f.over=false;f.lab=""}
+ return o}
+function rcResHtml(o){const u=rcUse(o);let h="";
+ h+=o.err.map(e=>`<p class="er">${esc(e)}</p>`).join("");
+ h+=o.res.map(r=>{const on=RC.on&&u&&u.k===r.k;return `<div class="rcr${on?" on":""}"><span>${esc(r.l)}</span><b>${r1(r.v).toFixed(1)}</b><small>${esc(r.u)}</small><button type="button" data-ru="${r.k}" aria-pressed="${on}">${on?"この値で棒を表示中":"この値で棒を表示"}</button></div>`}).join("");
+ h+=o.hint.map(t=>`<p>${esc(t)}</p>`).join("");
+ if(o.res.length)h+=`<p>推算値です。筋肉量が少ない人（高齢・低体重・寝たきりなど）では実際より高く出やすいので、原本の欄の記載とあわせて判断してください。</p>`;
+ if(RC.on&&u&&r1(u.v)>90)h+=`<p>90を超えるので、棒は目盛りのいちばん右（90）で表示しています。</p>`;
+ if(RC.on&&u&&u.k==="seg"&&o.bsa==null)h+=`<p>標準化eGFR（体表面積1.73m²あたり）で表示しています。体格が標準から大きく外れる人は、身長を入れて個別eGFRで見てください。</p>`;
+ return h}
+function rcPanel(){const o=rCalc(RC.v,RC.sex);
+ return `<div class="rcal" id="rcal"><div class="rcalh"><b>腎機能を計算</b><span>病院や検査値の紙の値を入れると、下の棒がその値の欄で濃くなります。入れた値はどこにも保存せず、ページを閉じると消えます。</span></div>`+
+ `<div class="rcalf">`+RCF.slice(0,1).map(rcIn(o)).join("")+
+ `<div class="rsex"><span>性別</span><div role="group" aria-label="性別"><button type="button" data-rs="m" aria-pressed="${RC.sex==="m"}">男性</button><button type="button" data-rs="f" aria-pressed="${RC.sex==="f"}">女性</button></div></div>`+
+ RCF.slice(1).map(rcIn(o)).join("")+`<button type="button" id="rcclr">入力を消す</button></div>`+
+ `<div class="rcres" id="rcres" aria-live="polite">${rcResHtml(o)}</div>`+
+ `<details class="rcd"><summary>計算式と注意</summary><ul>`+
+ `<li>CCr（Cockcroft-Gault式）＝（140－年齢）×体重(kg)÷（72×血清Cr）。女性は×0.85。単位は mL/min。</li>`+
+ `<li>eGFR（日本腎臓学会の推算式）＝194×Cr<sup>－1.094</sup>×年齢<sup>－0.287</sup>。女性は×0.739。単位は mL/min/1.73m²（体表面積1.73m²あたり）。eGFRの欄に紙の値を入れたときは、そちらを使います。</li>`+
+ `<li>個別eGFR＝eGFR×体表面積÷1.73（mL/min）。体表面積はDuBois式（0.007184×体重<sup>0.425</sup>×身長<sup>0.725</sup>）。</li></ul>`+
+ `<p><b>注意</b></p><ul>`+
+ `<li>血清Crは筋肉量の影響を受けます。高齢・低体重・長期臥床・四肢の欠損など筋肉量が少ない人では、CCrもeGFRも実際より高く（腎機能が良く）出やすくなります。</li>`+
+ `<li>肥満の人で実際の体重を使うと、CCrは高く出やすくなります。</li>`+
+ `<li>Cockcroft-Gault式はJaffe法のCrで作られた式です。日本で多い酵素法のCrで計算すると、CCrは高めに出ることがあります。</li>`+
+ `<li>標準化eGFRは体格をそろえた値です。固定用量（mg/回など）の薬で、体格が標準から大きく外れる人は、個別eGFR（mL/min）で見てください。</li>`+
+ `<li>腎機能が急に変わっているとき（急性腎障害など）や透析中は、推算式は当てはまりません。18歳未満には使えません。</li>`+
+ `</ul></details></div>`}
+function rcIn(o){return([k,l,u])=>`<label>${esc(l)}<span><input data-rc="${k}" inputmode="decimal" autocomplete="off" aria-label="${esc(l)}（${esc(u)}）"${o.bad.has(k)?' class="bad" aria-invalid="true"':""} value="${esc(RC.v[k]??"")}">${esc(u)}</span></label>`}
+function rcRefresh(){const o=rcSet();const x=$("#rcres");if(x)x.innerHTML=rcResHtml(o);document.querySelectorAll("#rcal [data-rc]").forEach(e=>{const b=o.bad.has(e.dataset.rc);e.classList.toggle("bad",b);b?e.setAttribute("aria-invalid","true"):e.removeAttribute("aria-invalid")});document.querySelectorAll("#rcal [data-rs]").forEach(b=>b.setAttribute("aria-pressed",RC.sex===b.dataset.rs));if($("#rccr"))rApply()}
 const L={
 naifuku:{rows:()=>P.filter(p=>p.y&&p.f==="内服"&&hit(p.n,p.gn,p.y.u)),f:()=>({k:"all",kd:""}),
  view(rs){const f=F.naifuku;rs=rs.filter(p=>(f.k==="all"||gyo(p.n)===f.k)&&(!f.kd||p.y.k.includes(f.kd))).sort((a,b)=>kn(a.n).localeCompare(kn(b.n),"ja"));
@@ -460,7 +522,7 @@ jin:{rows:()=>(D.RN?D.RN.items:[]).map((r,i)=>[r,i]).filter(([r])=>hit(r.gn,r.br
   return head("腎機能低下時の投与量（採用薬）","下の2つの資料のうち、採用薬に当たる薬の行を原本のまま載せています。薬の名前を押すと、その薬の1枚を開きます。","2026年12月16日作成")+
   chips("s",[["all","すべて"],["jsnp","学会の一覧（第39版）"],["jsn","GL2016 付表2"]],f.s)+chips("k",[["all","すべて"],...GYO.map(g=>[g,g==="他"?"英字・その他":g])],f.k)+
   `<div class="rnk">患者のCCrを動かすと、その値に当たる棒が濃くなります（「透析中」はHD/PDの欄）。境目ちょうどの値は両側の棒が濃くなるので、どちらに当たるかは欄の中の記載と原本で確かめてください。<br><span class="rsrc jsnp">学会の一覧</span> ${esc(S.jsnp?.name)} ${esc(S.jsnp?.ed)}。棒は原本の目盛り（${esc(S.jsnp?.unit)}）の上の位置で、欄の名前は高い方から「正常〜60」「60〜30」のように書いています。(添)＝添付文書、(EO)＝学会の委員会の提案。小児には使えません。<br><span class="rsrc jsn">GL2016 付表2</span> ${esc(S.jsn?.name)}（${esc(S.jsn?.ed)}）。欄の名前は原本の見出し（${esc(S.jsn?.unit)}）で、「常用量」の欄は目盛りの60より上に置いています。重要度は ◎最重要・○重要・△要注意。古い資料なので、添付文書の最新の記載とあわせて確かめてください。</div>`+
-  `<div class="rcc" id="rcc"><span>患者のCCr</span><input id="rccr" type="range" min="0" max="90" step="1" value="${f.c??60}" aria-label="患者のCCr（mL/min）"><b id="rccv">${f.c==null?"未入力":f.c}</b><button type="button" id="rchd" aria-pressed="${f.hd}">透析中</button><button type="button" id="rcx">解除</button></div>`+`<p class="cnt"><b>${rs.length}</b> 件${rs.length>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="rnl">`+sl.map(([r,i])=>{const g=gyo(P[r.pi[0]].n),gs=g!==lg;lg=g;
+  rcPanel()+`<div class="rcc" id="rcc"><span id="rccl">${RC.on&&f.lab?esc(f.lab):"患者のCCr"}</span><input id="rccr" type="range" min="0" max="90" step="1" value="${f.c??60}" aria-label="患者のCCr（mL/min）"><b id="rccv">${f.c==null?"未入力":f.over?"90以上":f.c}</b><button type="button" id="rchd" aria-pressed="${f.hd}">透析中</button><button type="button" id="rcx">解除</button></div>`+`<p class="cnt"><b>${rs.length}</b> 件${rs.length>lim?`（先頭 ${lim} 件を表示）`:""}</p><div class="rnl">`+sl.map(([r,i])=>{const g=gyo(P[r.pi[0]].n),gs=g!==lg;lg=g;
    const fl=[r.imp?`重要度 <b>${esc(r.imp)}</b>`:"",r.tou?`透析性 <b>${esc(r.tou)}</b>`:"",r.kin?`<span class="kin">禁忌 ${esc(r.kin)}</span>`:"",r.jin?`腎障害 <b>${esc(r.jin)}</b>`:""].filter(Boolean).join("　");
    return `<article class="rnc${gs?" gs":""}"><div class="rnh">${r.pi.map(k=>`<button type="button" data-rn="${k}">${esc(P[k].n)}</button>`).join("")}</div>`+
    `<div class="rnm"><span class="rsrc ${r.src}">${r.src==="jsnp"?`学会の一覧 p.${r.pg}`:`GL2016 付表2 No.${r.no}（p.${r.pg}）`}</span>${r.sec?`<span>${esc(r.sec)}</span>`:""}</div>`+
@@ -528,8 +590,15 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
   const drawS=()=>{cur=rxSug(x.value);sg.innerHTML=cur.map((p,k)=>`<button type="button" data-add="${p.i}"${k===0?' class="on"':""}>${esc(p.n)}${p.kc?"":'<small>表にない</small>'}</button>`).join("")};
   x.addEventListener("input",drawS);x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(cur[0])rxAdd(cur[0].i);else if(x.value.trim()){F.kinki.rxx.push(x.value.trim());x.value="";drawS();$("#rxl").innerHTML=rxList()}}else if(e.key==="Escape"){x.value="";drawS()}});
   if(F.kinki._focus){x.focus();F.kinki._focus=0}}
- if(tab==="jin"&&$("#rccr")){const f=F.jin,r=$("#rccr");const st=()=>document.documentElement.style.setProperty("--rtop",($("#top")?.offsetHeight||0)+"px");st();if(!window._rtop){window._rtop=1;addEventListener("resize",st)}r.addEventListener("input",()=>{f.c=Math.round(+r.value);f.hd=false;rApply()});
-  $("#rchd").addEventListener("click",()=>{f.hd=!f.hd;rApply()});$("#rcx").addEventListener("click",()=>{f.c=null;f.hd=false;rApply()})}
+ if(tab==="jin"&&$("#rccr")){const f=F.jin,r=$("#rccr");const st=()=>document.documentElement.style.setProperty("--rtop",($("#top")?.offsetHeight||0)+"px");st();if(!window._rtop){window._rtop=1;addEventListener("resize",st)}r.addEventListener("input",()=>{f.c=Math.round(+r.value);f.hd=false;f.over=false;RC.on=false;rcRefresh()});
+  $("#rchd").addEventListener("click",()=>{f.hd=!f.hd;rApply()});$("#rcx").addEventListener("click",()=>{f.c=null;f.hd=false;f.over=false;RC.on=false;rcRefresh()});
+  const cal=$("#rcal");cal.addEventListener("input",e=>{const k=e.target.dataset?.rc;if(!k)return;RC.v[k]=e.target.value;RC.on=true;rcRefresh()});
+  cal.addEventListener("change",e=>{const k=e.target.dataset?.rc;if(!k)return;const v=e.target.value.normalize("NFKC").replace(/\s/g,"");if(v!==e.target.value){e.target.value=v;RC.v[k]=v}});
+  cal.addEventListener("click",e=>{const s=e.target.closest("[data-rs]"),u=e.target.closest("[data-ru]");
+   if(s){RC.sex=RC.sex===s.dataset.rs?"":s.dataset.rs;RC.on=true;rcRefresh()}
+   else if(u){RC.use=u.dataset.ru;RC.on=true;rcRefresh()}
+   else if(e.target.id==="rcclr"){RC.v={};RC.sex="";RC.use="";if(RC.on){f.c=null;f.over=false}RC.on=false;cal.querySelectorAll("[data-rc]").forEach(i=>i.value="");rcRefresh()}});
+  if(RC.on)rcRefresh()}
  if(tab==="shouni"){const x=$("#list");if(window.Shouni&&D.PEDS)Shouni.bind(x);x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
