@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>鑑査用 処方チェック</title>
@@ -69,6 +70,13 @@ input#q{width:100%;min-height:44px;border:1px solid var(--c-field);border-radius
 .cb.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
 select#renal{min-height:36px;border:1px solid var(--c-field);border-radius:8px;padding:0 10px;background:#fff;font-size:13px}
 select#renal.on{border-color:var(--teal);background:var(--teal-l);color:var(--teal-ink);font-weight:500}
+
+/* 疾患の候補 */
+.guess{display:flex;flex-direction:column;gap:10px;padding:16px 18px}
+.guess h2{margin:0;font-size:16px}
+.gitem{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 12px;border:1px solid var(--hit-line);background:var(--hit-bg);color:var(--hit-ink);border-radius:10px}
+.gitem p{margin:0;flex:1 1 320px}
+.b2.pri{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:700}
 .vsep{width:1px;height:24px;background:var(--c-line);margin:0 4px}
 .lab{font-size:12px;color:var(--c-mut);min-width:40px}
 /* まとめ */
@@ -185,6 +193,7 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <h2>カードの見方</h2>
 <div><span class="pill p-ng lg">警告・禁忌</span><span>添付文書の警告と禁忌。あるときだけ赤い帯で出します（過敏症の禁忌は「その他の注意」へ）。</span></div>
 <div><span class="pill p-hit lg">当てはまる</span><span>「患者さんの状態」で選んだことに関係する記載。禁忌に当たるとカードが赤くなります。</span></div>
+<div><span class="pill p-hit lg">疾患の候補</span><span>貼った薬から予想した疾患。自動ではチェックしないので、薬歴で確認して「チェックを入れる」を押してください。</span></div>
 <div><span class="pill p-warn lg">要確認</span><span>処方が添付文書の用量・回数・タイミングと合わない、またはその可能性がある。</span></div>
 <div><span class="pill p-ok lg">OK</span><span>添付文書の範囲に収まっている。</span></div>
 <div><span class="pill p-none lg">照合なし</span><span>添付文書の用量を読み切れなかった薬や、回数などの決まりがない外用薬。理由と添付文書の文を出すので目で確かめてください。</span></div>

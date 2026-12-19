@@ -1,6 +1,8 @@
+
 /* 鑑査用 処方チェック
    - 貼った処方を薬ごとのカードにして、電子添文の用法・用量と照らし合わせる
    - 患者さんの状態（腎機能・肝障害・妊娠・授乳・8疾患）に当たる記載をカードの上に出す
+   - 貼った薬から疾患の候補を出し、確認してチェックを入れてもらう（自動では入れない）
    データは data.json（webapps/build_apps.py が作る）。照合は添付文書の文を機械で読んだもので、読み切れない薬は「照合なし」として文をそのまま出す。 */
 (function(){
 "use strict";
@@ -10,7 +12,7 @@ const N=s=>String(s??"").normalize("NFKC");
 $("#head").innerHTML=header("syohou");
 
 let D,P,TOK,byKey,byBase,nCheck=0;
-const S={mode:"rx",text:"",q:"",sel:null,cond:{renal:"",hep:false,preg:false,nurse:false,dz:new Set()},ind:{},open:{}};
+const S={mode:"rx",text:"",q:"",sel:null,cond:{renal:"",hep:false,preg:false,nurse:false,dz:new Set()},dzNo:new Set(),ind:{},open:{}};
 
 const EX={
  a:["- アメナリーフ錠２００ｍｇ","- open_in_new","- 1日2錠　1日1回　夕食後　7日分","- open_in_browser","- カロナール錠２００","- open_in_new","- 1日2錠　1日2回　朝夕食後　7日分","- open_in_browser"].join("\n"),
@@ -34,7 +36,7 @@ EX.b=EX.a+"\n"+["- メトホルミン塩酸塩錠２５０ｍｇＭＴ「ＴＥ�
 function foot(){
  const nIn=P.filter(p=>p.f==="内服").length;
  $("#foot").innerHTML=`データ：${esc(D.built)} 作成（${esc(D.commit)}）。収録 ${P.length} 品目、うち内服 ${nIn} 品目。内服のうち ${nCheck} 品目は、電子添文の用法・用量を機械で読み取って処方と照らし合わせます。外用は回数・1回の滴数や枚数・部位を添付文書の用法と比べ、上限とタイミングは並べて出します。読み取れない薬は「照合なし」として文をそのまま出します。<br>`+
- `腎機能・肝障害・妊娠・授乳の判定は、添付文書の禁忌と 9.2〜9.6、用法関連注意の表、特殊条件から拾っています。eGFR と CLcr は同じ目安として扱います。最終的な判断は添付文書と薬歴で行ってください。`;
+ `腎機能・肝障害・妊娠・授乳の判定は、添付文書の禁忌と 9.2〜9.6、用法関連注意の表、特殊条件から拾っています。eGFR と CLcr は同じ目安として扱います。最終的な判断は添付文書と薬歴で行ってください。疾患の候補は貼った薬の成分名・商品名から予想したもので、自動ではチェックしません。候補に出ない疾患もあります。`;
 }
 
 /* ================= 処方の読み取り ================= */
@@ -481,6 +483,63 @@ function condHits(p,chk){
 }
 
 /* ================= カード ================= */
+/* ================= 疾患の候補提示 =================
+   貼った薬の中に、その疾患の治療薬らしい薬があったら候補だけ出す。
+   自動ではチェックしない（PPI＝消化性潰瘍、SGLT2阻害薬＝心不全のように
+   別の病気でも使う薬は拾わない。QT延長・消化性潰瘍は候補を出さない）。
+   ほかの薬にその疾患の禁忌・慎重投与があるときだけ出す。 */
+const DZ_GUESS=[
+ {dz:"緑内障",form:/点眼/,note:"点眼薬では閉塞隅角かどうか分かりません。薬歴で確認してください。",
+  g:["ラタノプロスト","トラボプロスト","タフルプロスト","ビマトプロスト","チモロール","カルテオロール","ベタキソロール","レボブノロール","ニプラジロール","ブリンゾラミド","ドルゾラミド","ブリモニジン","リパスジル","オミデネパグ","イソプロピルウノプロストン","ブナゾシン","ピロカルピン"],
+  n:["キサラタン","トラバタンズ","タプロス","ルミガン","チモプトール","ミケラン","ベトプティック","エイゾプト","トルソプト","アイファガン","グラナテック","エイベリス","レスキュラ","デタントール","サンピロ"]},
+ {dz:"前立腺肥大",
+  g:["タムスロシン","シロドシン","ナフトピジル","エビプロスタット","セルニルトン"],
+  n:["ハルナール","ユリーフ","フリバス"]},
+ {dz:"喘息・COPD",form:/吸入|ディスカス|タービュ|レスピマット|エリプタ|ブリーズヘラー|インヘラー|エアゾール|ジェヌエア|ツイストヘラー|ヘラー/,
+  g:["フルチカゾン","ブデソニド","ベクロメタゾン","モメタゾン","シクレソニド","サルメテロール","ホルモテロール","インダカテロール","オロダテロール","ビランテロール","チオトロピウム","グリコピロニウム","ウメクリジニウム","アクリジニウム","サルブタモール","テルブタリン","プロカテロール","フェノテロール","イプラトロピウム","オキシトロピウム"],
+  n:["アドエア","シムビコート","レルベア","テリルジー","スピリーバ","ウルティブロ","アノーロ","フルティフォーム","キュバール","オルベスコ","パルミコート","メプチン","ベネトリン","サルタノール","アトロベント","スピオルト","ビレーズトリ","エナジア","アテキュラ"]},
+ {dz:"喘息・COPD",
+  g:["プランルカスト","テオフィリン"],
+  n:["オノン","テオドール"]},
+ {dz:"パーキンソン病",
+  g:["レボドパ","セレギリン","ラサギリン","サフィナミド","エンタカポン","イストラデフィリン","アポモルヒネ","ドロキシドパ","プラミペキソール","ロピニロール","ロチゴチン","トリヘキシフェニジル"],
+  n:["メネシット","ネオドパストン","マドパー","ドパール","スタレボ","ミラペックス","レキップ","ニュープロ","エフピー","アジレクト","エクフィナ","コムタン","ノウリアスト","アーテン"]},
+ {dz:"てんかん",
+  g:["レベチラセタム","ラコサミド","ペランパネル","ブリーバラセタム","ルフィナミド","スチリペントール","ビガバトリン","エトスクシミド","フェニトイン","ホスフェニトイン","プリミドン","フェノバルビタール","クロバザム","スルチアム"],
+  n:["イーケプラ","ビムパット","フィコンパ","ブリビアクト","イノベロン","ディアコミット","サブリル","エピレオプチマル","アレビアチン","ヒダントール","マイスタン","オスポロット"]},
+ {dz:"心不全",
+  g:["ベルイシグアト","イバブラジン","ピモベンダン","ジゴキシン"],
+  n:["ベリキューボ","コララン","アカルディ","ジゴシン"]}
+];
+function dzMatch(r,p){
+ const nm=N(p.n);
+ if(r.form&&!r.form.test(nm))return false;
+ const hay=N((p.gn||"")+" "+nm);
+ return r.g.concat(r.n).some(k=>hay.includes(k));
+}
+function dzGuesses(cards){
+ if(S.mode!=="rx")return [];
+ const out=[],seen=new Set();
+ for(const r of DZ_GUESS){
+  const i=D.H.findIndex(h=>h[0]===r.dz);
+  if(i<0||seen.has(i)||S.cond.dz.has(i)||S.dzNo.has(i))continue;
+  const mk=cards.filter(c=>c.p&&dzMatch(r,c.p));
+  if(!mk.length)continue;
+  const aff=cards.filter(c=>c.p&&!mk.includes(c)&&c.p.kc&&c.p.kc[i]);
+  if(!aff.length)continue;
+  seen.add(i);
+  out.push({i,name:r.dz,note:r.note||"",mk:[...new Set(mk.map(c=>short(c.p.n)))],aff:[...new Set(aff.map(c=>short(c.p.n)))]});
+ }
+ return out;
+}
+function guessHTML(cards){
+ const gs=dzGuesses(cards);
+ if(!gs.length)return "";
+ return `<section class="pane guess" aria-label="疾患の候補"><div class="ttl"><h2>疾患の候補</h2><span>貼った薬から予想した候補です。自動ではチェックしません。薬歴で確認して、合っていれば入れてください。</span></div>`+
+ gs.map(x=>`<div class="gitem"><span class="ic" aria-hidden="true">${ICON[x.name]||""}</span><p>「${esc(x.mk.join("」「"))}」があるので <b>${esc(x.name)}</b> の可能性。チェックを入れると「${esc(x.aff.slice(0,3).join("」「"))}」${x.aff.length>3?`ほか${x.aff.length-3}剤`:""}の禁忌・慎重投与を確認します。${x.note?esc(x.note):""}</p><button type="button" class="b2 pri" data-dzadd="${x.i}">チェックを入れる</button><button type="button" class="b2" data-dzno="${x.i}">違う</button></div>`).join("")+
+ `</section>`;
+}
+
 const HYP=/過敏症/;
 const GHEAD=/^[＜<〈【].*[＞>〉】]$/;
 function alertsOf(p){
@@ -639,7 +698,7 @@ function drawCond(){
  const C=S.cond;
  const cb=(id,l,note,on)=>`<label class="cb${on?" on":""}"><input type="checkbox" data-c="${id}"${on?" checked":""}><span class="ic" aria-hidden="true">${ICON[l]||""}</span><b>${esc(l)}</b>${note?`<small>${esc(note)}</small>`:""}</label>`;
  const n=(C.renal?1:0)+(C.hep?1:0)+(C.preg?1:0)+(C.nurse?1:0)+C.dz.size;
- return `<section class="pane cond" aria-label="患者さんの状態"><div class="ttl"><div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2>患者さんの状態</h2><span>薬歴で分かっていることにチェック。当てはまる記載をカードの一番上に出します。</span></div>${n?`<button type="button" class="b3" id="cclr">選んだ ${n} 件を外す</button>`:""}</div>`+
+ return `<section class="pane cond" aria-label="患者さんの状態"><div class="ttl"><div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2>患者さんの状態</h2><span>薬歴で分かっていることにチェック。当てはまる記載をカードの一番上に出します。貼った薬から疾患の候補も出します（自動ではチェックしません）。</span></div>${n?`<button type="button" class="b3" id="cclr">選んだ ${n} 件を外す</button>`:""}</div>`+
  `<div class="row"><label for="renal" class="rl"><span class="ic" aria-hidden="true">${ICON["腎機能"]}</span>腎機能</label><select id="renal" class="${C.renal?"on":""}">${[["","指定なし"],["low","低下あり（eGFR不明）"],["45-60","eGFR 45〜60未満"],["30-45","eGFR 30〜45未満"],["lt30","eGFR 30未満・透析"]].map(([v,l])=>`<option value="${v}"${C.renal===v?" selected":""}>${l}</option>`).join("")}</select><span class="vsep" aria-hidden="true"></span>`+
  cb("hep","肝障害","重篤・重度",C.hep)+cb("preg","妊娠","可能性あり",C.preg)+cb("nurse","授乳","授乳中",C.nurse)+`</div>`+
  `<div class="row"><span class="lab">疾患</span>`+D.H.map((h,i)=>cb("dz"+i,h[0],h[1],C.dz.has(i))).join("")+`</div></section>`;
@@ -649,7 +708,7 @@ function render(){
  if(!D)return;
  const fk=focusKey();
  const cards=buildCards();
- let h=drawCond();
+ let h=drawCond()+guessHTML(cards);
  if(S.mode==="rx"){
   const {items,ign}=parseRx(S.text);
   $("#plog").textContent=items.length?`${items.length} 剤を読み取りました`+(ign?`（読み飛ばした行 ${ign}）`:"")+"。":"薬の名前の行と、用法の行（1日○錠　1日○回　毎食後　○日分）を読み取ります。";
@@ -679,12 +738,12 @@ function drawCands(){
 
 /* ================= 操作 ================= */
 let tmr=0;
-$("#rx").addEventListener("input",e=>{S.text=e.target.value;clearTimeout(tmr);tmr=setTimeout(render,180)});
+$("#rx").addEventListener("input",e=>{S.text=e.target.value;if(!S.text.trim())S.dzNo.clear();clearTimeout(tmr);tmr=setTimeout(render,180)});
 /* 貼り付け欄は中身に合わせて高さが伸びる（上限は画面の7割、超えたらスクロール） */
 const fitRx=()=>{const t=$("#rx");t.style.height="auto";t.style.height=t.scrollHeight+2+"px"};
 ["input","change"].forEach(e=>$("#rx").addEventListener(e,fitRx));
 document.querySelectorAll("[data-ex]").forEach(b=>b.addEventListener("click",()=>{S.text=EX[b.dataset.ex];$("#rx").value=S.text;fitRx();S.ind={};S.open={};if(b.dataset.ex==="b")S.cond.renal="30-45";render()}));
-$("#clr").addEventListener("click",()=>{S.text="";$("#rx").value="";fitRx();S.ind={};S.open={};render();$("#rx").focus()});
+$("#clr").addEventListener("click",()=>{S.text="";$("#rx").value="";fitRx();S.ind={};S.open={};S.dzNo.clear();render();$("#rx").focus()});
 const setMode=m=>{S.mode=m;$("#mRx").setAttribute("aria-pressed",m==="rx");$("#mLk").setAttribute("aria-pressed",m==="lk");$("#fRx").hidden=m!=="rx";$("#fLk").hidden=m!=="lk";render();(m==="rx"?$("#rx"):$("#q")).focus()};
 $("#mRx").addEventListener("click",()=>setMode("rx"));
 $("#mLk").addEventListener("click",()=>setMode("lk"));
@@ -698,7 +757,11 @@ $("#main").addEventListener("change",e=>{const t=e.target;
  render();
 });
 $("#main").addEventListener("click",e=>{
- if(e.target.closest("#cclr")){S.cond={renal:"",hep:false,preg:false,nurse:false,dz:new Set()};render();return}
+ if(e.target.closest("#cclr")){S.cond={renal:"",hep:false,preg:false,nurse:false,dz:new Set()};S.dzNo.clear();render();return}
+ const dzAdd=e.target.closest("[data-dzadd]");
+ if(dzAdd){S.cond.dz.add(+dzAdd.dataset.dzadd);render();const cb=$("#main").querySelector(`[data-c="dz${dzAdd.dataset.dzadd}"]`);if(cb)cb.focus({preventScroll:true});return}
+ const dzNo=e.target.closest("[data-dzno]");
+ if(dzNo){S.dzNo.add(+dzNo.dataset.dzno);render();return}
  const b=e.target.closest("[data-a]");if(!b)return;
  const k=b.dataset.k,a=b.dataset.a,O=S.open[k]=S.open[k]||{};
  if(a==="ind"){S.ind[k]=+b.dataset.j}
