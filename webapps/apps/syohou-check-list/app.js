@@ -671,7 +671,7 @@ function cardHTML(c){
   let n=0;const shown=[];
   for(const x of c.alerts){if(!x.gl){if(!all&&n>=lim)break;n++}shown.push(x)}
   while(shown.length&&shown[shown.length-1].gl)shown.pop();
-  h+=`<div class="band alerts">`+shown.map(x=>x.gl?`<span class="gl">${esc(x.gl)}</span>`:`<div class="it"><span class="pill p-ng">${x.kind}</span><span${x.d>1?` style="padding-left:${(x.d-1)}em"`:""}>${esc(x.text)}</span></div>`).join("")+(real.length>lim+1?`<button type="button" class="lnk" data-a="al" data-k="${c.key}">${all?"たたむ":`ほか ${real.length-lim} 件をすべて表示`}</button>`:"")+`</div>`;
+  h+=`<div class="band alerts">`+shown.map(x=>x.gl?`<span class="gl">${esc(x.gl)}</span>`:`<div class="it"><span class="pill p-ng">${x.kind}</span><span>${esc(x.text)}</span></div>`).join("")+(real.length>lim+1?`<button type="button" class="lnk" data-a="al" data-k="${c.key}">${all?"たたむ":`ほか ${real.length-lim} 件をすべて表示`}</button>`:"")+`</div>`;
  }
  /* 照合 */
  const inds=p.inds||[];
