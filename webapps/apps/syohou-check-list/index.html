@@ -88,9 +88,10 @@ select#renal.on{border-color:var(--teal);background:var(--teal-l);color:var(--te
 .chips em{font-style:normal;font-size:11px;font-weight:700;color:var(--ng)}
 .empty{background:#fff;border:1px dashed var(--c-field);border-radius:14px;padding:32px;text-align:center;color:var(--c-mut)}
 /* カード */
-.card{background:#fff;border:1px solid var(--c-line);border-radius:14px;overflow:hidden;scroll-margin-top:12px}
+.hic{width:20px;height:20px;flex:none;vertical-align:-4px;margin-right:7px}
+.card{background:#EDF3F7;border:2px solid #B9CFDE;border-radius:14px;overflow:hidden;scroll-margin-top:12px;box-shadow:0 1px 4px rgba(30,70,100,.10)}
 .card.ng{border-color:#E7A39B;box-shadow:0 0 0 1px #E7A39B}
-.ch{padding:14px 18px;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px}
+.ch{background:#DCE9F2;border-bottom:1px solid #B9CFDE;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:10px}
 .ch h3{margin:0;font-size:18px;font-weight:700;line-height:1.4}
 .ch h3 .mk{color:var(--c-mut);font-weight:500}
 .meta{margin:2px 0 0;font-size:12px;color:var(--c-mut)}
@@ -191,7 +192,7 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 </div>
 </section>
 <section class="pane legend" aria-label="カードの見方">
-<h2>カードの見方</h2>
+<h2><svg class="hic" viewBox="0 0 24 24" fill="none" stroke="#2E7FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>カードの見方</h2>
 <div><span class="pill p-ng lg">警告・禁忌</span><span>添付文書の警告と禁忌。あるときだけ赤い帯で出します（過敏症の禁忌は「その他の注意」へ）。</span></div>
 <div><span class="pill p-hit lg">当てはまる</span><span>「患者さんの状態」で選んだことに関係する記載。禁忌に当たるとカードが赤くなります。</span></div>
 <div><span class="pill p-hit lg">疾患の候補</span><span>貼った薬から予想した疾患。自動ではチェックしないので、薬歴で確認して「チェックを入れる」を押してください。</span></div>
