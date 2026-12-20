@@ -1,3 +1,4 @@
+
 """電子添文XML（特殊条件/input/pmda_xml/）から、処方チェックに使う項目を読み出す。
 
 - 警告・禁忌・効能・用法及び用量・用法及び用量に関連する注意・9.1〜9.3・9.5・9.6・組成（1単位あたりの含量）を、行のリストにする。
@@ -306,10 +307,10 @@ SEC = [('w', 'Warnings'), ('ci', 'ContraIndications'), ('ind', 'IndicationsOrEff
        ('p14', 'PrecautionsForApplication')]
 
 
-def combos(r):
-    """併用禁忌（10.1）の表：[{n: 薬剤名等, s: 臨床症状・措置方法, m: 機序・危険因子}]"""
+def combos(r, tag='ContraIndicatedCombinations'):
+    """併用禁忌（10.1）・併用注意（10.2）の表：[{n: 薬剤名等, s: 臨床症状・措置方法, m: 機序・危険因子}]"""
     out = []
-    sec = r.find(f'.//{NS}ContraIndicatedCombinations')
+    sec = r.find(f'.//{NS}{tag}')
     if sec is None: return out
     def tx(e):
         if e is None: return ''
@@ -336,6 +337,8 @@ def read_all():
         common = {k: v for k, v in sec.items() if k not in ('dose', 'ind') and v}
         cc = combos(r)
         if cc: common['cc'] = cc
+        ca = combos(r, 'PrecautionsForCombinations')
+        if ca: common['ca'] = ca
         rel = os.path.relpath(f, ROOT)
         for b in r.iter(NS + 'DetailBrandName'):
             yj = b.findtext(f'{NS}BrandCode/{NS}YJCode')

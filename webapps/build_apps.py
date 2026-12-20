@@ -1,3 +1,4 @@
+
 """2つのWebアプリ（処方チェック・資料まとめ）を1回のビルドで作る。データは同じ元から出すので、2つの中身はずれない。
 
 使い方（リポジトリの直下で）:
@@ -131,6 +132,7 @@ def main():
             for key in ('w', 'ci', 'p7', 'p91', 'p92', 'p93', 'p95', 'p96'):
                 if L.get(key): q[key] = compact_lines(L[key])
             if L.get('cc'): q['cc'] = L['cc']
+            if L.get('ca'): q['ca'] = L['ca']
             ks = combo_keys(p, L.get('s'))
             if ks: q['ck'] = ks
             # 外用だけ：適用上の注意（部位の照合に使う）
@@ -250,7 +252,7 @@ def main():
             fp = os.path.join(out, fn)
             if not os.path.exists(fp): continue
             t = open(fp, encoding='utf-8').read()
-            for a in ('common.css', 'common.js', 'app.js', 'shouni_calc.js', 'shouni.js'):
+            for a in ('common.css', 'common.js', 'app.js', 'ca.json', 'shouni_calc.js', 'shouni.js'):
                 t = t.replace(f'"{a}"', f'"{a}?v={v}"')
             t = t.replace('fetch("data.json")', f'fetch("data.json?v={v}")')
             open(fp, 'w', encoding='utf-8').write(t)

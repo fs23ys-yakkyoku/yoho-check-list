@@ -12,7 +12,7 @@ const N=s=>String(s??"").normalize("NFKC");
 $("#head").innerHTML=header("syohou");
 
 let D,P,TOK,byKey,byBase,nCheck=0;
-const S={mode:"rx",text:"",q:"",sel:null,cond:{renal:"",hep:false,preg:false,nurse:false,dz:new Set()},dzNo:new Set(),ind:{},open:{}};
+const S={mode:"rx",text:"",q:"",sel:null,cond:{renal:"",hep:false,preg:false,nurse:false,dm:false,dz:new Set()},dzNo:new Set(),ind:{},open:{}};
 
 const EX={
  a:["- アメナリーフ錠２００ｍｇ","- open_in_new","- 1日2錠　1日1回　夕食後　7日分","- open_in_browser","- カロナール錠２００","- open_in_new","- 1日2錠　1日2回　朝夕食後　7日分","- open_in_browser"].join("\n"),
@@ -26,6 +26,7 @@ EX.b=EX.a+"\n"+["- メトホルミン塩酸塩錠２５０ｍｇＭＴ「ＴＥ�
  for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);got+=value.length;$("#load").textContent=`データを読み込んでいます… ${(got/1e6).toFixed(1)} MB`}
  const buf=new Uint8Array(got);let o=0;for(const c of ch){buf.set(c,o);o+=c.length}
  D=JSON.parse(new TextDecoder().decode(buf));P=D.P;TOK=D.TOK;
+ try{const cr=await fetch("ca.json");if(cr.ok){const CA=await cr.json();P.forEach(p=>{if(!p.ca&&CA[p.yj])p.ca=CA[p.yj]})}}catch(e){}
  byKey=new Map();byBase=new Map();
  P.forEach((p,i)=>{p.i=i;p.nk=nz(p.n);p.nb=nz(N(p.n).replace(/「[^」]*」/g,""));p.key=p.nk+"|"+nz(p.gn)+"|"+nz(p.cls);
   if(!byKey.has(p.nk))byKey.set(p.nk,p);if(!byBase.has(p.nb))byBase.set(p.nb,[]);byBase.get(p.nb).push(p);
@@ -320,17 +321,18 @@ function checkTop(p,ind,rxp){
 }
 
 
-/* ================= 併用チェック（添付文書 10.1 併用禁忌） =================
-   A の併用禁忌の表に、B の成分名・商品名が出てくるかを見る（逆も）。
+/* ================= 併用チェック（添付文書 10.1 併用禁忌・10.2 併用注意） =================
+   A の併用禁忌・併用注意の表に、B の成分名・商品名が出てくるかを見る（逆も）。
+   併用禁忌は赤、併用注意は黄色で出す。
    ・名前の左がカタカナで続くとき（レレバクタム の中の バクタ など）は別の語とみなす
    ・「エルゴタミン・無水カフェイン・…」のような配合剤やパックの成分の一部だけが合うときは数えない
    ・「（注射剤、経口剤、吸入剤…）」と剤形を限っているときは、剤形が違えば参考にとどめる */
 const KATA=/[ァ-ヶー]/;
 const ROUTEW=/(注射剤|経口剤|内服剤|吸入剤|注腸剤|坐剤|外用剤|点眼剤|点鼻剤|貼付剤)/g;
 function routeOf(p){const n=N(p.n);if(/吸入|エアゾール|タービュヘイラー|エリプタ|ディスカス|インヘラー|エアロスフィア|ブリーズヘラー/.test(n))return ["吸入剤"];if(/坐剤/.test(n))return ["坐剤"];if(/注/.test(n))return ["注射剤"];if(/点鼻/.test(n))return ["点鼻剤"];if(/点眼|眼軟膏|眼科/.test(n))return ["点眼剤"];if(/テープ|パップ|パッチ|プラスター/.test(n))return ["貼付剤","外用剤"];if(p.f==="内服")return ["経口剤","内服剤"];return ["外用剤"]}
-function ccMatch(A,B){
+function ccMatch(A,B,field,kind){
  const out=[],keys=(B.ck||[]).slice().sort((a,b)=>b.length-a.length);
- (A.cc||[]).forEach((e,ei)=>{
+ (A[field]||[]).forEach((e,ei)=>{
   const T=N(e.n);let got=null;
   for(const k of keys){
    let i=-1;
@@ -349,9 +351,9 @@ function ccMatch(A,B){
   }
   if(!got)return;
   const rw=[...new Set(T.match(ROUTEW)||[])];
-  let lv="ng",rn="";
+  let lv=kind==="併用禁忌"?"ng":"warn",rn="";
   if(rw.length>=2){const r=routeOf(B);if(!r.some(x=>rw.includes(x)||(x==="経口剤"&&rw.includes("内服剤"))||(x==="内服剤"&&rw.includes("経口剤")))){lv="chk";rn=`添付文書は${rw.join("・")}が対象で、この薬は${r[0]}`}}
-  out.push({ei,e,k:got.k,line:got.line.trim(),lv,rn});
+  out.push({ei,e,k:got.k,line:got.line.trim(),lv,rn,kind});
  });
  return out;
 }
@@ -359,21 +361,22 @@ function comboHits(cards){
  const cs=cards.filter(c=>c.p),res=[];
  for(let x=0;x<cs.length;x++)for(let y=x+1;y<cs.length;y++){
   const A=cs[x],B=cs[y];if(A.p===B.p)continue;
-  const ab=ccMatch(A.p,B.p).map(m=>({...m,from:A,to:B})),ba=ccMatch(B.p,A.p).map(m=>({...m,from:B,to:A}));
+  const ab=[...ccMatch(A.p,B.p,"cc","併用禁忌"),...ccMatch(A.p,B.p,"ca","併用注意")].map(m=>({...m,from:A,to:B}));
+  const ba=[...ccMatch(B.p,A.p,"cc","併用禁忌"),...ccMatch(B.p,A.p,"ca","併用注意")].map(m=>({...m,from:B,to:A}));
   const ms=[...ab,...ba];if(!ms.length)continue;
-  res.push({A,B,ms,lv:ms.some(m=>m.lv==="ng")?"ng":"chk"});
+  res.push({A,B,ms,lv:ms.some(m=>m.lv==="ng")?"ng":ms.some(m=>m.lv==="warn")?"warn":"chk"});
  }
  return res;
 }
 function comboHTML(cards,CH){
  const cs=cards.filter(c=>c.p);
- let h=`<section class="pane combo" aria-label="併用チェック"><div class="ttl"><h2>併用チェック</h2><span>貼った薬どうしを、添付文書の併用禁忌（10.1）で照らし合わせます</span></div>`;
+ let h=`<section class="pane combo" aria-label="併用チェック"><div class="ttl"><h2>併用チェック</h2><span>貼った薬どうしを、添付文書の併用禁忌（10.1・赤）と併用注意（10.2・黄色）で照らし合わせます</span></div>`;
  if(cs.length<2)h+=`<p class="cbn">2剤以上を貼ると照らし合わせます。</p>`;
- else if(!CH.length)h+=`<p class="cbn ok"><span class="pill p-ok">なし</span>貼った ${cs.length} 剤のあいだに、併用禁忌に当たる組み合わせは見つかりませんでした。</p>`;
- else h+=CH.map(r=>`<div class="cbx${r.lv==="ng"?" ng":""}"><div class="cbh"><span class="pill ${r.lv==="ng"?"p-ng":"p-warn"}">${r.lv==="ng"?"併用禁忌":"要確認"}</span><a href="#${r.A.id}">${nmh(r.A.p.n)}</a><span class="x">×</span><a href="#${r.B.id}">${nmh(r.B.p.n)}</a></div>`+
-  r.ms.map(m=>`<div class="cbm"><p class="cbl"><b>${esc(short(m.from.p.n))}の添付文書：</b>${esc(cut(m.line,160))}</p>${m.rn?`<p class="cbr">${esc(m.rn)}。剤形が違うので参考です。</p>`:""}${m.e.s?`<p class="cbs">${esc(m.e.s)}</p>`:""}${m.e.m?`<details><summary>機序・危険因子</summary><p>${esc(m.e.m)}</p></details>`:""}</div>`).join("")+`</div>`).join("");
+ else if(!CH.length)h+=`<p class="cbn ok"><span class="pill p-ok">なし</span>貼った ${cs.length} 剤のあいだに、併用禁忌・併用注意に当たる組み合わせは見つかりませんでした。</p>`;
+ else h+=CH.map(r=>`<div class="cbx${r.lv==="ng"?" ng":r.lv==="warn"?" warn":""}"><div class="cbh"><span class="pill ${r.lv==="ng"?"p-ng":"p-warn"}">${r.lv==="ng"?"併用禁忌":r.lv==="warn"?"併用注意":"要確認"}</span><a href="#${r.A.id}">${nmh(r.A.p.n)}</a><span class="x">×</span><a href="#${r.B.id}">${nmh(r.B.p.n)}</a></div>`+
+  r.ms.map(m=>`<div class="cbm"><p class="cbl"><span class="pill ${m.kind==="併用禁忌"?"p-ng":"p-warn"}">${m.kind}</span> <b>${esc(short(m.from.p.n))}の添付文書：</b>${esc(cut(m.line,160))}</p>${m.rn?`<p class="cbr">${esc(m.rn)}。剤形が違うので参考です。</p>`:""}${m.e.s?`<p class="cbs">${esc(m.e.s)}</p>`:""}${m.e.m?`<details><summary>機序・危険因子</summary><p>${esc(m.e.m)}</p></details>`:""}</div>`).join("")+`</div>`).join("");
  const nod=cs.filter(c=>!c.p.rev).map(c=>short(c.p.n));
- h+=`<p class="note">薬の名前と成分名で照らしています。「CYP3Aを強く阻害する薬剤」のような分類の書き方は、例として挙がった薬名でしか拾えません。併用注意は入れていません。${nod.length?`電子添文のデータがない薬：${esc(nod.join("・"))}。`:""}</p></section>`;
+ h+=`<p class="note">薬の名前と成分名で照らしています。「CYP3Aを強く阻害する薬剤」のような分類の書き方は、例として挙がった薬名でしか拾えません。併用注意も名前が当たったものだけ出します。${nod.length?`電子添文のデータがない薬：${esc(nod.join("・"))}。`:""}</p></section>`;
  return h;
 }
 
@@ -472,6 +475,15 @@ function condHits(p,chk){
   if(nc.length)nc.forEach(l=>add("ng","授乳",`禁忌：${l}`,"2.禁忌"));
   else if(p.p96&&p.p96.length)add("c","授乳",`9.6：${cut(firstLines(p.p96,2),160)}`,"9.6");
  }
+ /* 糖尿病（禁忌文・9.1から拾う。糖尿病性ケトアシドーシスや1型糖尿病の記載は除く） */
+ if(C.dm){
+  const dmEx=/糖尿病性(ケトアシドーシス|昏睡|壊疽)|1型糖尿病|インスリン依存型|若年型糖尿病|ブリットル型|糖尿病を有する患者では/;
+  ci.filter(l=>/糖尿病/.test(l)&&!dmEx.test(l)).forEach(l=>{
+   const plain=/糖尿病の患者|糖尿病の既往歴/.test(l)&&!/アリスキレン|血管病変|蛋白尿|アルブミン尿|重症/.test(l);
+   add(plain?"ng":"chk","糖尿病",`禁忌：${l}`,"2.禁忌");
+  });
+  (p.p91||[]).filter(l=>typeof l==="string").map(tx).filter(l=>/糖尿病/.test(l)&&!dmEx.test(l)).forEach(l=>add("c","糖尿病",`9.1：${cut(l,160)}`,"9.1"));
+ }
  /* 8疾患 */
  for(const i of C.dz){const c=p.kc&&p.kc[i];if(!c)continue;const nm=D.H[i][0];
   const src=(c.src||[]).map(s=>cut(N(s[2]).replace(/\s+/g," "),140)).join(" ／ ");
@@ -563,8 +575,9 @@ function buildCards(){
   items.forEach((it,i)=>cards.push(card(it,i)));
   S.combo=comboHits(cards);
   for(const r of S.combo)for(const [me,ot] of [[r.A,r.B],[r.B,r.A]]){
-   me.hits.push({lv:r.lv,kind:"併用禁忌",text:`${short(ot.p.n)}と併用禁忌`+(r.lv==="chk"?"（剤形が違うので参考）":""),src:"添付文書 10.1"});
-   if(r.lv==="ng"&&me.st!=="ng"){me.st0=me.st;me.st="ng"}else if(r.lv==="chk"&&!["ng","look"].includes(me.st))me.st="warn";
+   const kinds=[...new Set(r.ms.map(m=>m.kind))];
+   kinds.forEach(kind=>me.hits.push({lv:kind==="併用禁忌"?(r.lv==="chk"?"chk":"ng"):"warn",kind,text:`${short(ot.p.n)}と${kind}`+(r.lv==="chk"?"（剤形が違うので参考）":""),src:kind==="併用禁忌"?"添付文書 10.1":"添付文書 10.2"}));
+   if(r.lv==="ng"&&me.st!=="ng"){me.st0=me.st;me.st="ng"}else if(r.lv!=="ng"&&!["ng","look"].includes(me.st))me.st="warn";
   }
  }else{S.combo=[];if(S.sel!=null)cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
  return cards;
@@ -642,6 +655,7 @@ function cardHTML(c){
  if(c.st==="ng"){const ks=[...new Set(c.hits.filter(x=>x.lv==="ng").map(x=>x.kind))];const kc=ks.filter(k=>k!=="併用禁忌");
   if(kc.length)rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${kc.join("・")}）。`]);
   if(ks.includes("併用禁忌"))rs.push(["n","一緒に貼った薬と併用禁忌です。上の併用チェックで確認してください。"])}
+ if(c.hits.some(x=>x.kind==="併用注意"))rs.push(["w","一緒に貼った薬と併用注意です。上の併用チェックで確認してください。"]);
  if(c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind!=="併用禁忌"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind==="併用禁忌"))rs.push(["w","一緒に貼った薬が併用禁忌の欄に出てきます（剤形が違うので参考）。上の併用チェックで確認してください。"]);
@@ -649,7 +663,7 @@ function cardHTML(c){
  rs.forEach(([k,t])=>h+=`<p class="reason ${k}">${esc(t)}</p>`);
  /* 当てはまる */
  if(c.hits.length){
-  h+=`<div class="band hits"><span class="bh">この患者さんに当てはまる</span>`+c.hits.map(x=>`<div class="it"><span class="pill ${x.lv==="ng"?"p-ng":x.lv==="chk"?"p-warn":"p-hit"}">${kindIc(x.kind)?`<span class="ic" aria-hidden="true">${kindIc(x.kind)}</span>`:""}${esc(x.kind)}</span><span>${esc(x.text)}<small style="color:#7A5A20;margin-left:6px">${esc(x.src||"")}</small></span></div>`).join("")+`</div>`;
+  h+=`<div class="band hits"><span class="bh">この患者さんに当てはまる</span>`+c.hits.map(x=>`<div class="it"><span class="pill ${x.lv==="ng"?"p-ng":x.lv==="chk"||x.lv==="warn"?"p-warn":"p-hit"}">${kindIc(x.kind)?`<span class="ic" aria-hidden="true">${kindIc(x.kind)}</span>`:""}${esc(x.kind)}</span><span>${esc(x.text)}<small style="color:#7A5A20;margin-left:6px">${esc(x.src||"")}</small></span></div>`).join("")+`</div>`;
  }
  /* 警告・禁忌 */
  if(c.alerts.length){
@@ -702,11 +716,11 @@ const kindIc=k=>k.split("・").map(x=>ICON[x]||ICON[k]||"").filter((v,i,a)=>v&&a
 function drawCond(){
  const C=S.cond;
  const cb=(id,l,note,on)=>`<label class="cb${on?" on":""}"><input type="checkbox" data-c="${id}"${on?" checked":""}><span class="ic" aria-hidden="true">${ICON[l]||""}</span><b>${esc(l)}</b>${note?`<small>${esc(note)}</small>`:""}</label>`;
- const n=(C.renal?1:0)+(C.hep?1:0)+(C.preg?1:0)+(C.nurse?1:0)+C.dz.size;
+ const n=(C.renal?1:0)+(C.hep?1:0)+(C.preg?1:0)+(C.nurse?1:0)+(C.dm?1:0)+C.dz.size;
  return `<section class="pane cond" aria-label="患者さんの状態"><div class="ttl"><div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2>患者さんの状態</h2><span>薬歴で分かっていることにチェック。当てはまる記載をカードの一番上に出します。貼った薬から疾患の候補も出します（自動ではチェックしません）。</span></div>${n?`<button type="button" class="b3" id="cclr">選んだ ${n} 件を外す</button>`:""}</div>`+
  `<div class="row"><label for="renal" class="rl"><span class="ic" aria-hidden="true">${ICON["腎機能"]}</span>腎機能</label><select id="renal" class="${C.renal?"on":""}">${[["","指定なし"],["low","低下あり（eGFR不明）"],["45-60","eGFR 45〜60未満"],["30-45","eGFR 30〜45未満"],["lt30","eGFR 30未満・透析"]].map(([v,l])=>`<option value="${v}"${C.renal===v?" selected":""}>${l}</option>`).join("")}</select><span class="vsep" aria-hidden="true"></span>`+
  cb("hep","肝障害","重篤・重度",C.hep)+cb("preg","妊娠","可能性あり",C.preg)+cb("nurse","授乳","授乳中",C.nurse)+`</div>`+
- `<div class="row"><span class="lab">疾患</span>`+D.H.map((h,i)=>cb("dz"+i,h[0],h[1],C.dz.has(i))).join("")+`</div></section>`;
+ `<div class="row"><span class="lab">疾患</span>`+D.H.map((h,i)=>h[0]==="QT延長"?"":cb("dz"+i,h[0],h[1],C.dz.has(i))).join("")+cb("dm","糖尿病","既往歴含む",C.dm) /* QT延長は画面に出さない（2026-12-20 ユーザー判断） */+`</div></section>`;
 }
 function focusKey(){const a=document.activeElement;if(!a||!$("#main").contains(a))return null;return a.id?"#"+a.id:a.dataset.c?`[data-c="${a.dataset.c}"]`:a.dataset.a?`[data-a="${a.dataset.a}"][data-k="${a.dataset.k}"]${a.dataset.j?`[data-j="${a.dataset.j}"]`:""}`:null}
 function render(){
