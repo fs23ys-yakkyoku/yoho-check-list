@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>鑑査用 資料まとめ</title>
@@ -338,6 +339,15 @@ const KC={"食直前":["#f6c8c8","#6b1010"],"食前":["#fbd9b0","#6a3a00"],"空�
 /* 吸入薬の成分ジャンル（掲示用の早見表と同じ4色。ほかは灰色） */
 const GEN=[["吸入ステロイド","#D9480F"],["β2刺激薬・長時間","#1F5C99"],["抗コリン薬・長時間","#2B7A47"],["β2刺激薬・短時間（発作時）","#C92A2A"],["抗インフルエンザ薬","#5B6672"]];
 const gtag=(g,c)=>`<span class="gt" style="background:${c}">${esc(g)}</span>`;
+
+/* 疾患禁忌の並び：QT延長は出さず、糖尿病を足す（処方チェックと同じ。2026-12-20） */
+const dmOf=p=>{const ex=/糖尿病性(ケトアシドーシス|昏睡|壊疽)|1型糖尿病|インスリン依存型|若年型糖尿病|ブリットル型|糖尿病を有する患者では/;
+ const ls=(p.ci||[]).filter(l=>typeof l==="string"&&/糖尿病/.test(l)&&!ex.test(l));
+ if(!ls.length)return null;
+ const plain=ls.some(l=>/糖尿病の患者|糖尿病の既往歴/.test(l)&&!/アリスキレン|血管病変|蛋白尿|アルブミン尿|重症/.test(l));
+ return {lv:plain?"禁":"慎",src:ls.map(l=>[plain&&/糖尿病の患者|糖尿病の既往歴/.test(l)&&!/アリスキレン|血管病変|蛋白尿|アルブミン尿|重症/.test(l)?"禁":"慎","2.禁忌",l])}};
+const dzList=()=>[...D.H.map((h,i)=>[i,h[0]]).filter(([i,n])=>n!=="QT延長"),[8,"糖尿病"]];
+const kcOf=(p,i)=>i===8?dmOf(p):(p.kc&&p.kc[i]);
 const cmpH=t=>String(t||"").split("\n").filter(Boolean).map(l=>{const g=GEN.find(([k])=>l.endsWith("（"+k+"）"));return `<span class="cl">${g?gtag(g[0],g[1]):""}<span>${esc(g?l.slice(0,-(g[0].length+2)):l)}</span></span>`}).join("");
 const genLegend=()=>GEN.slice(0,4).map(([k,c])=>gtag(k,c)).join(" ");
 const IHC={"1日1回":"#1e8449","1日2回":"#1f618d","用量が変わる":"#d35400","頓用・単回":"#c0392b"};
@@ -387,11 +397,11 @@ function drawCand(){const on=!!q;$("#cand").hidden=!on;$("#drug").classList.togg
  $("#cand").innerHTML=`<h2>${h}</h2>`+(cands.length?cands.map((p,i)=>(candT.length&&candT[i]!==candT[i-1]?`<span class="ch">「${esc(candT[i])}」</span>`:"")+`<button type="button" class="ci" role="option" data-i="${p.i}" aria-selected="${i===ci}"><b>${nmh(p.n)}</b>${p.gn?`<small>${esc(p.gn)}</small>`:""}<span class="mm">${marks(p)}</span></button>`).join(""):q?'<p class="ce">名前の一部だけでも探せます（例：ろきそ、めほ）。成分名でも探せます。</p>':"")
 }
 function welcome(){
- return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：8つの病気の 禁・慎（禁がある薬は上に赤い帯）</li><li><b>加算</b>：特定薬剤管理指導加算1・3イ、自家製剤加算（粉砕）、服用薬剤調整支援料1（減薬候補）</li><li><b>腎機能</b>：腎臓病薬物療法学会の一覧・GL2016 付表2 の行（患者のCCrに当たる欄が濃くなる）</li><li><b>小児用量</b>：小児用量タブにある薬は、体重・年齢を入れて計算できる（ない薬はこの欄が出ません）</li><li><b>一包化・粉砕</b>：添付文書に書かれている一包化・粉砕の記載（内服）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
+ return `<div class="welcome"><h2>処方の薬から引く</h2><p>薬の名前を入れて選ぶと、鑑査で見る情報が1枚にまとまって出ます。</p><ol><li><b>用法</b>：用法の指定（食前・就寝前など）、配合剤・吸入薬の標準用法</li><li><b>特殊条件</b>：腎機能・肝機能、併用、切り替え、休薬など</li><li><b>疾患禁忌</b>：7つの病気と糖尿病の 禁・慎（禁がある薬は上に赤い帯）</li><li><b>加算</b>：特定薬剤管理指導加算1・3イ、自家製剤加算（粉砕）、服用薬剤調整支援料1（減薬候補）</li><li><b>腎機能</b>：腎臓病薬物療法学会の一覧・GL2016 付表2 の行（患者のCCrに当たる欄が濃くなる）</li><li><b>小児用量</b>：小児用量タブにある薬は、体重・年齢を入れて計算できる（ない薬はこの欄が出ません）</li><li><b>一包化・粉砕</b>：添付文書に書かれている一包化・粉砕の記載（内服）</li></ol><p style="margin-top:14px">収録 ${P.length} 品目。キーボードだけでも使えます：<span class="kb">/</span> で検索欄、<span class="kb">↑↓</span> で選ぶ、<span class="kb">Enter</span> で表示。</p></div>`
 }
 function show(p){
  sel=p;if(mode==="drug")setHash();if(!p){$("#det").innerHTML=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+welcome();return}
- const H=D.H,KX=p.kc||(subOf(p)||{}).kc,xs=H.map((h,i)=>KX&&KX[i]&&KX[i].lv==="禁"?h[0]:null).filter(Boolean);
+ const H=D.H,xs=dzList().map(([i,n])=>{const c=i===8?dmOf(p):(p.kc||(subOf(p)||{}).kc||{})[i];return c&&c.lv==="禁"?n:null}).filter(Boolean);
  const form=p.form||p.rt||p.f||"";
  let s=(back?`<button type="button" class="bk" id="bk">← ${esc(back.label)}の一覧に戻る</button>`:"")+`<header class="dh"><h2>${nmh(p.n)}</h2>${p.gn||p.cls?`<p>${esc(p.gn||"")}${p.gn&&p.cls?"　":""}${esc(p.cls||"")}</p>`:""}<div class="tg">${form?plain(form):""}${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">添付文書（PMDA）を開く</a>`:""}</div>${p.ag?`<p class="agl">${tic("ag")}AG（先発品：${esc(p.ag.sen)}）${p.ag.sen_adopted?"<small>先発も採用</small>":""}</p>`:""}</header>`;
  if(xs.length)s+=`<div class="al x">禁忌あり：${esc(xs.join("・"))}<button type="button" data-jump="s3">③を見る</button></div>`;
@@ -415,12 +425,12 @@ function show(p){
  s+=`<section class="sec" id="s2"><h3><span class="no">2</span>${tic("tokushu")}特殊条件<small>${tk.length?tk.length+" 件":""}</small></h3>`+(tk.length?tkMain.map(tkDiv).join("")+(tkEtc.length?`<details class="tko"><summary>その他 ${tkEtc.length} 件<small>${esc(tkSt.join("・"))}</small></summary>${tkEtc.map(tkDiv).join("")}</details>`:""):'<p class="none">特殊条件の注意はありません。</p>')+`</section>`;
  /* ③ 疾患禁忌 */
  let k="";const sb=subOf(p),KC=p.kc||(sb&&sb.kc),kp=p.kc?p:sb;
- if(KC){k=(sb?`<p class="rxsub" style="margin:0 0 8px">※ この規格は表にないため、<b>${esc(sb.n)}</b> の情報を出しています（同じ薬の別規格）。${pmda(p,sb)}</p>`:"")+`<div class="kg">${H.map((h,i)=>{const c=KC[i];return c?`<div class="kc ${c.lv}"><b>${c.lv}</b>${esc(h[0])}</div>`:`<div class="kc o"><b>－</b>${esc(h[0])}</div>`}).join("")}</div>`;
-  const src=H.map((h,i)=>KC[i]?KC[i].src.map(x=>`<p><b>${esc(x[0])}・${esc(h[0])}</b>（${esc(x[1])}）${esc(x[2])}</p>`).join(""):"").join("");
+ if(KC){k=(sb?`<p class="rxsub" style="margin:0 0 8px">※ この規格は表にないため、<b>${esc(sb.n)}</b> の情報を出しています（同じ薬の別規格）。${pmda(p,sb)}</p>`:"")+`<div class="kg">${dzList().map(([i,n])=>{const c=i===8?dmOf(kp):KC[i];return c?`<div class="kc ${c.lv}"><b>${c.lv}</b>${esc(n)}</div>`:`<div class="kc o"><b>－</b>${esc(n)}</div>`}).join("")}</div>`;
+  const src=dzList().map(([i,n])=>{const c=i===8?dmOf(kp):KC[i];return c?c.src.map(x=>`<p><b>${esc(x[0])}・${esc(n)}</b>（${esc(x[1])}）${esc(x[2])}</p>`).join(""):""}).join("");
   if(src)k+=`<details><summary>根拠（添付文書）</summary>${src}</details>`;
   if(kp.ci&&kp.ci.length)k+=`<details><summary>その他の禁忌（全文 ${kp.ci.length} 件）</summary>${kp.ci.map(x=>`<p>・${esc(x)}</p>`).join("")}</details>`}
  else{const g=gnOf(p);k=`<p class="none">疾患禁忌の表にはありません（在庫品だけを収録）。${g?`同じ成分の <button type="button" class="lk" data-n="${esc(g.n)}">${esc(g.n)}</button> は表にありますが、効能が違うことがあるため、ここには出していません。`:""}</p>`}
- s+=`<section class="sec" id="s3"><h3><span class="no">3</span>${tic("kinki")}疾患禁忌<small>8疾患の 禁・慎</small></h3>${k}</section>`;
+ s+=`<section class="sec" id="s3"><h3><span class="no">3</span>${tic("kinki")}疾患禁忌<small>7疾患＋糖尿病の 禁・慎</small></h3>${k}</section>`;
  /* ④ 加算 */
  const KA=p.ka||{},kj=j=>`<span class="kj ${/^○/.test(j)?"o":/^△/.test(j)?"t":/^×/.test(j)?"x":"q"}">${esc(j)}</span>`,
   kr=(l,v)=>v?`<dt>${l}</dt><dd>${esc(String(v).replace(/^[○△×]\s*/,""))}</dd>`:"",
@@ -609,13 +619,13 @@ kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"j";return (D.KA[s]|
   return h}},
 kinki:{rows:()=>P.filter(p=>p.kc&&hit(p.n,p.gn,p.cls)),f:()=>({d:new Set(),r:"all",k:"all",rx:[],rxx:[]}),
  view(rs){const f=F.kinki,H=D.H;
-  rs=rs.filter(p=>(f.r==="all"||(f.r==="内服"?p.rt==="内服":p.rt!=="内服"))&&(!f.d.size||[...f.d].some(i=>p.kc[i]))&&(f.k==="all"||gyo(p.n)===f.k)).sort((a,b)=>kn(a.n).localeCompare(kn(b.n),"ja"));
-  return head("疾患禁忌（8疾患）","禁＝禁忌、慎＝慎重投与。在庫品の全品目。","2026年12月12日作成")+
+  rs=rs.filter(p=>(f.r==="all"||(f.r==="内服"?p.rt==="内服":p.rt!=="内服"))&&(!f.d.size||[...f.d].some(i=>kcOf(p,i)))&&(f.k==="all"||gyo(p.n)===f.k)).sort((a,b)=>kn(a.n).localeCompare(kn(b.n),"ja"));
+  return head("疾患禁忌（7疾患＋糖尿病）","禁＝禁忌、慎＝慎重投与。在庫品の全品目。","2026年12月12日作成")+
   `<section class="rx"><h3>処方チェック</h3><p class="rxh">① 患者の病気を選ぶ　② 処方の薬を入れる → 禁・慎に当たるかが出ます。病気を選ぶと、下の一覧もその病気に当たる薬だけになります。</p>`+
-  chips("d",H.map((h,i)=>[String(i),h[0]]),new Set([...f.d].map(String)),true)+
+  chips("d",dzList().map(([i,n])=>[String(i),n]),new Set([...f.d].map(String)),true)+
   `<div class="rxin"><input id="rxq" type="text" placeholder="処方の薬を入れて Enter（ひらがな可・何品目でも）" autocomplete="off" aria-label="処方の薬を追加"><div id="rxs" class="sug"></div></div><div id="rxl">${rxList()}</div></section>`+
   `<h3 class="kh">一覧から探す</h3>`+chips("k",[["all","すべて"],...GYO.map(g=>[g,g==="他"?"英字・漢字・その他":g])],f.k)+chips("r",[["all","すべての剤形"],["内服","内服"],["non","内服以外"]],f.r)+
-  tbl(["行","薬（販売名）",...H.map(h=>esc(h[0])),"その他の禁忌"],(sl=>{const gc=gyoCells(sl);return sl.map((p,x)=>`<tr class="go${gc[x]?" gs":""}" data-i="${p.i}">${gc[x]}<td class="n1"><b>${nmh(p.n)}</b>${plain(p.rt)}<small>${esc(p.cls||"")}</small></td>${H.map((h,i)=>`<td class="ct">${p.kc[i]?`<i class="mk ${p.kc[i].lv}">${p.kc[i].lv}</i>`:""}</td>`).join("")}<td class="oc">${(p.ci||[]).length?`<details><summary>他 ${p.ci.length} 件</summary>${p.ci.map(x=>`<p>・${esc(x)}</p>`).join("")}</details>`:""}</td></tr>`).join("")})(rs),rs.length,true)}},
+  tbl(["行","薬（販売名）",...dzList().map(([i,n])=>esc(n)),"その他の禁忌"],(sl=>{const gc=gyoCells(sl);return sl.map((p,x)=>`<tr class="go${gc[x]?" gs":""}" data-i="${p.i}">${gc[x]}<td class="n1"><b>${nmh(p.n)}</b>${plain(p.rt)}<small>${esc(p.cls||"")}</small></td>${dzList().map(([i,n])=>{const c=kcOf(p,i);return `<td class="ct">${c?`<i class="mk ${c.lv}">${c.lv}</i>`:""}</td>`}).join("")}<td class="oc">${(p.ci||[]).length?`<details><summary>他 ${p.ci.length} 件</summary>${p.ci.map(x=>`<p>・${esc(x)}</p>`).join("")}</details>`:""}</td></tr>`).join("")})(rs),rs.length,true)}},
 haigou:{rows:()=>D.HAI.map((r,i)=>[r,i]).filter(([r])=>hit(r["先発"],r["後発"],r["主成分"],r.g)),f:()=>({s:"内服"}),
  view(rs){const f=F.haigou;rs=rs.filter(([r])=>r.sec===f.s);let last,gi=0;
   return head("店舗採用の配合剤","●＝自局採用。主成分の（ ）は単剤の商品名＝重複チェック用。赤＝1日1回1錠ではない薬。","2026年11月確認")+chips("s",[["内服","内服"],["目薬","目薬"],["外用","外用"]],f.s)+tbl(["後発","先発","主成分","1日量","1日回数","タイミング・注意"],rs.slice(0,lim).map(([r,i])=>{const n1=r.sec==="内服"&&!(r["1日量"]==="1錠"&&r["1日回数"]==="1回");return (r.g!==last?`<tr class="g" ${gsty(gi++)}><td colspan="6">${esc(last=r.g)}</td></tr>`:"")+`<tr class="go" data-hk="${i}"><td class="nm">${adopt(r["後発"])}</td><td class="nm">${adopt(r["先発"])}</td><td style="min-width:340px">${esc(r["主成分"])}</td><td class="${n1?"r":""}" style="min-width:90px;max-width:200px">${esc(r["1日量"])}</td><td class="b" style="white-space:nowrap;width:1%">${esc(r["1日回数"])}</td><td style="min-width:240px">${esc(r["タイミング・注意"])}</td></tr>`}).join(""),rs.length)}},
@@ -640,8 +650,8 @@ function rxList(){const f=F.kinki,H=D.H,sel=[...f.d].sort((a,b)=>a-b);if(!f.rx.l
  let nx=0,ns=0;const rows=f.rx.map(i=>{const p=P[i];let cells;
   const sb=subOf(p),kc=p.kc||(sb&&sb.kc);
   if(!kc){const g=gnOf(p);cells=`<span class="rxn">疾患禁忌の表にない薬です（在庫品のみ収録）。${g?`同じ成分の <button type="button" class="lk" data-open="${g.i}">${esc(g.n)}</button> は表にありますが、効能が違うことがあるため判定には使っていません。`:"「薬から引く」や添付文書で確認してください。"}</span>${pmda(p)}`}
-  else{const use=sel.length?sel:H.map((h,k)=>k).filter(k=>kc[k]);
-   cells=(sb?`<span class="rxsub">※ ${esc(sb.n)} の情報で判定（同じ薬の別規格）</span>`:"")+(use.length?use.map(k=>{const c=kc[k];if(c){c.lv==="禁"?nx++:c.lv==="慎"?ns++:0;return `<span class="rxb ${c.lv}">${c.lv} ${esc(H[k][0])}</span>`}return `<span class="rxb ok">該当なし ${esc(H[k][0])}</span>`}).join(""):`<span class="rxb ok">8疾患とも該当なし</span>`)+(sb?pmda(p,sb):"")}
+  else{const use=sel.length?sel:dzList().map(([k])=>k).filter(k=>k===8?dmOf(sb||p):kc[k]);
+   cells=(sb?`<span class="rxsub">※ ${esc(sb.n)} の情報で判定（同じ薬の別規格）</span>`:"")+(use.length?use.map(k=>{const c=k===8?dmOf(sb||p):kc[k],nm=k===8?"糖尿病":H[k][0];if(c){c.lv==="禁"?nx++:c.lv==="慎"?ns++:0;return `<span class="rxb ${c.lv}">${c.lv} ${esc(nm)}</span>`}return `<span class="rxb ok">該当なし ${esc(nm)}</span>`}).join(""):`<span class="rxb ok">疾患禁忌は該当なし</span>`)+(sb?pmda(p,sb):"")}
   return `<div class="rxr"><button type="button" class="rxo" data-open="${p.i}">${nmh(p.n)}</button><div>${cells}</div><button type="button" class="rxd" data-del="${p.i}" aria-label="${esc(p.n)}を外す">×</button></div>`}).join("")+f.rxx.map((n,k)=>`<div class="rxr"><span class="rxo" style="text-decoration:none;cursor:default">${esc(n)}</span><div><span class="rxb no">判定していません</span><span class="rxn">「${esc(n)}」は採用薬リストにない名前です。名前を確かめるか、添付文書で確認してください。</span></div><button type="button" class="rxd" data-delx="${k}" aria-label="${esc(n)}を外す">×</button></div>`).join("");
  const sum=sel.length?`<p class="rxs">${nx?`<span class="r">禁 ${nx} 件</span>　`:""}${ns?`慎 ${ns} 件　`:""}${!nx&&!ns?(f.rx.length?"選んだ病気には、判定した薬はどれも当たりません。":""):""}${f.rxx.length?`<span style="color:var(--mut)">（判定していない薬 ${f.rxx.length} 件）</span>`:""}</p>`:'<p class="rxs" style="color:var(--mut)">病気を選ぶと、その病気だけで判定します（いまは各薬の禁・慎を全部表示）。</p>';
  return sum+rows+`<button type="button" class="rxc" id="rxclr">薬を全部外す</button>`}
