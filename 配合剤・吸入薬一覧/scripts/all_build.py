@@ -2,6 +2,7 @@ import sys, html
 sys.path.insert(0, sys.argv[1])
 from all_data import DATA as _DATA
 from omit import OMIT
+from stock import STOCK, STOCK_DATE
 MODE = sys.argv[4] if len(sys.argv) > 4 else 'keep'
 def _key(it): return it[0] if it[0] else it[2]
 def _filt():
@@ -52,7 +53,7 @@ for cat, groups in DATA:
     ws = wb.create_sheet(sname) if first else wb[sname]
     base = 1 if first else ws.max_row + 3
     ws.cell(row=base, column=1, value=f"{TITLE}（{cat}）").font = Font(name=F, size=16, bold=True)
-    note = "●＝自局採用（灰色は採用なし・名前の照合用）。主成分の（ ）は単剤の商品名＝重複チェック用。"
+    note = f"●＝自局採用（灰色は採用なし・名前の照合用）。主成分の（ ）は単剤の商品名＝重複チェック用。主成分の●＝その成分の単剤（同じ使い方）を店舗に在庫（{STOCK_DATE}）。ビタミンは同じビタミン（B1・B6・B12）の単剤でも●。"
     if cat == "内服":
         note += "赤字＝1日1回1錠ではない薬。含量は1錠（顆粒は1g）中。"
     elif cat == "外用":
@@ -76,7 +77,8 @@ for cat, groups in DATA:
             def nm(s, a):
                 return "—" if not s else (("● " if a else "") + s)
             comp = CellRichText([x for n, b in cs for x in (
-                [TextBlock(InlineFont(rFont=F, sz=10, b=True), n)]
+                ([TextBlock(InlineFont(rFont=F, sz=10, b=True, color="C00000"), "●")] if (cat, n) in STOCK else [])
+                + [TextBlock(InlineFont(rFont=F, sz=10, b=True), n)]
                 + ([TextBlock(InlineFont(rFont=F, sz=9, b=True, color="1F4E9E"), f"（{b}）")] if b else [])
                 + [TextBlock(InlineFont(rFont=F, sz=10, color="666666"), " ＋ ")])][:-1])
             vals = [nm(sen, sa), nm(kou, ka), comp, dose, freq, tm]
@@ -123,6 +125,7 @@ ws.column_dimensions["A"].width = 14; ws.column_dimensions["B"].width = 120
 wb.save(OUT)
 
 # ---------- HTML ----------
+MARK = "<span class='ad'>●</span>"
 def seg(s):
     """「／」で区切った名前は、区切りの位置で改行する（語の途中で切れないように）。"""
     ps = s.split("／")
@@ -142,7 +145,7 @@ for cat, groups in DATA:
                     return "<span class='none'>—</span>"
                 return f"<span class='ad'>●</span><b>{seg(s)}</b>" if a else f"<span class='na'>{seg(s)}</span>"
             comp = "<span class='pl'>＋</span>".join(
-                f"<span class='ci'>{html.escape(n)}" + (f"<span class='br'>（{html.escape(b)}）</span>" if b else "") + "</span>" for n, b in cs)
+                f"<span class='ci'>{MARK if (cat, n) in STOCK else ''}{html.escape(n)}" + (f"<span class='br'>（{html.escape(b)}）</span>" if b else "") + "</span>" for n, b in cs)
             dcls = "num" if len(dose) <= 4 else "nums"
             fcls = "num" if len(freq) <= 4 else "nums"
             warn = " warn" if MODE == "keep" and ("外" in tm or "★" in tm or "不可" in tm or "超えない" in tm) else ""
@@ -151,8 +154,8 @@ for cat, groups in DATA:
                          f"<td class='tm{warn}'>{html.escape(tm)}</td></tr>")
         parts.append("</tbody>")
     parts.append("</table>")
-    # 目薬・外用は前の表に続けて載せる（改ページしない。2026-12-17 4枚に収めるため）
-    cont = " class='cont'" if (cat in ("目薬", "外用") and sections) else ""
+    # 目薬は新しいページから、外用は目薬に続けて載せる（目薬の見出しだけが前のページに残らないように。2026-12-17）
+    cont = " class='cont'" if (cat == "外用" and sections) else ""
     sections.append(f"<section{cont}>{''.join(parts)}</section>")
 
 page = f"""<!doctype html><html lang="ja"><meta charset="utf-8"><style>
@@ -191,7 +194,7 @@ tr.odd td.s b {{ color:#c0392b; }}
 .foot {{ font-size:7.5pt; color:#777; margin-top:4px; }}
 </style><body>
 <header><h1>{TITLE}</h1><div class="lead">全{count()}項目（内服・外用・目薬）※吸入薬は別表</div></header>
-<p class="legend"><span style="color:#c0392b">●</span>＝自局採用品（灰色は採用なし・名前の照合用）。主成分の<span style="color:#1f4e9e;font-weight:700">（ ）</span>は単剤の商品名＝重複チェック用。内服の<span style="color:#c0392b;font-weight:700">赤字＝1日1回1錠ではない薬</span>。成人の通常用量（添付文書で確認、2026年11月）。</p>
+<p class="legend"><span style="color:#c0392b">●</span>＝自局採用品（灰色は採用なし・名前の照合用）。主成分の<span style="color:#1f4e9e;font-weight:700">（ ）</span>は単剤の商品名＝重複チェック用。主成分の<span style="color:#c0392b">●</span>＝その成分の単剤（同じ使い方）を店舗に在庫（{STOCK_DATE}）。ビタミンは同じビタミン（B1・B6・B12）の単剤でも●。内服の<span style="color:#c0392b;font-weight:700">赤字＝1日1回1錠ではない薬</span>。成人の通常用量（添付文書で確認、2026年11月）。</p>
 {''.join(sections)}
 </body></html>"""
 open(HTML_OUT, "w", encoding="utf-8").write(page)
