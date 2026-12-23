@@ -594,11 +594,15 @@ function card(it,i){
  if(rx&&inds.length){
   c.chk=inds.map(ind=>topical?checkTop(p,ind,rx):checkInd(p,ind,rx));
   let k=S.ind[c.key];
-  if(k==null){const pn=N(p.n);k=inds.findIndex(x=>x.n&&x.n.length<=6&&pn.includes(N(x.n)));if(k<0)k=0}
+  let sure=k!=null;
+  if(k==null){const pn=N(p.n);k=inds.findIndex(x=>x.n&&x.n.length<=6&&pn.includes(N(x.n)));sure=k>=0;if(k<0)k=0}
   if(k>=inds.length)k=0;c.k=k;
   const cur=c.chk[k];c.rows=cur.rows;c.st=cur.st;
   if(topical){if(cur.st==="none")c.why=cur.why}
   else if(!cur.r)c.why=inds[k].why||"添付文書の用量の文を機械で読み切れなかった";
+  c.sure=sure;
+  /* 適応がいくつもあり、まだ選ばれていなくて、適応によって結果が変わるときは、判定を決めずに先に選んでもらう */
+  c.pick=!sure&&inds.length>1&&cur.st!=="ok"&&new Set(c.chk.map(indSum)).size>1;
   const alt=c.chk.findIndex((x,j)=>j!==k&&x.st==="ok");
   if(cur.st==="warn"&&alt>=0)c.hint=`「${inds[alt].n}」の用量なら合っています。`;
  }else if(rx){c.st="none";c.why="電子添文のデータがない";c.rows=[];const tr=timingRow(p,rx);if(tr)c.rows.push(tr)}
@@ -608,6 +612,19 @@ function card(it,i){
  else if(c.hits.some(h=>h.lv==="chk")&&c.st!=="look")c.st="warn";
  return c;
 }
+/* 適応1つ分の結果を短い言葉にする（選ぶボタンに出す） */
+function indSum(x){
+ if(x.st==="ok")return "OK";
+ const w=x.rows.filter(r=>r.mk==="warn");
+ if(!w.length)return "照合なし（添付文書の文を確認）";
+ const per=w.some(r=>r.label==="1回量");
+ return w.filter(r=>!(r.label==="1日量"&&per&&/少ない/.test(r.note))).map(r=>{
+  const n=r.note||"",v=/以内/.test(n)?"が通常より多い（上限以内）":/上限/.test(n)&&/超え/.test(n)?"が上限を超える":/少ない/.test(n)?"が通常より少ない":/超え/.test(n)?"が通常より多い":/違う/.test(n)?"が違う":"："+n;
+  return `${r.label}${v}（添付文書 ${cut(r.ref.replace(/（(適宜増減[^）]*)）/,"・$1"),40)}）`}).join("、");
+}
+/* 判定の印。適応を選ぶ前は「適応を選ぶ」。患者さんの状態や併用で確認が要るときはそちらを優先する */
+const pickOnly=c=>!!c.pick&&c.st!=="ng"&&!(c.hits||[]).some(h=>["ng","chk","warn"].includes(h.lv));
+const pillOf=c=>pickOnly(c)?["p-pick","適応を選ぶ"]:ST[c.st];
 const ST={ng:["p-ng","禁忌に該当"],warn:["p-warn","要確認"],ok:["p-ok","OK"],none:["p-none","照合なし"],unk:["p-none","データなし"],look:["p-info","1剤を調べる"]};
 const short=n=>N(n).replace(/「[^」]*」/g,"").replace(/(錠|カプセル|散|細粒|顆粒|ドライシロップ|シロップ|内用液|OD錠).*$/,"").trim()||n;
 const nmh=n=>esc(n).replace(/「[^」]*」/g,m=>`<span class="mk">${m}</span>`);
@@ -642,13 +659,19 @@ function others(p,c){
 function cardHTML(c){
  const it=c.it,p=c.p;
  if(!p)return `<article class="card" id="${c.id}"><div class="ch"><div><h3>${esc(it.name)}</h3><p class="meta">${esc(it.dose||"")}</p></div><div class="cr"><span class="pill big p-none">データなし</span></div></div><p class="reason m">採用薬のデータにない名前です。${c.near&&c.near.length?`近い採用品：${esc(c.near.join("、"))}。`:""}綴りを確かめるか、「1剤を調べる」で探してください。</p></article>`;
- const [sc,stt]=ST[c.st];
+ const [sc,stt]=pillOf(c);
  const O=S.open[c.key]||{};
  const spOpen=O.sp!=null?O.sp:(c.st==="ng"||c.hits.some(h=>h.src==="特殊条件"&&h.lv!=="c"));
  let h=`<article class="card${c.st==="ng"?" ng":""}" id="${c.id}"><div class="ch"><div style="min-width:0"><h3>${nmh(p.n)}</h3>`;
  h+=`<p class="meta">${esc([p.gn,p.cls].filter(Boolean).join("・"))}${p.rev?`　電子添文 ${esc(p.rev)} 版`:""}</p>`;
  h+=`<p class="meta">${it.look?"":`処方：<b style="color:var(--c-ink)">${esc(it.dose||"（用法の行が読み取れません）")}</b>　`}<a href="${SHIRYO}#drug-${esc(p.yj)}" target="_blank" rel="noopener">資料まとめで開く</a>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener">電子添文（PMDA）</a>`:""}</p></div>`;
  h+=`<div class="cr">${c.tok.length?`<button type="button" class="spb" data-a="sp" data-k="${c.key}" aria-expanded="${spOpen}">特殊条件 ${c.tok.length}</button>`:""}${c.st!=="look"?`<span class="pill big ${sc}">${stt}</span>`:""}</div></div>`;
+ /* 適応の選択（判定より先に目に入る場所に置く） */
+ const inds=p.inds||[];
+ if(!it.look&&c.chk&&inds.length>1){
+  h+=c.pick?`<div class="pick" role="group" aria-label="適応を選ぶ"><b class="pq">どの適応の処方ですか？</b><span class="ps">適応で用法・用量が違います。押すと、その適応で照合します。</span>`+inds.map((x,j)=>`<button type="button" class="pb" data-a="ind" data-k="${c.key}" data-j="${j}"><b>${esc(x.n)}</b><small class="${c.chk[j].st}">${esc(indSum(c.chk[j]))}</small></button>`).join("")+`</div>`
+   :`<div class="inds top"><span>照合する適応</span>`+inds.map((x,j)=>`<button type="button" class="ib" data-a="ind" data-k="${c.key}" data-j="${j}" aria-pressed="${j===c.k}" title="${esc(x.n)}"><span class="d ${c.chk[j].st}"></span>${esc(cut(x.n,34))}</button>`).join("")+`</div>`;
+ }
  /* ひとこと */
  const rs=[];
  if(it.note)rs.push(["m",it.note]);
@@ -656,10 +679,10 @@ function cardHTML(c){
   if(kc.length)rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${kc.join("・")}）。`]);
   if(ks.includes("併用禁忌"))rs.push(["n","一緒に貼った薬と併用禁忌です。上の併用チェックで確認してください。"])}
  if(c.hits.some(x=>x.kind==="併用注意"))rs.push(["w","一緒に貼った薬と併用注意です。上の併用チェックで確認してください。"]);
- if(c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
+ if(!c.pick&&c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",(inds.length>1?`「${cut(inds[c.k||0].n,24)}」として照合　`:"")+c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind!=="併用禁忌"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind==="併用禁忌"))rs.push(["w","一緒に貼った薬が併用禁忌の欄に出てきます（剤形が違うので参考）。上の併用チェックで確認してください。"]);
- if(c.why&&!it.look)rs.push(["m",`照合なし：${c.why}。添付文書の用法の文を下に出しています。`]);
+ if(c.why&&!it.look&&!c.pick)rs.push(["m",`照合なし：${c.why}。添付文書の用法の文を下に出しています。`]);
  rs.forEach(([k,t])=>h+=`<p class="reason ${k}">${esc(t)}</p>`);
  /* 当てはまる */
  if(c.hits.length){
@@ -674,10 +697,8 @@ function cardHTML(c){
   h+=`<div class="band alerts">`+shown.map(x=>x.gl?`<span class="gl">${esc(x.gl)}</span>`:`<div class="it"><span class="pill p-ng">${x.kind}</span><span>${esc(x.text)}</span></div>`).join("")+(real.length>lim+1?`<button type="button" class="lnk" data-a="al" data-k="${c.key}">${all?"たたむ":`ほか ${real.length-lim} 件をすべて表示`}</button>`:"")+`</div>`;
  }
  /* 照合 */
- const inds=p.inds||[];
- if(!it.look&&(c.rows&&c.rows.length||inds.length)){
+ if(!it.look&&!c.pick&&(c.rows&&c.rows.length||inds.length)){
   h+=`<div class="rxz">`;
-  if(inds.length>1)h+=`<div class="inds"><span>照合する適応</span>`+inds.map((x,j)=>{const s=c.chk?c.chk[j].st:"none";return `<button type="button" class="ib" data-a="ind" data-k="${c.key}" data-j="${j}" aria-pressed="${j===c.k}" title="${esc(x.n)}"><span class="d ${s}"></span>${esc(cut(x.n,34))}</button>`}).join("")+`</div>`;
   if(c.hint)h+=`<p class="hint">${esc(c.hint)}</p>`;
   if(c.rows&&c.rows.length)h+=`<div class="tw"><table class="rx"><thead><tr><th scope="col">項目</th><th scope="col">処方</th><th scope="col">添付文書</th><th scope="col">判定</th></tr></thead><tbody>`+c.rows.map(r=>`<tr><th scope="row">${esc(r.label)}</th><td class="v">${esc(r.rx)}</td><td class="r">${esc(r.ref)}</td><td class="j"><div><span class="pill p-${r.mk}">${esc(r.mt)}</span>${r.note?`<small>${esc(r.note)}</small>`:""}</div></td></tr>`).join("")+`</tbody></table></div>`;
   const ind=inds[c.k||0];
@@ -733,10 +754,10 @@ function render(){
   $("#plog").textContent=items.length?`${items.length} 剤を読み取りました`+(ign?`（読み飛ばした行 ${ign}）`:"")+"。":"薬の名前の行と、用法の行（1日○錠　1日○回　毎食後　○日分）を読み取ります。";
  }
  if(cards.length&&S.mode==="rx"){
-  const cnt=k=>cards.filter(c=>c.st===k).length;
-  const parts=[["ng","禁忌に該当"],["warn","要確認"],["ok","問題なし"],["none","照合なし"],["unk","データなし"]].filter(([k])=>cnt(k)).map(([k,l])=>`${l} ${cnt(k)}剤`);
+  const cnt=k=>cards.filter(c=>k==="pick"?pickOnly(c):c.st===k&&!pickOnly(c)).length;
+  const parts=[["ng","禁忌に該当"],["warn","要確認"],["pick","適応を選ぶ"],["ok","問題なし"],["none","照合なし"],["unk","データなし"]].filter(([k])=>cnt(k)).map(([k,l])=>`${l} ${cnt(k)}剤`);
   h+=`<section class="pane sum" aria-label="まとめ"><div class="ttl"><h2><svg class="hic" viewBox="0 0 24 24" fill="none" stroke="#2E7FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>${esc(parts.join("・"))}</h2><span>${cards.length} 剤。カードを押すとその薬へ移ります</span></div><div class="chips">`+
-   cards.map(c=>{const [sc,st]=ST[c.st];const ak=c.alerts?[...new Set(c.alerts.filter(x=>!x.gl).map(x=>x.kind))].join("・"):"";return `<a href="#${c.id}"><span class="pill ${sc}">${st}</span><span style="font-weight:500">${esc(short(c.p?c.p.n:c.it.name))}</span>${ak?`<em>${esc(ak)}</em>`:""}</a>`}).join("")+`</div></section>`;
+   cards.map(c=>{const [sc,st]=pillOf(c);const ak=c.alerts?[...new Set(c.alerts.filter(x=>!x.gl).map(x=>x.kind))].join("・"):"";return `<a href="#${c.id}"><span class="pill ${sc}">${st}</span><span style="font-weight:500">${esc(short(c.p?c.p.n:c.it.name))}</span>${ak?`<em>${esc(ak)}</em>`:""}</a>`}).join("")+`</div></section>`;
  }
  if(S.mode==="rx"&&cards.length)h+=comboHTML(cards,S.combo||[]);
  if(cards.length)h+=cards.map(cardHTML).join("");

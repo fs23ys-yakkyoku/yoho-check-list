@@ -118,6 +118,13 @@ select#renal.on{border-color:var(--teal);background:var(--teal-l);color:var(--te
 .ib[aria-pressed=true]{border-color:var(--teal);background:var(--teal);color:#fff;font-weight:700}
 .ib .d{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .ib .d.ok{background:#2E9E5B}.ib .d.warn{background:#E0A030}.ib .d.none{background:#AEB8C4}
+.p-pick{background:var(--teal);color:#fff}
+.inds.top{padding:12px 18px}
+.pick{display:flex;flex-direction:column;gap:8px;padding:14px 18px;background:#fff;border-bottom:1px solid #B9CFDE}
+.pick .pq{font-size:15px}.pick .ps{font-size:12px;color:var(--c-mut);margin-top:-6px}
+.pb{display:flex;flex-direction:column;gap:2px;width:100%;min-height:48px;padding:9px 14px;border:2px solid var(--teal);border-radius:10px;background:#fff;text-align:left;font-size:14px;color:var(--c-ink);cursor:pointer}
+.pb:hover{background:var(--teal-l)}
+.pb small{font-size:12px;color:var(--c-mut)}.pb small.warn{color:var(--warn)}.pb small.ok{color:var(--ok);font-weight:700}
 .hint{margin:0;font-size:12px;color:var(--info)}
 .tw{border:1px solid var(--c-line2);border-radius:10px;overflow-x:auto}
 table.rx{width:100%;min-width:560px;border-collapse:separate;border-spacing:0}
@@ -153,6 +160,13 @@ table.rx{width:100%;min-width:560px;border-collapse:separate;border-spacing:0}
 table.lt{border-collapse:collapse;margin:4px 0;font-size:12px}
 table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 @media (max-width:640px){.gi{grid-template-columns:1fr;gap:2px}}
+.pick+.reason{padding-top:12px}
+/* スマホでは照合の表を縦に並べ、判定が画面の外に切れないようにする */
+@media (max-width:640px){table.rx{min-width:0;display:block}table.rx thead{display:none}table.rx tbody{display:block}
+.rx tbody tr{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:2px 10px;padding:9px 12px;border-bottom:1px solid var(--c-line2)}.rx tbody tr:last-child{border-bottom:0}
+.rx tbody th,.rx tbody td{border:0;padding:0;width:auto!important}
+.rx td.r{grid-column:2/4;grid-row:2;font-size:13px}.rx td.r::before{content:"添付文書：";color:var(--c-mut)}
+.rx td.j{display:contents}.rx td.j div{display:contents}.rx td.j .pill{grid-column:3;grid-row:1;align-self:start}.rx td.j small{grid-column:2/4;grid-row:3;color:var(--warn)}}
 .later{border:1.5px dashed #AEB8C4;border-radius:14px;padding:18px;background:#F8FAFB}
 .combo .cbn{margin:10px 0 0;display:flex;align-items:center;gap:8px;color:var(--c-ink2)}
 .cbx{margin-top:12px;border:1px solid var(--c-line);border-radius:10px;padding:12px 14px;background:#FBFCFD}
@@ -194,6 +208,7 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 <section class="pane legend" aria-label="カードの見方">
 <h2><svg class="hic" viewBox="0 0 24 24" fill="none" stroke="#2E7FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>カードの見方</h2>
 <div><span class="pill p-ng lg">警告・禁忌</span><span>添付文書の警告と禁忌。あるときだけ赤い帯で出します（過敏症の禁忌は「その他の注意」へ）。</span></div>
+<div><span class="pill p-pick lg">適応を選ぶ</span><span>適応によって用法・用量が違う薬。カードの一番上で適応を押すと、その適応で照合します。</span></div>
 <div><span class="pill p-hit lg">当てはまる</span><span>「患者さんの状態」で選んだことに関係する記載。禁忌に当たるとカードが赤くなります。</span></div>
 <div><span class="pill p-hit lg">疾患の候補</span><span>貼った薬から予想した疾患。自動ではチェックしないので、薬歴で確認して「チェックを入れる」を押してください。</span></div>
 <div><span class="pill p-warn lg">要確認</span><span>処方が添付文書の用量・回数・タイミングと合わない、またはその可能性がある。</span></div>
