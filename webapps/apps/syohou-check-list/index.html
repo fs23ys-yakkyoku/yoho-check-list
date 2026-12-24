@@ -131,7 +131,8 @@ table.rx{width:100%;min-width:560px;border-collapse:separate;border-spacing:0}
 .rx th,.rx td{border-bottom:1px solid var(--c-line2);padding:9px 12px;text-align:left;vertical-align:top}
 .rx thead th{background:var(--c-soft);font-size:12px;font-weight:500;color:var(--c-mut)}
 .rx tbody tr:last-child th,.rx tbody tr:last-child td{border-bottom:0}
-.rx tbody th{font-weight:500;color:var(--c-ink2);width:14%}
+.rx tbody td{background:#fff}
+.rx tbody th{background:#E3EDF4;font-weight:500;color:var(--c-ink2);width:14%}
 .rx td.v{font-weight:700;width:26%}
 .rx td.r{color:var(--c-ink2);width:38%}
 .rx td.j div{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
@@ -164,6 +165,7 @@ table.lt td{border:1px solid var(--c-line);padding:3px 8px;vertical-align:top}
 /* スマホでは照合の表を縦に並べ、判定が画面の外に切れないようにする */
 @media (max-width:640px){table.rx{min-width:0;display:block}table.rx thead{display:none}table.rx tbody{display:block}
 .rx tbody tr{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:2px 10px;padding:9px 12px;border-bottom:1px solid var(--c-line2)}.rx tbody tr:last-child{border-bottom:0}
+.rx tbody tr{background:linear-gradient(90deg,#E3EDF4 calc(5.2em + 17px),#fff 0)}.rx tbody th,.rx tbody td{background:none}
 .rx tbody th,.rx tbody td{border:0;padding:0;width:auto!important}
 .rx td.r{grid-column:2/4;grid-row:2;font-size:13px}.rx td.r::before{content:"添付文書：";color:var(--c-mut)}
 .rx td.j{display:contents}.rx td.j div{display:contents}.rx td.j .pill{grid-column:3;grid-row:1;align-self:start}.rx td.j small{grid-column:2/4;grid-row:3;color:var(--warn)}}
