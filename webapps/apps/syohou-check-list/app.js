@@ -568,6 +568,32 @@ function alertsOf(p){
 }
 const dep=l=>(String(l).match(/^　*/)[0].length);
 
+/* ================= 重複（同じ働きの薬・同じ成分） ================= */
+/* data.json の P[].dup = {k:[成分名], g:[同効薬グループID]}、D.DUP = {g:{ID:グループ名}, x:[[名前,[ID,ID]]]}（webapps/dup_groups.py） */
+function dupHits(cards){
+ const cs=cards.filter(c=>c.p&&c.p.dup),res=[],DG=(D.DUP||{}).g||{};
+ const same=new Map();
+ cs.forEach(c=>(c.p.dup.k||[]).forEach(k=>{if(!same.has(k))same.set(k,[]);same.get(k).push(c)}));
+ const sameSets=[];
+ for(const [k,arr] of same){if(arr.length<2)continue;const one=arr.every(c=>c.p===arr[0].p);res.push({kind:"同じ成分",label:one?`${k}（同じ薬が${arr.length}行）`:k,cards:arr});sameSets.push(new Set(arr))}
+ const covered=arr=>sameSets.some(s=>arr.every(c=>s.has(c)));
+ const grp=new Map();
+ cs.forEach(c=>(c.p.dup.g||[]).forEach(g=>{if(!grp.has(g))grp.set(g,[]);grp.get(g).push(c)}));
+ for(const [g,arr] of grp){if(arr.length<2||covered(arr))continue;res.push({kind:"重複",label:DG[g]||g,cards:arr})}
+ for(const [name,gs] of ((D.DUP||{}).x||[])){
+  const arr=cs.filter(c=>(c.p.dup.g||[]).some(g=>gs.includes(g)));
+  const hasAll=gs.every(g=>arr.some(c=>(c.p.dup.g||[]).includes(g)));
+  if(hasAll&&arr.length>=2&&!covered(arr))res.push({kind:"重複",label:name,cards:arr});
+ }
+ return res;
+}
+function dupHTML(DH){
+ if(!DH.length)return "";
+ return `<section class="pane combo dup" aria-label="重複チェック"><div class="ttl"><h2><svg class="hic" viewBox="0 0 24 24" fill="none" stroke="#2E7FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>重複チェック</h2><span>同じ働きの薬（同効薬）や同じ成分が、貼った処方の中に2つ以上あります</span></div>`+
+  DH.map(r=>`<div class="cbx warn"><div class="cbh"><span class="pill p-warn">${r.kind}</span><b>${esc(r.label)}</b></div><p class="cbl">${r.cards.map(c=>`<a href="#${c.id}">${nmh(c.p.n)}</a>`).join(`<span class="x">・</span>`)}</p></div>`).join("")+
+  `<p class="note">わざと一緒に出している処方もあります。重なっていてよいか確認してください。</p></section>`;
+}
+
 function buildCards(){
  const cards=[];
  if(S.mode==="rx"){
@@ -579,7 +605,13 @@ function buildCards(){
    kinds.forEach(kind=>me.hits.push({lv:kind==="併用禁忌"?(r.lv==="chk"?"chk":"ng"):"warn",kind,text:`${short(ot.p.n)}と${kind}`+(r.lv==="chk"?"（剤形が違うので参考）":""),src:kind==="併用禁忌"?"添付文書 10.1":"添付文書 10.2"}));
    if(r.lv==="ng"&&me.st!=="ng"){me.st0=me.st;me.st="ng"}else if(r.lv!=="ng"&&!["ng","look"].includes(me.st))me.st="warn";
   }
- }else{S.combo=[];if(S.sel!=null)cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
+  S.dup=dupHits(cards);
+  for(const r of S.dup)for(const me of r.cards){
+   const ot=[...new Set(r.cards.filter(c=>c!==me).map(c=>short(c.p.n)))];
+   me.hits.push({lv:"warn",kind:r.kind,text:(ot.length?`${ot.join("・")}と`:"")+`${r.kind}（${r.label}）`,src:"同効薬グループ表"});
+   if(!["ng","look"].includes(me.st))me.st="warn";
+  }
+ }else{S.combo=[];S.dup=[];if(S.sel!=null)cards.push(card({p:P[S.sel],name:P[S.sel].n,dose:"",rx:null,look:true},0))}
  return cards;
 }
 function card(it,i){
@@ -679,6 +711,7 @@ function cardHTML(c){
   if(kc.length)rs.push(["n",`選んだ患者さんの状態が禁忌に当たります（${kc.join("・")}）。`]);
   if(ks.includes("併用禁忌"))rs.push(["n","一緒に貼った薬と併用禁忌です。上の併用チェックで確認してください。"])}
  if(c.hits.some(x=>x.kind==="併用注意"))rs.push(["w","一緒に貼った薬と併用注意です。上の併用チェックで確認してください。"]);
+ if(c.hits.some(x=>x.kind==="重複"||x.kind==="同じ成分"))rs.push(["w","同じ働きの薬・同じ成分が重なっています。上の重複チェックで確認してください。"]);
  if(!c.pick&&c.rows&&c.rows.some(r=>r.mk==="warn"))rs.push(["w",(inds.length>1?`「${cut(inds[c.k||0].n,24)}」として照合　`:"")+c.rows.filter(r=>r.mk==="warn").map(r=>`${r.label}：${r.note||"添付文書と違う"}`).join("。")+"。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind!=="併用禁忌"))rs.push(["w","患者さんの状態で確認が必要な記載があります。"]);
  if(c.hits.some(x=>x.lv==="chk"&&x.kind==="併用禁忌"))rs.push(["w","一緒に貼った薬が併用禁忌の欄に出てきます（剤形が違うので参考）。上の併用チェックで確認してください。"]);
@@ -759,7 +792,7 @@ function render(){
   h+=`<section class="pane sum" aria-label="まとめ"><div class="ttl"><h2><svg class="hic" viewBox="0 0 24 24" fill="none" stroke="#2E7FB8" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg>${esc(parts.join("・"))}</h2><span>${cards.length} 剤。カードを押すとその薬へ移ります</span></div><div class="chips">`+
    cards.map(c=>{const [sc,st]=pillOf(c);const ak=c.alerts?[...new Set(c.alerts.filter(x=>!x.gl).map(x=>x.kind))].join("・"):"";return `<a href="#${c.id}"><span class="pill ${sc}">${st}</span><span style="font-weight:500">${esc(short(c.p?c.p.n:c.it.name))}</span>${ak?`<em>${esc(ak)}</em>`:""}</a>`}).join("")+`</div></section>`;
  }
- if(S.mode==="rx"&&cards.length)h+=comboHTML(cards,S.combo||[]);
+ if(S.mode==="rx"&&cards.length)h+=dupHTML(S.dup||[])+comboHTML(cards,S.combo||[]);
  if(cards.length)h+=cards.map(cardHTML).join("");
  else h+=`<div class="empty">${S.mode==="rx"?(S.text.trim()?"薬の名前が読み取れませんでした。1行に1剤の名前、その下に用法の行がある形で貼ってください。":"左の欄に処方を貼り付けると、薬ごとのカードがここに並びます。"):"左の欄に薬の名前を入れて、候補から選んでください。"}</div>`;
  $("#main").innerHTML=h;

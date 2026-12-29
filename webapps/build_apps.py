@@ -19,7 +19,7 @@ import datetime, json, os, re, shutil, subprocess, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import base_data, label_xml as LX
+import base_data, label_xml as LX, dup_groups as DG
 
 DIST = os.path.join(HERE, 'dist')
 APPS = os.path.join(HERE, 'apps')
@@ -137,10 +137,14 @@ def main():
             if ks: q['ck'] = ks
             # 外用だけ：適用上の注意（部位の照合に使う）
             if p.get('f') != '内服' and L.get('p14'): q['p14'] = compact_lines(L['p14'])
+        # 重複の判定に使う成分名と同効薬グループ（dup_groups.py）
+        du = DG.dup_info(q)
+        if du['k'] or du['g']: q['dup'] = du
         SP.append(q)
 
     syohou = {'built': built, 'commit': commit, 'H': base['H'], 'TOK': base['TOK'], 'P': SP,
-              'HAI': base['HAI'], 'INH': base['INH'], 'DM': base['DM']}
+              'HAI': base['HAI'], 'INH': base['INH'], 'DM': base['DM'],
+              'DUP': {'g': {g[0]: g[1] for g in DG.GROUPS}, 'x': [[c[1], c[2]] for c in DG.CROSS]}}
 
     # ---------- 資料まとめ用：今の docs/data.json と同じ形＋小児散剤の承認データ
     shiryo = dict(base)
@@ -244,6 +248,11 @@ def main():
         shutil.copytree(os.path.join(APPS, app), out)
         shutil.copy(os.path.join(APPS, 'shared', 'common.css'), os.path.join(out, 'common.css'))
         shutil.copy(os.path.join(APPS, 'shared', 'common.js'), os.path.join(out, 'common.js'))
+        if app == 'syohou-check-list':
+            # 併用注意（10.2）は量が多いので ca.json に分け、画面が開いてから読む（app.js が P[].ca に戻す）
+            ca = {q['yj']: q.pop('ca') for q in data['P'] if q.get('ca') and q.get('yj')}
+            with open(os.path.join(out, 'ca.json'), 'w', encoding='utf-8') as f:
+                json.dump(ca, f, ensure_ascii=False, separators=(',', ':'))
         with open(os.path.join(out, 'data.json'), 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
         # 古いファイルが残って食い違わないよう、読み込むファイルに版を付ける
