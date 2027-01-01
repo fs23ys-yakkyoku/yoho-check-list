@@ -33,7 +33,7 @@ STOCK_DIR = ROOT / "input" / "在庫一覧"
 FIRST_LIST = ROOT / "input" / "採用薬リスト_作業用.xlsx"  # 店舗の情報の列を除いたもの（2026-12-13）
 FIRST_DATE = "2026-11-22"  # 採用薬リスト（最初の在庫一覧）の日付
 TH = ["YJコード", "薬品名", "最初に載った日", "最後に載っていた日", "特殊条件"]
-STORE_COLS = ("自店舗コード", "店舗コード", "店舗名")
+KEEP_COLS = ("経", "先後", "薬品名", "メーカー名", "毒", "劇", "覚原", "向１", "向２", "向３", "冷所", "冷蔵", "剤形", "YJコード")  # 採用薬リスト_作業用と同じ列
 
 
 def read_stock(path):
@@ -51,12 +51,13 @@ def read_stock(path):
 
 
 def save_stock_copy(src, date):
-    """店舗名・店舗コードの列を消して、日付付きで保存する。"""
+    """作業に必要な列（KEEP_COLS）だけを残して、日付付きで保存する。
+    このリポジトリは公開なので、店舗名・店舗コード・棚番号・卸・入庫日・在庫数なども残さない（2027-01-01）。"""
     STOCK_DIR.mkdir(parents=True, exist_ok=True)
     wb = openpyxl.load_workbook(src)
     for ws in wb.worksheets:
         head = [c.value for c in ws[1]]
-        for i in sorted([i for i, h in enumerate(head, 1) if str(h or "").strip() in STORE_COLS], reverse=True):
+        for i in sorted([i for i, h in enumerate(head, 1) if str(h or "").strip() not in KEEP_COLS], reverse=True):
             ws.delete_cols(i)
     dst = STOCK_DIR / f"在庫一覧_{date}.xlsx"
     wb.save(dst)
