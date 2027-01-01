@@ -209,6 +209,7 @@ def main():
                 else: miss.append(o['n'])
             KA[key] = items
             print(f'加算対象薬 {key}: {len(items)} 行', 'つながらないもの:', miss)
+        KA['y'] = ka.get('y', [])  # 薬学的有害事象等防止加算の見本例（薬ごとの表ではないのでつながない）
         shiryo['KA'] = KA
 
     # 腎機能低下時の投与量一覧：腎機能/renal_list.json（学会の一覧 第39版・薬剤性腎障害GL2016 付表2 から採用薬分を書き写したもの）。

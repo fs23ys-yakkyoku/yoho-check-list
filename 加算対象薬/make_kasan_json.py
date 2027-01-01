@@ -47,6 +47,10 @@ def main(path):
         if on and a and b: notes.append([a, b])
     out['rules'] = notes
     dst = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kasan_list.json')
+    # 有害事象防止の見本例（y）はこのスクリプトでは読まないので、今あるものを残す
+    if os.path.exists(dst):
+        old = json.load(open(dst, encoding='utf-8'))
+        if old.get('y'): out['y'] = old['y']
     json.dump(out, open(dst, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('→', dst)
 
