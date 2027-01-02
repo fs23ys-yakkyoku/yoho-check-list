@@ -221,7 +221,8 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .fuds{margin:0;font-size:15px}.fuds>summary{display:inline-block;min-height:36px;padding:4px 0;line-height:28px;color:var(--blue);font-weight:700;font-size:14.5px;list-style:none}.fuds>summary::-webkit-details-marker{display:none}.fuds>summary::after{content:" ▼"}.fuds[open]>summary::after{content:" ▲"}.fuds>summary:hover{text-decoration:underline}.fuds>p{margin:0;line-height:1.8}.fut0 .fuds[open]{flex-basis:100%}
 .fuds.w{width:100%;margin-top:4px}.fuds.w>summary{padding:4px 14px;border-radius:18px;background:var(--redbg);color:var(--red)}.fuds.w>summary .tic{width:18px;height:18px;color:#4F8FCB;margin-right:6px;vertical-align:-3.5px}.fuds.w>.ful{margin:10px 0 0}
 @media (max-width:1100px){.fug{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.fug{grid-template-columns:minmax(0,1fr)}.fuc4{padding:16px}.fut0 h3{font-size:17px}.fut0 h3 .tic{width:24px;height:24px;margin-right:6px}}
-#fuc{min-width:184px;min-height:40px;justify-content:center;font-weight:700}#fuc.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}#fum{font-size:14px;color:var(--red)}#fum:empty{display:none}
+.exg{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.exrs{display:flex;flex-wrap:wrap;gap:8px}.exrs .chip{font-size:13.5px;text-align:left;border-radius:10px}@media (max-width:900px){.exg{grid-template-columns:minmax(0,1fr)}}
+#fuc,.excp{min-width:184px;min-height:40px;justify-content:center;font-weight:700}#fuc.ok,.excp.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng,.excp.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}#fum{font-size:14px;color:var(--red)}#fum:empty{display:none}
 table.t td.cpt{position:relative;padding-right:60px}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}
 .fuq{margin:6px 0;padding:8px 12px;border-radius:6px;background:var(--zeb);line-height:1.8}.ful{margin:6px 0 0;padding-left:1.3em;line-height:1.8}.fus{margin:4px 0;font-size:14px;color:var(--mut)}.fup{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:14.5px;line-height:1.8;margin:6px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--zeb)}
 .kh{margin:6px 0 2px;font-size:17px;font-weight:900}
@@ -645,7 +646,7 @@ jin:{rows:()=>(D.RN?D.RN.items:[]).map((r,i)=>[r,i]).filter(([r])=>hit(r.gn,r.br
    `<p class="foot">出典：${esc(S.jsnp?.name)}（${esc(S.jsnp?.ed)}）<a href="${esc(S.jsnp?.url)}" target="_blank" rel="noopener">PDF</a>。学会は、引用・転載は改変せず出典を明記すること、改訂版が出た時点で旧版は失効することを求めています。${esc(S.jsn?.name)}（日本腎臓学会ほか、${esc(S.jsn?.ed)}）<a href="${esc(S.jsn?.url)}" target="_blank" rel="noopener">PDF</a>。採用薬は成分名と剤形で照合しています（配合剤・注射剤・徐放剤など剤形が違う行は載せていません）。</p>`}},
 kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"h";if(s==="sen"){senLoad();if(!SEN)return[];const a=(F.kasan||{}).a||"first";return SEN.items.filter(x=>(a!=="only"||x.a)&&hit(x.n,x.g,x.m,x.s)).map(x=>[x,x.i])}if(s==="now"||s==="todo")return (s==="now"?KANOW:KATODO).map((a,i)=>[{n:a[0],pt:a[1],when:a[2],rec:a[3]||"",miss:a[4]||"",how:a[2],note:a[3]||"",cat:a[a.length-1]},i]).filter(([r])=>hit(r.n,r.pt,r.when,r.rec,r.miss));return (D.KA[s]||[]).map((r,i)=>[r,i]).filter(([r])=>hit(r.n,r.ing,r.cat,r.ok,r.chk,r.mat,r.why,r.pow,r.liq,r.cue,r.ask,r.res,...(r.pi||[]).map(i=>P[i].n),...(r.pi||[]).map(i=>P[i].gn||"")))},f:()=>({s:"h",v:"all",k:"all",a:"first",sc:-1,md:"",sq:"",sd:"",rule:"",rate:"0.3"}),
  view(rs){const f=F.kasan,KA=D.KA;if(!KA)return head("加算","加算対象薬リストのデータがありません。","");
-  const S=[["h","特定薬剤管理指導加算1（ハイリスク薬）"],["r","特定薬剤管理指導加算3イ（RMP）"],["g","服用薬剤調整支援料1（減薬候補）"],["y","薬学的有害事象等防止加算（見本例）"],["j","自家製剤加算（粉砕）"],["now","今算定している加算の取り方"],["todo","まだ算定できていない加算・点数"],["fu","フォローアップの電話（50点）"]];
+  const S=[["h","特定薬剤管理指導加算1（ハイリスク薬）"],["r","特定薬剤管理指導加算3イ（RMP）"],["g","服用薬剤調整支援料1（減薬候補）"],["y","薬学的有害事象等防止加算（見本例）"],["j","自家製剤加算（粉砕）"],["now","今算定している加算の取り方"],["todo","まだ算定できていない加算・点数"],["fu","フォローアップの電話（50点）"],["sh","外来服薬支援料1（薬歴の例文）"],["ma","麻薬管理指導加算（薬歴の例文）"]];
   const nm=r=>(r.pi&&r.pi.length?P[r.pi[0]].n:r.n),tr=(r,x,gc,td)=>`<tr class="${r.pi&&r.pi.length?"go":""}${gc[x]?" gs":""}"${r.pi&&r.pi.length?` data-i="${r.pi[0]}"`:""}>${gc[x]}${td}</tr>`;
   const kj=j=>j?`<span class="kj ${/^○/.test(j)?"o":/^△/.test(j)?"t":/^×/.test(j)?"x":"q"}">${esc(j)}</span>`:"";
   const sm=t=>t?`<small class="b">${esc(t)}</small>`:"";
@@ -680,8 +681,9 @@ kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"h";if(s==="sen"){se
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="now"){
    h+=`<div class="kanote">今この店舗で算定している加算・点数の一覧です。点数は令和8年6月1日施行の調剤報酬（介護保険は令和6年度介護報酬改定の単位）。<b>取り忘れが多い</b>と書いた項目は、病名の固定記載・アラート・薬歴テンプレートで毎回取れるようにしてください。「要確認」は厚生労働省の告示・通知原文、疑義解釈、地方厚生局で確認してから運用してください。</div>`+
-   tbl(["項目","点数","いつ取るか","記録すること","取り忘れポイント"],kaGroup(rs,5,([r])=>`<tr><td class="nm" style="min-width:170px">${esc(r.n)}</td><td style="min-width:110px"><b>${esc(r.pt)}</b></td><td style="min-width:220px">${esc(r.when)}</td><td style="min-width:220px">${esc(r.rec)}</td><td style="min-width:220px">${esc(r.miss)}</td></tr>`),rs.length,true)}
+   tbl(["項目","点数","いつ取るか","記録すること","取り忘れポイント"],kaGroup(rs,5,([r])=>`<tr><td class="nm" style="min-width:170px">${esc(r.n)}${({"外来服薬支援料1":"sh","麻薬管理指導加算":"ma"})[r.n]?`<br><button type="button" class="lk" data-exs="${({"外来服薬支援料1":"sh","麻薬管理指導加算":"ma"})[r.n]}">薬歴の例文</button>`:""}</td><td style="min-width:110px"><b>${esc(r.pt)}</b></td><td style="min-width:220px">${esc(r.when)}</td><td style="min-width:220px">${esc(r.rec)}</td><td style="min-width:220px">${esc(r.miss)}</td></tr>`),rs.length,true)}
   else if(f.s==="fu")h+=fuView();
+  else if(f.s==="sh"||f.s==="ma")h+=exView(f.s);
   else{
    h+=`<div class="kanote"><b>大きな目標：地域支援・医薬品供給対応体制加算5（59点）を目指す</b><br>今は加算4（37点）を算定中。実績9項目のうち7項目以上を満たして区分変更を届出すると、加算5（59点、+22点）になる。今はあと3項目で、狙いは(2)麻薬調剤、(5)外来服薬支援料1、(7)服薬情報等提供料等。(5)(7)は居宅療養管理指導費と同じ月に算定できないため外来患者で稼ぐ。(7)には特定薬剤管理指導加算2、吸入薬指導加算（文書で情報提供した場合）、調剤後薬剤管理指導料、服用薬剤調整支援料2も数えられる。判定期間は前年5月1日〜当年4月末日が原則で、区分変更は直近1年の実績で判断する。数え方は届出様式87の3の2と施設基準通知の原文で最終確認。後発医薬品使用割合85%以上が土台で、研修認定薬剤師の会議出席は薬局当たり年5回以上（出席記録を残す）。</div>`+
    `<div class="kanote">まだ算定できていない、または件数が少ない加算・点数の一覧です。「どうやったら取れるか」の手順と注意を書いています。点数は令和8年6月1日施行の調剤報酬（介護保険は令和6年度介護報酬改定の単位）。「要確認」は厚生労働省の告示・通知原文、疑義解釈、地方厚生局で確認してから運用してください。</div>`+
@@ -758,6 +760,68 @@ const fuView=()=>{const q=(...a)=>`<div class="fuqs">${a.map(t=>`<p class="fuq">
  card(3,"fuTel","電話","残薬を聞いて、<b>その人に合う助言を1つ</b>",pl("チェックだけは算定不可",1)+`<p class="fud"><b>薬を渡した日と、次に処方箋を持ってくる日は避ける。</b>受診の間が長い人は、真ん中あたりが目安です。</p>`+q("前回、夕方のお薬が余っていましたが、その後はいかがですか？","今、何日分くらい残っていますか？","飲み忘れやすいのは、どんなときですか？")+ul(["体調の変化など急いで伝えることがあれば、医療機関に知らせ、必要なら受診をすすめる"]))+
  card(4,"fuRec","薬歴","ひな形をコピーして書く",`<button class="chip" type="button" id="fuc" aria-live="polite">薬歴のひな形をコピー</button><span id="fum" role="status"></span><pre class="fup" id="fut">${esc(FUT)}</pre>`+ul(["問題が続いているときは、理由・背景と改善策も書く","申し送りに「次回フォローアップ加算」と残す（算定は次の処方箋を受け付けたとき）"]))+
  `</div><p class="foot">出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y010_3.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 服薬管理指導料の告示・通知（しろぼんねっと）</a>。電話の時期の目安と、話し方・薬歴の文例は、通知をもとに作ったものです。</p>`};
+// 薬歴の例文（外来服薬支援料1・麻薬管理指導加算）。【 】と○は書き換える所。実際の患者さんの記録は入れない
+const EXR=["飲み忘れが多く自己管理が困難なため","複数の医療機関の薬が混在しているため","薬の数が多く飲み間違いのおそれがあるため","一包化を開始したばかりで支援が必要なため"];
+let exr=0;
+const KAEX={
+sh:{k:"ippo",t:"外来服薬支援料1",pl:[["185点"],["月1回"],["同じ受付で支援料2とは一緒に取れない",1]],
+ c:[["ippo","他院の薬も一緒に一包化","他院の薬と、当薬局で調剤した薬をまとめたとき",[],`【処方医の了解】
+○/○ ○○病院○○医師に電話。他院処方の【薬剤名】を、当薬局で調剤した薬と一包化することについて、了解を得た。
+
+【服薬支援の内容と理由】
+相談：本人／家族より「【飲む薬がわかりにくい】」
+対象の薬：【薬剤名・用法・日数】
+他院処方の【薬剤名】を、当薬局で調剤した薬と一包化した。
+理由：複数の医療機関の薬があり、種類が多く管理が難しいため。飲む時点をわかりやすくし、飲み忘れと飲み間違いを防ぐ。`],
+ ["naifuku","渡した薬をあとから一包化","シートで渡した薬を、持ってきてもらって一包化したとき",[],`【処方医の了解】
+○/○ ○○病院○○医師に電話。○/○に交付済みの【薬剤名】を一包化することについて、了解を得た。
+
+【服薬支援の内容と理由】
+相談：本人／家族より「【シートから出しにくい・飲み忘れる】」
+対象の薬：【薬剤名・用法・日数】
+交付済みの薬を持参してもらい、残りの【○日分】を一包化した。
+理由：【飲み忘れが多く、自己管理が難しい】ため。飲み忘れを防ぎ、服薬を続けやすくする。`],
+ ["naifuku","渡した薬をあとから粉砕","飲み込みにくくなり、持ってきてもらって粉砕したとき",[["△ 算定前に厚生局へ確認",1]],`【処方医の了解】
+○/○ ○○病院○○医師に電話。○/○に交付済みの【薬剤名】を粉砕してよいか確認し、了解を得た。
+
+【服薬支援の内容と理由】
+相談：本人／家族より「【錠剤が飲み込みにくい】」
+対象の薬：【薬剤名・用法・日数】
+交付済みの薬を持参してもらい、残りの【○日分】を粉砕して1回分ずつ分包した。
+理由：錠剤が飲み込みにくいため。飲むときの負担を軽くし、服薬を続けやすくする。`,"通知にあるのは一包化や服薬カレンダーなどの整理で、粉砕は書かれていない"],
+ ["fuRec","1文で書く","理由を選ぶと、文が変わる",[],()=>`○○病院○○医師に一包化による服薬支援の了解を得た。持参薬（【薬剤名】ほか○剤）を一包化して整理。理由：${EXR[exr]}`]],
+ f:`出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y014_2.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 外来服薬支援料の告示・通知（しろぼんねっと）</a>。例文は、メモと通知をもとに作ったものです。【 】と○は書き換えてください。`},
+ma:{k:"fuTel",t:"麻薬管理指導加算",pl:[["22点"],["調剤後の電話などでの確認が必要",1]],
+ c:[["naifuku","渡すとき（減量の例）","副作用が出て、貼り薬を減らしたとき",[],`##S##
+「前回○mgに増やしたら【吐き気】が強く出たので、○mgに戻すことになりました。」
+##O##
+指示通り1日1回貼付。貼り忘れなし。
+前回処方分の残薬：【なし／○枚】
+##A##
+フェンタニルの増量により、副作用（【吐き気】）があらわれたと考えられる。
+鎮痛効果と副作用のバランスを考慮し、○mgへの減量は妥当。
+##EP##
+貼付は指示通り1日1回行うよう説明した。
+家族など、ほかの人の手の届かない場所で保管するよう説明した。
+使用済みのテープは、粘着面を内側に貼り合わせて捨てるよう説明した。
+使わずに残ったテープは、捨てずに薬局へ返すよう伝えた。
+【吐き気】などがまた出た場合は、早めに医師・薬局へ相談するよう説明した。
+##OP##
+調剤後に電話し、貼付状況、鎮痛効果、副作用、残薬、保管状況を確認する。`],
+ ["fuTel","電話のあと","5つを確認して、薬歴に残す",[],`【麻薬の電話フォロー】○/○ ○時 電話（本人／家族）
+服薬状況：指示通り1日1回貼付。貼り忘れ【なし】
+鎮痛効果：【痛みはあるが、日常生活はできる】
+副作用：【なし／吐き気・便秘・眠気】
+残薬状況：【なし／○枚】
+保管状況：ほかの人の手の届かない場所に保管
+指導：【保管のしかた、残ったテープの返し方を説明】
+→【今の量で経過をみる】`]],
+ f:`出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y010_3.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 服薬管理指導料の告示・通知（しろぼんねっと）</a>。テープの捨て方と返し方は、フェンタニルクエン酸塩1日用テープの添付文書によるものです。【 】と○は書き換えてください。`}};
+const exT=c=>typeof c[4]==="function"?c[4]():c[4];
+const exView=s=>{const x=KAEX[s],pl=([t,w])=>`<span class="fupl${w?" w":""}">${t}</span>`;
+ return `<div class="fut0"><h3>${tic(x.k)}${x.t}</h3>${x.pl.map(pl).join("")}</div><div class="fug exg">`+
+ x.c.map((c,i)=>`<section class="fuc4"><h3>${tic(c[0])}${c[1]}</h3><p class="fud">${c[2]}</p>${c[3].map(pl).join("")}${c[5]?`<p class="fud">${c[5]}</p>`:""}${typeof c[4]==="function"?`<div class="exrs">${EXR.map((t,k)=>`<button class="chip" type="button" data-exr="${k}" aria-pressed="${k===exr}">${t}</button>`).join("")}</div>`:""}<button class="chip excp" type="button" data-ex="${i}" aria-live="polite">この文をコピー</button><pre class="fup">${esc(exT(c))}</pre></section>`).join("")+
+ `</div><p class="foot">${x.f}</p>`};
 const kaGroup=(rs,cols,fn)=>{let out="",last="";for(const c of ["調剤技術料","薬学管理料","介護保険"])for(const x of rs.filter(([r])=>r.cat===c)){if(c!==last){out+=`<tr><td colspan="${cols}" style="font-weight:700;background:var(--surface2,#f3f4f6)">${c}</td></tr>`;last=c}out+=fn(x)}return out};
 const KANOW=[
 ["バイオ後続品調剤体制加算","50点","テリパラチドBSを調剤したとき（この店舗で該当するのはテリパラチドBSだけ）","掲示、冷所温度記録、勉強会記録を続ける","算定対象はテリパラチドBSのみ。インスリンBSは対象外。数量割合は努力目標で必須ではない","調剤技術料"],
@@ -829,6 +893,9 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
 $("#list").addEventListener("click",e=>{
  const fb=e.target.closest("#fuc");if(fb){const m=$("#fum");cpBtn(fb,FUT).then(ok=>{m.textContent=ok?"":"下のひな形を長押しでコピーしてください。"});return}
+ const xs=e.target.closest("[data-exs]");if(xs){F.kasan.s=xs.dataset.exs;lim=200;list();window.scrollTo({top:0});return}
+ const xb=e.target.closest("[data-ex]");if(xb){cpBtn(xb,exT(KAEX[F.kasan.s].c[+xb.dataset.ex]));return}
+ const xr=e.target.closest("[data-exr]");if(xr){exr=+xr.dataset.exr;const y=scrollY;list();window.scrollTo({top:y});$(`[data-exr="${exr}"]`)?.focus({preventScroll:true});return}
  const rb=e.target.closest("[data-rec]");if(rb){cpBtn(rb,recT(D.KA.y[+rb.dataset.rec]));return}
  if(e.target.id==="more"){lim+=400;list();return}
  const sr=e.target.closest("tr[data-sc]");if(sr&&tab==="kasan"){Object.assign(F.kasan,{sc:+sr.dataset.sc,md:"",sq:"",sd:""});list();$("#senc")?.scrollIntoView({block:"nearest",behavior:"smooth"});return}
