@@ -78,10 +78,16 @@ sec.innerHTML=`
 <p class="cal-foot">開始日と終わりの日も1日に数えます。年末年始（12/29〜1/3）は祝日ではありませんが、休診の目安として書いています。先の年の春分の日・秋分の日は計算で出した日です。<br>入力した内容は送信も保存もしません。</p>`;
 document.querySelector(".wrap").after(sec);
 
+/* 色を塗る期間：日数の分。「この日まで」が入っていれば、色はその日で止める（日数が空なら、その日まで塗る） */
+function paint(){
+  if(S.start==null)return null;
+  const g=S.goal!=null&&S.goal>=S.start?S.goal:null,p=S.days!=null?period(S.start,S.days):null;
+  return p?{from:p.from,to:g==null?p.to:Math.min(p.to,g)}:g!=null?{from:S.start,to:g}:null;
+}
 function month(k){
   const y=Math.floor(k/12),m=k%12+1,a=dn(y,m,1),z=dn(m===12?y+1:y,m===12?1:m+1,1)-1,w0=ymd(a).w;
-  const ok=S.start!=null&&S.days!=null,pr=ok?period(S.start,S.days):null;
-  let h=`<table class="cal-m"><caption>${y}年${m}月</caption><thead><tr>${[...WD].map((c,i)=>`<th scope="col"${i===0?' class="sun"':i===6?' class="sat"':""}>${c}</th>`).join("")}</tr></thead><tbody><tr>${"<td></td>".repeat(w0)}`;
+  const pr=paint();
+  let h=`<table class="cal-m"><caption>${y}年${m}月</caption><thead><tr>${[...WD].map((c,i)=>`<th scope="col"${i===0?' class="sun"':i===6?' class="sat"':""}><span>${c}</span></th>`).join("")}</tr></thead><tbody><tr>${"<td></td>".repeat(w0)}`;
   for(let n=a;n<=z;n++){
     const t=ymd(n),hol=holiday(n),ye=hol?"":yearEnd(n),df=n-S.today,c=[];
     if(n===S.today)c.push("today");
@@ -91,7 +97,7 @@ function month(k){
     const mk=n===S.today?'<em class="now">今日</em>':df>0&&df<=MARK_MAX&&df%7===0?`<em${STRONG.includes(df)?' class="hi"':""}>${df}日後</em>`:"";
     const sub=[];
     if(inp&&n===pr.from)sub.push('<span class="edge">開始</span>');
-    if(inp&&n===pr.to)sub.push('<span class="edge">終わり</span>');
+    if(inp&&n===pr.to&&n!==S.goal)sub.push('<span class="edge">終わり</span>');
     if(n===S.goal)sub.push('<span class="gl">この日まで</span>');
     if(hol)sub.push(`<span class="hol">${hol}</span>`);if(ye)sub.push(ye);
     if(t.w===0&&n>a)h+="</tr><tr>";

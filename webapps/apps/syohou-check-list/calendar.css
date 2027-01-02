@@ -45,7 +45,9 @@ body.cal-on{background:#FBF5E7}
 .cal-key .k2{border:2px solid var(--goal)}
 .cal-m{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;margin-top:10px}
 .cal-m caption{text-align:left;font-size:16px;font-weight:700;padding:0 0 4px 2px}
-.cal-m th{font-size:12px;font-weight:700;color:var(--mut);padding:3px 0;border-bottom:1px solid var(--line)}
+/* 曜日は、下の日付の数字と縦にそろえる（どちらも左から5px・幅22pxの真ん中） */
+.cal-m th{font-size:13px;font-weight:700;color:var(--mut);padding:3px 5px;text-align:left;border-bottom:1px solid var(--line)}
+.cal-m th span{display:inline-block;width:22px;text-align:center}
 .cal-m td{height:43px;padding:3px 5px 2px;vertical-align:top;border-bottom:1px solid var(--line2);position:relative;overflow:hidden}
 .cal-m .sun{color:var(--red)}.cal-m .sat{color:var(--blue)}
 .cal-m td.take{background:var(--take)}
@@ -66,6 +68,6 @@ body.cal-on{background:#FBF5E7}
 .cal-foot{margin-top:14px!important;font-size:12px;color:var(--mut);line-height:1.7}
 @media (max-width:900px){#cal{padding:14px}.cal-in{flex-basis:300px}.cal-in{max-width:none}}
 @media (max-width:560px){
-  .cal-view{padding:12px 8px}.cal-m td{height:62px;padding:2px 1px}
+  .cal-view{padding:12px 8px}.cal-m td{height:62px;padding:2px 1px}.cal-m th{padding:3px 0;text-align:center}
   .cal-d{flex-direction:column;gap:0}.cal-d em{font-size:10px;line-height:15px;padding:0 3px}
   .cal-s{font-size:9px;line-height:12px;white-space:normal;text-align:center}}
