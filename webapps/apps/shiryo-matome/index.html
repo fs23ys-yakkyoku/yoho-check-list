@@ -213,7 +213,7 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .rxb.no{border:2px dashed #d9a400;color:#8a5a00;margin-right:8px}
 /* フォローアップの電話：見出しの青い線アイコンと、薬歴のコピーボタン */
 .fuh .tic{width:18px;height:18px;color:#4F8FCB;margin-right:6px;vertical-align:-3.5px}h3.fuh .tic{width:22px;height:22px;margin-left:2px;vertical-align:-5px}h3.fuh{word-break:keep-all;overflow-wrap:anywhere}
-.fuhd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}#fuc{min-width:184px;justify-content:center}#fuc.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}#fum{font-size:14px;color:var(--red)}
+.fuhd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}#fuc{min-width:184px;justify-content:center}#fuc.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}table.t td.cpt{position:relative;padding-right:60px}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}#fum{font-size:14px;color:var(--red)}
 .fuq{margin:6px 0;padding:8px 12px;border-radius:6px;background:var(--zeb);line-height:1.8}.ful{margin:6px 0 0;padding-left:1.3em;line-height:1.8}.fus{margin:4px 0;font-size:14px;color:var(--mut)}.fup{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:14.5px;line-height:1.8;margin:6px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--zeb)}
 .kh{margin:6px 0 2px;font-size:17px;font-weight:900}
 table.t td.n1{white-space:nowrap;max-width:520px;overflow:hidden;text-overflow:ellipsis}table.t td.n1 b{margin-right:6px}table.t td.n1 small{color:var(--mut);font-size:12px;margin-left:4px}
@@ -667,7 +667,7 @@ kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"h";if(s==="sen"){se
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="y"){
    h+=vs("y",[["○","○ 算定できる"],["△","△ 要確認"],["×","× 算定できない"]])+
-   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}${sm(r.memo)}${r.memo_src?`<details class="ipq"><summary>根拠</summary><small class="b">${esc(r.memo_src)}</small></details>`:""}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td style="min-width:260px"><small class="b">${esc(r.rec)}</small></td><td style="min-width:240px"><small class="b">${esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
+   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r,i])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}${(r.memo||"").split("\n").map(sm).join("")}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td class="cpt" style="min-width:300px"><small class="b">${esc(r.rec)}</small>${r.j==="○"?`<button class="cpb" type="button" data-rec="${i}" title="この薬歴の文をコピー" aria-live="polite">コピー</button>`:""}</td><td style="min-width:240px"><small class="b">${esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="now"){
    h+=`<div class="kanote">今この店舗で算定している加算・点数の一覧です。点数は令和8年6月1日施行の調剤報酬（介護保険は令和6年度介護報酬改定の単位）。<b>取り忘れが多い</b>と書いた項目は、病名の固定記載・アラート・薬歴テンプレートで毎回取れるようにしてください。「要確認」は厚生労働省の告示・通知原文、疑義解釈、地方厚生局で確認してから運用してください。</div>`+
@@ -729,6 +729,11 @@ const kaFn=r=>{const p=P[(r.pi||[])[0]];return p&&p.ipf?p.ipf.fn:null};
 const kaGap=r=>{const z=kaFn(r);if(!z)return "";const lv=z.lv;
  if(/^○/.test(r.j)){if(lv==="不可")return "添付文書に粉砕しない旨の記載あり。加算の対象にしない";if(lv==="剤形")return "添付文書の区分は剤形（粉砕できない製剤）。加算の対象にしない";if(lv==="条件つき"||lv==="注意")return "添付文書に粉砕の注意あり。原文を確認";}
  if(r.j==="×粉砕不可"&&lv==="記載なし")return "添付文書には粉砕の記載なし。製剤の特徴を確認";return ""};
+// コピーのボタン：押すと緑の「✓ コピーしました」、失敗は赤。2.5秒で元の文字に戻る
+function cpBtn(b,text){const say=(c,t)=>{clearTimeout(b._t);b._l=b._l||b.textContent;b.classList.remove("ok","ng");b.classList.add(c);b.textContent=t;b._t=setTimeout(()=>{b.classList.remove("ok","ng");b.textContent=b._l},2500)};
+ return (navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>{say("ok","✓ コピーしました");return true}).catch(()=>{say("ng","コピーできませんでした");return false})}
+// 薬歴の書き方の例のうち、薬歴に貼る文だけ（※から後ろは書くときの注意なので外す）
+const recT=r=>r.rec.split("※")[0].trim();
 const FUT=`【フォローアップ】○/○ ○時 電話（本人／家族）
 事前の説明・了解：○/○ 内容と自己負担額を説明し、了解あり
 S：
@@ -813,7 +818,8 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
 $("#list").addEventListener("click",e=>{
- const fb=e.target.closest("#fuc");if(fb){const m=$("#fum"),say=(c,t)=>{clearTimeout(fb._t);fb.classList.remove("ok","ng");fb.classList.add(c);fb.textContent=t;fb._t=setTimeout(()=>{fb.classList.remove("ok","ng");fb.textContent="薬歴のひな形をコピー"},2500)};(navigator.clipboard?navigator.clipboard.writeText(FUT):Promise.reject()).then(()=>{m.textContent="";say("ok","✓ コピーしました")}).catch(()=>{m.textContent="下の文を長押しでコピーしてください。";say("ng","コピーできませんでした")});return}
+ const fb=e.target.closest("#fuc");if(fb){const m=$("#fum");cpBtn(fb,FUT).then(ok=>{m.textContent=ok?"":"下の文を長押しでコピーしてください。"});return}
+ const rb=e.target.closest("[data-rec]");if(rb){cpBtn(rb,recT(D.KA.y[+rb.dataset.rec]));return}
  if(e.target.id==="more"){lim+=400;list();return}
  const sr=e.target.closest("tr[data-sc]");if(sr&&tab==="kasan"){Object.assign(F.kasan,{sc:+sr.dataset.sc,md:"",sq:"",sd:""});list();$("#senc")?.scrollIntoView({block:"nearest",behavior:"smooth"});return}
  const kb=e.target.closest("table.t [data-kind]");if(kb&&(tab==="naifuku"||tab==="gaiyo")){e.stopPropagation();const v=kb.dataset.kind;F[tab].kd=F[tab].kd===v?"":v;lim=200;list();window.scrollTo({top:0});return}
