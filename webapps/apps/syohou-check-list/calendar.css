@@ -26,8 +26,8 @@ body.cal-on{background:#FBF5E7}
 .cal-b:hover{border-color:var(--mark)}
 .cal-b:disabled{opacity:.45;cursor:default;border-color:var(--line)}
 .cal-b.s{min-height:30px;padding:0 12px;font-size:12px;color:var(--ink2)}
-.cal-days{display:flex;flex-wrap:wrap;gap:6px}
-.cal-days .cal-b{flex:1 1 38px;padding:0 4px}
+.cal-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal-days .cal-b{padding:0 2px}
 .cal-days .cal-b[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
 .cal-r{border-radius:14px;padding:10px 14px;min-height:74px;display:flex;flex-direction:column;justify-content:center}
 .cal-r.take{background:var(--take-l);color:var(--take-ink)}
