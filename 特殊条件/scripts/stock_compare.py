@@ -110,12 +110,28 @@ def months_before(date, n):
     return datetime.date(y, m, min(d.day, 28)).isoformat()
 
 
-def row_yjs(r, groups, name2yj):
+def row_yjs(r, groups, name2yj, full_names=None):
+    """行の対象の採用品（表示名）からYJコードを引く。
+    同じ表示名の品目が複数あるとき（例：メーカー違いのクロピドグレル錠５０ｍｇ）は、
+    根拠XMLのグループ、または根拠XMLのフォルダ名（＝元の薬品名）で絞る。"""
     names = [s.strip() for s in str(r.get("対象の採用品", "")).split("、") if s.strip()]
-    yjs = {name2yj[n] for n in names if n in name2yj}
-    for it in groups.get(r.get("根拠XMLファイル", ""), []):
-        if it["表示名"] in names:
-            yjs.add(it["YJコード"])
+    xml = r.get("根拠XMLファイル", "")
+    folder = xml.split("/")[0]
+    grp = groups.get(xml, [])
+    yjs = set()
+    for n in names:
+        g = [it["YJコード"] for it in grp if it["表示名"] == n]
+        if g:
+            yjs.update(g)
+            continue
+        cand = name2yj.get(n, set())
+        if isinstance(cand, str):
+            cand = {cand}
+        if len(cand) > 1 and full_names:
+            hit = {y for y in cand if full_names.get(y) == folder}
+            if hit:
+                cand = hit
+        yjs.update(cand)
     return yjs
 
 
@@ -144,11 +160,14 @@ def main():
             t2[yj]["最後に載っていた日"] = a.date
             if t2[yj]["特殊条件"] == "下書き待ち":
                 new.append(yj)
-    name2yj = {display_name(v["薬品名"]): k for k, v in t2.items()}
+    name2yj = {}
+    for k, v in t2.items():
+        name2yj.setdefault(display_name(v["薬品名"]), set()).add(k)
+    full_names = {k: v["薬品名"] for k, v in t2.items()}
     limit = months_before(a.date, 6)
     to_out, to_back, unknown = [], [], []
     for r in rows:
-        yjs = row_yjs(r, groups, name2yj)
+        yjs = row_yjs(r, groups, name2yj, full_names)
         if not yjs:
             if r["状態"] in ("採用中", "採用外"):
                 unknown.append(r)
