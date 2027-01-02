@@ -235,6 +235,7 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .fuds.w{width:100%;margin-top:4px}.fuds.w>summary{padding:4px 14px;border-radius:18px;background:var(--redbg);color:var(--red)}.fuds.w>summary .tic{width:18px;height:18px;color:#4F8FCB;margin-right:6px;vertical-align:-3.5px}.fuds.w>.ful{margin:10px 0 0}
 @media (max-width:1100px){.fug{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.fug{grid-template-columns:minmax(0,1fr)}.fuc4{padding:16px}.fut0 h3{font-size:17px}.fut0 h3 .tic{width:24px;height:24px;margin-right:6px}}
 .y7{margin:10px 0;padding:8px 14px;background:var(--pane);border:1px solid var(--line);border-radius:8px}.y7 summary{font-weight:700;color:var(--blue);cursor:pointer}.y7 p{margin:8px 0 6px}
+.mal{margin:0 0 12px;font-size:16px;line-height:1.7}
 .maw{grid-column:1/-1}.mas{display:flex;align-items:center;gap:10px;width:100%;font-size:14px;font-weight:700}.mas>span{flex:none;min-width:3.2em}
 .exg{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.exrs{display:flex;flex-wrap:wrap;gap:8px}.exrs .chip{font-size:13.5px;text-align:left;border-radius:10px}@media (max-width:900px){.exg{grid-template-columns:minmax(0,1fr)}}
 .excp{min-width:184px;min-height:40px;justify-content:center;font-weight:700}[data-fuc].ok,.excp.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}[data-fuc].ng,.excp.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}
@@ -870,21 +871,18 @@ const maView=()=>{const x=KAEX.ma,ul=a=>`<ul class="ful">${a.map(t=>`<li>${t}</l
  sel=(l,a,k,v)=>`<div class="mas"><span>${l}</span><div class="futb" role="group" aria-label="${l}">${a.map((t,n)=>`<button type="button" data-mas="${k}${n}" aria-pressed="${n===v}">${t}</button>`).join("")}</div></div>`,
  tx=i=>`<button class="chip excp" type="button" data-ex="${i}" aria-live="polite">この文をコピー</button><pre class="fup">${esc(exT(x.c[i]))}</pre>`,
  cp="<b>【 】と○は、その人に合わせて書きかえる。</b>同じ文をそのまま貼るのは、通知で認められていない";
- return `<div class="fut0"><h3>${tic(x.k)}${x.t}</h3>${x.pl.map(pl).join("")}</div><div class="fug exg">`+
- card("naifuku","渡すとき：薬歴に書くこと","通知で決まっていること。<b>麻薬でなくても、服薬管理指導料を取るときは全部必要</b>",
-  `<h4>Musubiの10項目で選ぶ</h4>`+ul(["<b>服薬状況</b>","<b>残薬</b>（ないときも「無」を選ぶ）","<b>体調変化・副作用の症状</b>","<b>併用薬・相互作用のある飲食物</b>","<b>手帳活用の有無</b>（「無」のときは、理由と指導したかを詳細欄に書く）","<b>他科受診・合併症・ジェネリック希望</b>"])+
-  `<p class="fud"><b class="r">「有」を選んだときは、詳細欄の文をその人の内容に直す</b>（例：便秘がある、残りが○包）</p>`+
-  `<h4>10項目にないので、SOAPに書く</h4>`+ul(["<b>指導の要点</b>","<b>今後の管理・指導で気をつけること</b>","相談されたことがあれば、その要点"])+
-  `<h4>薬歴に入っているか見る</h4>`+ul(["アレルギー歴・副作用歴、既往歴、生活の様子","患者さんの基本情報、処方と調剤の内容、疑義照会の要点、指導した薬剤師の名前"])+
-  `<h4>麻薬を渡すときに説明して、書く（添付文書）</h4>`+ul(["処方された目的以外に使わない、ほかの人にゆずらない","子どもの手の届かない所に保管する","いらなくなった薬は、病院か薬局へ返す","眠気・めまいが出ることがあるので、車の運転はしない"]))+
- card("naifuku","渡すとき：SOAPの例文",`10項目で選ぶことは入れていない。${cp}`,sel("場面",MAA,"a",maA)+sel("薬の形",MAF,"f",maF)+tx(0))+
- card("fuTel","電話：確かめること","通知で決まっている<b>5つ</b>。確かめたあと、必要な指導もする",
+ return `<div class="fut0"><h3>${tic(x.k)}${x.t}</h3>${x.pl.map(pl).join("")}</div><p class="mal">ふだんの薬歴に<b>さらに足すこと</b>だけをまとめています。外来は<b>渡したあとの電話の記録</b>、在宅は<b>決まった4つ</b>です。</p><div class="fug exg">`+
+ card("naifuku","渡すとき：さらに書くこと","この加算だけの決まった項目は、通知にない。<b>添付文書で説明が求められていること</b>と、<b>電話の予定</b>を書く",
+  `<h4>説明して書く（添付文書）</h4>`+ul(["処方された目的以外に使わない、ほかの人にゆずらない","子どもの手の届かない所に保管する","いらなくなった薬は、病院か薬局へ返す","眠気・めまいが出ることがあるので、車の運転はしない"])+
+  `<h4>次につなげて書く</h4>`+ul(["痛みの強さ（電話のときに比べられる）","いつごろ電話して、何を確かめるか"]))+
+ card("naifuku","渡すとき：SOAPの例文",`ふだんの項目（服薬状況・残薬・手帳など）は入れていない。${cp}`,sel("場面",MAA,"a",maA)+sel("薬の形",MAF,"f",maF)+tx(0))+
+ card("fuTel","電話：確かめて、薬歴に書くこと","<b>この加算でいちばん大事な記録。</b>通知で決まっている5つを確かめて、必要な指導もする",
   ul(["<b>服用状況</b>：「指示通り使えていますか？ 忘れたことはありますか？」","<b>残薬</b>：「今、いくつ残っていますか？」","<b>保管状況</b>：「どこに置いていますか？ 子どもの手は届きませんか？」","<b>痛みへの効き目</b>：「痛みはどうですか？ 0〜10でいうといくつですか？」","<b>体調の変化</b>：「便秘・吐き気・眠気など、変わったことはありますか？」"])+
   `<h4>指導すること</h4>`+ul(["保管で気をつけること（残った薬の扱いも）"])+
-  `<h4>薬歴に残すこと</h4>`+ul(["麻薬だけの決まった項目はない。<b>確かめた5つと、指導の要点</b>を、電話のあとすぐ書く","電話した日・方法・相手は、Musubiの「服薬期間中フォロー」の欄に入れる"])+
+  `<h4>薬歴に残すこと</h4>`+ul(["<b>確かめた5つと、指導の要点</b>を、電話のあとすぐ書く（加算を取るときは、根拠と指導内容を書くと通知にある）","電話した日・方法・相手は、Musubiの「服薬期間中フォロー」の欄に入れる"])+
   `<p class="fud"><b class="r">個別指導で指摘された例</b>：渡したあとに電話などで確かめていない。効き目や体調の変化を確かめていない</p>`)+
  card("fuTel","電話のあと：薬歴の例文",`Musubiの<b>「服薬期間中フォロー」</b>へ。${cp}`,`<h4>フォローする内容</h4>`+tx(2)+`<h4>対応結果</h4>`+sel("薬の形",MAF,"f",maF)+tx(1))+
- card("fuRec","在宅（100点・介護保険は100単位）：薬歴に書くこと","通知で決まっている<b>4つ</b>。ふだんの訪問の記録に足して、<b>必ず書く</b>",
+ card("fuRec","在宅（100点・介護保険は100単位）：さらに書くこと","通知で決まっている<b>4つ</b>。ふだんの訪問の記録に足して、<b>必ず書く</b>",
   ul(["<b>訪問でした麻薬の管理・指導</b>：保管、服薬、残薬、いっしょに使う薬（麻薬の注射など）、痛みのやわらぎ、体調の変化","<b>患者さん・家族への指導の要点</b>：飲み方・使い方、保管、残った薬の扱い","<b>処方医に伝えたことの要点</b>：服薬、痛み、体調の変化、指導の要点","<b>返された麻薬の廃棄</b>：麻薬廃棄届の写しを、薬歴に付けてもよい"]),1)+
  `</div><p class="foot">${x.f}</p>`};
 const exT=c=>typeof c[4]==="function"?c[4]():c[4];
