@@ -211,9 +211,18 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 .zero button{margin-left:10px;min-height:36px;padding:0 14px;border:1.5px solid var(--ink);background:var(--pane);border-radius:18px;cursor:pointer;font-weight:700}
 .zero small{display:block;font-weight:400;color:var(--mut);margin-top:4px}
 .rxb.no{border:2px dashed #d9a400;color:#8a5a00;margin-right:8px}
-/* フォローアップの電話：見出しの青い線アイコンと、薬歴のコピーボタン */
+/* フォローアップの電話：4枚のカード（先に流れだけ）＋「くわしく」で開く全文 */
 .fuh .tic{width:18px;height:18px;color:#4F8FCB;margin-right:6px;vertical-align:-3.5px}h3.fuh .tic{width:22px;height:22px;margin-left:2px;vertical-align:-5px}h3.fuh{word-break:keep-all;overflow-wrap:anywhere}
-.fuhd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}#fuc{min-width:184px;justify-content:center}#fuc.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}table.t td.cpt{position:relative;padding-right:60px}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}#fum{font-size:14px;color:var(--red)}
+.fut0{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:14px 0 12px}.fut0 h3{margin:0 6px 0 0;font-size:19px;font-weight:900;line-height:1.4}.fut0 h3 .tic{width:26px;height:26px;margin-right:8px;vertical-align:-6px}
+.fupl{display:inline-block;padding:2px 11px;border-radius:12px;background:var(--sel);color:var(--blue);font-size:13.5px;font-weight:700;line-height:1.6;white-space:nowrap}.fupl.w{background:var(--redbg);color:var(--red)}
+.fug{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.fuc4{display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:var(--pane);border:1px solid var(--line);border-top:4px solid var(--head);border-radius:8px;padding:18px 20px 16px}.fuc4.on{border-color:#4F8FCB;border-top-color:var(--head)}
+.fuc4 h3{display:flex;align-items:center;gap:10px;margin:0;font-size:20px;font-weight:900;line-height:1.3}.fuc4 h3 .no{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--pane);font-size:15px;flex:none}.fuc4 h3 .tic{width:30px;height:30px;flex:none;color:#4F8FCB}
+.fuc4 p{margin:0;font-size:17px;line-height:1.7}.fuc4 p b{display:inline-block}.fuc4 .fuk{margin-top:auto;padding-top:4px}
+.fuk button,.fut0 button{border:0;background:none;padding:4px 0;min-height:36px;color:var(--blue);font-weight:700;font-size:14.5px;cursor:pointer;text-align:left}.fuk button:hover,.fut0 button:hover{text-decoration:underline}
+.fup4{grid-column:1/-1;order:1}.fup4 .senc{margin:0}.fup4[hidden]{display:none}@media (max-width:1100px){.fug{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.fug{grid-template-columns:minmax(0,1fr)}.fup4{order:0;grid-column:auto}.fuc4{padding:16px}.fut0 h3{font-size:17px}.fut0 h3 .tic{width:24px;height:24px;margin-right:6px}}
+#fuc{min-width:184px;min-height:40px;justify-content:center;font-weight:700}#fuc.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}#fuc.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}#fum{font-size:14px;color:var(--red)}#fum:empty{display:none}
+table.t td.cpt{position:relative;padding-right:60px}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}
 .fuq{margin:6px 0;padding:8px 12px;border-radius:6px;background:var(--zeb);line-height:1.8}.ful{margin:6px 0 0;padding-left:1.3em;line-height:1.8}.fus{margin:4px 0;font-size:14px;color:var(--mut)}.fup{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:14.5px;line-height:1.8;margin:6px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--zeb)}
 .kh{margin:6px 0 2px;font-size:17px;font-weight:900}
 table.t td.n1{white-space:nowrap;max-width:520px;overflow:hidden;text-overflow:ellipsis}table.t td.n1 b{margin-right:6px}table.t td.n1 small{color:var(--mut);font-size:12px;margin-left:4px}
@@ -741,13 +750,22 @@ O：服薬状況【　】 残薬【薬剤名・○日分】
 A：【飲み忘れの理由・背景】
 P：【助言した内容】 次回【　】を確認
 実施したかかりつけ薬剤師：【氏名】`;
-const fuView=()=>{const q=t=>`<p class="fuq">「${t}」</p>`,sec=(k,t,b,x)=>`<section class="senc">${x?`<div class="fuhd">`:""}<h3 class="fuh">${t.charAt(0)} ${tic(k)}${t.slice(2)}</h3>${x?x+"</div>":""}${b}</section>`,ul=a=>`<ul class="ful">${a.map(x=>`<li>${x}</li>`).join("")}</ul>`;
- return `<div class="kanote"><b class="fuh">${tic("fu")}かかりつけ薬剤師フォローアップ加算（50点・3か月に1回）</b><br>かかりつけの患者さんに、次の来局までの間に電話で服薬・残薬を確認して助言すると、次の処方箋を受け付けたときに算定できます。施設基準の届出（様式90）が必要です。</div>`+
- sec("fuSel","① 選ぶ人",`<p>かかりつけ（服薬管理指導料1のイ・2のイ）で、<b>直近6か月以内に次のどれかを算定した人</b>のうち、まだ飲み忘れや残薬が続きそうな人。</p><p class="fus">調剤時残薬調整加算／薬学的有害事象等防止加算／外来服薬支援料1／服用薬剤調整支援料1・2</p><p><b class="fuh">${tic("fuOut")}外す人</b></p>`+ul(["残薬などの問題が、もう解決した人","在宅訪問・居宅療養管理指導の人","同じ月に調剤後薬剤管理指導料を算定する人","ほかの薬局でも、かかりつけの点数を算定されている人"]))+
- sec("naifuku","② 薬を渡すとき（先に了解をもらう）",q("次に来られるまでの間に、お薬が飲めているか、余っていないか、一度お電話で確認してもよろしいですか？ 次回のお会計で、1割の方なら50円ほど増えます")+ul(["2割なら約100円、3割なら約150円","了解をもらったら、電話番号と都合のよい時間を聞いて、薬歴に残す"]))+
- sec("fuTel","③ 電話",`<p><b>薬を渡した日と、次に処方箋を持ってくる日は避ける。</b>受診の間が長い人は、真ん中あたりが目安です。</p>`+q("前回、夕方のお薬が余っていましたが、その後はいかがですか？")+q("今、何日分くらい残っていますか？")+q("飲み忘れやすいのは、どんなときですか？")+ul(["決まった項目のチェックだけでは算定できない。<b>その人に合わせた助言を1つ</b>入れる","体調の変化など急いで伝えることがあれば、医療機関に知らせ、必要なら受診をすすめる"]))+
- sec("fuRec","④ 薬歴",`<pre class="fup" id="fut">${esc(FUT)}</pre>`+ul(["問題が続いているときは、理由・背景と改善策も書く","申し送りに「次回フォローアップ加算」と残す（算定は次の処方箋を受け付けたとき）"]),`<button class="chip" type="button" id="fuc" aria-live="polite">薬歴のひな形をコピー</button><span id="fum" role="status"></span>`)+
- `<p class="foot">出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y010_3.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 服薬管理指導料の告示・通知（しろぼんねっと）</a>。電話の時期の目安と、話し方・薬歴の文例は、通知をもとに作ったものです。</p>`};
+const fuView=()=>{const q=t=>`<p class="fuq">「${t}」</p>`,ul=a=>`<ul class="ful">${a.map(x=>`<li>${x}</li>`).join("")}</ul>`,
+  kb=(n,l)=>`<button type="button" data-fu="${n}" aria-expanded="false" aria-controls="fup${n}">${l} <span aria-hidden="true">▼</span></button>`,
+  pn=(n,h)=>`<div class="fup4" id="fup${n}" hidden><section class="senc">${h}</section></div>`,
+  sec=(n,k,t,b)=>pn(n,`<h3 class="fuh">${t.charAt(0)} ${tic(k)}${t.slice(2)}</h3>${b}`),
+  card=(n,k,t,p,m,l)=>`<section class="fuc4"><h3><span class="no">${n}</span>${tic(k)}${t}</h3><p>${p}</p>${m}<div class="fuk">${kb(n,l)}</div></section>`;
+ return `<div class="fut0"><h3>${tic("fu")}かかりつけ薬剤師フォローアップ加算</h3><span class="fupl">50点</span><span class="fupl">3か月に1回</span>${kb(0,"この加算の説明")}</div><div class="fug">`+
+ pn(0,`<p style="margin:0"><b class="fuh">${tic("fu")}かかりつけ薬剤師フォローアップ加算（50点・3か月に1回）</b><br>かかりつけの患者さんに、次の来局までの間に電話で服薬・残薬を確認して助言すると、次の処方箋を受け付けたときに算定できます。施設基準の届出（様式90）が必要です。</p>`)+
+ card(1,"fuSel","選ぶ人","かかりつけで、<b>残薬調整など</b>を<b>6か月以内</b>に算定した人",`<span class="fupl w">外す人あり</span>`,"くわしく（対象の加算・外す人）")+
+ sec(1,"fuSel","① 選ぶ人",`<p>かかりつけ（服薬管理指導料1のイ・2のイ）で、<b>直近6か月以内に次のどれかを算定した人</b>のうち、まだ飲み忘れや残薬が続きそうな人。</p><p class="fus">調剤時残薬調整加算／薬学的有害事象等防止加算／外来服薬支援料1／服用薬剤調整支援料1・2</p><p><b class="fuh">${tic("fuOut")}外す人</b></p>`+ul(["残薬などの問題が、もう解決した人","在宅訪問・居宅療養管理指導の人","同じ月に調剤後薬剤管理指導料を算定する人","ほかの薬局でも、かかりつけの点数を算定されている人"]))+
+ card(2,"naifuku","渡すとき","電話してよいか、<b>先に了解</b>をもらう",`<span class="fupl">1割で約50円増</span>`,"くわしく（話し方）")+
+ sec(2,"naifuku","② 薬を渡すとき（先に了解をもらう）",q("次に来られるまでの間に、お薬が飲めているか、余っていないか、一度お電話で確認してもよろしいですか？ 次回のお会計で、1割の方なら50円ほど増えます")+ul(["2割なら約100円、3割なら約150円","了解をもらったら、電話番号と都合のよい時間を聞いて、薬歴に残す"]))+
+ card(3,"fuTel","電話","残薬を聞いて、<b>その人に合う助言を1つ</b>",`<span class="fupl w">チェックだけは算定不可</span>`,"くわしく（かける日・話し方）")+
+ sec(3,"fuTel","③ 電話",`<p><b>薬を渡した日と、次に処方箋を持ってくる日は避ける。</b>受診の間が長い人は、真ん中あたりが目安です。</p>`+q("前回、夕方のお薬が余っていましたが、その後はいかがですか？")+q("今、何日分くらい残っていますか？")+q("飲み忘れやすいのは、どんなときですか？")+ul(["決まった項目のチェックだけでは算定できない。<b>その人に合わせた助言を1つ</b>入れる","体調の変化など急いで伝えることがあれば、医療機関に知らせ、必要なら受診をすすめる"]))+
+ card(4,"fuRec","薬歴","ひな形をコピーして書く",`<button class="chip" type="button" id="fuc" aria-live="polite">薬歴のひな形をコピー</button><span id="fum" role="status"></span><span class="fupl">算定は次の処方箋のとき</span>`,"くわしく（ひな形・注意）")+
+ sec(4,"fuRec","④ 薬歴",`<pre class="fup" id="fut">${esc(FUT)}</pre>`+ul(["問題が続いているときは、理由・背景と改善策も書く","申し送りに「次回フォローアップ加算」と残す（算定は次の処方箋を受け付けたとき）"]))+
+ `</div><p class="foot">出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y010_3.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 服薬管理指導料の告示・通知（しろぼんねっと）</a>。電話の時期の目安と、話し方・薬歴の文例は、通知をもとに作ったものです。</p>`};
 const kaGroup=(rs,cols,fn)=>{let out="",last="";for(const c of ["調剤技術料","薬学管理料","介護保険"])for(const x of rs.filter(([r])=>r.cat===c)){if(c!==last){out+=`<tr><td colspan="${cols}" style="font-weight:700;background:var(--surface2,#f3f4f6)">${c}</td></tr>`;last=c}out+=fn(x)}return out};
 const KANOW=[
 ["バイオ後続品調剤体制加算","50点","テリパラチドBSを調剤したとき（この店舗で該当するのはテリパラチドBSだけ）","掲示、冷所温度記録、勉強会記録を続ける","算定対象はテリパラチドBSのみ。インスリンBSは対象外。数量割合は努力目標で必須ではない","調剤技術料"],
@@ -817,8 +835,10 @@ function list(){F[tab]??=L[tab].f();drawTabs();const z=zeroMsg();const kdp=F[tab
  if(tab==="shouni"){const x=$("#list");if(window.Shouni&&D.PEDS)Shouni.bind(x);x.querySelector("#kin").addEventListener("input",e=>{x.querySelector("#kout").textContent=kata(e.target.value.normalize("NFKC"))});
   x.querySelector("#kcp").addEventListener("click",async()=>{const t=x.querySelector("#kout").textContent,m=x.querySelector("#kmsg");if(!t){m.textContent="先に薬品名を入れてください。";return}try{await navigator.clipboard.writeText(t);m.textContent="コピーしました。サイトの検索欄に貼り付けてください。"}catch(err){m.textContent="コピーできませんでした。上のカタカナを長押しでコピーしてください。"}})}}
 $("#tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){tab=b.dataset.t;lim=200;setHash();list();window.scrollTo({top:0})}});
+const fuOpen=(n,on)=>document.querySelectorAll("#list [data-fu]").forEach(b=>{const o=on&&b.dataset.fu===String(n);b.setAttribute("aria-expanded",o);b.lastElementChild.textContent=o?"▲":"▼";b.closest(".fuc4")?.classList.toggle("on",o);$("#fup"+b.dataset.fu).hidden=!o;if(o)$("#fup"+n).scrollIntoView({block:"nearest"})});
 $("#list").addEventListener("click",e=>{
- const fb=e.target.closest("#fuc");if(fb){const m=$("#fum");cpBtn(fb,FUT).then(ok=>{m.textContent=ok?"":"下の文を長押しでコピーしてください。"});return}
+ const fk=e.target.closest("[data-fu]");if(fk){fuOpen(fk.dataset.fu,fk.getAttribute("aria-expanded")!=="true");return}
+ const fb=e.target.closest("#fuc");if(fb){const m=$("#fum");cpBtn(fb,FUT).then(ok=>{if(!ok)fuOpen(4,true);m.textContent=ok?"":"下のひな形を長押しでコピーしてください。"});return}
  const rb=e.target.closest("[data-rec]");if(rb){cpBtn(rb,recT(D.KA.y[+rb.dataset.rec]));return}
  if(e.target.id==="more"){lim+=400;list();return}
  const sr=e.target.closest("tr[data-sc]");if(sr&&tab==="kasan"){Object.assign(F.kasan,{sc:+sr.dataset.sc,md:"",sq:"",sd:""});list();$("#senc")?.scrollIntoView({block:"nearest",behavior:"smooth"});return}
