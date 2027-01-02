@@ -45,9 +45,14 @@ const num=(s,empty,min)=>{const t=String(s??"").normalize("NFKC").replace(/\s/g,
 const period=(start,days)=>({from:start,to:start+days-1,next:start+days});
 function need(start,goal,left){const all=goal-start+1;return{all,days:Math.max(0,all-left),over:Math.max(0,left-all)}}
 
+/* 休みの目安：日曜・祝日・年末年始（土曜は数えない）。医療機関ごとの休診日は分からない */
+const closed=n=>ymd(n).w===0||!!holiday(n)||!!yearEnd(n);
+/* 次の日が休みのとき、薬が切れる前に受診できる最後の日。休みが続くときは、さかのぼって休みでない日。なければ null */
+function visitBy(p,now){const lo=Math.max(p.from,now);let n=p.to;while(n>=lo&&closed(n))n--;return n>=lo?n:null}
+
 /* ================= 画面 ================= */
 const T=today();
-const S={today:T,start:T,days:28,goal:null,left:0,view:mon(T)};
+const S={today:T,start:T,days:28,goal:null,left:0,view:mon(T),cur:null};
 const sec=document.createElement("section");sec.id="cal";sec.hidden=true;sec.setAttribute("aria-label","処方日数カレンダー");
 sec.innerHTML=`
 <div class="cal-top"><h2>処方日数カレンダー</h2><p>7日後・14日後・28日後などの印は、今日から数えています。</p></div>
@@ -71,11 +76,12 @@ sec.innerHTML=`
 </div>
 <div class="cal-view">
   <div class="cal-nav"><div><button type="button" class="cal-b" id="calPrev">‹ 前の月</button><button type="button" class="cal-b" id="calNow">今月</button><button type="button" class="cal-b" id="calNext">次の月 ›</button></div>
+  <p class="cal-tip">カレンダーの日を押すと、「この日まで」に入ります。</p>
   <div class="cal-key"><span><i class="k1"></i>飲む期間</span><span><i class="k2"></i>この日まで</span></div></div>
   <div id="calM"></div>
 </div>
 </div>
-<p class="cal-foot">開始日と終わりの日も1日に数えます。年末年始（12/29〜1/3）は祝日ではありませんが、休診の目安として書いています。先の年の春分の日・秋分の日は計算で出した日です。<br>入力した内容は送信も保存もしません。</p>`;
+<p class="cal-foot">開始日と終わりの日も1日に数えます。年末年始（12/29〜1/3）は祝日ではありませんが、休診の目安として書いています。「受診」の日は、日曜・祝日・年末年始を休みとして出しています（土曜は休みに数えていません）。実際の休診日は医療機関で確かめてください。先の年の春分の日・秋分の日は計算で出した日です。<br>入力した内容は送信も保存もしません。</p>`;
 document.querySelector(".wrap").after(sec);
 
 /* 色を塗る期間：日数の分。「この日まで」が入っていれば、色はその日で止める（日数が空なら、その日まで塗る） */
@@ -101,10 +107,11 @@ function month(k){
     if(n===S.goal)sub.push('<span class="gl">この日まで</span>');
     if(hol)sub.push(`<span class="hol">${hol}</span>`);if(ye)sub.push(ye);
     if(t.w===0&&n>a)h+="</tr><tr>";
-    h+=`<td data-n="${iso(n)}"${c.length?` class="${c.join(" ")}"`:""}${hol?` title="${hol}"`:""}><div class="cal-d"><b${hol||t.w===0?' class="sun"':t.w===6?' class="sat"':""}>${t.d}</b>${mk}</div><div class="cal-s">${sub.join(" ")}</div></td>`;
+    h+=`<td data-n="${iso(n)}"${c.length?` class="${c.join(" ")}"`:""}${hol?` title="${hol}"`:""}><div class="cal-d"><b${hol||t.w===0?' class="sun"':t.w===6?' class="sat"':""}>${t.d}</b>${mk}</div><div class="cal-s">${sub.join(" ")}</div><button type="button" class="cal-t" tabindex="${n===S.cur?0:-1}" aria-label="${t.m}月${t.d}日（${WD[t.w]}）を「この日まで」に入れる"${n===S.goal?' aria-pressed="true"':""}></button></td>`;
   }
   return h+"<td></td>".repeat(6-ymd(z).w)+"</tr></tbody></table>";
 }
+const first=k=>dn(Math.floor(k/12),k%12+1,1);
 const box=(id,err,html)=>{const e=$(id);e.classList.toggle("err",err);e.innerHTML=html};
 function draw(){
   const ty=ymd(S.today).y,bad=(id,b)=>$(id).setAttribute("aria-invalid",b);
@@ -113,8 +120,13 @@ function draw(){
   if(S.start==null)box("#calR1",true,"<b>服用開始日を入れてください</b>");
   else if(S.days==null)box("#calR1",true,"<b>日数は1〜999の数字で入れてください</b>");
   else{
-    const p=period(S.start,S.days),sy=ymd(p.from).y,ey=ymd(p.to).y,nh=holiday(p.next)||yearEnd(p.next);
-    box("#calR1",false,`<b>${md(p.from,ty)}<small>（${wd(p.from)}）</small>～${md(p.to,sy)}<small>（${wd(p.to)}）</small></b><span>${S.days}日分。次は${md(p.next,ey)}（${wd(p.next)}${nh?"・"+nh:""}）から</span>`);
+    const p=period(S.start,S.days),sy=ymd(p.from).y,ey=ymd(p.to).y,nh=holiday(p.next)||yearEnd(p.next),d1=n=>`${md(n,ey)}（${wd(n)}）`;
+    let w="";
+    if(p.next>S.today&&closed(p.next)){
+      const v=visitBy(p,S.today),a=`${md(p.next,ey)}は休みです。薬は${d1(p.to)}まで。`;
+      w=`<p class="cal-w">${v==null?`${a}<strong>休みの前に受診できる日がありません</strong>`:`${a}${v===p.to?"":`${md(p.to,ey)}も休みなので、`}<strong>${d1(v)}までに受診</strong>`}</p>`;
+    }
+    box("#calR1",false,`<b>${md(p.from,ty)}<small>（${wd(p.from)}）</small>～${md(p.to,sy)}<small>（${wd(p.to)}）</small></b><span>${S.days}日分。次は${md(p.next,ey)}（${wd(p.next)}${nh?"・"+nh:""}）から</span>${w}`);
   }
   if(S.start==null)box("#calR2",true,"<b>服用開始日を入れてください</b>");
   else if(S.goal==null)box("#calR2",false,"<span>「この日まで」を選ぶと、必要な日数が出ます。残薬は空欄なら0日分です。</span>");
@@ -124,7 +136,12 @@ function draw(){
     const r=need(S.start,S.goal,S.left),sy=ymd(S.start).y,span=`${md(S.start,ty)}～${md(S.goal,sy)}の${r.all}日分`;
     box("#calR2",false,`<b>${r.days}日分</b><span>${span}${!S.left?"（残薬なし）":` － 残薬${S.left}日分${r.over?`。残薬で足りて、${r.over}日分あまります`:r.days?"":"。残薬でちょうど足ります"}`}</span>`);
   }
+  /* Tabで止まるのは1日だけ。そこから矢印キーで動く */
+  const a=first(S.view),z=first(S.view+2)-1,see=n=>n!=null&&n>=a&&n<=z;
+  if(!see(S.cur))S.cur=[S.goal,S.start,S.today,a].find(see);
+  const fc=$("#calM").contains(document.activeElement);
   $("#calM").innerHTML=month(S.view)+month(S.view+1);
+  if(fc)$('#calM .cal-t[tabindex="0"]').focus({preventScroll:true});
   $("#calPrev").disabled=S.view<=Y0*12;$("#calNext").disabled=S.view>=Y1*12+10;$("#calNow").disabled=S.view===mon(S.today);
 }
 /* 開始日が見えている2か月の外なら、その月を出す */
@@ -136,6 +153,12 @@ $("#calToday").addEventListener("click",()=>setStart(S.today));
 $("#calDays").addEventListener("input",e=>{S.days=num(e.target.value,null,1);draw()});
 sec.querySelectorAll("[data-d]").forEach(b=>b.addEventListener("click",()=>{S.days=+b.dataset.d;$("#calDays").value=S.days;draw()}));
 $("#calGoal").addEventListener("input",e=>{S.goal=fromIso(e.target.value);draw()});
+$("#calM").addEventListener("click",e=>{const td=e.target.closest("td[data-n]");if(!td)return;S.goal=S.cur=fromIso(td.dataset.n);$("#calGoal").value=td.dataset.n;draw()});
+$("#calM").addEventListener("keydown",e=>{
+  const d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-7,ArrowDown:7}[e.key];if(!d||e.ctrlKey||e.altKey||e.metaKey)return;
+  e.preventDefault();const n=S.cur+d;if(n<dn(Y0,1,1)||n>dn(Y1,12,31))return;
+  S.cur=n;const k=mon(n);if(k<S.view)S.view=k;else if(k>S.view+1)S.view=k-1;draw();
+});
 $("#calLeft").addEventListener("input",e=>{S.left=num(e.target.value,0,0);draw()});
 $("#calClr").addEventListener("click",()=>{S.goal=null;S.left=0;$("#calGoal").value="";$("#calLeft").value="";draw();$("#calGoal").focus()});
 $("#calPrev").addEventListener("click",()=>{S.view--;draw()});
@@ -162,5 +185,5 @@ function sync(){
 nCheck.addEventListener("click",e=>{if(!on||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();history.pushState(null,"",location.pathname+location.search);sync()});
 addEventListener("hashchange",sync);addEventListener("popstate",sync);
 draw();sync();
-window.CAL={dn,ymd,iso,holidays,holiday,yearEnd,period,need,num};
+window.CAL={closed,visitBy,dn,ymd,iso,holidays,holiday,yearEnd,period,need,num};
 })();
