@@ -236,7 +236,7 @@ table.t td.ct{text-align:center;padding:4px 2px;min-width:46px}
 @media (max-width:1100px){.fug{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.fug{grid-template-columns:minmax(0,1fr)}.fuc4{padding:16px}.fut0 h3{font-size:17px}.fut0 h3 .tic{width:24px;height:24px;margin-right:6px}}
 .exg{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.exrs{display:flex;flex-wrap:wrap;gap:8px}.exrs .chip{font-size:13.5px;text-align:left;border-radius:10px}@media (max-width:900px){.exg{grid-template-columns:minmax(0,1fr)}}
 .excp{min-width:184px;min-height:40px;justify-content:center;font-weight:700}[data-fuc].ok,.excp.ok,.cpb.ok{background:#17633A;border-color:#17633A;color:#fff}[data-fuc].ng,.excp.ng,.cpb.ng{background:var(--redbg);border-color:var(--red);color:var(--red)}
-table.t td.cpt{position:relative;padding-right:60px}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}
+table.t td.cpt{position:relative;padding-right:60px}.ynt{display:block;margin-top:6px;font-size:12.5px;line-height:1.6;color:var(--ink)}.ynt b{display:block;color:var(--red)}.cpb{position:absolute;top:5px;right:6px;font-family:inherit;font-size:12px;font-weight:700;line-height:1;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--pane);color:var(--ink);cursor:pointer;white-space:nowrap}.cpb::after{content:"";position:absolute;inset:-5px -6px -12px -8px}
 .fuq{margin:6px 0;padding:8px 12px;border-radius:6px;background:var(--zeb);line-height:1.8}.ful{margin:6px 0 0;padding-left:1.3em;line-height:1.8}.fus{margin:4px 0;font-size:14px;color:var(--mut)}.fup{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit;font-size:14.5px;line-height:1.8;margin:6px 0 10px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--zeb)}
 .kh{margin:6px 0 2px;font-size:17px;font-weight:900}
 table.t td.n1{white-space:nowrap;max-width:520px;overflow:hidden;text-overflow:ellipsis}table.t td.n1 b{margin-right:6px}table.t td.n1 small{color:var(--mut);font-size:12px;margin-left:4px}
@@ -690,7 +690,7 @@ kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"h";if(s==="sen"){se
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="y"){
    h+=vs("y",[["○","○ 算定できる"],["△","△ 要確認"],["×","× 算定できない"]])+
-   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r,i])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}${(r.memo||"").split("\n").map(sm).join("")}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td class="cpt" style="min-width:300px"><small class="b">${esc(r.rec)}</small>${r.j==="○"||r.ex?`<button class="cpb" type="button" data-rec="${i}" title="この薬歴の文をコピー" aria-live="polite">コピー</button>`:""}</td><td style="min-width:240px"><small class="b">${esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
+   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r,i])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}${(r.memo||"").split("\n").map(sm).join("")}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td class="cpt" style="min-width:300px">${r.rec?`<small class="b">${esc(r.rec)}</small>`:""}${r.j==="○"||r.ex?`<button class="cpb" type="button" data-rec="${i}" title="この薬歴の文をコピー" aria-live="polite">コピー</button>`:""}${r.note?`<small class="ynt"><b>${r.j==="×"?"算定できない理由":"注意"}</b>${esc(r.note)}</small>`:""}</td><td style="min-width:240px"><small class="b">${esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="now"){
    h+=kaInt("この店舗で**現在算定できている**加算・点数の一覧\n「**取り忘れが多い**」の項目は、病名の固定記載・アラート・薬歴テンプレートで、毎回取れるようにする",`<span><i class="katg b">勉強中</i>算定のしかたを、いまいちわかっていないもの</span>`)+chips("st",[["all","すべて"],["stu","勉強中だけ見る"]],f.st)+
@@ -756,8 +756,8 @@ const kaGap=r=>{const z=kaFn(r);if(!z)return "";const lv=z.lv;
 // コピーのボタン：押すと緑の「✓ コピーしました」、失敗は赤。2.5秒で元の文字に戻る
 function cpBtn(b,text){const say=(c,t)=>{clearTimeout(b._t);b._l=b._l||b.textContent;b.classList.remove("ok","ng");b.classList.add(c);b.textContent=t;b._t=setTimeout(()=>{b.classList.remove("ok","ng");b.textContent=b._l},2500)};
  return (navigator.clipboard?navigator.clipboard.writeText(text):Promise.reject()).then(()=>{say("ok","✓ コピーしました");return true}).catch(()=>{say("ng","コピーできませんでした");return false})}
-// 薬歴の書き方の例のうち、薬歴に貼る文だけ（※から後ろは書くときの注意なので外す）
-const recT=r=>r.rec.split("※")[0].trim();
+// 薬歴に貼る文（rec）。書くときの注意や算定できない理由は note に分けてあり、コピーされない
+const recT=r=>r.rec.trim();
 // 薬歴のひな形は、Musubi の「服薬期間中フォロー」で手で書く2つの欄（フォローする内容・対応結果）。日時・担当者・対応方法・フォロー対象は画面の欄に入るので書かない
 // フォローアップの話し方と薬歴のひな形。算定した加算ごとの版（w＝渡すとき、c＝電話、f＝フォローする内容、y＝あり/なしで選ぶ項目と「あり」のときに書くこと、e＝理由［選択肢, 文に入る言葉, その理由に合う助言, 関係する y の番号（全部「なし」なら出さない）］）。渡すとき・電話・薬歴のタブは一緒に切り替わる
 const FUV=[
