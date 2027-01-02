@@ -298,7 +298,7 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .agnew{display:inline-block;margin-left:6px;padding:0 5px;border-radius:3px;background:#C2410C;color:#fff;font-size:11px;font-weight:700;line-height:17px;vertical-align:1px}
 .agboth{display:inline-block;margin-left:8px;padding:0 5px;border:1px solid currentColor;border-radius:3px;color:var(--mut);font-size:11px;font-weight:700;line-height:16px}
 .foot{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.7}
-mark{background:var(--hl);color:inherit;padding:0 1px}mark.fx{padding:0 1px;border-radius:3px;border-bottom:2px solid light-dark(#e0b400,#c79a1e);-webkit-box-decoration-break:clone;box-decoration-break:clone}.fxn{margin:0 0 10px;font-size:15px;line-height:1.75}
+mark{background:var(--hl);color:inherit;padding:0 1px}mark.fx{padding:0 1px;border-radius:3px;border-bottom:2px solid light-dark(#e0b400,#c79a1e);-webkit-box-decoration-break:clone;box-decoration-break:clone}.gm2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;width:100%;align-items:start}.gm2>div{display:grid;gap:12px;justify-items:start}.gm2 h4{margin:4px 0 0!important}.fxn{margin:0 0 10px;font-size:15px;line-height:1.75}
 .shb{background:light-dark(#fff4d6,#3a2f12);border:2px solid #d9a400;border-radius:6px;padding:8px 14px;margin:0 0 12px;font-weight:900}
 .shbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:var(--pane);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 0 14px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 2px 6px rgba(15,23,42,.06)}
 .shf{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.shic{flex:none;color:light-dark(#c2185b,#f48fb1)}.shlab{font-weight:700;font-size:15px;color:var(--mut)}.shunit{color:var(--mut);font-size:15px}
@@ -831,35 +831,15 @@ sh:{k:"ippo",t:"外来服薬支援料1",pl:[["185点"],["月1回"],["同じ受�
  ["fuRec","1文で書く","理由を選ぶと、文が変わる",[],()=>`○○病院○○医師に一包化による服薬支援の了解を得た。持参薬（【薬剤名】ほか○剤）を○日分（○/○〜○/○）一包化して整理。理由：${EXR[exr]}`]],
  f:`出典：<a href="https://shirobon.net/medicalfee/latest/chozai/r08_chozai/r08c_sec2/r08c2_Y014_2.html" target="_blank" rel="noopener">令和8年 調剤報酬点数表 外来服薬支援料の告示・通知（しろぼんねっと）</a>。例文は、メモと通知をもとに作ったものです。【 】と○は書き換えてください。`},
 ma:{k:"fuTel",t:"麻薬管理指導加算",pl:[["外来 22点"],["在宅 100点（介護保険は100単位）"],["外来は、渡したあとの電話などでの確認が必要",1]],
- c:[["naifuku","渡すとき",0,0,()=>maG()],["fuTel","対応結果",0,0,()=>maT()],["fuTel","フォローする内容",0,0,()=>maQ],["naifuku","Gemini：麻薬のルール",0,0,()=>maGM],["naifuku","Gemini：服用タイミングと漢方薬のルール",0,0,()=>maGK]],
+ c:[["fuTel","対応結果",0,0,()=>maT()],["fuTel","フォローする内容",0,0,()=>maQ],["naifuku","Gemini：麻薬のルール",0,0,()=>maGM],["naifuku","Gemini：服用タイミングと漢方薬のルール",0,0,()=>maGK]],
  f:`出典：<a href="https://www.mhlw.go.jp/content/12400000/001713883.pdf" target="_blank" rel="noopener">調剤報酬点数表に関する事項（厚生労働省の通知）</a>、<a href="https://kouseikyoku.mhlw.go.jp/tohoku/000501785.pdf" target="_blank" rel="noopener">令和7年度 個別指導における主な指摘事項（東北厚生局）</a>。説明することは、オプソ・オキノーム・アンペック坐剤・フェンタニルクエン酸塩1日用テープの添付文書によるものです。聞き方と例文は、これをもとに作ったものです。`}};
-// 麻薬管理指導加算：場面（maA）と薬の形（maF）を選ぶと、渡すとき・電話のあとの例文が変わる
-const MAA=["初めて使う","同じ量で続く","量が増えた","量が減った"],MAF=["飲み薬","貼り薬","坐剤"];
+// 麻薬管理指導加算：薬の形（maF）を選ぶと、電話のあとの例文が変わる
+const MAF=["飲み薬","貼り薬","坐剤"];
 // 書きかえる所に黄色の印を付ける。【 】・○/○・○mg と、l（その例だけの薬の名前・量・検査値など）。コピーする文には印は入らない
 const FX=/【[^】]*】|○\/○|○mg/.source,fxm=(t,l)=>esc(t).replace(new RegExp([FX,...[...(l||[])].sort((a,b)=>b.length-a.length).map(w=>esc(w).replace(/[.*+?^${}()|[\]\\/]/g,"\\$&"))].join("|"),"g"),m=>`<mark class="fx">${m}</mark>`);
-let maA=1,maF=0;
+let maF=0;
 const maU=()=>["○包","○枚","○個"][maF],
  maS=()=>["【指示通り】飲めている。飲み忘れ【なし】、痛いときの追加【1日○回】","【指示通り】貼れている。貼り忘れ【なし】、痛いときの追加の薬【1日○回】","【指示通り】使えている。使い忘れ【なし】、痛いときの追加【1日○回】"][maF];
-const maG=()=>`##S##
-${["「【痛みが強い】ので、今日から麻薬の痛み止めを使うことになりました。」","「【痛みは落ち着いています】。」","「【痛みが強い】ので、○mgに増えました。」","「【吐き気】が出たので、○mgに減りました。」"][maA]}
-
-##O##
-痛み：【0〜10で○。日常生活はできる】
-${maA?"痛いときの追加：【1日○回】":"これまでの痛み止め：【なし／薬剤名】"}
-
-##A##
-${["【がんの痛み】に対する麻薬の開始と判断。便秘・吐き気・眠気に注意。","痛みは【落ち着いており】、同じ量の継続に問題なし。便秘・吐き気・眠気に引き続き注意。","痛みが【おさまらず】、○mgへの増量は妥当。増量後の便秘・吐き気・眠気に注意。","【吐き気】は麻薬の副作用と考えられ、○mgへの減量は妥当。痛みが強くならないか注意。"][maA]}
-
-##EP##
-${["【1日○回／痛いとき】、指示された量を飲むよう説明した。","【1日1回】貼りかえ、毎回貼る場所を変えるよう説明した。","【1日○回／痛いとき】、指示された量を、できるだけ排便のあとに使うよう説明した。"][maF]}
-処方された目的以外に使わず、ほかの人にゆずらないよう説明した。
-子どもの手の届かない所に保管するよう説明した。
-${maF===1?"使い終わったテープは、粘着面を内側に貼り合わせて捨てるよう説明した。\n使わずに残ったテープは、捨てずに薬局か病院へ返すよう説明した。":"残っていらなくなった薬は、捨てずに薬局か病院へ返すよう説明した。"}
-眠気やめまいが出ることがあるため、車の運転はしないよう説明した。
-便秘・吐き気・強い眠気が出たときは、早めに医師か薬局に相談するよう説明した。
-
-##OP##
-次回、痛みの強さと、便秘・吐き気・眠気がないかを確認。`;
 // Geminiの指示（新規薬の薬歴を作るスキル）に貼る文。本人の指示文の書き方に合わせた
 const maGM=`■ 麻薬のルール
 - 入力に「麻薬」とある薬剤、または医療用麻薬と確実に知っている薬剤だけに使う。トラマドールやコデイン1％散など、麻薬に指定されていない薬には使わない。
@@ -894,18 +874,17 @@ const maView=()=>{const x=KAEX.ma,ul=a=>`<ul class="ful">${a.map(t=>`<li>${t}</l
  return `<div class="fut0"><h3>${tic(x.k)}${x.t}</h3>${x.pl.map(pl).join("")}</div><p class="mal">ふだんの薬歴に<b>さらに足すこと</b>だけをまとめています。外来は<b>渡したあとの電話の記録</b>、在宅は<b>決まった4つ</b>です。</p><div class="fug exg">`+
  card("naifuku","渡すとき：さらに書くこと","<b>この加算だけの、必ず書く項目はない。</b><br>加算を取るときの決まりとして、<b>麻薬について指導したこと</b>を1〜2行書く",
   `<h4>書く内容の例（薬の添付文書をもとにしたもの）</h4>`+ul(["<b>使い方の約束</b>：処方された目的以外に使わない、ほかの人にゆずらない","<b>保管</b>：子どもの手の届かない所に置く","<b>残った薬</b>：病院か薬局へ返す","<b>副作用</b>：便秘・吐き気・眠気・めまいが出ることがある。車の運転はしない"])+
-  `<p class="fud">電話の予定は、Musubiのフォローアップの機能に入れる</p>`)+
- card("naifuku","渡すとき：SOAPの例文",`ふだんの項目（服薬状況・残薬・手帳など）は入れていない。${cp}`,sel("場面",MAA,"a",maA)+sel("薬の形",MAF,"f",maF)+tx(0))+
+  `<p class="fud">電話の予定は、Musubiのフォローアップの機能に入れる</p>`,1)+
+ card("naifuku","Geminiの指示に貼る文","新規薬の薬歴をGeminiで作るとき用。<b>「麻薬のルール」は、「服用タイミングと漢方薬のルール」のすぐ下に貼る</b>",
+  `<div class="gm2"><div><h4>麻薬のルール</h4>${tx(2)}</div><div><h4>服用タイミングと漢方薬のルール</h4>${tx(3)}</div></div>`,1)+
  card("fuTel","電話：確かめて、薬歴に書くこと","<b>この加算でいちばん大事な記録。</b>通知で決まっている5つを確かめて、必要な指導もする",
   ul(["<b>服用状況</b>：「指示通り使えていますか？ 忘れたことはありますか？」","<b>残薬</b>：「今、いくつ残っていますか？」","<b>保管状況</b>：「どこに置いていますか？ 子どもの手は届きませんか？」","<b>痛みへの効き目</b>：「痛みはどうですか？ 0〜10でいうといくつですか？」","<b>体調の変化</b>：「便秘・吐き気・眠気など、変わったことはありますか？」"])+
   `<h4>指導すること</h4>`+ul(["保管で気をつけること（残った薬の扱いも）"])+
   `<h4>薬歴に残すこと</h4>`+ul(["<b>確かめた5つと、指導の要点</b>を、電話のあとすぐ書く（加算を取るときは、根拠と指導内容を書くと通知にある）","電話した日・方法・相手は、Musubiの「服薬期間中フォロー」の欄に入れる"])+
   `<p class="fud"><b class="r">個別指導で指摘された例</b>：渡したあとに電話などで確かめていない。効き目や体調の変化を確かめていない</p>`)+
- card("fuTel","電話のあと：薬歴の例文",`Musubiの<b>「服薬期間中フォロー」</b>へ。${cp}`,`<h4>フォローする内容</h4>`+tx(2)+`<h4>対応結果</h4>`+sel("薬の形",MAF,"f",maF)+tx(1))+
+ card("fuTel","電話のあと：薬歴の例文",`Musubiの<b>「服薬期間中フォロー」</b>へ。${cp}`,`<h4>フォローする内容</h4>`+tx(1)+`<h4>対応結果</h4>`+sel("薬の形",MAF,"f",maF)+tx(0))+
  card("fuRec","在宅（100点・介護保険は100単位）：さらに書くこと","通知で決まっている<b>4つ</b>。ふだんの訪問の記録に足して、<b>必ず書く</b>",
   ul(["<b>訪問でした麻薬の管理・指導</b>：保管、服薬、残薬、いっしょに使う薬（麻薬の注射など）、痛みのやわらぎ、体調の変化","<b>患者さん・家族への指導の要点</b>：飲み方・使い方、保管、残った薬の扱い","<b>処方医に伝えたことの要点</b>：服薬、痛み、体調の変化、指導の要点","<b>返された麻薬の廃棄</b>：麻薬廃棄届の写しを、薬歴に付けてもよい"]),1)+
- card("naifuku","Geminiの指示に貼る文","新規薬の薬歴をGeminiで作るとき用。<b>「麻薬のルール」は、「服用タイミングと漢方薬のルール」のすぐ下に貼る</b>",
-  `<h4>麻薬のルール</h4>`+tx(3)+`<h4>服用タイミングと漢方薬のルール</h4>`+tx(4),1)+
  `</div><p class="foot">${x.f}</p>`};
 const exT=c=>typeof c[4]==="function"?c[4]():c[4];
 const exView=s=>{const x=KAEX[s],pl=([t,w])=>`<span class="fupl${w?" w":""}">${t}</span>`;
@@ -1026,7 +1005,7 @@ $("#list").addEventListener("click",e=>{
  const xs=e.target.closest("[data-exs]");if(xs){F.kasan.s=xs.dataset.exs;lim=200;list();window.scrollTo({top:0});return}
  const xb=e.target.closest("[data-ex]");if(xb){cpBtn(xb,exT(KAEX[F.kasan.s].c[+xb.dataset.ex]));return}
  const fv=e.target.closest("[data-fuv]");if(fv){fuSet(+fv.dataset.fuv);return}
- const ms=e.target.closest("[data-mas]");if(ms){const k=ms.dataset.mas,n=+k[1];k[0]==="a"?maA=n:maF=n;const y=scrollY,c=[...document.querySelectorAll("#list .fuc4")].indexOf(ms.closest(".fuc4"));list();window.scrollTo({top:y});document.querySelectorAll("#list .fuc4")[c]?.querySelector(`[data-mas="${k}"]`)?.focus({preventScroll:true});return}
+ const ms=e.target.closest("[data-mas]");if(ms){const k=ms.dataset.mas,n=+k[1];maF=n;const y=scrollY,c=[...document.querySelectorAll("#list .fuc4")].indexOf(ms.closest(".fuc4"));list();window.scrollTo({top:y});document.querySelectorAll("#list .fuc4")[c]?.querySelector(`[data-mas="${k}"]`)?.focus({preventScroll:true});return}
  const xr=e.target.closest("[data-exr]");if(xr){exr=+xr.dataset.exr;const y=scrollY;list();window.scrollTo({top:y});$(`[data-exr="${exr}"]`)?.focus({preventScroll:true});return}
  const rb=e.target.closest("[data-rec]");if(rb){cpBtn(rb,recT(D.KA.y[+rb.dataset.rec]));return}
  if(e.target.id==="more"){lim+=400;list();return}
