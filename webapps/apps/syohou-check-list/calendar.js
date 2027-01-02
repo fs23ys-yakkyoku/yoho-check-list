@@ -7,7 +7,7 @@
 (function(){
 "use strict";
 const $=s=>document.querySelector(s);
-const MARK_MAX=91,STRONG=[14,28,56],PRESET=[7,14,28,30,56,60,90],Y0=2022,Y1=2099,WD="日月火水木金土";
+const MARK_MAX=91,STRONG=[14,28,56],PRESET=Array.from({length:13},(_,i)=>(i+1)*7),Y0=2022,Y1=2099,WD="日月火水木金土";
 
 /* ================= 日付 ================= */
 const dn=(y,m,d)=>Date.UTC(y,m-1,d)/864e5;
