@@ -298,7 +298,7 @@ table.t td.oc{white-space:nowrap;font-size:13px}table.t td.oc details[open]{whit
 .agnew{display:inline-block;margin-left:6px;padding:0 5px;border-radius:3px;background:#C2410C;color:#fff;font-size:11px;font-weight:700;line-height:17px;vertical-align:1px}
 .agboth{display:inline-block;margin-left:8px;padding:0 5px;border:1px solid currentColor;border-radius:3px;color:var(--mut);font-size:11px;font-weight:700;line-height:16px}
 .foot{font-size:12.5px;color:var(--mut);margin:12px 0 0;line-height:1.7}
-mark{background:var(--hl);color:inherit;padding:0 1px}
+mark{background:var(--hl);color:inherit;padding:0 1px}mark.fx{padding:0 1px;border-radius:3px;border-bottom:2px solid light-dark(#e0b400,#c79a1e);-webkit-box-decoration-break:clone;box-decoration-break:clone}.fxn{margin:0 0 10px;font-size:15px;line-height:1.75}
 .shb{background:light-dark(#fff4d6,#3a2f12);border:2px solid #d9a400;border-radius:6px;padding:8px 14px;margin:0 0 12px;font-weight:900}
 .shbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;background:var(--pane);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin:0 0 14px;box-shadow:0 1px 2px rgba(15,23,42,.06),0 2px 6px rgba(15,23,42,.06)}
 .shf{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.shic{flex:none;color:light-dark(#c2185b,#f48fb1)}.shlab{font-weight:700;font-size:15px;color:var(--mut)}.shunit{color:var(--mut);font-size:15px}
@@ -693,8 +693,8 @@ kasan:{rows:()=>{if(!D.KA)return[];const s=(F.kasan||{}).s||"h";if(s==="sen"){se
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="y"){
    h+=vs("y",[["○","○ 算定できる"],["△","△ 要確認"],["×","× 算定できない"]])+
-   `<details class="y7"><summary>算定の対象となる疑義照会の内容（7項目）</summary><p><b>照会の結果、処方が変わったとき</b>に算定できる。摘要欄のコメントも、この7つから選ぶ</p><ul class="kal">${Y7.map(t=>`<li class="mr">${t}</li>`).join("")}</ul></details>`+
-   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r,i])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}${(r.memo||"").split("\n").map(sm).join("")}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td class="cpt" style="min-width:300px">${r.rec?`<small class="b">${esc(r.rec)}</small>`:""}${r.j==="○"||r.ex?`<button class="cpb" type="button" data-rec="${i}" title="この薬歴の文をコピー" aria-live="polite">コピー</button>`:""}${r.note?`<small class="ynt"><b>${r.j==="×"?"算定できない理由":"注意"}</b>${esc(r.note)}</small>`:""}</td><td style="min-width:240px"><small class="b">${esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
+   `<details class="y7"><summary>算定の対象となる疑義照会の内容（7項目）</summary><p><b>照会の結果、処方が変わったとき</b>に算定できる。摘要欄のコメントも、この7つから選ぶ</p><ul class="kal">${Y7.map(t=>`<li class="mr">${t}</li>`).join("")}</ul></details><p class="fxn">薬歴と摘要欄の例文は、<b><mark class="fx">黄色の所</mark>を、患者さんに合わせて書きかえる</b></p>`+
+   tbl(["判定","分類","処方・患者の状況","気づいたきっかけ","照会・提案の内容","結果","薬歴の書き方の例","摘要欄（レセコン）の記載例"],sl.map(([r,i])=>`<tr><td class="ct">${kj(r.j)}</td><td class="nm" style="min-width:140px">${esc(r.cat)}</td><td style="min-width:220px">${esc(r.n)}</td><td style="min-width:140px">${esc(r.cue)}</td><td style="min-width:220px">${esc(r.ask)}${(r.memo||"").split("\n").map(sm).join("")}</td><td style="min-width:160px"><b>${esc(r.res)}</b></td><td class="cpt" style="min-width:300px">${r.rec?`<small class="b">${fxm(r.rec,r.hl)}</small>`:""}${r.j==="○"||r.ex?`<button class="cpb" type="button" data-rec="${i}" title="この薬歴の文をコピー" aria-live="polite">コピー</button>`:""}${r.note?`<small class="ynt"><b>${r.j==="×"?"算定できない理由":"注意"}</b>${esc(r.note)}</small>`:""}</td><td style="min-width:240px"><small class="b">${r.hl?fxm(r.sum,r.hl):esc(r.sum)}</small></td></tr>`).join(""),rs.length,true)+
    rules("算定ルールの要点",KA.rules)}
   else if(f.s==="now"){
    h+=kaInt("この店舗で**現在算定できている**加算・点数の一覧\n「**取り忘れが多い**」の項目は、病名の固定記載・アラート・薬歴テンプレートで、毎回取れるようにする",`<span><i class="katg b">勉強中</i>算定のしかたを、いまいちわかっていないもの</span>`)+chips("st",[["all","すべて"],["stu","勉強中だけ見る"]],f.st)+
@@ -835,6 +835,8 @@ ma:{k:"fuTel",t:"麻薬管理指導加算",pl:[["外来 22点"],["在宅 100点�
  f:`出典：<a href="https://www.mhlw.go.jp/content/12400000/001713883.pdf" target="_blank" rel="noopener">調剤報酬点数表に関する事項（厚生労働省の通知）</a>、<a href="https://kouseikyoku.mhlw.go.jp/tohoku/000501785.pdf" target="_blank" rel="noopener">令和7年度 個別指導における主な指摘事項（東北厚生局）</a>。説明することは、オプソ・オキノーム・アンペック坐剤・フェンタニルクエン酸塩1日用テープの添付文書によるものです。聞き方と例文は、これをもとに作ったものです。`}};
 // 麻薬管理指導加算：場面（maA）と薬の形（maF）を選ぶと、渡すとき・電話のあとの例文が変わる
 const MAA=["初めて使う","同じ量で続く","量が増えた","量が減った"],MAF=["飲み薬","貼り薬","坐剤"];
+// 書きかえる所に黄色の印を付ける。【 】・○/○・○mg と、l（その例だけの薬の名前・量・検査値など）。コピーする文には印は入らない
+const FX=/【[^】]*】|○\/○|○mg/.source,fxm=(t,l)=>esc(t).replace(new RegExp([FX,...[...(l||[])].sort((a,b)=>b.length-a.length).map(w=>esc(w).replace(/[.*+?^${}()|[\]\\/]/g,"\\$&"))].join("|"),"g"),m=>`<mark class="fx">${m}</mark>`);
 let maA=1,maF=0;
 const maU=()=>["○包","○枚","○個"][maF],
  maS=()=>["【指示通り】飲めている。飲み忘れ【なし】、痛いときの追加【1日○回】","【指示通り】貼れている。貼り忘れ【なし】、痛いときの追加の薬【1日○回】","【指示通り】使えている。使い忘れ【なし】、痛いときの追加【1日○回】"][maF];
@@ -869,8 +871,8 @@ const maT=()=>`服薬状況：${maS()}
 const maView=()=>{const x=KAEX.ma,ul=a=>`<ul class="ful">${a.map(t=>`<li>${t}</li>`).join("")}</ul>`,pl=([t,w])=>`<span class="fupl${w?" w":""}">${t}</span>`,
  card=(k,t,p,b,w)=>`<section class="fuc4${w?" maw":""}"><h3>${tic(k)}${t}</h3><p class="fud">${p}</p>${b}</section>`,
  sel=(l,a,k,v)=>`<div class="mas"><span>${l}</span><div class="futb" role="group" aria-label="${l}">${a.map((t,n)=>`<button type="button" data-mas="${k}${n}" aria-pressed="${n===v}">${t}</button>`).join("")}</div></div>`,
- tx=i=>`<button class="chip excp" type="button" data-ex="${i}" aria-live="polite">この文をコピー</button><pre class="fup">${esc(exT(x.c[i]))}</pre>`,
- cp="<b>【 】と○は、その人に合わせて書きかえる。</b>同じ文をそのまま貼るのは、通知で認められていない";
+ tx=i=>`<button class="chip excp" type="button" data-ex="${i}" aria-live="polite">この文をコピー</button><pre class="fup">${fxm(exT(x.c[i]))}</pre>`,
+ cp="<b><mark class=\"fx\">黄色の所</mark>は、その人に合わせて書きかえる。</b>同じ文をそのまま貼るのは、通知で認められていない";
  return `<div class="fut0"><h3>${tic(x.k)}${x.t}</h3>${x.pl.map(pl).join("")}</div><p class="mal">ふだんの薬歴に<b>さらに足すこと</b>だけをまとめています。外来は<b>渡したあとの電話の記録</b>、在宅は<b>決まった4つ</b>です。</p><div class="fug exg">`+
  card("naifuku","渡すとき：さらに書くこと","この加算だけの決まった項目は、通知にない。<b>添付文書で説明が求められていること</b>と、<b>電話の予定</b>を書く",
   `<h4>説明して書く（添付文書）</h4>`+ul(["処方された目的以外に使わない、ほかの人にゆずらない","子どもの手の届かない所に保管する","いらなくなった薬は、病院か薬局へ返す","眠気・めまいが出ることがあるので、車の運転はしない"])+
