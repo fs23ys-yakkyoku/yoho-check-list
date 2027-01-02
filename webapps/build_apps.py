@@ -262,7 +262,7 @@ def main():
             fp = os.path.join(out, fn)
             if not os.path.exists(fp): continue
             t = open(fp, encoding='utf-8').read()
-            for a in ('common.css', 'common.js', 'app.js', 'ca.json', 'shouni_calc.js', 'shouni.js'):
+            for a in ('common.css', 'common.js', 'app.js', 'calendar.css', 'calendar.js', 'ca.json', 'shouni_calc.js', 'shouni.js'):
                 t = t.replace(f'"{a}"', f'"{a}?v={v}"')
             t = t.replace('fetch("data.json")', f'fetch("data.json?v={v}")')
             open(fp, 'w', encoding='utf-8').write(t)
